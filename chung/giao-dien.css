@@ -40,6 +40,8 @@ button{font-family:inherit; color:inherit}
 .all-lessons{display:inline-flex; align-items:center; min-height:44px; font:800 15px/1.1 var(--font-display); color:#fff; background:var(--wood-deep); border-radius:999px; padding:9px 16px; text-decoration:none; white-space:nowrap}
 .all-lessons:hover,.all-lessons:focus-visible{filter:brightness(1.12)}
 .so-bai{color:var(--wood-deep)}
+/* Song ngữ: ở EN, tên bài tiếng Việt hiện dòng nhỏ dưới tên tiếng Anh */
+h1 .ten-vi{display:block; margin-top:4px; font-size:.62em; font-weight:800; opacity:.8}
 .lesson-tag{font:800 14px/1.1 var(--font-display); letter-spacing:.6px; text-transform:uppercase; color:var(--wood-deep); background:var(--straw-soft); border:2px solid var(--straw); border-radius:999px; padding:7px 12px; white-space:nowrap}
 .lesson-tag{background:var(--ttv-goc-nhat,#F8E3B0); border-color:var(--ttv-goc,#F0B050)}
 /* Trang chính (mục lục và trang chính của bài) đặt trên cảnh trời – mây – ruộng của bộ mẫu */
@@ -137,7 +139,7 @@ button{font-family:inherit; color:inherit}
 .guide-trau{flex:none; width:78px; padding:0; border:0; background:none; cursor:pointer; border-radius:18px}
 .guide .bubble{flex:1; font-size:17.5px; line-height:1.4}
 .levels{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px}
-.chip{min-height:42px; padding:8px 15px; font:800 15.5px/1.1 var(--font-body); background:var(--card); color:var(--ink); border:2.5px solid var(--line); border-radius:999px; cursor:pointer}
+.chip{min-height:44px; padding:8px 15px; font:800 15.5px/1.1 var(--font-body); background:var(--card); color:var(--ink); border:2.5px solid var(--line); border-radius:999px; cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--charcoal); color:var(--paper); border-color:var(--charcoal)}
 .stage{position:relative}
 .screen{animation:enter .35s ease-out}
@@ -203,7 +205,8 @@ button{font-family:inherit; color:inherit}
   .say-btn svg{width:24px; height:24px}
   .tile{--t:58px}
   .choice{padding:6px; border-radius:16px}
-  .chip{min-height:38px; padding:6px 12px; font-size:14px}
+  .chip{min-height:44px; padding:6px 12px; font-size:14px}
+  .hero-actions .btn{flex:1 1 auto}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important; animation-iteration-count:1!important; transition:none!important}

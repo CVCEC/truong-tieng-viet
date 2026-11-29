@@ -18,6 +18,14 @@ Object.assign(PHRASES, {
   'tln-sau': 'Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé!'
 });
 
+Object.assign(PHRASES_EN, {
+  'tln-doc': 'I read one line, then you read the next line!',
+  'tln-you': 'Your turn!',
+  'tln-y': 'Listen to my explanation of the poem!',
+  'tln-lam': 'Choose the right thing to do!',
+  'tln-sau': 'To learn more, visit the Life Lessons corner!'
+});
+
 const TLN = (() => {
   const D = (typeof THO_LN !== 'undefined') ? THO_LN : null;
   const ten = () => D.tho === 'lentam' ? 'Lên Tám' : 'Lên Sáu';
@@ -33,32 +41,32 @@ const TLN = (() => {
   function khung(lines) {
     return h('div', { class: 'tln-tho' },
       h('button', { class: 'tln-dau', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(['s:tln-tieu-de']); } },
-        h('strong', null, ten().toUpperCase()), h('span', null, 'Thơ: Tản Đà'), h('small', null, (D.on ? 'Ôn lại · ' : '') + 'Đoạn ' + D.so)),
+        h('strong', null, ten().toUpperCase()), h('span', null, ui('Thơ: Tản Đà', 'Poem by Tản Đà')), h('small', null, ui((D.on ? 'Ôn lại · ' : '') + 'Đoạn ' + D.so, (D.on ? 'Review · ' : '') + 'Part ' + D.so))),
       h('div', { class: 'tln-cau' }, lines));
   }
   const cauBtn = (t, i) => h('button', { class: 'tln-dong', type: 'button', lang: 'vi', onclick: e => { App.unlockAudio(); Speech.say([pid(i)]); bounce(e.currentTarget, 'speaking', 1400); } },
     h('span', { class: 'who' }), h('span', { class: 'ltxt' }, t));
   const theSau = () => h('a', { class: 'tln-sau', href: CUOC_SONG, target: '_top' },
     h('span', { class: 'tln-sau-icon', 'aria-hidden': 'true' }, '📚'),
-    h('span', null, h('b', null, 'Muốn học sâu hơn?'), h('span', null, ' Cô Hà giảng kỹ đoạn thơ này trong góc Bài học cuộc sống (nâng cao).')));
+    h('span', NgonNgu.en ? { lang: 'en' } : null, h('b', null, tt('Muốn học sâu hơn?', 'Want to go deeper?')), h('span', null, tt(' Cô Hà giảng kỹ đoạn thơ này trong góc Bài học cuộc sống (nâng cao).', ' Cô Hà explains this part of the poem in detail in the Life Lessons corner (advanced).'))));
 
   /* Vòng 1: Trâu Con và các bạn đọc tiếp sức từng câu */
   function docTheo() {
     const my = Runner.seq, L = D.cau, N = L.length; let idx = 0;
     const lines = L.map(cauBtn);
-    const btnDone = h('button', { class: 'btn', type: 'button', disabled: true }, 'Các bạn đọc xong ›');
-    const btnAll = h('button', { class: 'btn ghost small', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(L.map((_, i) => pid(i))); } }, 'Nghe cả đoạn');
+    const btnDone = h('button', { class: 'btn', type: 'button', disabled: true }, ui('Các bạn đọc xong ›', 'I have read it ›'));
+    const btnAll = h('button', { class: 'btn ghost small', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(L.map((_, i) => pid(i))); } }, ui('Nghe cả đoạn', 'Hear the whole part'));
     const mark = () => lines.forEach((b, i) => {
       b.classList.toggle('done', i < idx);
       b.classList.toggle('turn-trau', i === idx && idx % 2 === 0);
       b.classList.toggle('turn-you', i === idx && idx % 2 === 1);
-      b.querySelector('.who').textContent = i === idx ? (idx % 2 === 0 ? 'Trâu Con đọc' : 'Các bạn đọc') : '';
+      uiText(b.querySelector('.who'), i === idx ? (idx % 2 === 0 ? 'Trâu Con đọc' : 'Các bạn đọc') : '', i === idx ? (idx % 2 === 0 ? 'Trâu Con reads' : 'You read') : '');
     });
-    const end = () => { idx = N; mark(); btnDone.disabled = true; later(() => UI.finish(N, 'Các bạn đã đọc tiếp sức đoạn thơ ' + ten() + '.'), 500); };
+    const end = () => { idx = N; mark(); btnDone.disabled = true; later(() => UI.finish(N, ['Các bạn đã đọc tiếp sức đoạn thơ ' + ten() + '.', 'You took turns reading this part of the poem “' + ten() + '”.']), 500); };
     const trauTurn = async () => {
       if (my !== Runner.seq) return;
       mark(); btnDone.disabled = true; UI.mascot('nod'); UI.progress(idx + ' / ' + N);
-      $('#guideText').textContent = 'Mình đọc câu ' + (idx + 1) + ' nhé!';
+      UI.say(['Mình đọc câu ' + (idx + 1) + ' nhé!', 'I\'ll read line ' + (idx + 1) + '.']);
       await Speech.say([pid(idx)]);
       if (my !== Runner.seq) return;
       await wait(400);
@@ -78,15 +86,18 @@ const TLN = (() => {
     UI.guide(['s:tln-doc']).then(() => { if (my === Runner.seq) later(trauTurn, 300); });
   }
 
-  /* Vòng 2: Thơ nói gì? Trâu Con giải thích ngắn; nút EN hiện câu tiếng Anh */
+  /* Vòng 2: Thơ nói gì? Trâu Con giải thích ngắn; nút EN hiện câu tiếng Anh.
+     Người học chọn English (TTV.ngonNgu() === 'en'): phần tiếng Anh hiện sẵn, nút đổi thành "Hide English". */
   function thoNoiGi() {
-    const en = h('p', { class: 'tln-en', lang: 'en', hidden: true }, D.en);
-    const btnEn = h('button', { class: 'btn ghost small', type: 'button', 'aria-expanded': 'false', onclick: e => { en.hidden = !en.hidden; e.currentTarget.setAttribute('aria-expanded', String(!en.hidden)); } }, 'EN · Explain in English');
-    const btnNghe = h('button', { class: 'btn ghost small', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(['k:' + D.giai]); } }, 'Nghe lại');
-    const btnHieu = h('button', { class: 'btn', type: 'button', onclick: () => { Sfx.ok(); UI.finish(1, 'Các bạn đã hiểu ý đoạn thơ.'); } }, 'Mình hiểu rồi ›');
+    const moSan = NgonNgu.en;
+    const en = h('p', { class: 'tln-en', lang: 'en', hidden: !moSan }, D.en);
+    const nhanNut = () => en.hidden ? tt('EN · Explain in English', 'EN · Show the English explanation') : tt('Ẩn tiếng Anh', 'Hide English');
+    const btnEn = h('button', { class: 'btn ghost small', type: 'button', lang: NgonNgu.en ? 'en' : null, 'aria-expanded': String(moSan), onclick: e => { en.hidden = !en.hidden; e.currentTarget.setAttribute('aria-expanded', String(!en.hidden)); e.currentTarget.textContent = nhanNut(); } }, nhanNut());
+    const btnNghe = h('button', { class: 'btn ghost small', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(['k:' + D.giai]); } }, ui('Nghe lại', 'Listen again'));
+    const btnHieu = h('button', { class: 'btn', type: 'button', onclick: () => { Sfx.ok(); UI.finish(1, ['Các bạn đã hiểu ý đoạn thơ.', 'You understood the meaning of the poem.']); } }, ui('Mình hiểu rồi ›', 'I understand ›'));
     UI.stage.append(h('div', { class: 'tln' },
       khung(D.cau.map(cauBtn)),
-      h('div', { class: 'tln-y' }, h('p', { class: 'tln-nhan' }, 'Thơ nói gì?'), h('p', { class: 'tln-giai' }, D.giai), en, h('div', { class: 'tln-nut' }, btnHieu, btnNghe, btnEn)),
+      h('div', { class: 'tln-y' }, h('p', { class: 'tln-nhan' }, ui('Thơ nói gì?', 'What does the poem say?')), h('p', { class: 'tln-giai', lang: 'vi' }, D.giai), en, h('div', { class: 'tln-nut' }, btnHieu, btnNghe, btnEn)),
       theSau()));
     UI.progress('');
     UI.guide(['s:tln-y', 'k:' + D.giai], { show: ['s:tln-y'] });
@@ -99,7 +110,7 @@ const TLN = (() => {
     const btns = opts.map((o, n) => h('button', { class: 'tln-chon', type: 'button', onclick: e => {
       if (locked) return; const el = e.currentTarget; App.unlockAudio();
       // phản hồi chung của trường: "Đúng rồi!" / "Thử lại nhé!"
-      if (o === D.dung) { locked = true; el.classList.add('right'); UI.ok(el, ['s:ok1', 'k:' + o]); later(() => UI.finish(2, 'Các bạn đã chọn đúng việc làm ngoan.'), 2600); } // 2 lựa chọn: sai một lần vẫn được 2 sao
+      if (o === D.dung) { locked = true; el.classList.add('right'); UI.ok(el, ['s:ok1', 'k:' + o]); later(() => UI.finish(2, ['Các bạn đã chọn đúng việc làm ngoan.', 'You chose the kind thing to do.']), 2600); } // 2 lựa chọn: sai một lần vẫn được 2 sao
       else { wrong++; UI.no(el, ['s:retry1']); if (wrong >= 2) UI.hint(btns[opts.indexOf(D.dung)]); }
     } }, h('b', null, 'AB'[n]), h('span', null, o)));
     UI.stage.append(h('div', { class: 'tln' },
@@ -124,6 +135,9 @@ const TLN = (() => {
       num: 1, title: (D.on ? 'Ôn thơ lễ nghĩa' : 'Thơ lễ nghĩa') + ': “' + ten() + '”', icon: 'tln',
       desc: 'Tiên học lễ, hậu học văn: đọc đoạn thơ ' + ten() + ' của Tản Đà, nghe Trâu Con giải thích, rồi chọn việc làm ngoan',
       levels: ['Nghe và đọc theo', 'Thơ nói gì?', 'Em làm được'], chain: true,
+      en: { title: (D.on ? 'Review: poem of good manners' : 'Poem of good manners') + ': “' + ten() + '”',
+        desc: '“Manners first, then learning”: read a part of Tản Đà\'s poem ' + ten() + ', hear Trâu Con explain it, then choose the kind thing to do',
+        levels: ['Listen and read along', 'What does the poem say?', 'I can do it'] },
       start(level) { [docTheo, thoNoiGi, emLamDuoc][level](); }
     };
   }

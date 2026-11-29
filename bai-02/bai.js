@@ -7,7 +7,7 @@
 const CARD_WORD = { ch:'chó', gh:'ghế', gi:'gió', kh:'khế', ng:'ngô', ngh:'nghệ', nh:'nhà', ph:'phở', qu:'quả', th:'thỏ', tr:'trống' };
 const CARD_GROUPS = [['ch', 'gh', 'gi'], ['kh', 'ng', 'ngh'], ['nh', 'ph', 'qu'], ['th', 'tr']];
 // Từ miền Nam: Trâu Con nhắc thêm khi đọc thẻ
-const SOUTH_NOTE = { 'ngô': { clip: 'nam-bap', text: 'miền Nam: bắp' }, 'quả': { clip: 'nam-trai', text: 'miền Nam: trái' } };
+const SOUTH_NOTE = { 'ngô': { clip: 'nam-bap', text: 'miền Nam: bắp', en: 'in the South: bắp' }, 'quả': { clip: 'nam-trai', text: 'miền Nam: trái', en: 'in the South: trái' } };
 // Tranh của từng tiếng
 const WORD_PIC = { 'chó':'dog', 'ghế':'chair', 'gió':'wind', 'giỏ':'basket', 'khế':'starfruit', 'ngô':'corn', 'nghệ':'turmeric', 'nhà':'house', 'phở':'pho', 'quả':'fruits', 'thỏ':'rabbit', 'trống':'drum', 'tre':'bamboo', 'gà':'hen', 'gỗ':'wood', 'ghẹ':'crab', 'ngủ':'sleep', 'nghé':'calf', 'chữ':'letters' };
 // Cụm từ (đã thay các cụm có vần chưa học) và tranh; PHRASE_TRAP là tranh "gần giống" để các bạn phải đọc kỹ chữ thứ hai
@@ -84,6 +84,48 @@ new Set([...Object.keys(WORD_PIC), ...READ_WORDS, ...Object.keys(PHRASE_PIC), ..
 POEM.forEach((line, i) => { CLIPS['p:' + (i + 1)] = line; });
 [...SAY_THIS.map(x => x[1]), ...PAINT_ITEMS.map(x => x.say)].forEach(s => { CLIPS['k:' + s] = s; });
 Object.entries(COLOR_NAME).forEach(([k, v]) => { CLIPS['m:' + k] = 'màu ' + v; });
+
+/* Lời hướng dẫn tiếng Anh (hiện khi chọn English; giọng Trâu Con vẫn đọc tiếng Việt) */
+Object.assign(PHRASES_EN, {
+  'welcome': 'Hello everyone! I\'m Trâu Con, the little buffalo. Today we learn Lesson 2: consonant clusters!',
+  'nam-bap': 'In the South it is called “bắp”.',
+  'nam-trai': 'In the South it is called “trái”.',
+  'g1-intro': 'Let\'s review the poem “Lên Sáu”! I read one line, then you read the next. When you finish, tap the “I have read it” button.',
+  'g1-you': 'Your turn to read!',
+  'g1-good': 'Who is doing what the poem says? Listen to the line, then tap the right picture!',
+  'g2-intro': 'Listen to me, then tap the right vowel!',
+  'g3-cards': 'A consonant cluster is made of two or three letters. Tap each card to hear me read it!',
+  'g3-group': 'You heard this whole group. Let\'s go to the next group!',
+  'g3-build': 'Drag the letters into the empty boxes, in order from left to right!',
+  'g3-make': 'Build the consonant cluster',
+  'g3-in': 'in the syllable',
+  'g3-place': 'This letter goes in another box. Try again!',
+  'g3-notin': 'This consonant cluster does not have the letter',
+  'g3-ngh': '“ngh” has three letters: n, g and h.',
+  'g4-listen': 'Listen to the syllable, then tap the consonant cluster at its start!',
+  'house-intro': 'A consonant cluster has two or three letters, but they share one room: the first-sound room. Put each letter in the right room!',
+  'house-word': 'Let\'s build a house for the syllable',
+  'house-tone': 'Which tone does this syllable have? Put the tone mark on the roof!',
+  'house-main-v': 'The main vowel room is only for vowels.',
+  'house-onset': 'This letter is part of the consonant cluster. It goes in the first-sound room.',
+  'house-no-coda': 'This syllable has no final sound.',
+  'house-other': 'This letter belongs in another room. Try again!',
+  'house-ngang': 'The level tone (ngang) has no mark.',
+  'dk-intro': 'g or gh? ng or ngh? Look at the letter that comes next!',
+  'dk-rule': 'Before e, ê, i we write gh and ngh. Before other letters we write g and ng.',
+  'g-don': 'g (single)',
+  'ng-don': 'ng (single)',
+  'nghe-trau': '“Nghé” means a baby buffalo, just like me!',
+  'g5-match': 'Match each consonant cluster with the right picture!',
+  'g5-read': 'Read the word yourself, then tap the right picture!',
+  'g5-phrase': 'Read the phrase, then tap the right picture!',
+  'g6-say': 'What is this? Say it out loud, then tap the button to hear me say it!',
+  'g6-again': 'Say it after me!',
+  'g6-paint': 'Listen to me, then paint the picture with the right colour!',
+  'g7-intro': 'Consonant clusters are hiding in the poem! Tap the syllables that start with a consonant cluster!',
+  'g7-end': 'These letters are at the end of the syllable. Look for clusters at the start!',
+  'g7-none': 'This syllable does not start with a consonant cluster. Try again!'
+});
 
 
 /* =====================================================================
@@ -162,23 +204,24 @@ const ICONS = {
 GAMES.g1 = {
   num: 1, title: 'Thơ “Lên Sáu”', icon: 'book', desc: 'Đọc tiếp sức với Trâu Con, rồi chọn bạn làm đúng lời thơ',
   levels: ['Đọc tiếp sức', 'Làm đúng lời thơ'], chain: true,
+  en: { title: 'Poem “Lên Sáu”', desc: 'Take turns reading with Trâu Con, then choose who does what the poem says', levels: ['Relay reading', 'Do what the poem says'] },
   start(level) { [this.relay, this.good][level].call(this); },
   relay() {
     const my = Runner.seq; let idx = 0;
     const lines = POEM.map((t, i) => h('button', { class: 'pline', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(['p:' + (i + 1)]); } }, h('span', { class: 'who' }), h('span', { class: 'ltxt' }, t)));
-    const btnDone = h('button', { class: 'btn', type: 'button', disabled: true }, 'Các bạn đọc xong ›');
-    const btnAll = h('button', { class: 'btn ghost small', type: 'button', onclick: () => Speech.say(['s:g1-title', ...POEM.map((_, i) => 'p:' + (i + 1))]) }, 'Nghe cả bài');
+    const btnDone = h('button', { class: 'btn', type: 'button', disabled: true }, ui('Các bạn đọc xong ›', 'I have read it ›'));
+    const btnAll = h('button', { class: 'btn ghost small', type: 'button', onclick: () => Speech.say(['s:g1-title', ...POEM.map((_, i) => 'p:' + (i + 1))]) }, ui('Nghe cả bài', 'Hear the whole poem'));
     const mark = () => lines.forEach((b, i) => {
       b.classList.toggle('done', i < idx);
       b.classList.toggle('turn-trau', i === idx && idx % 2 === 0);
       b.classList.toggle('turn-you', i === idx && idx % 2 === 1);
-      b.querySelector('.who').textContent = i === idx ? (idx % 2 === 0 ? 'Trâu Con đọc' : 'Các bạn đọc') : '';
+      uiText(b.querySelector('.who'), i === idx ? (idx % 2 === 0 ? 'Trâu Con đọc' : 'Các bạn đọc') : '', i === idx ? (idx % 2 === 0 ? 'Trâu Con reads' : 'You read') : '');
     });
-    const end = () => { idx = 12; mark(); later(() => UI.finish(12, 'Các bạn đã đọc tiếp sức cả 12 câu thơ “Lên Sáu”.'), 500); };
+    const end = () => { idx = 12; mark(); later(() => UI.finish(12, ['Các bạn đã đọc tiếp sức cả 12 câu thơ “Lên Sáu”.', 'You took turns reading all 12 lines of “Lên Sáu”.']), 500); };
     const trauTurn = async () => {
       if (my !== Runner.seq) return;
       mark(); btnDone.disabled = true; UI.mascot('nod'); UI.progress(idx + ' / 12');
-      $('#guideText').textContent = 'Mình đọc câu ' + (idx + 1) + ' nhé!';
+      UI.say(['Mình đọc câu ' + (idx + 1) + ' nhé!', 'I\'ll read line ' + (idx + 1) + '.']);
       await Speech.say(['p:' + (idx + 1)]);
       if (my !== Runner.seq) return;
       await wait(400);
@@ -198,7 +241,7 @@ GAMES.g1 = {
       later(trauTurn, 600);
     });
     UI.stage.append(h('div', { class: 'poem' },
-      h('button', { class: 'poem-head', type: 'button', onclick: () => Speech.say(['s:g1-title']) }, h('strong', null, 'LÊN SÁU'), h('span', null, 'Thơ: Tản Đà')),
+      h('button', { class: 'poem-head', type: 'button', onclick: () => Speech.say(['s:g1-title']) }, h('strong', null, 'LÊN SÁU'), h('span', null, ui('Thơ: Tản Đà', 'Poem by Tản Đà'))),
       h('div', { class: 'poem-cols' }, h('div', null, lines.slice(0, 6)), h('div', null, lines.slice(6))),
       h('div', { class: 'relay-bar' }, btnDone, btnAll)));
     mark(); UI.progress('0 / 12');
@@ -209,11 +252,11 @@ GAMES.g1 = {
     const show = () => {
       const q = Q[i]; let wrong = 0, locked = false;
       const opts = shuffle([q.good, q.bad]);
-      const btns = opts.map(p => h('button', { class: 'choice', type: 'button', 'aria-label': 'Tranh ' + (opts.indexOf(p) + 1), html: ICONS[p], onclick: e => {
+      const btns = opts.map(p => h('button', { class: 'choice', type: 'button', 'aria-label': tt('Tranh ', 'Picture ') + (opts.indexOf(p) + 1), html: ICONS[p], onclick: e => {
         if (locked) return; const el = e.currentTarget;
         if (p === q.good) {
           locked = true; el.classList.add('right'); UI.ok(el, [pick(PRAISE), 'p:' + (q.line + 1)]);
-          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, 'Các bạn đã chọn đúng 4 bạn làm theo lời thơ.'); }, 1900);
+          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã chọn đúng 4 bạn làm theo lời thơ.', 'You chose the 4 children who do what the poem says.']); }, 1900);
         } else { wrong++; UI.no(el, [pick(RETRY), 'p:' + (q.line + 1)]); if (wrong >= 2) UI.hint(btns[opts.indexOf(q.good)]); }
       } }));
       UI.stage.replaceChildren(
@@ -229,20 +272,21 @@ GAMES.g1 = {
 /* ---------- 2. Ôn nguyên âm đơn ---------- */
 GAMES.g2 = {
   num: 2, title: 'Ôn nguyên âm đơn', icon: 'vowelCard', desc: 'Nghe Trâu Con đọc, chạm đúng nguyên âm: a ă â, e ê, o ô ơ, u ư',
+  en: { title: 'Vowel review', desc: 'Listen to Trâu Con and tap the right vowel: a ă â, e ê, o ô ơ, u ư', levels: [] },
   levels: [], chain: false,
   start() {
     const Q = shuffle(Object.keys(VOWEL_SETS)).slice(0, 8); let i = 0;
     const show = () => {
       const v = Q[i]; let wrong = 0, locked = false; const opts = shuffle(VOWEL_SETS[v].slice());
-      const btns = opts.map(l => h('button', { class: 'lbtn', type: 'button', 'aria-label': 'Chữ ' + l, onclick: e => {
+      const btns = opts.map(l => h('button', { class: 'lbtn', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + l, onclick: e => {
         if (locked) return; const el = e.currentTarget;
         if (l === v) {
           locked = true; el.classList.add('right'); UI.ok(el, [pick(PRAISE), 'l:' + v]);
-          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, 'Các bạn đã nhận ra đúng 8 nguyên âm đơn.'); }, 1500);
+          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã nhận ra đúng 8 nguyên âm đơn.', 'You recognised 8 vowels correctly.']); }, 1500);
         } else { wrong++; UI.no(el, [pick(RETRY), 's:listen', 'l:' + v]); if (wrong >= 2) UI.hint(btns[opts.indexOf(v)]); }
       } }, l));
       UI.stage.replaceChildren(
-        h('button', { class: 'ear-btn', type: 'button', html: SPEAKER, onclick: () => Speech.say(['l:' + v]) }, 'Nghe lại'),
+        h('button', { class: 'ear-btn', type: 'button', html: SPEAKER, onclick: () => Speech.say(['l:' + v]) }, ui('Nghe lại', 'Listen again')),
         h('div', { class: 'lchoices' }, btns), dotsRow(Q.length, i));
       UI.progress((i + 1) + ' / ' + Q.length);
       UI.guide(i === 0 ? ['s:g2-intro', 's:listen', 'l:' + v] : ['s:listen', 'l:' + v], { show: ['s:g2-intro'] });
@@ -255,6 +299,7 @@ GAMES.g2 = {
 GAMES.g3 = {
   num: 3, title: 'Làm quen phụ âm ghép', icon: 'digraphCard', desc: 'Nghe 11 phụ âm ghép qua thẻ chữ – tranh, rồi ghép chữ: c + h = ch',
   levels: ['Thẻ chữ – tranh', 'Ghép: ch kh nh ph th gh', 'Ghép: tr qu gi ng ngh'], chain: true,
+  en: { title: 'Meet the consonant clusters', desc: 'Hear the 11 consonant clusters on letter–picture cards, then build them: c + h = ch', levels: ['Letter–picture cards', 'Build: ch kh nh ph th gh', 'Build: tr qu gi ng ngh'] },
   start(level) { if (level === 0) this.cards(); else this.compose(level - 1); },
   cards() {
     let gi = 0, total = 0;
@@ -262,9 +307,9 @@ GAMES.g3 = {
       const grp = CARD_GROUPS[gi]; const heard = new Set();
       const cards = grp.map(d => {
         const w = CARD_WORD[d]; const south = SOUTH_NOTE[w];
-        const c = h('button', { class: 'dgcard', type: 'button', 'aria-label': 'Phụ âm ghép ' + d + ', tiếng ' + w },
+        const c = h('button', { class: 'dgcard', type: 'button', 'aria-label': tt('Phụ âm ghép ' + d + ', tiếng ' + w, 'Consonant cluster ' + d + ', word ' + w) },
           h('span', { class: 'dgbox' }, d), h('span', { class: 'dgpic', html: ICONS[WORD_PIC[w]] }), h('span', { class: 'dgword' }, w),
-          south ? h('span', { class: 'dgnote' }, south.text) : null);
+          south ? h('span', { class: 'dgnote' }, ui(south.text, south.en)) : null);
         c.addEventListener('click', () => {
           App.unlockAudio(); bounce(c, 'pop-ok');
           Speech.say(['d:' + d, 'w:' + w, ...(south ? ['s:' + south.clip] : [])]);
@@ -273,7 +318,7 @@ GAMES.g3 = {
           if (heard.size === grp.length) later(() => {
             gi++;
             if (gi < CARD_GROUPS.length) { Sfx.ok(); Speech.say(['s:g3-group']); later(show, 2600); }
-            else UI.finish(11, 'Các bạn đã nghe đủ 11 phụ âm ghép.');
+            else UI.finish(11, ['Các bạn đã nghe đủ 11 phụ âm ghép.', 'You heard all 11 consonant clusters.']);
           }, south ? 3600 : 2200);
         });
         return c;
@@ -290,7 +335,7 @@ GAMES.g3 = {
     let i = 0;
     const show = () => {
       const d = order[i], w = BUILD_WORD[d], need = Array.from(d); let filled = 0; const picker = Picker(); const wrongs = new Map();
-      const slots = need.map((ch, k) => { const s = h('div', { class: 'cslot', 'aria-label': 'Ô chữ thứ ' + (k + 1) }); s._ch = ch; return s; });
+      const slots = need.map((ch, k) => { const s = h('div', { class: 'cslot', 'aria-label': tt('Ô chữ thứ ', 'Letter box ') + (k + 1) }); s._ch = ch; return s; });
       const res = h('span', { class: 'cres wait' }, '?');
       const word = h('span', { class: 'cword wait' }, w);
       const eqKids = []; slots.forEach((s, k) => { if (k) eqKids.push(h('span', null, '+')); eqKids.push(s); });
@@ -305,7 +350,7 @@ GAMES.g3 = {
             res.textContent = d; res.classList.remove('wait'); word.classList.remove('wait');
             [...tray.children].forEach(t => t.remove());
             UI.ok([res, word], [...need.map(c => 'l:' + c), 'd:' + d, 'w:' + w]);
-            later(() => { i++; if (i < order.length) show(); else UI.finish(order.length * 2, 'Các bạn đã ghép đúng ' + order.length + ' phụ âm ghép.'); }, 3600);
+            later(() => { i++; if (i < order.length) show(); else UI.finish(order.length * 2, ['Các bạn đã ghép đúng ' + order.length + ' phụ âm ghép.', 'You built ' + order.length + ' consonant clusters correctly.']); }, 3600);
           }
           return true;
         }
@@ -318,13 +363,13 @@ GAMES.g3 = {
       let letters = shuffle([...need, ...extra]);
       if (letters.slice(0, need.length).join('') === d) letters = letters.reverse();
       letters.forEach(ch => {
-        const t = h('button', { class: 'tile', type: 'button', 'aria-label': 'Chữ ' + ch }, ch); t._ch = ch;
+        const t = h('button', { class: 'tile', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + ch }, ch); t._ch = ch;
         draggable(t, { zones: () => slots.filter(s => !s._done), onPick: () => Speech.say(['l:' + ch]), onTap: el => picker.toggle(el), onDrop: place });
         tray.append(t);
       });
       slots.forEach(s => asZone(s, picker, place));
       UI.stage.replaceChildren(h('div', { class: 'compose' },
-        h('button', { class: 'cpic', type: 'button', 'aria-label': 'Nghe tiếng ' + w, html: ICONS[WORD_PIC[w]], onclick: () => Speech.say(['w:' + w]) }),
+        h('button', { class: 'cpic', type: 'button', 'aria-label': tt('Nghe tiếng ', 'Listen to ') + w, html: ICONS[WORD_PIC[w]], onclick: () => Speech.say(['w:' + w]) }),
         h('div', { class: 'eq' }, eqKids), tray, dotsRow(order.length, i)));
       UI.progress((i + 1) + ' / ' + order.length);
       const ask = ['s:g3-make', 'd:' + d, 's:g3-in', 'w:' + w, ...(d === 'ngh' ? ['s:g3-ngh'] : [])];
@@ -342,6 +387,7 @@ function toneCard(t) {
 GAMES.g4 = {
   num: 4, title: 'Nghe và nhận diện', icon: 'ear', desc: 'Nghe tiếng chọn phụ âm ghép, xây nhà cho tiếng, chọn gờ đơn hay gờ kép',
   levels: ['Nghe tiếng, chọn chữ', 'Xây nhà cho tiếng', 'Đơn hay kép?'], chain: true,
+  en: { title: 'Listen and recognise', desc: 'Hear a syllable and choose its consonant cluster, build a syllable house, choose g or gh', levels: ['Hear and choose', 'Build a syllable house', 'Single or double?'] },
   start(level) { [this.listen, this.house, this.dk][level].call(this); },
   listen() {
     const Q = shuffle(DIGRAPHS.slice()); let i = 0;
@@ -349,15 +395,15 @@ GAMES.g4 = {
       const d = Q[i], w = CARD_WORD[d]; let wrong = 0, locked = false;
       const others = shuffle(DIGRAPHS.filter(x => x !== d && !(SOUND_ALIKE[d] || []).includes(x))).slice(0, 2);
       const opts = shuffle([d, ...others]);
-      const myst = h('button', { class: 'mystery', type: 'button', 'aria-label': 'Nghe lại tiếng', onclick: () => Speech.say(['w:' + w]) });
-      myst.innerHTML = SPEAKER + '<span class="mq">Chạm để nghe</span>';
-      const btns = opts.map(o => h('button', { class: 'lbtn', type: 'button', 'aria-label': 'Phụ âm ghép ' + o, onclick: e => {
+      const myst = h('button', { class: 'mystery', type: 'button', 'aria-label': tt('Nghe lại tiếng', 'Hear the syllable again'), onclick: () => Speech.say(['w:' + w]) });
+      myst.innerHTML = SPEAKER + '<span class="mq"' + (NgonNgu.en ? ' lang="en"' : '') + '>' + tt('Chạm để nghe', 'Tap to listen') + '</span>';
+      const btns = opts.map(o => h('button', { class: 'lbtn', type: 'button', 'aria-label': tt('Phụ âm ghép ', 'Consonant cluster ') + o, onclick: e => {
         if (locked) return; const el = e.currentTarget;
         if (o === d) {
           locked = true; el.classList.add('right'); myst.classList.add('revealed');
           myst.innerHTML = ICONS[WORD_PIC[w]] + '<span class="mword">' + w + '</span>';
           UI.ok([el, myst], [pick(PRAISE), 'd:' + d, 'w:' + w]);
-          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, 'Các bạn đã nghe và nhận ra đủ 11 phụ âm ghép.'); }, 2400);
+          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã nghe và nhận ra đủ 11 phụ âm ghép.', 'You heard and recognised all 11 consonant clusters.']); }, 2400);
         } else { wrong++; UI.no(el, [pick(RETRY), 's:listen', 'w:' + w]); if (wrong >= 2) UI.hint(btns[opts.indexOf(d)]); }
       } }, o));
       UI.stage.replaceChildren(myst, h('div', { class: 'lchoices' }, btns), dotsRow(Q.length, i));
@@ -379,8 +425,8 @@ GAMES.g4 = {
         const r = h('div', { class: 'room ' + key, 'aria-label': title }, h('h4', null, title), h('span', { class: 'sub' }, sub), box);
         r._key = key; r._cells = cells; r._box = box; r._filled = cells.map(() => false); return r;
       };
-      const rooms = [mkRoom('onset', 'Âm đầu', 'phụ âm, phụ âm ghép'), mkRoom('main', 'Âm chính', 'nguyên âm · bắt buộc'), mkRoom('coda', 'Âm cuối', 'có thể không có')];
-      const roofSlot = h('div', { class: 'roof-slot', 'aria-label': 'Mái nhà: chỗ đặt dấu thanh' }, 'Thanh ?');
+      const rooms = [mkRoom('onset', tt('Âm đầu', 'First sound'), tt('phụ âm, phụ âm ghép', 'consonant or cluster')), mkRoom('main', tt('Âm chính', 'Main vowel'), tt('nguyên âm · bắt buộc', 'vowel · always there')), mkRoom('coda', tt('Âm cuối', 'Final sound'), tt('có thể không có', 'may be missing'))];
+      const roofSlot = h('div', { class: 'roof-slot', 'aria-label': tt('Mái nhà: chỗ đặt dấu thanh', 'Roof: place the tone mark here') }, tt('Thanh ?', 'Tone ?'));
       const tray = h('div', { class: 'tray' });
       const tones = h('div', { class: 'tones', hidden: true });
       const big = h('span', { class: 'big' }, word);
@@ -404,7 +450,7 @@ GAMES.g4 = {
       };
       const toTone = () => {
         phase = 'tone';
-        rooms.forEach(r => { if (!want[r._key].length) { r._cells[0].textContent = '—'; r._box.classList.add('none'); r._box.setAttribute('aria-label', 'không có'); } });
+        rooms.forEach(r => { if (!want[r._key].length) { r._cells[0].textContent = '—'; r._box.classList.add('none'); r._box.setAttribute('aria-label', tt('không có', 'none')); } });
         tones.hidden = false; tray.hidden = true;
         later(() => UI.guide(['s:house-tone']), 700);
       };
@@ -415,7 +461,7 @@ GAMES.g4 = {
           tones.hidden = true; picker.clear();
           const extra = A.tone === 'ngang' ? ['s:house-ngang'] : [];
           UI.ok([roofSlot, big], [pick(PRAISE), 'w:' + word, 't:' + A.tone, ...extra]);
-          later(() => { i++; if (i < words.length) show(); else UI.finish(words.length * 2, 'Các bạn đã xây nhà cho 6 tiếng có phụ âm ghép.'); }, extra.length ? 4200 : 3000);
+          later(() => { i++; if (i < words.length) show(); else UI.finish(words.length * 2, ['Các bạn đã xây nhà cho 6 tiếng có phụ âm ghép.', 'You built houses for 6 syllables with consonant clusters.']); }, extra.length ? 4200 : 3000);
           return true;
         }
         UI.no(card, [pick(RETRY), 's:listen', 'w:' + word]);
@@ -424,7 +470,7 @@ GAMES.g4 = {
       let letters = shuffle(VN.chars(plain));
       if (letters.join('') === plain && letters.length > 1) letters = letters.reverse();
       letters.forEach(ch => {
-        const t = h('button', { class: 'tile', type: 'button', 'aria-label': 'Chữ ' + ch }, ch); t._ch = ch;
+        const t = h('button', { class: 'tile', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + ch }, ch); t._ch = ch;
         draggable(t, { zones: () => rooms, onPick: () => Speech.say(['l:' + ch]), onTap: el => picker.toggle(el), onDrop: placeLetter });
         tray.append(t);
       });
@@ -436,11 +482,11 @@ GAMES.g4 = {
       rooms.forEach(r => asZone(r, picker, placeLetter));
       asZone(roofSlot, picker, placeTone);
       UI.stage.replaceChildren(h('div', { class: 'build' },
-        h('button', { class: 'target', type: 'button', 'aria-label': 'Nghe tiếng ' + word, onclick: () => Speech.say(['w:' + word]) },
+        h('button', { class: 'target', type: 'button', 'aria-label': tt('Nghe tiếng ', 'Listen to ') + word, onclick: () => Speech.say(['w:' + word]) },
           h('span', { class: 'mini', html: ICONS[WORD_PIC[word]] }), big),
         h('div', { class: 'house' }, h('div', { class: 'roof' }, roofSlot), h('div', { class: 'rooms' }, rooms)),
         tray, tones,
-        h('p', { class: 'note' }, h('b', null, 'Ghi nhớ:'), ' Phụ âm ghép có 2–3 chữ cái nhưng là một âm đầu.'),
+        h('p', { class: 'note', lang: NgonNgu.en ? 'en' : null }, h('b', null, tt('Ghi nhớ:', 'Remember:')), tt(' Phụ âm ghép có 2–3 chữ cái nhưng là một âm đầu.', ' A consonant cluster has 2–3 letters but is one first sound.')),
         dotsRow(words.length, i)));
       UI.progress((i + 1) + ' / ' + words.length);
       UI.guide(i === 0 ? ['s:house-intro', 's:house-word', 'w:' + word] : ['s:house-word', 'w:' + word]);
@@ -455,19 +501,19 @@ GAMES.g4 = {
       const kepNeeded = ['e', 'ê', 'i'].includes(VN.base(rest[0]));
       const opts = on.startsWith('n') ? ['ng', 'ngh'] : ['g', 'gh'];
       const blank = h('span', { class: 'dkblank' }, '?');
-      const btns = opts.map(o => h('button', { class: 'lbtn', type: 'button', 'aria-label': o + (o.endsWith('h') ? ', kép' : ', đơn'), onclick: e => {
+      const btns = opts.map(o => h('button', { class: 'lbtn', type: 'button', 'aria-label': o + (o.endsWith('h') ? tt(', kép', ', double') : tt(', đơn', ', single')), onclick: e => {
         if (locked) return; const el = e.currentTarget;
         if (o === on) {
           locked = true; el.classList.add('right'); blank.textContent = o; blank.classList.add('right');
           UI.ok([el, blank], [pick(PRAISE), DK_NAME[o], 'w:' + w, ...(w === 'nghé' ? ['s:nghe-trau'] : [])]);
-          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, 'Các bạn đã chọn đúng gờ đơn, gờ kép, ngờ đơn, ngờ kép.'); }, w === 'nghé' ? 3600 : 2200);
+          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã chọn đúng gờ đơn, gờ kép, ngờ đơn, ngờ kép.', 'You chose g, gh, ng and ngh correctly.']); }, w === 'nghé' ? 3600 : 2200);
         } else { wrong++; UI.no(el, ['s:dk-rule']); if (wrong >= 2) UI.hint(btns[opts.indexOf(on)]); }
       } }, o, h('small', null, o === 'g' ? 'gờ đơn' : o === 'gh' ? 'gờ kép' : o === 'ng' ? 'ngờ đơn' : 'ngờ kép')));
       UI.stage.replaceChildren(h('div', { class: 'dk' },
-        h('button', { class: 'cpic', type: 'button', 'aria-label': 'Nghe tiếng', html: ICONS[WORD_PIC[w]], onclick: () => Speech.say(['w:' + w]) }),
+        h('button', { class: 'cpic', type: 'button', 'aria-label': tt('Nghe tiếng', 'Listen to the syllable'), html: ICONS[WORD_PIC[w]], onclick: () => Speech.say(['w:' + w]) }),
         h('div', { class: 'dkword' }, blank, h('span', { class: kepNeeded ? 'dknext' : '' }, rest[0]), rest.slice(1).join('')),
         h('div', { class: 'lchoices' }, btns),
-        h('p', { class: 'note' }, h('b', null, 'Ghi nhớ:'), ' Trước e, ê, i viết gh, ngh. Trước các chữ khác viết g, ng.'),
+        h('p', { class: 'note', lang: NgonNgu.en ? 'en' : null }, h('b', null, tt('Ghi nhớ:', 'Remember:')), tt(' Trước e, ê, i viết gh, ngh. Trước các chữ khác viết g, ng.', ' Before e, ê, i write gh, ngh. Before other letters write g, ng.')),
         dotsRow(Q.length, i)));
       UI.progress((i + 1) + ' / ' + Q.length);
       UI.guide(i === 0 ? ['s:dk-intro', 's:listen', 'w:' + w] : ['s:listen', 'w:' + w], { show: ['s:dk-intro'] });
@@ -482,9 +528,9 @@ function pictureChoice({ title, cls, items, picOf, distract, sayAfter, guideId, 
   const show = () => {
     const it = items[i]; const right = picOf(it); let wrong = 0, locked = false;
     const opts = shuffle([right, ...distract(it, right)]);
-    const card = h('button', { class: 'wordcard ' + (cls || ''), type: 'button', 'aria-label': title }, it);
+    const card = h('button', { class: 'wordcard ' + (cls || ''), type: 'button', 'aria-label': pickL(title) }, it);
     card.addEventListener('click', () => { if (locked || wrong >= 2) Speech.say(['w:' + it]); else { bounce(card, 'shake', 500); Speech.say([guideId]); } });
-    const btns = opts.map((p, n) => h('button', { class: 'choice', type: 'button', 'aria-label': 'Tranh ' + (n + 1), html: ICONS[p], onclick: e => {
+    const btns = opts.map((p, n) => h('button', { class: 'choice', type: 'button', 'aria-label': tt('Tranh ', 'Picture ') + (n + 1), html: ICONS[p], onclick: e => {
       if (locked) return; const el = e.currentTarget;
       if (p === right) {
         locked = true; el.classList.add('right'); UI.ok(el, [pick(PRAISE), ...sayAfter(it)]);
@@ -503,6 +549,7 @@ function pictureChoice({ title, cls, items, picOf, distract, sayAfter, guideId, 
 GAMES.g5 = {
   num: 5, title: 'Đọc từ, đọc cụm từ', icon: 'readCard', desc: 'Nối phụ âm ghép với tranh, tự đọc từ và cụm từ rồi chọn tranh',
   levels: ['Nối chữ với tranh', 'Đọc từ', 'Đọc cụm từ'], chain: true,
+  en: { title: 'Read words and phrases', desc: 'Match consonant clusters with pictures, read words and phrases yourself, then choose the picture', levels: ['Match letters and pictures', 'Read words', 'Read phrases'] },
   start(level) { [this.match, this.words, this.phrases][level].call(this); },
   match() {
     let b = 0, total = 0;
@@ -523,7 +570,7 @@ GAMES.g5 = {
           UI.ok(zone, ['d:' + zone._d, 'w:' + zone._w]); UI.progress(total + ' / 11');
           if (done === set.length) later(() => {
             b++;
-            if (b < MATCH_BOARDS.length) show(); else UI.finish(11, 'Các bạn đã nối đúng 11 phụ âm ghép với tranh.');
+            if (b < MATCH_BOARDS.length) show(); else UI.finish(11, ['Các bạn đã nối đúng 11 phụ âm ghép với tranh.', 'You matched all 11 consonant clusters with their pictures.']);
           }, 2000);
           return true;
         }
@@ -533,7 +580,7 @@ GAMES.g5 = {
         return false;
       };
       shuffle(set.slice()).forEach(d => {
-        const t = h('button', { class: 'tile wide', type: 'button', 'aria-label': 'Phụ âm ghép ' + d }, d); t._d = d;
+        const t = h('button', { class: 'tile wide', type: 'button', 'aria-label': tt('Phụ âm ghép ', 'Consonant cluster ') + d }, d); t._d = d;
         draggable(t, { zones: () => zones.filter(z => !z._done), onPick: () => Speech.say(['d:' + d]), onTap: el => picker.toggle(el), onDrop: place });
         tray.append(t);
       });
@@ -548,7 +595,7 @@ GAMES.g5 = {
     const pool = shuffle(READ_WORDS.filter(w => w !== 'gió' && w !== 'giỏ')).slice(0, 8);
     const items = shuffle([...pool, 'gió', 'giỏ']);
     pictureChoice({
-      title: 'Từ cần đọc', items, guideId: 's:g5-read',
+      title: ['Từ cần đọc', 'Word to read'], items, guideId: 's:g5-read',
       picOf: w => WORD_PIC[w],
       distract: (w, right) => {
         const near = w === 'gió' ? ['basket'] : w === 'giỏ' ? ['wind'] : [];
@@ -556,13 +603,13 @@ GAMES.g5 = {
         return [...near, ...rest].slice(0, 2);
       },
       sayAfter: w => ['w:' + w],
-      doneText: n => 'Các bạn đã tự đọc đúng ' + n + ' từ.'
+      doneText: n => ['Các bạn đã tự đọc đúng ' + n + ' từ.', 'You read ' + n + ' words on your own.']
     });
   },
   phrases() {
     const items = shuffle(Object.keys(PHRASE_PIC));
     pictureChoice({
-      title: 'Cụm từ cần đọc', cls: 'phrase', items, guideId: 's:g5-phrase',
+      title: ['Cụm từ cần đọc', 'Phrase to read'], cls: 'phrase', items, guideId: 's:g5-phrase',
       picOf: p => PHRASE_PIC[p],
       distract: (p, right) => {
         const near = PHRASE_TRAP[p] ? [PHRASE_TRAP[p]] : [];
@@ -570,7 +617,7 @@ GAMES.g5 = {
         return [...near, ...rest].slice(0, 2);
       },
       sayAfter: p => ['w:' + p],
-      doneText: n => 'Các bạn đã đọc đúng ' + n + ' cụm từ.'
+      doneText: n => ['Các bạn đã đọc đúng ' + n + ' cụm từ.', 'You read ' + n + ' phrases correctly.']
     });
   }
 };
@@ -579,17 +626,18 @@ GAMES.g5 = {
 GAMES.g6 = {
   num: 6, title: 'Luyện nói', icon: 'speak', desc: 'Nói “Đây là …” theo tranh, rồi tô màu theo câu “… màu …”',
   levels: ['Đây là …', '… có màu …'], chain: true,
+  en: { title: 'Speaking practice', desc: 'Say “Đây là …” (This is …) for each picture, then paint it following “… màu …” (… is the colour …)', levels: ['Đây là … (This is …)', '… có màu … (colours)'] },
   start(level) { [this.say, this.paint][level].call(this); },
   say() {
     const Q = shuffle(SAY_THIS.slice()).slice(0, 8); let i = 0;
     const show = () => {
       const [pic, sent] = Q[i];
       const sentence = h('p', { class: 'sentence wait' }, 'Đây là …');
-      const btnNext = h('button', { class: 'btn ghost', type: 'button', disabled: true, onclick: () => { i++; if (i < Q.length) show(); else UI.finish(Q.length, 'Các bạn đã nói được ' + Q.length + ' câu “Đây là …”.'); } }, i === Q.length - 1 ? 'Hoàn thành ›' : 'Tranh tiếp theo ›');
+      const btnNext = h('button', { class: 'btn ghost', type: 'button', disabled: true, onclick: () => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã nói được ' + Q.length + ' câu “Đây là …”.', 'You said ' + Q.length + ' sentences with “Đây là …”.']); } }, i === Q.length - 1 ? ui('Hoàn thành ›', 'Finish ›') : ui('Tranh tiếp theo ›', 'Next picture ›'));
       const reveal = () => { sentence.textContent = sent; sentence.classList.remove('wait'); btnNext.disabled = false; UI.mascot('nod'); Speech.say(['k:' + sent, 's:g6-again']); };
-      const btnHear = h('button', { class: 'btn', type: 'button', html: SPEAKER + '<span>Nghe Trâu Con nói</span>', onclick: reveal });
+      const btnHear = h('button', { class: 'btn', type: 'button', html: SPEAKER + '<span' + (NgonNgu.en ? ' lang="en"' : '') + '>' + tt('Nghe Trâu Con nói', 'Hear Trâu Con say it') + '</span>', onclick: reveal });
       UI.stage.replaceChildren(h('div', { class: 'speak' },
-        h('button', { class: 'pic', type: 'button', 'aria-label': 'Tranh', html: ICONS[pic], onclick: reveal }),
+        h('button', { class: 'pic', type: 'button', 'aria-label': tt('Tranh', 'Picture'), html: ICONS[pic], onclick: reveal }),
         sentence, h('div', { class: 'speak-bar' }, btnHear, btnNext), dotsRow(Q.length, i)));
       UI.progress((i + 1) + ' / ' + Q.length);
       UI.guide(['s:g6-say'], { silent: i > 0 });
@@ -600,15 +648,15 @@ GAMES.g6 = {
     const Q = shuffle(PAINT_ITEMS.slice()); let i = 0;
     const show = () => {
       const it = Q[i]; let wrong = 0, locked = false;
-      const pic = h('button', { class: 'pic', type: 'button', 'aria-label': 'Nghe lại câu', html: PAINT[it.pic](UNCOLORED), onclick: () => Speech.say(['k:' + it.say]) });
+      const pic = h('button', { class: 'pic', type: 'button', 'aria-label': tt('Nghe lại câu', 'Hear the sentence again'), html: PAINT[it.pic](UNCOLORED), onclick: () => Speech.say(['k:' + it.say]) });
       const sentence = h('p', { class: 'sentence wait' }, '… màu …');
-      const sws = Object.keys(COLOR_NAME).map(c => h('button', { class: 'swatch', type: 'button', style: '--c:' + COLORS[c].hex, 'aria-label': 'Màu ' + COLOR_NAME[c], onclick: e => {
+      const sws = Object.keys(COLOR_NAME).map(c => h('button', { class: 'swatch', type: 'button', style: '--c:' + COLORS[c].hex, 'aria-label': tt('Màu ', 'Colour ') + COLOR_NAME[c], onclick: e => {
         if (locked) return; const el = e.currentTarget;
         pic.innerHTML = PAINT[it.pic](COLORS[c].hex);
         if (c === it.color) {
           locked = true; sentence.textContent = it.say; sentence.classList.remove('wait');
           UI.ok([el, pic], [pick(PRAISE), 'k:' + it.say]);
-          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, 'Các bạn đã tô đúng màu cho 5 bức tranh.'); }, 2600);
+          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã tô đúng màu cho 5 bức tranh.', 'You painted 5 pictures with the right colours.']); }, 2600);
         } else {
           wrong++; UI.no(el, ['m:' + c, pick(RETRY), 'k:' + it.say]);
           later(() => { if (!locked) pic.innerHTML = PAINT[it.pic](UNCOLORED); }, 900);
@@ -627,14 +675,15 @@ GAMES.g6 = {
 GAMES.g7 = {
   num: 7, title: 'Săn phụ âm ghép trong thơ', icon: 'hunt', desc: 'Tìm các tiếng có phụ âm ghép đứng đầu trong bài thơ “Lên Sáu”',
   levels: ['6 câu đầu', '6 câu sau'], chain: true,
+  en: { title: 'Cluster hunt in the poem', desc: 'Find the syllables that start with a consonant cluster in the poem “Lên Sáu”', levels: ['First 6 lines', 'Last 6 lines'] },
   start(level) {
     const idxs = level === 0 ? [0, 1, 2, 3, 4, 5] : [6, 7, 8, 9, 10, 11];
     let found = 0, wrong = 0, need = 0, done = false; const targets = [];
     const count = h('p', { class: 'find-count' });
-    const setCount = () => { count.textContent = done ? 'Tìm đủ rồi!' : 'Còn ' + (need - found) + ' tiếng có phụ âm ghép đang trốn'; };
+    const setCount = () => { uiText(count, done ? 'Tìm đủ rồi!' : 'Còn ' + (need - found) + ' tiếng có phụ âm ghép đang trốn', done ? 'You found them all!' : (need - found) + ' syllable' + (need - found > 1 ? 's' : '') + ' with a consonant cluster still hiding'); };
     const lines = idxs.map(li => h('div', { class: 'hline' }, POEM[li].split(' ').map(tok => {
       const w = VN.letters(tok), lw = w.toLowerCase(), isT = VN.hasDigraphOnset(w);
-      const b = h('button', { class: 'wbtn', type: 'button', 'aria-label': 'Tiếng ' + w }, tok);
+      const b = h('button', { class: 'wbtn', type: 'button', 'aria-label': tt('Tiếng ', 'Syllable ') + w }, tok);
       if (isT) { need++; targets.push(b); }
       b.addEventListener('click', () => {
         if (done || b._found) return;
@@ -644,7 +693,7 @@ GAMES.g7 = {
           const on = VN.onsetOf(w), cs = VN.chars(tok), n = Array.from(on).length;
           b.replaceChildren(h('span', { class: 'dg' }, cs.slice(0, n).join('')), cs.slice(n).join(''));
           Sfx.ok(); bounce(b, 'pop-ok'); UI.mascot('nod'); Speech.say(['d:' + on, 'w:' + lw]); UI.progress(found + ' / ' + need);
-          if (found === need) { done = true; setCount(); later(() => UI.ok(null, ['s:all']), 900); later(() => UI.finish(need, 'Các bạn đã tìm đủ ' + need + ' tiếng có phụ âm ghép trong 6 câu thơ.'), 2600); }
+          if (found === need) { done = true; setCount(); later(() => UI.ok(null, ['s:all']), 900); later(() => UI.finish(need, ['Các bạn đã tìm đủ ' + need + ' tiếng có phụ âm ghép trong 6 câu thơ.', 'You found all ' + need + ' syllables with consonant clusters in these 6 lines.']), 2600); }
           else setCount();
         } else {
           wrong++; UI.no(b, [VN.hasDigraphCoda(w) ? 's:g7-end' : 's:g7-none']);
@@ -655,7 +704,7 @@ GAMES.g7 = {
     })));
     setCount();
     UI.stage.append(h('div', { class: 'poem hunt' },
-      h('button', { class: 'poem-head', type: 'button', onclick: () => Speech.say(idxs.map(k => 'p:' + (k + 1))) }, h('strong', null, 'LÊN SÁU'), h('span', null, 'Chạm vào đây để nghe ' + (level === 0 ? '6 câu đầu' : '6 câu sau'))),
+      h('button', { class: 'poem-head', type: 'button', onclick: () => Speech.say(idxs.map(k => 'p:' + (k + 1))) }, h('strong', null, 'LÊN SÁU'), h('span', null, ui('Chạm vào đây để nghe ' + (level === 0 ? '6 câu đầu' : '6 câu sau'), 'Tap here to hear the ' + (level === 0 ? 'first 6 lines' : 'last 6 lines')))),
       h('div', { style: 'margin-top:10px' }, lines), count));
     UI.progress('0 / ' + need);
     UI.guide(['s:g7-intro']);

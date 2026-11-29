@@ -25,6 +25,46 @@ const Store = {
   get(k, d) { try { const v = localStorage.getItem('ttvce-b' + LESSON.so + '-' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('ttvce-b' + LESSON.so + '-' + k, JSON.stringify(v)); } catch (e) { /* bỏ qua */ } }
 };
+/* =====================================================================
+   SONG NGỮ VI / EN (29-11-2026)
+   Ngôn ngữ do bộ mẫu chung quyết định: TTV.ngonNgu() → "vi" | "en"; cổng báo cho góc trong khung, bộ mẫu phát
+   sự kiện "ttv-ngon-ngu" trên document. Mã trang chạy trước bộ mẫu (defer) nên lúc đầu đọc khoá "ttv-ngon-ngu"
+   của bộ mẫu (chỉ đọc, không ghi, không thêm khoá mới).
+   Ở EN: mọi lời hướng dẫn, nút, nhãn là tiếng Anh; chữ bài học (âm, vần, tiếng, từ, câu, thơ, bài đọc) giữ tiếng Việt,
+   bọc lang="vi". Giọng Trâu Con vẫn đọc tiếng Việt (tệp ghi âm của trường / giọng máy dự phòng).
+   tt(vi, en): chọn chuỗi theo ngôn ngữ lúc vẽ. pickL([vi, en]): như tt, cho dữ liệu dạng mảng.
+   ===================================================================== */
+const NgonNgu = {
+  get ma() {
+    try { if (window.TTV && typeof window.TTV.ngonNgu === 'function') return window.TTV.ngonNgu() === 'en' ? 'en' : 'vi'; } catch (e) {}
+    try { return localStorage.getItem('ttv-ngon-ngu') === 'en' ? 'en' : 'vi'; } catch (e) { return 'vi'; }
+  },
+  get en() { return this.ma === 'en'; }
+};
+const tt = (vi, en) => (NgonNgu.en ? en : vi);
+const pickL = x => (Array.isArray(x) ? (NgonNgu.en ? x[1] : x[0]) : x);
+// Nhãn giao diện trong vùng chơi (#stage mang lang="vi"): ở EN bọc lang="en"
+const ui = (vi, en) => (NgonNgu.en ? h('span', { lang: 'en' }, en) : vi);
+const uiText = (el, vi, en) => { el.textContent = tt(vi, en); if (NgonNgu.en) el.lang = 'en'; else el.removeAttribute('lang'); return el; };
+// Tên, mô tả, tên vòng của trò chơi: g.en = { title, desc, levels } (không có thì dùng tiếng Việt)
+const gx = (g, k) => (NgonNgu.en && g.en && g.en[k] != null && (k !== 'levels' || g.en[k].length === g[k].length) ? g.en[k] : g[k]);
+// Phần tĩnh của trang (khung.html): data-en="…" (chữ), data-en-html, data-en-aria-label, data-en-title
+function dichTinh(root = document) {
+  const en = NgonNgu.en;
+  root.querySelectorAll('[data-en]').forEach(el => {
+    if (!el.hasAttribute('data-vi')) el.setAttribute('data-vi', el.textContent);
+    el.textContent = en ? el.getAttribute('data-en') : el.getAttribute('data-vi');
+  });
+  root.querySelectorAll('[data-en-html]').forEach(el => {
+    if (!el.hasAttribute('data-vi-html')) el.setAttribute('data-vi-html', el.innerHTML);
+    el.innerHTML = en ? el.getAttribute('data-en-html') : el.getAttribute('data-vi-html');
+  });
+  ['aria-label', 'title'].forEach(a => root.querySelectorAll('[data-en-' + a + ']').forEach(el => {
+    if (!el.hasAttribute('data-vi-' + a)) el.setAttribute('data-vi-' + a, el.getAttribute(a) || '');
+    el.setAttribute(a, en ? el.getAttribute('data-en-' + a) : el.getAttribute('data-vi-' + a));
+  }));
+}
+
 // Bộ mẫu chung (mau.cvcec.org/v1) tự gán màu góc học theo tên miền. Mở ở tên miền khác (bản xem thử, máy thử)
 // thì vẫn lấy màu của góc "baihoc" trong TTV_DANH_SACH. Bộ mẫu nạp kiểu defer nên đã chạy xong trước DOMContentLoaded.
 document.addEventListener('DOMContentLoaded', () => {
@@ -57,12 +97,47 @@ const COMMON_PHRASES = {
   'all': 'Các bạn tìm được hết rồi!'
 };
 const PHRASES = { ...COMMON_PHRASES }; // mỗi bài thêm lời thoại riêng bằng Object.assign(PHRASES, {...})
+/* Lời hướng dẫn tiếng Anh (chỉ để HIỆN chữ khi chọn English; giọng Trâu Con vẫn đọc câu tiếng Việt cùng mã).
+   Mỗi bộ trò chơi / bài thêm bằng Object.assign(PHRASES_EN, {...}). Câu không có bản EN thì hiện tiếng Việt (lang="vi"). */
+const PHRASES_EN = {
+  'check': 'Hello! Can you hear me?',
+  'menu': 'Choose a game to start!',
+  'ok1': 'Correct!', 'ok2': 'Great job!', 'ok3': 'Well done!', 'ok4': 'Wonderful!', 'ok5': 'Exactly right!',
+  'retry1': 'Try again!', 'retry2': 'Not quite. Try again!', 'retry3': 'That\'s OK, let\'s try again!',
+  'finish': 'Hooray! Great job!',
+  'listen': 'Listen:',
+  'all': 'You found them all!'
+};
+const TONE_EN = { ngang: 'level tone (ngang)', sac: 'rising tone (sắc)', huyen: 'falling tone (huyền)', hoi: 'dipping tone (hỏi)', nga: 'broken tone (ngã)', nang: 'heavy tone (nặng)' };
+// Lời chào ở EN: "Hello! Today's lesson:" + tên bài tiếng Việt (bọc lang="vi")
+const loiChaoEn = () => PHRASES_EN.welcome ? [PHRASES_EN.welcome] : [(LESSON.on ? 'Hello everyone! Today we review: ' : 'Hello everyone! Today\'s lesson: ') + (LESSON.tenEn || ''), LESSON.tenEn ? null : h('span', { lang: 'vi' }, LESSON.ten)];
+/* Hiện lời Trâu Con lên bong bóng: VI như cũ; EN thì câu hướng dẫn tiếng Anh, chữ bài học tiếng Việt bọc lang="vi" */
+function hienLoi(el, ids) {
+  ids = [].concat(ids).filter(x => x != null && x !== '');
+  if (!NgonNgu.en) { el.textContent = Speech.textOf(ids.map(x => Array.isArray(x) ? x[0] : x)); return; }
+  const out = [];
+  for (const id of ids) {
+    if (Array.isArray(id)) { out.push(id[1]); continue; }
+    if (typeof id !== 'string') continue;
+    const k = id.startsWith('s:') ? id.slice(2) : null;
+    if (k === 'welcome') { out.push(...loiChaoEn().filter(Boolean)); continue; }
+    if (k && PHRASES_EN[k] != null) { out.push(PHRASES_EN[k]); continue; }
+    if (CLIPS_EN[id] != null) { out.push(CLIPS_EN[id]); continue; }
+    if (id.startsWith('t:') && TONE_EN[id.slice(2)]) { out.push(TONE_EN[id.slice(2)]); continue; }
+    // chữ cái, phụ âm ghép, vần: ở EN hiện chính chữ đó (giọng vẫn đọc theo âm: bờ, cờ…)
+    if (/^[ldv]:/.test(id)) { out.push(h('span', { lang: 'vi' }, id.slice(2))); continue; }
+    if (CLIPS[id] != null || k) { out.push(h('span', { lang: 'vi' }, String(CLIPS[id] ?? id).trim())); continue; }
+    out.push(id); // chuỗi đã chọn sẵn theo ngôn ngữ
+  }
+  el.replaceChildren(); out.forEach((x, n) => { if (n) el.append(' '); el.append(x); });
+}
 const PRAISE = ['s:ok1', 's:ok2', 's:ok3', 's:ok4', 's:ok5'];
 const RETRY = ['s:retry1', 's:retry2', 's:retry3'];
 
 /* Kho câu nói: mỗi đoạn có một mã, để thay bằng file ghi âm giọng Trâu Con (xem AM-THANH.md của từng bài).
    Mã: l: chữ cái · d: phụ âm ghép · w: tiếng/từ · p: câu thơ · t: thanh · k: câu · m: màu · n: nét · s: lời thoại */
 const CLIPS = {};
+const CLIPS_EN = {}; // chữ hiện ở EN cho mã câu nói không phải chữ bài học (vd. tên nét chữ 'n:…')
 ALPHABET.forEach(l => { CLIPS['l:' + l] = LETTER_SOUND[l]; });
 DIGRAPHS.forEach(d => { CLIPS['d:' + d] = DIGRAPH_SOUND[d]; });
 TONES.forEach(t => { CLIPS['t:' + t] = 'thanh ' + TONE_NAME[t]; });
@@ -208,7 +283,7 @@ const Sfx = (() => {
 
 const TRAU_SRC = ASSET + 'img/trau-con.png';
 function trauImg(cls = '') {
-  return `<img class="trau ${cls}" src="${TRAU_SRC}" alt="Trâu Con đội nón lá" width="541" height="640" draggable="false">`;
+  return `<img class="trau ${cls}" src="${TRAU_SRC}" alt="${tt('Trâu Con đội nón lá', 'Trâu Con, the little buffalo, wearing a conical hat')}" width="541" height="640" draggable="false">`;
 }
 const trauSVG = trauImg; // tên cũ dùng trong Bài 1
 
@@ -304,12 +379,16 @@ function asZone(el, picker, tryDrop) {
 const UI = {
   mistakes: 0, guideIds: [],
   get stage() { return $('#stage'); },
+  // Ghi một dòng chữ riêng lên bong bóng (vd. "Mình đọc câu 2 nhé!"): text là chuỗi hoặc [vi, en]
+  say(text) { this.guideShow = [text]; hienLoi($('#guideText'), this.guideShow); },
   // ids: các đoạn Trâu Con nói; o.show: đoạn hiện trên bong bóng (khi không muốn lộ đáp án); o.silent: chỉ hiện chữ
   guide(ids, o = {}) {
     if (o === true) o = { silent: true };
     this.guideIds = [].concat(ids);
+    const chao = App.welcomeNext;
     if (App.welcomeNext) { App.welcomeNext = false; this.guideIds = ['s:welcome', ...this.guideIds]; o = { ...o, silent: false }; }
-    $('#guideText').textContent = Speech.textOf(o.show ? [].concat(o.show) : this.guideIds);
+    this.guideShow = o.show ? [...(chao ? ['s:welcome'] : []), ...[].concat(o.show)] : this.guideIds;
+    hienLoi($('#guideText'), this.guideShow);
     return o.silent ? Promise.resolve() : Speech.say(this.guideIds);
   },
   progress(t) { $('#gProg').textContent = t; $('#gProg').hidden = !t; },
@@ -317,6 +396,13 @@ const UI = {
   ok(els, sayIds) { Sfx.ok(); [].concat(els || []).forEach(e => bounce(e, 'pop-ok')); this.mascot('nod'); if (sayIds !== null) Speech.say(sayIds || [pick(PRAISE)]); },
   no(els, sayIds) { this.mistakes++; Sfx.no(); [].concat(els || []).forEach(e => bounce(e, 'shake')); this.mascot('tilt'); Speech.say(sayIds || [pick(RETRY)]); },
   hint(el) { bounce(el, 'hint-pulse', 3100); },
+  // Chữ của màn hoàn thành (vẽ lại được khi đổi ngôn ngữ); text là chuỗi hoặc [vi, en]
+  veFinish() {
+    const f = this.fin; if (!f) return;
+    $('#finStars').setAttribute('aria-label', tt(f.stars + ' trên 3 sao', f.stars + ' of 3 stars'));
+    $('#finText').textContent = pickL(f.text) || '';
+    $('#finNext').textContent = f.kieu === 'vong' ? tt('Vòng tiếp theo ›', 'Next round ›') : f.kieu === 'tro' ? tt('Trò chơi tiếp theo ›', 'Next game ›') : tt('Về trang chính', 'Back to lesson home');
+  },
   finish(total, text) {
     const ratio = this.mistakes / Math.max(1, total);
     const stars = ratio <= 0.15 ? 3 : ratio <= 0.5 ? 2 : 1;
@@ -333,14 +419,14 @@ const UI = {
       });
     } catch (e) { /* không để việc ghi kết quả làm hỏng màn hoàn thành */ }
     $('#finStars').innerHTML = '★'.repeat(stars) + '<span class="off">' + '★'.repeat(3 - stars) + '</span>';
-    $('#finStars').setAttribute('aria-label', stars + ' trên 3 sao');
-    $('#finText').textContent = text || '';
     const hasNextLevel = g.chain && Runner.level < g.levels.length - 1;
     const nextGame = GAME_ORDER[GAME_ORDER.indexOf(Runner.id) + 1];
     const nb = $('#finNext');
-    if (hasNextLevel) { nb.textContent = 'Vòng tiếp theo ›'; nb.onclick = () => { App.closeFinish(); Runner.open(Runner.id, Runner.level + 1); }; }
-    else if (nextGame) { nb.textContent = 'Trò chơi tiếp theo ›'; nb.onclick = () => { App.closeFinish(); App.go(nextGame); }; }
-    else { nb.textContent = 'Về trang chính'; nb.onclick = () => { App.closeFinish(); App.go(''); }; }
+    this.fin = { stars, text, kieu: hasNextLevel ? 'vong' : nextGame ? 'tro' : 'nha' };
+    this.veFinish();
+    if (hasNextLevel) nb.onclick = () => { App.closeFinish(); Runner.open(Runner.id, Runner.level + 1); };
+    else if (nextGame) nb.onclick = () => { App.closeFinish(); App.go(nextGame); };
+    else nb.onclick = () => { App.closeFinish(); App.go(''); };
     $('#finAgain').onclick = () => { App.closeFinish(); Runner.open(Runner.id, Runner.level); };
     $('#finHome').onclick = () => { App.closeFinish(); App.go(''); };
     $('#finish').hidden = false; nb.focus({ preventScroll: true });
@@ -349,17 +435,23 @@ const UI = {
 };
 const Runner = {
   id: null, level: 0, timers: [], seq: 0, batDau: 0,
+  // Đầu màn chơi: số trò, số vòng, tên trò, các nút vòng (vẽ lại khi đổi ngôn ngữ)
+  header() {
+    const g = GAMES[this.id]; if (!g) return; const id = this.id;
+    $('#gEyebrow').textContent = tt('Trò chơi ', 'Game ') + g.num + ' / ' + GAME_ORDER.length + (g.levels.length > 1 ? tt(' · Vòng ', ' · Round ') + (this.level + 1) + ' / ' + g.levels.length : '');
+    $('#gTitle').textContent = gx(g, 'title');
+    document.title = gx(g, 'title') + ' · Trường Tiếng Việt Của Em · ' + nhanBai();
+    const lv = $('#gLevels'); lv.replaceChildren(); lv.hidden = g.levels.length < 2;
+    const ten = gx(g, 'levels');
+    g.levels.forEach((name, i) => lv.append(h('button', { class: 'chip', type: 'button', 'aria-pressed': String(i === this.level), onclick: () => { App.unlockAudio(); this.open(id, i); } }, (i + 1) + '. ' + ten[i])));
+  },
   clear() { this.seq++; this.timers.forEach(clearTimeout); this.timers = []; Speech.stop(); },
   open(id, level = 0) {
     const g = GAMES[id]; if (!g) return;
     this.clear(); this.id = id; this.level = Math.min(Math.max(0, level), Math.max(0, g.levels.length - 1));
     UI.mistakes = 0; this.batDau = Date.now();
     $('#home').hidden = true; $('#game').hidden = false; $('#finish').hidden = true;
-    $('#gEyebrow').textContent = 'Trò chơi ' + g.num + ' / ' + GAME_ORDER.length + (g.levels.length > 1 ? ' · Vòng ' + (this.level + 1) + ' / ' + g.levels.length : '');
-    $('#gTitle').textContent = g.title;
-    document.title = g.title + ' · Trường Tiếng Việt Của Em · Bài ' + LESSON.so;
-    const lv = $('#gLevels'); lv.replaceChildren(); lv.hidden = g.levels.length < 2;
-    g.levels.forEach((name, i) => lv.append(h('button', { class: 'chip', type: 'button', 'aria-pressed': String(i === this.level), onclick: () => { App.unlockAudio(); this.open(id, i); } }, (i + 1) + '. ' + name)));
+    this.header();
     UI.progress('');
     UI.stage.replaceChildren();
     try { history.replaceState(null, '', '#' + id + (this.level ? '-' + (this.level + 1) : '')); } catch (e) {}
@@ -372,6 +464,7 @@ const Runner = {
    7 TRÒ CHƠI (theo trình tự bài học)
    ===================================================================== */
 const GAMES = {};
+const nhanBai = () => tt(LESSON.nhan || ('Bài ' + LESSON.so), LESSON.nhanEn || LESSON.nhan || ('Lesson ' + LESSON.so));
 const GAME_ORDER = []; // mỗi bài điền: GAME_ORDER.push('g1', 'g2', …)
 
 /* =====================================================================
@@ -386,25 +479,34 @@ const App = {
     Speech.say(['s:check']);
     const row = (cls, mark, text) => `<li><span class="k ${cls}">${mark}</span><span>${text}</span></li>`;
     const render = done => {
-      const voiceLine = Speech.hasRecordings ? row('ok', '✓', 'Trò chơi đang dùng file ghi âm giọng Trâu Con.')
-        : !Speech.supported ? row('bad', '✗', 'Trình duyệt này không có chức năng đọc tiếng.')
-        : !Speech.voicesKnown ? (done ? row('bad', '✗', 'Không tìm thấy giọng đọc tiếng Việt trên máy.') : row('wait', '…', 'Đang tìm giọng đọc tiếng Việt trên máy…'))
-        : Speech.hasVi ? row('ok', '✓', 'Máy có giọng đọc tiếng Việt: ' + (Speech.voiceName || 'tiếng Việt') + '.')
-        : row('bad', '✗', 'Máy chưa có giọng đọc tiếng Việt.');
-      const spoke = Speech.heard ? row('ok', '✓', 'Trâu Con đã nói. Nếu vẫn không nghe thấy, hãy tăng âm lượng và tắt chế độ Im lặng.')
-        : done ? row('bad', '✗', 'Trâu Con chưa phát ra tiếng.') : row('wait', '…', 'Trâu Con đang thử nói…');
-      panel.innerHTML = '<ul>' + row('wait', '♪', 'Vừa phát một tiếng “ting ting”. Nếu nghe thấy tiếng này mà không nghe Trâu Con nói, lỗi nằm ở giọng đọc của máy.') + voiceLine + spoke + '</ul>' +
-        (done && !Speech.heard ? '<h3>Cách sửa trên iPad</h3><ol>' +
+      this.checkDone = done;
+      const voiceLine = Speech.hasRecordings ? row('ok', '✓', tt('Trò chơi đang dùng file ghi âm giọng Trâu Con.', 'The games use recordings of Trâu Con\'s voice.'))
+        : !Speech.supported ? row('bad', '✗', tt('Trình duyệt này không có chức năng đọc tiếng.', 'This browser cannot read text aloud.'))
+        : !Speech.voicesKnown ? (done ? row('bad', '✗', tt('Không tìm thấy giọng đọc tiếng Việt trên máy.', 'No Vietnamese voice was found on this device.')) : row('wait', '…', tt('Đang tìm giọng đọc tiếng Việt trên máy…', 'Looking for a Vietnamese voice on this device…')))
+        : Speech.hasVi ? row('ok', '✓', tt('Máy có giọng đọc tiếng Việt: ', 'This device has a Vietnamese voice: ') + (Speech.voiceName || tt('tiếng Việt', 'Vietnamese')) + '.')
+        : row('bad', '✗', tt('Máy chưa có giọng đọc tiếng Việt.', 'This device has no Vietnamese voice yet.'));
+      const spoke = Speech.heard ? row('ok', '✓', tt('Trâu Con đã nói. Nếu vẫn không nghe thấy, hãy tăng âm lượng và tắt chế độ Im lặng.', 'Trâu Con has spoken. If you still cannot hear anything, turn the volume up and switch off Silent mode.'))
+        : done ? row('bad', '✗', tt('Trâu Con chưa phát ra tiếng.', 'Trâu Con has not made a sound yet.')) : row('wait', '…', tt('Trâu Con đang thử nói…', 'Trâu Con is trying to speak…'));
+      panel.lang = NgonNgu.ma;
+      panel.innerHTML = '<ul>' + row('wait', '♪', tt('Vừa phát một tiếng “ting ting”. Nếu nghe thấy tiếng này mà không nghe Trâu Con nói, lỗi nằm ở giọng đọc của máy.', 'A “ding ding” sound just played. If you heard it but not Trâu Con, the problem is the device\'s reading voice.')) + voiceLine + spoke + '</ul>' +
+        (done && !Speech.heard ? tt('<h3>Cách sửa trên iPad</h3><ol>' +
           '<li>Mở trò chơi bằng <b>Safari</b> (không mở bên trong ứng dụng khác).</li>' +
           '<li>Vuốt mở <b>Trung tâm điều khiển</b>, tắt chế độ <b>Im lặng</b> (biểu tượng chuông) và <b>Không làm phiền</b>, rồi tăng âm lượng.</li>' +
           '<li>Vào <b>Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói</b>, chọn <b>Tiếng Việt</b> và tải một giọng (ví dụ Linh).</li>' +
-          '<li>Tải lại trang rồi bấm <b>Kiểm tra âm thanh</b> lần nữa.</li></ol>' : '');
+          '<li>Tải lại trang rồi bấm <b>Kiểm tra âm thanh</b> lần nữa.</li></ol>',
+          '<h3>How to fix it on an iPad</h3><ol>' +
+          '<li>Open the games in <b>Safari</b> (not inside another app).</li>' +
+          '<li>Swipe open <b>Control Center</b>, switch off <b>Silent</b> mode (the bell icon) and <b>Do Not Disturb</b>, then turn the volume up.</li>' +
+          '<li>Go to <b>Settings › Accessibility › Spoken Content › Voices</b>, choose <b>Vietnamese</b> and download a voice (for example Linh).</li>' +
+          '<li>Reload the page and tap <b>Sound check</b> again.</li></ol>') : '');
     };
+    this.checkRender = render;
     render(false); clearTimeout(this.checkTimer);
     this.checkTimer = setTimeout(() => render(true), 3200);
   },
   soundHelp(show) {
-    const msg = 'Chưa nghe thấy tiếng? Hãy tắt chế độ Im lặng của máy, tăng âm lượng, rồi bấm loa lần nữa. Ở trang chính có nút “Kiểm tra âm thanh”.';
+    const msg = tt('Chưa nghe thấy tiếng? Hãy tắt chế độ Im lặng của máy, tăng âm lượng, rồi bấm loa lần nữa. Ở trang chính có nút “Kiểm tra âm thanh”.',
+      'No sound yet? Switch off Silent mode, turn the volume up, then tap the speaker again. The lesson home page has a “Sound check” button.');
     const el = $('#soundHelp'); if (!el) return;
     if (show && (this.helpDismissed || !$('#home').hidden)) return;
     $('#soundHelpText').textContent = msg; el.hidden = !show;
@@ -413,10 +515,10 @@ const App = {
   unlockAudio() { Sfx.unlock(); Speech.unlock(); },
   updateVoiceNote(failed) {
     const n = $('#voiceNote'); if (!n) return;
-    if (failed && !Speech.hasRecordings && !Speech.heard && !(Speech.voicesKnown && !Speech.hasVi) && Speech.supported) { n.textContent = 'Chưa nghe thấy Trâu Con nói? Hãy tăng âm lượng, tắt chế độ im lặng của máy, rồi bấm nút loa lần nữa.'; n.hidden = false; return; }
+    if (failed && !Speech.hasRecordings && !Speech.heard && !(Speech.voicesKnown && !Speech.hasVi) && Speech.supported) { n.textContent = tt('Chưa nghe thấy Trâu Con nói? Hãy tăng âm lượng, tắt chế độ im lặng của máy, rồi bấm nút loa lần nữa.', 'Can\'t hear Trâu Con? Turn the volume up, switch off Silent mode, then tap the speaker button again.'); n.hidden = false; return; }
     if (Speech.hasRecordings) { n.hidden = true; return; }
-    if (!Speech.supported) { n.textContent = 'Trình duyệt này chưa đọc được tiếng. Các bạn vẫn chơi được, chỉ là Trâu Con không nói. Hãy thử mở bằng Safari, Chrome hoặc Edge.'; n.hidden = false; return; }
-    if (Speech.voicesKnown && !Speech.hasVi) { n.textContent = 'Máy này chưa có giọng đọc tiếng Việt nên Trâu Con chưa nói được. Các bạn vẫn chơi được bình thường. Thầy cô, bố mẹ có thể cài thêm giọng tiếng Việt trong phần cài đặt giọng nói của máy.'; n.hidden = false; return; }
+    if (!Speech.supported) { n.textContent = tt('Trình duyệt này chưa đọc được tiếng. Các bạn vẫn chơi được, chỉ là Trâu Con không nói. Hãy thử mở bằng Safari, Chrome hoặc Edge.', 'This browser cannot read aloud yet. You can still play; Trâu Con just won\'t speak. Try Safari, Chrome or Edge.'); n.hidden = false; return; }
+    if (Speech.voicesKnown && !Speech.hasVi) { n.textContent = tt('Máy này chưa có giọng đọc tiếng Việt nên Trâu Con chưa nói được. Các bạn vẫn chơi được bình thường. Thầy cô, bố mẹ có thể cài thêm giọng tiếng Việt trong phần cài đặt giọng nói của máy.', 'This device has no Vietnamese voice yet, so Trâu Con cannot speak. You can still play as usual. You can add a Vietnamese voice in the device\'s speech settings.'); n.hidden = false; return; }
     n.hidden = true;
   },
   renderHome() {
@@ -425,10 +527,10 @@ const App = {
       const g = GAMES[id]; const s = best[id] || 0;
       return h('button', { class: 'gcard', type: 'button', onclick: () => { this.unlockAudio(); this.go(id); } },
         h('span', { class: 'gicon', html: typeof ICONS[g.icon] === 'function' ? ICONS[g.icon]('vowel') : ICONS[g.icon] }),
-        h('span', { class: 'gnum' }, 'Trò chơi ' + g.num + (g.levels.length > 1 ? ' · ' + g.levels.length + ' vòng' : '')),
-        h('span', { class: 'gname' }, g.title),
-        h('span', { class: 'gdesc' }, g.desc),
-        h('span', { class: 'gstars', 'aria-label': s ? s + ' trên 3 sao' : 'Chưa chơi', html: s ? '★'.repeat(s) + '<span class="off">' + '★'.repeat(3 - s) + '</span>' : '' }));
+        h('span', { class: 'gnum' }, tt('Trò chơi ', 'Game ') + g.num + (g.levels.length > 1 ? ' · ' + g.levels.length + tt(' vòng', ' rounds') : '')),
+        h('span', { class: 'gname' }, gx(g, 'title')),
+        h('span', { class: 'gdesc' }, gx(g, 'desc')),
+        h('span', { class: 'gstars', 'aria-label': s ? tt(s + ' trên 3 sao', s + ' of 3 stars') : tt('Chưa chơi', 'Not played yet'), html: s ? '★'.repeat(s) + '<span class="off">' + '★'.repeat(3 - s) + '</span>' : '' }));
     }));
   },
   go(id) {
@@ -442,13 +544,31 @@ const App = {
     if (m && GAMES[m[1]]) { Runner.open(m[1], m[2] ? Math.max(0, +m[2] - 1) : 0); return; }
     Runner.clear(); Runner.id = null;
     $('#game').hidden = true; $('#home').hidden = false;
-    document.title = 'Trường Tiếng Việt Của Em · Bài ' + LESSON.so;
+    document.title = 'Trường Tiếng Việt Của Em · ' + nhanBai();
     this.renderHome();
   },
   closeFinish() { $('#finish').hidden = true; },
+  // Chữ tĩnh của trang theo ngôn ngữ; lang của trang; lời chào ở trang chính
+  veNgonNgu(dau) {
+    document.documentElement.lang = NgonNgu.ma;
+    dichTinh();
+    hienLoi($('#heroText'), ['s:welcome']);
+    const stage = $('#stage'); if (stage) stage.lang = 'vi';
+    document.querySelectorAll('img.trau').forEach(i => { i.alt = tt('Trâu Con đội nón lá', 'Trâu Con, the little buffalo, wearing a conical hat'); });
+    if (!dau) { this.updateVoiceNote(); if (!$('#checkPanel').hidden && this.checkRender) this.checkRender(!!this.checkDone); if (!$('#soundHelp').hidden) this.soundHelp(true); }
+  },
+  doiNgonNgu() {
+    if (NgonNgu.ma === this.nnDaVe) return;
+    this.nnDaVe = NgonNgu.ma;
+    this.veNgonNgu(false);
+    if (!$('#finish').hidden) { Runner.header(); UI.veFinish(); hienLoi($('#guideText'), UI.guideShow || []); return; }
+    if (Runner.id) { Runner.open(Runner.id, Runner.level); return; } // vẽ lại trò đang chơi từ đầu vòng
+    document.title = 'Trường Tiếng Việt Của Em · ' + nhanBai();
+    this.renderHome();
+  },
   init() {
     Object.entries(PHRASES).forEach(([k, v]) => { CLIPS['s:' + k] = v; });
-    $('#heroText').textContent = PHRASES.welcome;
+    this.nnDaVe = NgonNgu.ma; this.veNgonNgu(true);
     window.__voiceChanged = () => this.updateVoiceNote();
     $('#heroTrau').innerHTML = trauImg('wave');
     $('#guideTrau').innerHTML = trauImg('bob');
@@ -468,6 +588,12 @@ const App = {
     ['pointerdown', 'pointerup', 'click', 'keydown'].forEach(ev => document.addEventListener(ev, () => this.unlockAudio(), { capture: true, passive: true }));
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#finish').hidden) { this.closeFinish(); } });
     window.addEventListener('popstate', () => this.route());
+    // Đổi ngôn ngữ (nút VI/EN của bộ mẫu, hoặc cổng báo vào khung): vẽ lại màn đang mở
+    document.addEventListener('ttv-ngon-ngu', () => this.doiNgonNgu());
+    // Bộ mẫu nạp kiểu defer: khi đã sẵn sàng, ngôn ngữ có thể khác lúc vẽ đầu
+    const kiemLai = () => this.doiNgonNgu();
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', kiemLai); else setTimeout(kiemLai, 0);
+    window.addEventListener('load', kiemLai);
     this.route();
     setTimeout(() => this.updateVoiceNote(), 1800);
   }

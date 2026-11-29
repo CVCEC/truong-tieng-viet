@@ -19,6 +19,15 @@ Ranh giới đặt ở `BAI_DAU_VAN_HOA = 81` trong `tools/build.mjs`; nút "‹
 - Câu thơ đọc bằng giọng cô Hà: `chung/audio/tho-ln-<đoạn>-<câu>.mp3`, cắt từ bản ghi âm của Bài học cuộc sống. Lời giải thích và câu hỏi chưa có ghi âm (dùng giọng máy dự phòng, xem ngoại lệ trong CLAUDE.md).
 - Sao lưu theo mã trò `g1` như trò thơ cũ, nên sao đã có của bé không mất.
 
+## Song ngữ VI / EN (từ 29-11-2026)
+
+Người học chọn English (nút VI/EN của bộ mẫu chung, hoặc cổng báo vào khung) thì **toàn bộ hướng dẫn, nút, nhãn, lời Trâu Con trên bong bóng, màn kết quả** hiện tiếng Anh; **chữ bài học** (âm, vần, tiếng, từ, câu, thơ, bài đọc, câu hỏi đọc hiểu, lời giải nghĩa từ) giữ tiếng Việt, bọc `lang="vi"`. Giọng Trâu Con vẫn đọc tiếng Việt.
+
+- Ngôn ngữ: `TTV.ngonNgu()`; trước khi bộ mẫu chạy thì đọc khoá `ttv-ngon-ngu` của bộ mẫu (chỉ đọc, không thêm khoá). Đổi ngôn ngữ (sự kiện `ttv-ngon-ngu`) thì trang vẽ lại màn đang mở.
+- Mã: `tt(vi, en)`, `pickL([vi, en])`, `ui(vi, en)` trong `chung/dong-co.js`. Lời Trâu Con: `PHRASES_EN` (cùng mã với `PHRASES`). Tên, mô tả, tên vòng trò chơi: `GAMES.gN.en = { title, desc, levels }`. Màn kết quả: `UI.finish(n, [vi, en])`. Phần tĩnh của khung: thuộc tính `data-en`, `data-en-html`, `data-en-aria-label`.
+- Tên bài tiếng Anh: `chung/ten-en.json` (bài Âm…/Vần… tự đặt trong `tools/build.mjs`). Mô tả bài tiếng Anh tự tạo từ số trò chơi.
+- Trò Thơ lễ nghĩa: ở EN, câu giải thích tiếng Anh hiện sẵn.
+
 ## Cấu trúc
 
 ```

@@ -19,6 +19,17 @@ Object.assign(PHRASES, {
   'dv-intro': 'Đố các bạn đây là gì?'
 });
 
+Object.assign(PHRASES_EN, {
+  'nhanh-intro': 'Listen to me, then tap the right word as fast as you can!',
+  'nghe-intro': 'Listen to me, then put the letter pieces together to make the word!',
+  'chu-nghe': 'Listen, then tap the right letter!',
+  'chu-hoa': 'Which small letter matches this capital letter?',
+  'chu-thieu': 'Which letter is missing?',
+  'tv-tranh': 'What is in the picture? Choose the right word!',
+  'tv-nghe': 'Listen, then tap the right picture!',
+  'dv-intro': 'Here is a riddle: what is it?'
+});
+
 const OnThem = (() => {
   let TU = [], DV = [];
   const tuCu = () => (typeof TU_CU !== 'undefined' ? TU_CU : []).filter(([w, k]) => TRANH[k]);
@@ -36,6 +47,7 @@ const OnThem = (() => {
     DV = doVui || [];
     DV.forEach((d, i) => { CLIPS['dv:' + i] = d.do.split(' / ').join('. '); CLIPS['w:' + d.tu] = d.tu; });
     GAMES.g16.desc = 'Nghe câu đố, chọn đáp án: ' + DV.map(d => d.tu).join(', ');
+    GAMES.g16.en.desc = 'Listen to the riddle and choose the answer: ' + DV.map(d => d.tu).join(', ');
     tuCu().forEach(([w]) => { CLIPS['w:' + w] = w; });
     TU.forEach(w => { CLIPS['w:' + w] = w; });
     GAMES.g12.desc = 'Nghe Trâu Con đọc, chạm thật nhanh vào từ đúng';
@@ -43,6 +55,7 @@ const OnThem = (() => {
     GAMES.g14.desc = 'Nghe chọn chữ, ghép chữ hoa với chữ thường, tìm chữ còn thiếu';
     const cu = tuCu();
     GAMES.g15.desc = cu.length >= 6 ? 'Ôn lại từ của các bài trước: nhìn tranh chọn từ, nghe từ chọn tranh' : 'Nhìn tranh chọn từ, nghe từ chọn tranh';
+    GAMES.g15.en.desc = cu.length >= 6 ? 'Review words from earlier lessons: look at a picture and choose the word, hear a word and choose the picture' : 'Look at a picture and choose the word, hear a word and choose the picture';
     return vao.filter(id => id !== 'g16' || DV.length >= 3).filter(id => id !== 'g13' || TU.some(w => tieng(w).some(t => manh(t).length > 1)));
   };
   return { setup, manh, tieng, get TU() { return TU; }, get DV() { return DV; }, tuCu };
@@ -56,7 +69,7 @@ function onLuot({ n, ve, xong }) {
     const { truoc = [], lua, dung, noi = [], hoi, kieu = 'lbtn', lop = '' } = ve(i);
     const btns = lua.map(x => {
       const b = kieu === 'choice'
-        ? h('button', { class: 'choice', type: 'button', 'aria-label': 'Tranh', html: x.html })
+        ? h('button', { class: 'choice', type: 'button', 'aria-label': tt('Tranh', 'Picture'), html: x.html })
         : h('button', { class: 'lbtn ' + lop, type: 'button' }, x.text);
       b.addEventListener('click', () => {
         if (locked) return;
@@ -80,6 +93,7 @@ function onLuot({ n, ve, xong }) {
 /* ---------- 12. Đọc nhanh – không nhầm ---------- */
 GAMES.g12 = {
   num: 12, title: 'Đọc nhanh – không nhầm', icon: 'nhanh', desc: '', levels: [], chain: true,
+  en: { title: 'Quick reading', desc: 'Listen to Trâu Con and tap the right word as fast as you can', levels: [] },
   start() {
     const pool = OnThem.TU.slice(); const N = Math.min(8, pool.length);
     const order = shuffle(pool.slice()).slice(0, N);
@@ -89,11 +103,11 @@ GAMES.g12 = {
         const w = order[i];
         const lua = shuffle([w, ...shuffle(pool.filter(x => x !== w)).slice(0, 5)]).map(x => ({ key: x, text: x }));
         const bar = h('div', { class: 'tia', 'aria-hidden': 'true' }, h('span'));
-        const nghe = h('button', { class: 'btn ghost small nghe-lai', type: 'button', onclick: () => Speech.say(['w:' + w]) }, 'Nghe lại');
+        const nghe = h('button', { class: 'btn ghost small nghe-lai', type: 'button', onclick: () => Speech.say(['w:' + w]) }, ui('Nghe lại', 'Listen again'));
         return { truoc: [h('div', { class: 'nhanh-dau' }, bar, nghe)], lua, dung: w, lop: 'words nhanh',
           hoi: { ids: i === 0 ? ['s:nhanh-intro', 'w:' + w] : ['w:' + w], o: { show: ['s:nhanh-intro'] } } };
       },
-      xong: n => UI.finish(n, 'Các bạn đã đọc nhanh, đúng ' + n + ' từ.')
+      xong: n => UI.finish(n, ['Các bạn đã đọc nhanh, đúng ' + n + ' từ.', 'You read ' + n + ' words quickly and correctly.'])
     });
   }
 };
@@ -101,6 +115,7 @@ GAMES.g12 = {
 /* ---------- 13. Nghe – viết: ghép âm đầu và vần thành từ ---------- */
 GAMES.g13 = {
   num: 13, title: 'Nghe – viết', icon: 'nghe', desc: '', levels: [], chain: true,
+  en: { title: 'Listen and spell', desc: 'Hear a word, then put the first sound and the rhyme together', levels: [] },
   start() {
     const T = OnThem.tieng;
     const ok = OnThem.TU.filter(w => T(w).length <= 3 && T(w).some(t => OnThem.manh(t).length > 1));
@@ -123,14 +138,14 @@ GAMES.g13 = {
             Sfx.ok(); bounce(flat[k - 1], 'pop-ok');
             if (k === need.length) {
               UI.ok(slots, ['w:' + w]);
-              later(() => { i++; if (i < items.length) show(); else UI.finish(items.length, 'Các bạn đã nghe và ghép đúng ' + items.length + ' từ.'); }, 1900);
+              later(() => { i++; if (i < items.length) show(); else UI.finish(items.length, ['Các bạn đã nghe và ghép đúng ' + items.length + ' từ.', 'You listened and spelled ' + items.length + ' words correctly.']); }, 1900);
             }
           } else { wrong++; UI.no(b, wrong >= 2 ? ['w:' + w] : []); if (wrong >= 2) UI.hint(tiles.find(t => t.textContent === need[k])); }
         });
         return b;
       });
       UI.stage.replaceChildren(
-        h('button', { class: 'nv-loa', type: 'button', 'aria-label': 'Nghe từ', html: SPEAKER, onclick: () => Speech.say(['w:' + w]) }),
+        h('button', { class: 'nv-loa', type: 'button', 'aria-label': tt('Nghe từ', 'Listen to the word'), html: SPEAKER, onclick: () => Speech.say(['w:' + w]) }),
         h('div', { class: 'nv-tu' }, slots),
         h('div', { class: 'lchoices words' }, tiles), dotsRow(items.length, i));
       UI.progress((i + 1) + ' / ' + items.length);
@@ -143,6 +158,7 @@ GAMES.g13 = {
 /* ---------- 14. Ôn chữ cái ---------- */
 GAMES.g14 = {
   num: 14, title: 'Ôn chữ cái', icon: 'chu', desc: '', levels: ['Nghe chọn chữ', 'Chữ hoa – chữ thường', 'Chữ còn thiếu'], chain: true,
+  en: { title: 'Alphabet review', desc: 'Hear and choose letters, match capital and small letters, find the missing letter', levels: ['Hear and choose', 'Capital and small letters', 'Missing letter'] },
   start(level) {
     const A = ALPHABET, up = c => c.toUpperCase();
     // Các chữ dễ nhầm đứng cạnh nhau để phải nghe, nhìn kỹ
@@ -154,14 +170,14 @@ GAMES.g14 = {
       n: order.length,
       ve: i => ({ lua: luaChon(order[i], 4).map(x => ({ key: x, text: x })), dung: order[i], noi: ['l:' + order[i]],
         hoi: { ids: i === 0 ? ['s:chu-nghe', 'l:' + order[i]] : ['l:' + order[i]], o: { show: ['s:chu-nghe'] } } }),
-      xong: n => UI.finish(n, 'Các bạn đã nghe và chọn đúng ' + n + ' chữ.')
+      xong: n => UI.finish(n, ['Các bạn đã nghe và chọn đúng ' + n + ' chữ.', 'You heard and chose ' + n + ' letters correctly.'])
     });
     if (level === 1) return onLuot({
       n: order.length,
       ve: i => ({ truoc: [h('button', { class: 'wordcard', type: 'button', onclick: () => Speech.say(['l:' + order[i]]) }, up(order[i]))],
         lua: luaChon(order[i], 4).map(x => ({ key: x, text: x })), dung: order[i], noi: ['l:' + order[i]],
         hoi: { ids: ['s:chu-hoa'], o: { silent: i > 0 } } }),
-      xong: n => UI.finish(n, 'Các bạn đã ghép đúng ' + n + ' cặp chữ hoa, chữ thường.')
+      xong: n => UI.finish(n, ['Các bạn đã ghép đúng ' + n + ' cặp chữ hoa, chữ thường.', 'You matched ' + n + ' pairs of capital and small letters.'])
     });
     const starts = shuffle(A.slice(0, A.length - 3).map((_, k) => k)).slice(0, 5);
     onLuot({
@@ -171,7 +187,7 @@ GAMES.g14 = {
         const row = h('div', { class: 'chu-day' }, seq.map((x, k) => h('span', { class: k === miss ? 'gap' : '' }, k === miss ? '?' : x)));
         return { truoc: [row], lua: luaChon(c, 3).map(x => ({ key: x, text: x })), dung: c, noi: ['l:' + c], hoi: { ids: ['s:chu-thieu'], o: { silent: i > 0 } } };
       },
-      xong: n => UI.finish(n, 'Các bạn đã tìm đúng ' + n + ' chữ còn thiếu trong bảng chữ cái.')
+      xong: n => UI.finish(n, ['Các bạn đã tìm đúng ' + n + ' chữ còn thiếu trong bảng chữ cái.', 'You found ' + n + ' missing letters of the alphabet.'])
     });
   }
 };
@@ -179,6 +195,7 @@ GAMES.g14 = {
 /* ---------- 15. Ôn từ vựng (từ có tranh của các bài trước; bài đầu tiên dùng từ của chính bài) ---------- */
 GAMES.g15 = {
   num: 15, title: 'Ôn từ vựng', icon: 'tuvung', desc: '', levels: ['Nhìn tranh, chọn từ', 'Nghe từ, chọn tranh'], chain: true,
+  en: { title: 'Vocabulary review', desc: '', levels: ['Look at the picture, choose the word', 'Hear the word, choose the picture'] },
   start(level) {
     let kho = OnThem.tuCu();
     if (kho.length < 6) kho = [...kho, ...OnThem.TU.filter(w => TRANH[w]).map(w => [w, w])];
@@ -192,7 +209,7 @@ GAMES.g15 = {
         const [w, k] = items[i];
         const khac = shuffle(kho.filter(x => x[1] !== k && x[0] !== w)).slice(0, 2);
         if (level === 0) return {
-          truoc: [h('button', { class: 'sentpic', type: 'button', 'aria-label': 'Tranh', html: pic(k), onclick: () => Speech.say(['s:tv-tranh']) })],
+          truoc: [h('button', { class: 'sentpic', type: 'button', 'aria-label': tt('Tranh', 'Picture'), html: pic(k), onclick: () => Speech.say(['s:tv-tranh']) })],
           lua: shuffle([[w, k], ...khac]).map(([x]) => ({ key: x, text: x })), dung: w, lop: 'words', noi: ['w:' + w],
           hoi: { ids: ['s:tv-tranh'], o: { silent: i > 0 } } };
         return {
@@ -200,7 +217,7 @@ GAMES.g15 = {
           lua: shuffle([[w, k], ...khac]).map(([x, kk]) => ({ key: x, html: pic(kk) })), dung: w, kieu: 'choice', noi: ['w:' + w],
           hoi: { ids: i === 0 ? ['s:tv-nghe', 'w:' + w] : ['w:' + w], o: { show: ['s:tv-nghe'] } } };
       },
-      xong: n => UI.finish(n, 'Các bạn đã ôn đúng ' + n + ' từ.')
+      xong: n => UI.finish(n, ['Các bạn đã ôn đúng ' + n + ' từ.', 'You reviewed ' + n + ' words correctly.'])
     });
   }
 };
@@ -208,6 +225,7 @@ GAMES.g15 = {
 /* ---------- 16. Đố vui (câu đố trong slide) ---------- */
 GAMES.g16 = {
   num: 16, title: 'Đố vui', icon: 'dovui', desc: '', levels: [], chain: true,
+  en: { title: 'Riddles', desc: '', levels: [] },
   start() {
     const D = OnThem.DV, items = shuffle(D.map((d, i) => ({ ...d, i })));
     onLuot({
@@ -218,7 +236,7 @@ GAMES.g16 = {
         const lua = shuffle([d.tu, ...shuffle(D.map(x => x.tu).filter(x => x !== d.tu)).slice(0, 2)]).map(x => ({ key: x, text: x }));
         return { truoc: [the], lua, dung: d.tu, lop: 'words', noi: ['w:' + d.tu], hoi: { ids: k === 0 ? ['s:dv-intro', 'dv:' + d.i] : ['dv:' + d.i], o: { show: ['s:dv-intro'] } } };
       },
-      xong: n => UI.finish(n, 'Các bạn đã giải đúng ' + n + ' câu đố.')
+      xong: n => UI.finish(n, ['Các bạn đã giải đúng ' + n + ' câu đố.', 'You solved ' + n + ' riddles.'])
     });
   }
 };

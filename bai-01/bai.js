@@ -47,24 +47,61 @@ Object.assign(PHRASES, {
 
 // Các nét cơ bản, đơn vị: ô li; y = 0 là đường kẻ dưới, y âm là phía trên.
 const STROKES = [
-  { id: 'ngang', name: 'Nét ngang', d: 'M0 -1 L2 -1' },
-  { id: 'so-thang', name: 'Nét sổ thẳng', d: 'M1 -2 L1 0' },
-  { id: 'xien-trai', name: 'Nét xiên trái', d: 'M1 -2 L0 0' },
-  { id: 'xien-phai', name: 'Nét xiên phải', d: 'M0 -2 L1 0' },
-  { id: 'moc-xuoi', name: 'Nét móc xuôi', d: 'M0 -1.3 Q0.35 -2.1 0.8 -1.95 Q1.05 -1.85 1.05 -1.45 L1.05 0' },
-  { id: 'moc-nguoc', name: 'Nét móc ngược', d: 'M0 -2 L0 -0.45 Q0 0 0.4 0 Q0.8 0 1.05 -0.6' },
-  { id: 'moc-hai-dau', name: 'Nét móc hai đầu', d: 'M0 -1.3 Q0.35 -2.1 0.8 -1.95 Q1.05 -1.85 1.05 -1.45 L1.05 -0.45 Q1.05 0 1.45 0 Q1.85 0 2.1 -0.6' },
-  { id: 'cong-ho-phai', name: 'Nét cong hở phải', d: 'M1.6 -1.65 C1.3 -2.1 0.1 -2.1 0.05 -1 C0.05 0.1 1.3 0.1 1.65 -0.4' },
-  { id: 'cong-ho-trai', name: 'Nét cong hở trái', d: 'M0.05 -1.65 C0.35 -2.1 1.55 -2.1 1.6 -1 C1.6 0.1 0.35 0.1 0 -0.4' },
-  { id: 'cong-kin', name: 'Nét cong kín', d: 'M1.45 -1.8 C1.1 -2.15 0.05 -2 0.05 -1 C0.05 0.05 1.75 0.05 1.75 -1 C1.75 -1.45 1.65 -1.65 1.45 -1.8' },
-  { id: 'khuyet-tren', name: 'Nét khuyết trên', d: 'M-0.2 -1.2 C0.4 -2 1.05 -3.6 0.95 -4.4 C0.85 -5.2 0.2 -5.1 0.3 -4.2 L0.3 0' },
-  { id: 'khuyet-duoi', name: 'Nét khuyết dưới', d: 'M0.6 -2 L0.6 2.2 C0.6 3.1 -0.05 3.15 0 2.4 C0.05 1.6 0.8 0.3 1.3 -0.4' }
+  { id: 'ngang', en: 'Horizontal stroke', name: 'Nét ngang', d: 'M0 -1 L2 -1' },
+  { id: 'so-thang', en: 'Straight down stroke', name: 'Nét sổ thẳng', d: 'M1 -2 L1 0' },
+  { id: 'xien-trai', en: 'Left slant stroke', name: 'Nét xiên trái', d: 'M1 -2 L0 0' },
+  { id: 'xien-phai', en: 'Right slant stroke', name: 'Nét xiên phải', d: 'M0 -2 L1 0' },
+  { id: 'moc-xuoi', en: 'Hook stroke (top)', name: 'Nét móc xuôi', d: 'M0 -1.3 Q0.35 -2.1 0.8 -1.95 Q1.05 -1.85 1.05 -1.45 L1.05 0' },
+  { id: 'moc-nguoc', en: 'Hook stroke (bottom)', name: 'Nét móc ngược', d: 'M0 -2 L0 -0.45 Q0 0 0.4 0 Q0.8 0 1.05 -0.6' },
+  { id: 'moc-hai-dau', en: 'Double hook stroke', name: 'Nét móc hai đầu', d: 'M0 -1.3 Q0.35 -2.1 0.8 -1.95 Q1.05 -1.85 1.05 -1.45 L1.05 -0.45 Q1.05 0 1.45 0 Q1.85 0 2.1 -0.6' },
+  { id: 'cong-ho-phai', en: 'Curve open to the right', name: 'Nét cong hở phải', d: 'M1.6 -1.65 C1.3 -2.1 0.1 -2.1 0.05 -1 C0.05 0.1 1.3 0.1 1.65 -0.4' },
+  { id: 'cong-ho-trai', en: 'Curve open to the left', name: 'Nét cong hở trái', d: 'M0.05 -1.65 C0.35 -2.1 1.55 -2.1 1.6 -1 C1.6 0.1 0.35 0.1 0 -0.4' },
+  { id: 'cong-kin', en: 'Closed curve', name: 'Nét cong kín', d: 'M1.45 -1.8 C1.1 -2.15 0.05 -2 0.05 -1 C0.05 0.05 1.75 0.05 1.75 -1 C1.75 -1.45 1.65 -1.65 1.45 -1.8' },
+  { id: 'khuyet-tren', en: 'Upper loop', name: 'Nét khuyết trên', d: 'M-0.2 -1.2 C0.4 -2 1.05 -3.6 0.95 -4.4 C0.85 -5.2 0.2 -5.1 0.3 -4.2 L0.3 0' },
+  { id: 'khuyet-duoi', en: 'Lower loop', name: 'Nét khuyết dưới', d: 'M0.6 -2 L0.6 2.2 C0.6 3.1 -0.05 3.15 0 2.4 C0.05 1.6 0.8 0.3 1.3 -0.4' }
 ];
 
 Object.keys(WORD_PIC).forEach(w => { CLIPS['w:' + w] = w; });
 TONE_SETS.flat().forEach(w => { CLIPS['w:' + w] = w; });
 POEM.forEach((line, i) => { CLIPS['p:' + (i + 1)] = line; });
-STROKES.forEach(s => { CLIPS['n:' + s.id] = s.name; });
+STROKES.forEach(s => { CLIPS['n:' + s.id] = s.name; CLIPS_EN['n:' + s.id] = s.en + ' (' + s.name + ')'; });
+
+/* Lời hướng dẫn tiếng Anh (hiện khi chọn English; giọng Trâu Con vẫn đọc tiếng Việt) */
+Object.assign(PHRASES_EN, {
+  'welcome': 'Hello everyone! I\'m Trâu Con, the little buffalo. Today we learn Lesson 1: the alphabet, vowels and consonants!',
+  'g1-intro': 'Let\'s read the poem “Lên Sáu” by the poet Tản Đà. Tap each line to hear me read it.',
+  'g1-pick': 'Listen to the line of the poem, then tap the right picture!',
+  'g1-order': 'Put the lines of the poem in the right order! Tap a line to hear it.',
+  'g1-place': 'This line is not in the right place. Try again!',
+  'g2-intro': 'Two trains are waiting for you. The yellow train carries vowels, the green train carries consonants. Put each letter on the right train!',
+  'g2-to-v': 'is a vowel. It goes on the yellow train!',
+  'g2-to-c': 'is a consonant. It goes on the green train!',
+  'g2-go': 'Choo choo! All twenty-nine letters are on board. Off we go!',
+  'g3-intro': 'Every capital letter has a friend: its small letter. Tap two letters that are friends!',
+  'g3-flip': 'Flip two cards and find two letters that are friends!',
+  'g3-no': 'These two letters are not friends. Try again!',
+  'g4-v': 'Where are the vowels hiding? Tap the vowels in the syllable',
+  'g4-c': 'Where are the consonants hiding? Tap the consonants in the syllable',
+  'g4-not-v': 'is a consonant. Look for the vowels!',
+  'g4-not-c': 'is a vowel. Look for the consonants!',
+  'g4-all': 'You found them all!',
+  'g5-intro': 'Every syllable is like a house with three rooms: first sound, main vowel and final sound. Put each letter in the right room!',
+  'g5-word': 'Let\'s build a house for the syllable',
+  'g5-tone': 'Which tone does this syllable have? Put the tone mark on the roof!',
+  'g5-main-v': 'The main vowel room is only for vowels.',
+  'g5-no-onset': 'This syllable has no first sound.',
+  'g5-no-coda': 'This syllable has no final sound.',
+  'g5-other': 'This letter belongs in another room. Try again!',
+  'g5-remember': 'Remember: every syllable must have a main vowel.',
+  'g6-intro': 'Listen to me, then put the tone mark on the letter a!',
+  'g6-listen': 'Listen:',
+  'g6-made': 'This is',
+  'g6-need': 'I need',
+  'g6-nang': 'The heavy tone mark (nặng) goes under the letter a.',
+  'g7-intro': 'Put your finger on the green dot, then trace along the red dotted line!',
+  'g7-start': 'Start at the green dot!',
+  'g7-off': 'Trace close to the red dotted line!'
+});
 
 /* =====================================================================
    HÌNH VẼ — Trâu Con và tranh minh họa (nét than chì, màu thương hiệu)
@@ -108,16 +145,17 @@ const ICONS = {
 GAMES.g1 = {
   num: 1, title: 'Thơ “Lên Sáu”', icon: 'book', desc: 'Nghe thơ Tản Đà, chọn tranh đúng và xếp câu thơ theo thứ tự',
   levels: ['Đọc thơ', 'Nghe thơ, chọn tranh', 'Xếp thơ'], chain: true,
+  en: { title: 'Poem “Lên Sáu”', desc: 'Listen to Tản Đà\'s poem, choose the right picture and put the lines in order', levels: ['Read the poem', 'Listen and choose a picture', 'Put the lines in order'] },
   start(level) { [this.reader, this.pickPic, this.order][level].call(this); },
   reader() {
     const lines = POEM.map((t, i) => h('button', { class: 'pline', type: 'button', onclick: e => { mark(e.currentTarget); Speech.say(['p:' + (i + 1)]); } }, t));
     const mark = el => { document.querySelectorAll('.pline.reading').forEach(x => x.classList.remove('reading')); el.classList.add('reading'); };
     UI.stage.append(h('div', { class: 'poem' },
       h('button', { class: 'poem-head', type: 'button', onclick: () => Speech.say(['s:g1-title', ...POEM.map((_, i) => 'p:' + (i + 1))]) },
-        h('strong', null, 'LÊN SÁU'), h('span', null, 'Thơ: Tản Đà · Viết năm 1919')),
+        h('strong', null, 'LÊN SÁU'), h('span', null, ui('Thơ: Tản Đà · Viết năm 1919', 'Poem by Tản Đà · Written in 1919'))),
       h('div', { class: 'poem-cols' }, h('div', null, lines.slice(0, 6)), h('div', null, lines.slice(6))),
-      h('p', { class: 'poem-hint' }, 'Chạm vào tên bài thơ để nghe cả bài. Chạm vào từng câu để nghe từng câu.'),
-      h('div', { style: 'display:flex;justify-content:center;margin-top:14px' }, h('button', { class: 'btn', type: 'button', onclick: () => Runner.open('g1', 1) }, 'Chơi: Nghe thơ, chọn tranh ›'))
+      h('p', { class: 'poem-hint' }, ui('Chạm vào tên bài thơ để nghe cả bài. Chạm vào từng câu để nghe từng câu.', 'Tap the title to hear the whole poem. Tap a line to hear that line.')),
+      h('div', { style: 'display:flex;justify-content:center;margin-top:14px' }, h('button', { class: 'btn', type: 'button', onclick: () => Runner.open('g1', 1) }, ui('Chơi: Nghe thơ, chọn tranh ›', 'Play: listen and choose a picture ›')))
     ));
     UI.guide(['s:g1-intro']);
   },
@@ -129,11 +167,11 @@ GAMES.g1 = {
       const q = Q[i]; wrongHere = 0; let locked = false;
       const opts = shuffle([q.pic, ...shuffle(allPics.filter(p => p !== q.pic)).slice(0, 2)]);
       const dots = h('div', { class: 'dots' }, Q.map((_, k) => h('span', { class: 'dot' + (k < i ? ' done' : k === i ? ' cur' : '') })));
-      const choices = opts.map(p => h('button', { class: 'choice', type: 'button', 'data-pic': p, 'aria-label': 'Tranh', html: ICONS[p], onclick: e => {
+      const choices = opts.map(p => h('button', { class: 'choice', type: 'button', 'data-pic': p, 'aria-label': tt('Tranh', 'Picture'), html: ICONS[p], onclick: e => {
         if (locked) return; const el = e.currentTarget;
         if (p === q.pic) {
           locked = true; el.classList.add('right'); UI.ok(el, [pick(PRAISE), 'p:' + (q.line + 1)]);
-          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, 'Các bạn đã ghép đúng 6 câu thơ với tranh.'); }, 1700);
+          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã ghép đúng 6 câu thơ với tranh.', 'You matched 6 lines of the poem with their pictures.']); }, 1700);
         } else {
           wrongHere++; UI.no(el, [pick(RETRY), 'p:' + (q.line + 1)]);
           if (wrongHere >= 2) UI.hint(choices[opts.indexOf(q.pic)]);
@@ -154,7 +192,7 @@ GAMES.g1 = {
       let order = shuffle(idxs.slice());
       if (order.every((v, k) => v === idxs[k])) order = order.reverse();
       const picker = Picker(); let placed = 0;
-      const slots = idxs.map(ix => { const s = h('div', { class: 'slot-line', 'aria-label': 'Chỗ câu ' + (ix - idxs[0] + 1) }); s._ix = ix; return s; });
+      const slots = idxs.map(ix => { const s = h('div', { class: 'slot-line', 'aria-label': tt('Chỗ câu ', 'Line ') + (ix - idxs[0] + 1) }); s._ix = ix; return s; });
       const tryPlace = (chip, slot) => {
         if (slot._filled || chip._ix !== slot._ix) { UI.no(chip, ['s:g1-place']); return false; }
         slot._filled = true; slot.classList.add('filled'); slot.append(POEM[chip._ix]); chip.remove(); picker.clear(); placed++;
@@ -162,7 +200,7 @@ GAMES.g1 = {
         UI.progress((part * 6 + placed) + ' / 12');
         if (placed === 6) later(() => {
           if (part === 0) { part = 1; UI.ok(null); later(show, 1500); }
-          else UI.finish(12, 'Các bạn đã xếp đúng cả 12 câu thơ “Lên Sáu”.');
+          else UI.finish(12, ['Các bạn đã xếp đúng cả 12 câu thơ “Lên Sáu”.', 'You put all 12 lines of “Lên Sáu” in the right order.']);
         }, 900);
         return true;
       };
@@ -184,17 +222,18 @@ GAMES.g1 = {
 GAMES.g2 = {
   num: 2, title: 'Chuyến tàu chữ cái', icon: 'loco', desc: 'Đưa 12 nguyên âm lên tàu vàng, 17 phụ âm lên tàu xanh',
   levels: ['Chữ in thường', 'Chữ in hoa', 'Trộn lẫn'], chain: true,
+  en: { title: 'The alphabet train', desc: 'Put the 12 vowels on the yellow train and the 17 consonants on the green train', levels: ['Small letters', 'Capital letters', 'Mixed'] },
   start(level) {
     const queue = shuffle(ALPHABET.slice()).map(l => ({ l, show: level === 1 || (level === 2 && Math.random() < 0.5) ? l.toUpperCase() : l }));
     const mkTrain = (kind, label, n) => {
       const seats = Array.from({ length: n }, () => h('span', { class: 'seat' }));
-      const el = h('div', { class: 'train ' + kind, 'aria-label': label + ', ' + n + ' chỗ' },
+      const el = h('div', { class: 'train ' + kind, 'aria-label': label + ', ' + n + tt(' chỗ', ' seats') },
         h('div', { class: 'ride' }, h('div', { class: 'loco', html: ICONS.loco(kind) }, h('span', null, label)), h('div', { class: 'seats' }, seats)));
       let filled = 0;
       return { el, fill(t) { const s = seats[filled++]; if (s) { s.textContent = t; s.classList.add('filled'); bounce(s, 'pop-ok'); } } };
     };
-    const vT = mkTrain('vowel', 'Tàu nguyên âm', 12), cT = mkTrain('cons', 'Tàu phụ âm', 17);
-    const platform = h('div', { class: 'platform', 'aria-label': 'Sân ga' });
+    const vT = mkTrain('vowel', tt('Tàu nguyên âm', 'Vowel train'), 12), cT = mkTrain('cons', tt('Tàu phụ âm', 'Consonant train'), 17);
+    const platform = h('div', { class: 'platform', 'aria-label': tt('Sân ga', 'Platform') });
     const picker = Picker(); let placed = 0;
     const wrongs = new Map();
     const board = (tile, zone) => {
@@ -205,7 +244,7 @@ GAMES.g2 = {
         UI.progress(placed + ' / 29'); refill();
         if (placed === 29) {
           later(() => { Sfx.whistle(); vT.el.classList.add('leave'); cT.el.classList.add('leave'); Speech.say(['s:g2-go']); }, 500);
-          later(() => UI.finish(29, 'Đủ 12 nguyên âm và 17 phụ âm đã lên tàu.'), 2700);
+          later(() => UI.finish(29, ['Đủ 12 nguyên âm và 17 phụ âm đã lên tàu.', 'All 12 vowels and 17 consonants are on board.']), 2700);
         }
         return true;
       }
@@ -215,7 +254,7 @@ GAMES.g2 = {
       return false;
     };
     const addTile = it => {
-      const t = h('button', { class: 'tile', type: 'button', 'aria-label': 'Chữ ' + it.show }, it.show);
+      const t = h('button', { class: 'tile', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + it.show }, it.show);
       t._l = it.l; t._show = it.show;
       draggable(t, { zones: () => [vT.el, cT.el], onPick: () => Speech.say(['l:' + it.l]), onTap: el => picker.toggle(el), onDrop: board });
       platform.append(t);
@@ -233,32 +272,33 @@ const PAIR_ROUNDS = [['a','ă','â','e','ê','i'], ['o','ô','ơ','u','ư','y'],
 GAMES.g3 = {
   num: 3, title: 'Tìm bạn cho chữ', icon: 'aa', desc: 'Ghép chữ in hoa với chữ in thường, chú ý các chữ dễ nhầm',
   levels: PAIR_ROUNDS.map(r => r.join(' ')), chain: true,
+  en: { title: 'Letter friends', desc: 'Match capital letters with small letters; watch out for letters that look alike', levels: PAIR_ROUNDS.map(r => r.join(' ')) },
   start(level) {
     const set = PAIR_ROUNDS[level]; const flip = Store.get('flip', false);
     const cards = shuffle(set.flatMap(l => [{ l, up: true }, { l, up: false }]));
     let first = null, lock = false, matched = 0;
     const els = cards.map(c => {
-      const b = h('button', { class: 'pcard' + (flip ? ' down' : ''), type: 'button', 'aria-label': flip ? 'Thẻ úp' : 'Chữ ' + (c.up ? 'in hoa ' : 'in thường ') + c.l }, c.up ? c.l.toUpperCase() : c.l);
+      const b = h('button', { class: 'pcard' + (flip ? ' down' : ''), type: 'button', 'aria-label': flip ? tt('Thẻ úp', 'Face-down card') : tt('Chữ ' + (c.up ? 'in hoa ' : 'in thường ') + c.l, (c.up ? 'Capital letter ' : 'Small letter ') + c.l) }, c.up ? c.l.toUpperCase() : c.l);
       b._c = c;
       b.addEventListener('click', () => {
         if (lock || b.classList.contains('matched') || b === first) { if (b === first && !flip) { b.classList.remove('sel'); first = null; } return; }
         App.unlockAudio();
-        if (flip) { b.classList.remove('down'); b.setAttribute('aria-label', 'Chữ ' + b.textContent); }
+        if (flip) { b.classList.remove('down'); b.setAttribute('aria-label', tt('Chữ ', 'Letter ') + b.textContent); }
         Speech.say(['l:' + c.l]);
         if (!first) { first = b; b.classList.add('sel'); return; }
         const a = first; first = null; a.classList.remove('sel');
         if (a._c.l === c.l && a._c.up !== c.up) {
           a.classList.add('matched'); b.classList.add('matched'); matched++;
           UI.ok([a, b], [pick(PRAISE), 'l:' + c.l]); UI.progress(matched + ' / ' + set.length);
-          if (matched === set.length) later(() => UI.finish(set.length * 2, 'Các bạn đã tìm đủ ' + set.length + ' đôi bạn chữ.'), 1200);
+          if (matched === set.length) later(() => UI.finish(set.length * 2, ['Các bạn đã tìm đủ ' + set.length + ' đôi bạn chữ.', 'You found all ' + set.length + ' pairs of letter friends.']), 1200);
         } else {
           UI.no([a, b], ['s:g3-no']);
-          if (flip) { lock = true; later(() => { [a, b].forEach(x => { x.classList.add('down'); x.setAttribute('aria-label', 'Thẻ úp'); }); lock = false; }, 1100); }
+          if (flip) { lock = true; later(() => { [a, b].forEach(x => { x.classList.add('down'); x.setAttribute('aria-label', tt('Thẻ úp', 'Face-down card')); }); lock = false; }, 1100); }
         }
       });
       return b;
     });
-    const toggle = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(flip), onclick: () => { Store.set('flip', !flip); Runner.open('g3', level); } }, flip ? 'Lật thẻ: đang bật' : 'Lật thẻ: đang tắt');
+    const toggle = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(flip), onclick: () => { Store.set('flip', !flip); Runner.open('g3', level); } }, flip ? ui('Lật thẻ: đang bật', 'Flip cards: on') : ui('Lật thẻ: đang tắt', 'Flip cards: off'));
     UI.stage.append(h('div', { class: 'pairs-top' }, toggle), h('div', { class: 'pairs' }, els));
     UI.progress('0 / ' + set.length);
     UI.guide([flip ? 's:g3-flip' : 's:g3-intro']);
@@ -269,6 +309,7 @@ GAMES.g3 = {
 GAMES.g4 = {
   num: 4, title: 'Chữ trốn ở đâu?', icon: 'papaya', desc: 'Tìm nguyên âm và phụ âm trốn trong từng tiếng có tranh',
   levels: ['Nguyên âm trốn ở đâu?', 'Phụ âm trốn ở đâu?'], chain: true,
+  en: { title: 'Hide and seek letters', desc: 'Find the vowels and consonants hiding in each syllable with a picture', levels: ['Where are the vowels?', 'Where are the consonants?'] },
   start(level) {
     const wantV = level === 0;
     const items = wantV
@@ -280,10 +321,10 @@ GAMES.g4 = {
       const need = letters.filter(ch => ch !== ' ' && (wantV ? VN.isVowel(ch) : VN.isConsonant(ch))).length;
       let found = 0, done = false;
       const count = h('p', { class: 'find-count' });
-      const setCount = () => { count.textContent = done ? 'Tìm đủ rồi!' : 'Còn ' + (need - found) + ' ' + (wantV ? 'nguyên âm' : 'phụ âm') + ' đang trốn'; };
+      const setCount = () => { uiText(count, done ? 'Tìm đủ rồi!' : 'Còn ' + (need - found) + ' ' + (wantV ? 'nguyên âm' : 'phụ âm') + ' đang trốn', done ? 'You found them all!' : (need - found) + ' ' + (wantV ? 'vowel' : 'consonant') + (need - found > 1 ? 's' : '') + ' still hiding'); };
       const tiles = letters.map(ch => {
         if (ch === ' ') return h('span', { class: 'gap', 'aria-hidden': 'true' });
-        const t = h('button', { class: 'tile', type: 'button', 'aria-label': 'Chữ ' + ch }, ch);
+        const t = h('button', { class: 'tile', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + ch }, ch);
         t.addEventListener('click', () => {
           if (done || t._found) return;
           App.unlockAudio();
@@ -294,7 +335,7 @@ GAMES.g4 = {
             if (found === need) {
               done = true; setCount();
               later(() => UI.ok(null, ['s:g4-all', 'w:' + word]), 500);
-              later(() => { i++; if (i < items.length) show(); else UI.finish(items.length * 2, 'Các bạn đã tìm hết chữ trốn trong ' + items.length + ' tiếng.'); }, 2300);
+              later(() => { i++; if (i < items.length) show(); else UI.finish(items.length * 2, ['Các bạn đã tìm hết chữ trốn trong ' + items.length + ' tiếng.', 'You found all the hidden letters in ' + items.length + ' syllables.']); }, 2300);
             } else setCount();
           } else UI.no(t, ['l:' + VN.base(ch), wantV ? 's:g4-not-v' : 's:g4-not-c']);
         });
@@ -303,7 +344,7 @@ GAMES.g4 = {
       setCount();
       const dots = h('div', { class: 'dots' }, items.map((_, k) => h('span', { class: 'dot' + (k < i ? ' done' : k === i ? ' cur' : '') })));
       UI.stage.replaceChildren(h('div', { class: 'hide' },
-        h('button', { class: 'pic', type: 'button', 'aria-label': 'Nghe tiếng ' + word, html: ICONS[WORD_PIC[word]], onclick: () => Speech.say(['w:' + word]) }),
+        h('button', { class: 'pic', type: 'button', 'aria-label': tt('Nghe tiếng ', 'Listen to ') + word, html: ICONS[WORD_PIC[word]], onclick: () => Speech.say(['w:' + word]) }),
         h('div', { class: 'hide-right' }, h('div', { class: 'word' }, tiles), count, dots)));
       UI.progress((i + 1) + ' / ' + items.length);
       UI.guide([wantV ? 's:g4-v' : 's:g4-c', 'w:' + word]);
@@ -315,12 +356,13 @@ GAMES.g4 = {
 /* ---------- 5. Xây nhà cho tiếng ---------- */
 const BUILD_ROUNDS = [['xe', 'cá', 'gà', 'mũ', 'vở', 'tô'], ['sen', 'tôm', 'nón', 'cặp', 'cốc', 'mắt'], ['ô', 'ốc', 'ấm', 'em']];
 function toneCard(t) {
-  const c = h('button', { class: 'tcard', type: 'button', 'aria-label': 'Thanh ' + TONE_NAME[t], html: TONE_ICON[t] }, h('span', null, TONE_NAME[t]));
+  const c = h('button', { class: 'tcard', type: 'button', 'aria-label': tt('Thanh ', 'Tone ') + TONE_NAME[t], html: TONE_ICON[t] }, h('span', null, TONE_NAME[t]));
   c._tone = t; return c;
 }
 GAMES.g5 = {
   num: 5, title: 'Xây nhà cho tiếng', icon: 'house', desc: 'Đưa chữ vào phòng âm đầu, âm chính, âm cuối rồi đặt dấu thanh',
   levels: ['Âm đầu + âm chính', 'Đủ ba phần', 'Không có âm đầu'], chain: true,
+  en: { title: 'Build a syllable house', desc: 'Put letters in the rooms for first sound, main vowel and final sound, then add the tone mark', levels: ['First sound + main vowel', 'All three parts', 'No first sound'] },
   start(level) {
     const words = shuffle(BUILD_ROUNDS[level].slice());
     let i = 0;
@@ -334,8 +376,8 @@ GAMES.g5 = {
         const r = h('div', { class: 'room ' + key, 'aria-label': title }, h('h4', null, title), h('span', { class: 'sub' }, sub), slot);
         r._key = key; r._slot = slot; return r;
       };
-      const rooms = [mkRoom('onset', 'Âm đầu', 'phụ âm · có thể không có'), mkRoom('main', 'Âm chính', 'nguyên âm · bắt buộc'), mkRoom('coda', 'Âm cuối', 'phụ âm · có thể không có')];
-      const roofSlot = h('div', { class: 'roof-slot', 'aria-label': 'Mái nhà: chỗ đặt dấu thanh' }, 'Thanh ?');
+      const rooms = [mkRoom('onset', tt('Âm đầu', 'First sound'), tt('phụ âm · có thể không có', 'consonant · may be missing')), mkRoom('main', tt('Âm chính', 'Main vowel'), tt('nguyên âm · bắt buộc', 'vowel · always there')), mkRoom('coda', tt('Âm cuối', 'Final sound'), tt('phụ âm · có thể không có', 'consonant · may be missing'))];
+      const roofSlot = h('div', { class: 'roof-slot', 'aria-label': tt('Mái nhà: chỗ đặt dấu thanh', 'Roof: place the tone mark here') }, tt('Thanh ?', 'Tone ?'));
       const tray = h('div', { class: 'tray' });
       const tones = h('div', { class: 'tones', hidden: true });
       const big = h('span', { class: 'big' }, word);
@@ -356,7 +398,7 @@ GAMES.g5 = {
       };
       const toTone = () => {
         phase = 'tone';
-        rooms.forEach(r => { if (!want[r._key]) { r._slot.textContent = '—'; r._slot.classList.add('empty'); r._slot.setAttribute('aria-label', 'không có'); } });
+        rooms.forEach(r => { if (!want[r._key]) { r._slot.textContent = '—'; r._slot.classList.add('empty'); r._slot.setAttribute('aria-label', tt('không có', 'none')); } });
         tones.hidden = false; tray.hidden = true;
         later(() => UI.guide(['s:g5-tone']), 600);
       };
@@ -367,14 +409,14 @@ GAMES.g5 = {
           tones.hidden = true; picker.clear();
           const extra = !A.onset ? ['s:g5-remember'] : [];
           UI.ok([roofSlot, big], [pick(PRAISE), 'w:' + word, 't:' + A.tone, ...extra]);
-          later(() => { i++; if (i < words.length) show(); else UI.finish(words.length * 2, 'Các bạn đã xây nhà cho ' + words.length + ' tiếng.'); }, extra.length ? 4200 : 2800);
+          later(() => { i++; if (i < words.length) show(); else UI.finish(words.length * 2, ['Các bạn đã xây nhà cho ' + words.length + ' tiếng.', 'You built houses for ' + words.length + ' syllables.']); }, extra.length ? 4200 : 2800);
           return true;
         }
         UI.no(card, [pick(RETRY), 's:g6-listen', 'w:' + word]);
         return false;
       };
       VN.chars(plain).forEach(ch => {
-        const t = h('button', { class: 'tile', type: 'button', 'aria-label': 'Chữ ' + ch }, ch); t._ch = ch;
+        const t = h('button', { class: 'tile', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + ch }, ch); t._ch = ch;
         draggable(t, { zones: () => rooms, onPick: () => Speech.say(['l:' + ch]), onTap: el => picker.toggle(el), onDrop: placeLetter });
         tray.append(t);
       });
@@ -388,11 +430,11 @@ GAMES.g5 = {
       asZone(roofSlot, picker, placeTone);
       const dots = h('div', { class: 'dots' }, words.map((_, k) => h('span', { class: 'dot' + (k < i ? ' done' : k === i ? ' cur' : '') })));
       UI.stage.replaceChildren(h('div', { class: 'build' },
-        h('button', { class: 'target', type: 'button', 'aria-label': 'Nghe tiếng ' + word, onclick: () => Speech.say(['w:' + word]) },
+        h('button', { class: 'target', type: 'button', 'aria-label': tt('Nghe tiếng ', 'Listen to ') + word, onclick: () => Speech.say(['w:' + word]) },
           h('span', { class: 'mini', html: ICONS[WORD_PIC[word]] }), big),
         h('div', { class: 'house' }, h('div', { class: 'roof' }, roofSlot), h('div', { class: 'rooms' }, rooms)),
         tray, tones,
-        h('p', { class: 'note' }, h('b', null, 'Ghi nhớ:'), ' Âm chính luôn có mặt; âm đầu và âm cuối có thể vắng.'),
+        h('p', { class: 'note', lang: NgonNgu.en ? 'en' : null }, h('b', null, tt('Ghi nhớ:', 'Remember:')), tt(' Âm chính luôn có mặt; âm đầu và âm cuối có thể vắng.', ' The main vowel is always there; the first and final sounds may be missing.')),
         dots));
       UI.progress((i + 1) + ' / ' + words.length);
       UI.guide(i === 0 ? ['s:g5-intro', 's:g5-word', 'w:' + word] : ['s:g5-word', 'w:' + word]);
@@ -405,14 +447,15 @@ GAMES.g5 = {
 GAMES.g6 = {
   num: 6, title: 'Đội dấu cho chữ', icon: 'tone', desc: 'Nghe Trâu Con đọc, đặt dấu lên chữ a: la, là, lá, lạ, lả, lã',
   levels: ['la · là · lá · lạ · lả · lã', 'ma · mà · má · mạ · mả · mã'], chain: true,
+  en: { title: 'Tone marks', desc: 'Listen to Trâu Con and put the tone mark on the letter a: la, là, lá, lạ, lả, lã', levels: ['la · là · lá · lạ · lả · lã', 'ma · mà · má · mạ · mả · mã'] },
   start(level) {
     const set = shuffle(TONE_SETS[level].slice()); let i = 0;
     const show = () => {
       const target = set[i]; const tone = VN.toneOf(target); const plain = VN.stripTone(target);
       const vi = VN.mainVowelIndex(plain); const cs = VN.chars(plain);
       const head = cs.slice(0, vi).join(''), vowel = cs[vi], tail = cs.slice(vi + 1).join('');
-      const vow = h('span', { class: 'vow', 'aria-label': 'Chỗ đặt dấu trên chữ ' + vowel }, vowel);
-      const syl = h('div', { class: 'syl', 'aria-label': 'Nghe lại' }, h('span', { class: 'c' }, head), vow, tail ? h('span', { class: 'c' }, tail) : null);
+      const vow = h('span', { class: 'vow', 'aria-label': tt('Chỗ đặt dấu trên chữ ', 'Place the tone mark on the letter ') + vowel }, vowel);
+      const syl = h('div', { class: 'syl', 'aria-label': tt('Nghe lại', 'Listen again') }, h('span', { class: 'c' }, head), vow, tail ? h('span', { class: 'c' }, tail) : null);
       const picker = Picker(); let locked = false, lastPlace = 0;
       const place = (card, zone) => {
         if (locked || zone !== vow) return false;
@@ -422,7 +465,7 @@ GAMES.g6 = {
         if (card._tone === tone) {
           locked = true; vow.classList.add('right'); picker.clear();
           UI.ok(vow, [pick(PRAISE), 'w:' + target, ...(tone === 'nang' ? ['s:g6-nang'] : [])]);
-          later(() => { i++; if (i < set.length) show(); else UI.finish(set.length, 'Các bạn đã đặt đúng dấu cho cả 6 tiếng.'); }, tone === 'nang' ? 3600 : 2200);
+          later(() => { i++; if (i < set.length) show(); else UI.finish(set.length, ['Các bạn đã đặt đúng dấu cho cả 6 tiếng.', 'You placed the tone marks on all 6 syllables correctly.']); }, tone === 'nang' ? 3600 : 2200);
           return true;
         }
         locked = true; vow.classList.add('wrongtry');
@@ -449,6 +492,7 @@ GAMES.g6 = {
 /* ---------- 7. Tô nét cơ bản ---------- */
 GAMES.g7 = {
   num: 7, title: 'Tô nét cơ bản', icon: 'pencil', desc: 'Tô 12 nét cơ bản theo nét chấm đỏ trên khung ô li',
+  en: { title: 'Trace the basic strokes', desc: 'Trace the 12 basic strokes along the red dotted line on the writing grid', levels: [] },
   levels: [], chain: false,
   start() {
     const doneSet = new Set(); let cur = 0;
@@ -456,11 +500,11 @@ GAMES.g7 = {
     const sample = d => { mp.setAttribute('d', d); const L = mp.getTotalLength(); const n = Math.max(24, Math.round(L / 0.05)); const pts = []; for (let k = 0; k <= n; k++) { const p = mp.getPointAtLength(L * k / n); pts.push({ x: p.x, y: p.y }); } return pts; };
     const S = STROKES.map(s => { const pts = sample(s.d); const xs = pts.map(p => p.x), ys = pts.map(p => p.y); return { ...s, pts, b: { x0: Math.min(...xs), x1: Math.max(...xs), y0: Math.min(...ys), y1: Math.max(...ys) } }; });
     const thumb = s => { const pad = 0.5; const w = s.b.x1 - s.b.x0 + pad * 2, hh = s.b.y1 - s.b.y0 + pad * 2, m = Math.max(w, hh); const cx = (s.b.x0 + s.b.x1) / 2, cy = (s.b.y0 + s.b.y1) / 2; return `<svg viewBox="${cx - m / 2} ${cy - m / 2} ${m} ${m}" aria-hidden="true"><path d="${s.d}" fill="none" stroke="#B4553C" stroke-width="${m * 0.07}" stroke-linecap="round" stroke-linejoin="round"/></svg>`; };
-    const chips = S.map((s, k) => h('button', { class: 'schip', type: 'button', 'aria-label': s.name, html: thumb(s), onclick: () => { App.unlockAudio(); go(k); } }));
+    const chips = S.map((s, k) => h('button', { class: 'schip', type: 'button', 'aria-label': tt(s.name, s.en), html: thumb(s), onclick: () => { App.unlockAudio(); go(k); } }));
     const name = h('h3', { class: 'stroke-name' });
-    const canvas = h('canvas', { id: 'traceCanvas', 'aria-label': 'Khung ô li để tô nét' });
-    const btnReset = h('button', { class: 'btn ghost small', type: 'button', onclick: () => go(cur) }, 'Tô lại');
-    const btnNext = h('button', { class: 'btn small', type: 'button', onclick: () => next() }, 'Nét tiếp theo ›');
+    const canvas = h('canvas', { id: 'traceCanvas', 'aria-label': tt('Khung ô li để tô nét', 'Writing grid for tracing strokes') });
+    const btnReset = h('button', { class: 'btn ghost small', type: 'button', onclick: () => go(cur) }, ui('Tô lại', 'Trace again'));
+    const btnNext = h('button', { class: 'btn small', type: 'button', onclick: () => next() }, '');
     UI.stage.append(h('div', { class: 'trace' }, h('div', { class: 'stroke-row' }, chips), name, h('div', { class: 'trace-card' }, canvas), h('div', { class: 'trace-actions' }, btnReset, btnNext)));
     const ctx = canvas.getContext('2d');
     let st = null, W = 0, H = 0, dpr = 1, lastHint = 0;
@@ -512,14 +556,14 @@ GAMES.g7 = {
     const go = k => {
       cur = k; st = { progress: 0, ink: [], drawing: false, done: false, off: false };
       chips.forEach((c, n) => { c.setAttribute('aria-current', String(n === k)); c.classList.toggle('done', doneSet.has(n)); });
-      name.textContent = S[k].name; btnNext.textContent = k === S.length - 1 ? 'Hoàn thành ›' : 'Nét tiếp theo ›';
+      name.textContent = tt(S[k].name, S[k].en + ' · ' + S[k].name); uiText(btnNext, k === S.length - 1 ? 'Hoàn thành ›' : 'Nét tiếp theo ›', k === S.length - 1 ? 'Finish ›' : 'Next stroke ›');
       UI.progress(doneSet.size + ' / ' + S.length);
       UI.guide(k === 0 && !doneSet.size ? ['s:g7-intro', 'n:' + S[k].id] : ['n:' + S[k].id]);
       resize();
     };
     const next = () => {
       if (cur < S.length - 1) go(cur + 1);
-      else UI.finish(S.length, doneSet.size === S.length ? 'Các bạn đã tô đủ 12 nét cơ bản.' : 'Các bạn đã tô ' + doneSet.size + ' / 12 nét. Mình tô tiếp các nét còn lại nhé!');
+      else UI.finish(S.length, doneSet.size === S.length ? ['Các bạn đã tô đủ 12 nét cơ bản.', 'You traced all 12 basic strokes.'] : ['Các bạn đã tô ' + doneSet.size + ' / 12 nét. Mình tô tiếp các nét còn lại nhé!', 'You traced ' + doneSet.size + ' / 12 strokes. Let\'s trace the rest too!']);
     };
     const local = e => { const r = canvas.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
     const nearIdx = (p, v) => { const s = S[cur]; let best = Infinity, bi = -1; for (let j = st.progress; j < Math.min(st.progress + 30, s.pts.length); j++) { const q = P(s.pts[j], v); const d = Math.hypot(q.x - p.x, q.y - p.y); if (d < best) { best = d; bi = j; } } return { d: best, i: bi }; };
