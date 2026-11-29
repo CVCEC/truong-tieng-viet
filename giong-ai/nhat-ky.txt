@@ -22,3 +22,10 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  dê  |  D
 0.50  dỗ bé  |  rỗ bé
 0.00  e dè  |  Ê zê
+Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 10 câu không cắt được, chia đôi để đọc lại
+0.00  đa đa  |  Đá đá
+0.50  bờ đê  |  BỒ ĐÊ
+0.00  đi bộ  |  LÌ BỒ
+0.00  dá  |  Dạ!
+0.00  dà  |  za
