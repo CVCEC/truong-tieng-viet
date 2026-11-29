@@ -97,3 +97,7 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.86  Bà dỗ bé, dì Ba bế bé.  |  bà rỗ bé dì ba bế bé
 1.00  dì ba  |  dì ba
 0.85  Chào các bạn! Hôm nay mình học âm dờ và âm đờ nhé!  |  Chào các bạn! Hôm nay mình học âm, giờ và âm đồ nhé!
+1.00  Lúc còn bé, chúng mình chưa biết nhiều nên cần cha mẹ, thầy cô dạy bảo.  |  Lúc còn bé, chúng mình chưa biết nhiều nên cần cha mẹ, thầy cô dạy bảo.
+1.00  Ai dạy bảo các bạn?  |  Ai dạy bảo các bạn?
+1.00  Cha mẹ và thầy cô.  |  cha mẹ và thầy cô.
+1.00  Không ai cả.  |  Không ai cả
