@@ -11,3 +11,14 @@ Lô 8 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Con người hơn loài vật ở điểm nào?  |  con người hơn loài vật ở điểm nào?
 1.00  Biết suy nghĩ và yêu thương.  |  biết suy nghĩ và yêu thương.
 1.00  Chạy nhanh hơn.  |  Chạy nhanh hơn!
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.00  da  |  Zà
+0.00  da dẻ  |  Giá dễ
+0.00  dì  |  Z
+0.50  dì Ba  |  dì bà
+0.00  đủ  |  Lù
+0.00  đỏ  |  Đà
+0.50  đo đỏ  |  Đo đo
+0.00  dê  |  D
+0.50  dỗ bé  |  rỗ bé
+0.00  e dè  |  Ê zê
