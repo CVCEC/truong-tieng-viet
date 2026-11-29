@@ -130,3 +130,4 @@ Lô 5 câu không cắt được, chia đôi để đọc lại
 Lô 2 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
 Lô 2 câu không cắt được, chia đôi để đọc lại
 0.00  kế  |  KÊ?
+0.00  kề  |  KÊ
