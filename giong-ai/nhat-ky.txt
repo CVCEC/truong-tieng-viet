@@ -34,3 +34,14 @@ Lô 10 câu không cắt được, chia đôi để đọc lại
 1.00  dạ  |  Dạ
 0.00  do  |  ZÀ
 0.00  dó  |  Sao?
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.00  dò  |  ZÒ
+0.00  dỏ  |  Dạ!
+0.00  dõ  |  Dạ hả?
+0.00  dọ  |  Dạ
+0.00  de  |  Zé
+0.00  dé  |  Zé
+0.00  dè  |  Zé
+0.00  dẻ  |  Zé
+0.00  dẽ  |  dễ
+0.00  dẹ  |  Dạy
