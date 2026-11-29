@@ -45,3 +45,13 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  dẻ  |  Zé
 0.00  dẽ  |  dễ
 0.00  dẹ  |  Dạy
+0.00  di  |  Z
+0.00  dí  |  Z
+0.00  dỉ  |  Z
+0.00  dĩ  |  Dì Ý
+0.00  dị  |  Dì
+0.00  du  |  zoo
+0.00  dú  |  Su
+0.00  dù  |  zoo
+0.00  dủ  |  Dũ
+1.00  dũ  |  Dũ
