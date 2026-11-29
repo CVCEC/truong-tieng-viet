@@ -7,3 +7,7 @@ Lô 8 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.22  Tô sát nét chấm đỏ nhé!  |  tosapnet.do nhé
 1.00  Nét tiếp theo nhé!  |  Nét tiếp theo nhé
 1.00  Chào các bạn! Hôm nay mình học âm bờ và âm cờ nhé!  |  Chào các bạn! Hôm nay mình học âm bờ và âm cờ nhé!
+1.00  Con người quý hơn loài vật vì biết suy nghĩ, biết yêu thương và có chữ viết.  |  Con người quý hơn loài vật vì biết suy nghĩ, biết yêu thương và có chữ viết.
+1.00  Con người hơn loài vật ở điểm nào?  |  con người hơn loài vật ở điểm nào?
+1.00  Biết suy nghĩ và yêu thương.  |  biết suy nghĩ và yêu thương.
+1.00  Chạy nhanh hơn.  |  Chạy nhanh hơn!
