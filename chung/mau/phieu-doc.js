@@ -55,9 +55,9 @@ const PH = (() => {
       <p class="sign">Chữ ký phụ huynh / Parent’s signature: <i></i></p>
     </div><figure>${QR_SVG}<figcaption>Chơi lại ${(LESSON.nhan || "bài " + LESSON.so).toLowerCase()}</figcaption></figure></section>`;
 
-  const top = `<header><img src="../chung/img/trau-con.png" alt=""><div><p>Trường Tiếng Việt Của Em · Phiếu bài tập về nhà</p><h1>${LESSON.nhan || "Bài " + LESSON.so}: ${esc(LESSON.ten)}</h1></div>
-    <div class="who">Họ và tên: <i></i><br>Ngày: <i></i></div></header>`;
-  const foot = n => `<footer><span>Copyrighted by CVCEC Trường Tiếng Việt Của Em 2026</span><span>Trang ${n} / 2</span></footer>`;
+  const top = `<header><img src="../chung/img/trau-con.png" alt=""><div><p>Trường Tiếng Việt Của Em · Phiếu bài tập về nhà · Homework sheet</p><h1>${LESSON.nhan || "Bài " + LESSON.so}: ${esc(LESSON.ten)}</h1></div>
+    <div class="who">Họ và tên / Name: <i></i><br>Ngày / Date: <i></i></div></header>`;
+  const foot = n => `<footer><span>Copyrighted by CVCEC Trường Tiếng Việt Của Em 2026</span><span>Trang / Page ${n} / 2</span></footer>`;
   document.getElementById('phieu').innerHTML =
     `<div class="page">${top}${doc}${hoi}${noi}${foot(1)}</div>` +
     `<div class="page">${seq}${dien}${viet}${doan}${parent}${foot(2)}</div>`;

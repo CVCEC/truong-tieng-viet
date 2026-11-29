@@ -84,7 +84,14 @@ footer{position:absolute; left:.5in; right:.5in; bottom:.25in; display:flex; jus
 </style>
 </head>
 <body>
-<div class="bar"><button type="button" onclick="window.print()">In phiếu bài tập</button><button type="button" onclick="location.reload()">Đổi bài tập khác</button></div>
+<div class="bar"><button type="button" onclick="window.print()" data-en="Print the homework sheet">In phiếu bài tập</button><button type="button" onclick="location.reload()" data-en="Make a new sheet">Đổi bài tập khác</button></div>
+<script>
+// Song ngữ: phiếu in vốn đã có hai thứ tiếng; hai nút trên màn hình theo ngôn ngữ người học chọn (khoá "ttv-ngon-ngu" của bộ mẫu, chỉ đọc)
+(function () { var en = false; try { en = localStorage.getItem('ttv-ngon-ngu') === 'en'; } catch (e) {}
+  if (!en) return; document.documentElement.lang = 'en';
+  document.querySelectorAll('.bar [data-en]').forEach(function (b) { b.textContent = b.getAttribute('data-en'); });
+  document.title = 'Homework sheet · ' + document.title; })();
+</script>
 <div id="phieu"></div>
 <script>
 {{JS}}

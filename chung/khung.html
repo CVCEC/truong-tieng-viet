@@ -22,8 +22,8 @@
 {{BODY_TRUOC}}
 <div class="app">
   <header class="brandbar">
-    <a class="all-lessons" href="../?phan={{PHAN}}">‹ Tất cả bài học</a>
-    <span class="lesson-tag">{{NHAN}}</span>
+    <a class="all-lessons" href="../?phan={{PHAN}}" data-en="‹ All lessons">‹ Tất cả bài học</a>
+    <span class="lesson-tag" data-en="{{NHAN_EN}}">{{NHAN}}</span>
   </header>
 
   <main>
@@ -33,13 +33,13 @@
       <div class="hero">
         <div class="hero-trau" id="heroTrau"></div>
         <div>
-          <p class="eyebrow">{{NHAN}} · Trường Tiếng Việt Của Em</p>
-          <h1 id="homeTitle"><span class="so-bai">{{NHAN}}:</span> {{TEN}}</h1>
+          <p class="eyebrow" data-en-html="{{NHAN_EN}} · <span lang=&quot;vi&quot;>Trường Tiếng Việt Của Em</span>">{{NHAN}} · Trường Tiếng Việt Của Em</p>
+          <h1 id="homeTitle" data-en-html="{{H1_EN}}"><span class="so-bai">{{NHAN}}:</span> {{TEN}}</h1>
           {{HERO_THEM}}
-          <div class="bubble talk" id="heroBubble"><span id="heroText"></span><button class="say-btn" id="btnSayHero" type="button" aria-label="Nghe Trâu Con chào"></button></div>
+          <div class="bubble talk" id="heroBubble"><span id="heroText"></span><button class="say-btn" id="btnSayHero" type="button" aria-label="Nghe Trâu Con chào" data-en-aria-label="Listen to Trâu Con's greeting"></button></div>
           <div class="hero-actions">
-            <button class="btn" id="btnStart" type="button">Bắt đầu chơi ›</button>
-            <button class="btn ghost small" id="btnCheck" type="button">Kiểm tra âm thanh</button>
+            <button class="btn" id="btnStart" type="button" data-en="Start playing ›">Bắt đầu chơi ›</button>
+            <button class="btn ghost small" id="btnCheck" type="button" data-en="Sound check">Kiểm tra âm thanh</button>
             {{NUT_PHIEU}}
           </div>
           <p class="voice-note" id="voiceNote" hidden></p>
@@ -48,20 +48,20 @@
       </div>
       <div class="check" id="checkPanel" hidden aria-live="polite"></div>
       {{VIDEO}}
-      <h2 class="menu-title" id="menuTitle">Chọn trò chơi</h2>
+      <h2 class="menu-title" id="menuTitle" data-en="Choose a game">Chọn trò chơi</h2>
       <div class="cards" id="cards"></div>
     </section>
 
     <!-- Màn trò chơi -->
     <section id="game" class="screen" data-ttv-nen="don-gian" hidden>
       <div class="ghead">
-        <button class="btn small ghost" id="btnHome" type="button">‹ Trang chính</button>
+        <button class="btn small ghost" id="btnHome" type="button" data-en="‹ Lesson home">‹ Trang chính</button>
         <div class="gtitle"><p class="eyebrow" id="gEyebrow"></p><h2 id="gTitle"></h2></div>
         <div class="gprog" id="gProg" aria-live="polite"></div>
       </div>
       <div class="guide">
-        <button class="guide-trau" id="guideTrau" type="button" aria-label="Nghe Trâu Con nói lại"></button>
-        <div class="bubble talk" aria-live="polite"><span><span id="guideText"></span><small>Bấm loa hoặc chạm vào Trâu Con để nghe lại</small></span><button class="say-btn" id="btnSay" type="button" aria-label="Nghe hướng dẫn"></button></div>
+        <button class="guide-trau" id="guideTrau" type="button" aria-label="Nghe Trâu Con nói lại" data-en-aria-label="Hear Trâu Con again"></button>
+        <div class="bubble talk" aria-live="polite"><span><span id="guideText"></span><small data-en="Tap the speaker or Trâu Con to hear it again">Bấm loa hoặc chạm vào Trâu Con để nghe lại</small></span><button class="say-btn" id="btnSay" type="button" aria-label="Nghe hướng dẫn" data-en-aria-label="Listen to the instructions"></button></div>
       </div>
       <div class="levels" id="gLevels"></div>
       <div class="stage" id="stage"></div>
@@ -72,18 +72,18 @@
 <div class="finish" id="finish" data-ttv-nen="don-gian" hidden role="dialog" aria-modal="true" aria-labelledby="finTitle">
   <div class="fin-card">
     <div class="fin-trau" id="finTrau"></div>
-    <h2 id="finTitle">Các bạn giỏi quá!</h2>
+    <h2 id="finTitle" data-en="Great job!">Các bạn giỏi quá!</h2>
     <p class="fin-stars" id="finStars" aria-label="Số sao"></p>
     <p class="fin-text" id="finText"></p>
     <div class="fin-actions">
       <button class="btn" id="finNext" type="button">Chơi tiếp</button>
-      <button class="btn ghost small" id="finAgain" type="button">Chơi lại</button>
-      <button class="btn ghost small" id="finHome" type="button">Trang chính</button>
+      <button class="btn ghost small" id="finAgain" type="button" data-en="Play again">Chơi lại</button>
+      <button class="btn ghost small" id="finHome" type="button" data-en="Lesson home">Trang chính</button>
     </div>
   </div>
 </div>
 
-<div class="sound-help" id="soundHelp" role="status" hidden><span id="soundHelpText"></span><button class="btn small ghost" id="soundHelpClose" type="button">Đã hiểu</button></div>
+<div class="sound-help" id="soundHelp" role="status" hidden><span id="soundHelpText"></span><button class="btn small ghost" id="soundHelpClose" type="button" data-en="Got it">Đã hiểu</button></div>
 
 <script>
 {{JS}}

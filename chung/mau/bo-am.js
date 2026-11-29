@@ -45,6 +45,41 @@ Object.assign(PHRASES, {
   'am-to-next': 'Nét tiếp theo nhé!'
 });
 
+Object.assign(PHRASES_EN, {
+  'am-tho-intro': 'I read one line, then you read the next line!',
+  'am-tho-you': 'Your turn!',
+  'am-tho-order': 'Put the lines of the poem in order!',
+  'am-on-chu': 'Listen, then tap the right letter!',
+  'am-on-tu': 'Listen, then tap the right word!',
+  'am-moi-intro': 'Drag the letters into the boxes to build the syllable!',
+  'am-moi-tone': 'Now add the tone mark!',
+  'am-bang-intro': 'Listen, then tap the right syllable!',
+  'am-dau-intro': 'Listen, then place the tone mark!',
+  'am-dau-nang': 'The heavy tone mark (nặng) goes under the letter.',
+  'am-tu-intro': 'Read the word, then tap the matching picture!',
+  'am-hai-intro': 'Pick the fruits with the sound',
+  'am-hai-intro-van': 'Pick the fruits with the rhyme',
+  'am-noi-intro': 'Match each word with its picture!',
+  'am-lat-intro': 'Flip the cards to find a word and its matching picture!',
+  'am-doan-intro': 'What is in the picture? Open the squares, then choose the right word!',
+  'am-cau-intro': 'Read the sentence, then tap the matching picture!',
+  'am-xep-intro': 'Put the words in order to make a sentence!',
+  'am-luat-intro': 'Choose the right letter to fill the gap!',
+  'am-to-intro': 'Trace along the red dotted line!',
+  'am-to-start': 'Start at the green dot!',
+  'am-to-off': 'Stay close to the red dotted line!',
+  'am-to-next': 'Next stroke!',
+  // luật chính tả của từng bài (mã do bài khai báo trong AM.luat.nhac)
+  'am-luat-ck': 'Remember: before e, ê, i we write k; otherwise we write c.',
+  'am-luat-ggh': 'Remember: before e, ê, i we write gh; otherwise we write g.',
+  'am-luat-ngngh': 'Remember: before e, ê, i we write ngh; otherwise we write ng.',
+  'am-luat-chtr': 'Listen carefully: is it ch or tr?',
+  'am-luat-tth': 'Listen carefully: is it t or th?',
+  'am-luat-cqu': 'Remember: the “qu” sound is always written q followed by u.'
+});
+const loaiEn = () => (AmLib.VAN ? 'rhyme' : 'sound');
+const hayEn = s => s.replace(' hay ', ' or ');
+
 /* Khen ngắn: thỉnh thoảng (1 lần trong 3 lần đúng) mới nói "Giỏi quá!", còn lại chỉ đọc chữ / từ vừa làm đúng */
 let amWins = 0;
 const yay = (...ids) => (++amWins % 3 === 0 ? [pick(PRAISE), ...ids] : ids);
@@ -89,7 +124,7 @@ function amRegisterClips() {
 }
 
 function amToneCard(t) {
-  const c = h('button', { class: 'tcard', type: 'button', 'aria-label': 'Thanh ' + TONE_NAME[t], html: TONE_ICON[t] }, h('span', null, TONE_NAME[t]));
+  const c = h('button', { class: 'tcard', type: 'button', 'data-tone': t, 'aria-label': tt('Thanh ' + TONE_NAME[t], 'Tone ' + TONE_NAME[t]), html: TONE_ICON[t] }, h('span', null, TONE_NAME[t]));
   c._tone = t; return c;
 }
 
@@ -100,9 +135,9 @@ function amPicChoice({ items, cls, clipOf, guideId, doneText, nOpts = 3 }) {
     const it = items[i]; let wrong = 0, locked = false;
     const others = shuffle(items.filter(x => x !== it && AmLib.pic(x) && AmLib.pic(x) !== AmLib.pic(it))).slice(0, nOpts - 1);
     const opts = shuffle([it, ...others]);
-    const card = h('button', { class: 'wordcard ' + (cls || ''), type: 'button', 'aria-label': 'Chữ cần đọc' }, it);
+    const card = h('button', { class: 'wordcard ' + (cls || ''), type: 'button', 'aria-label': tt('Chữ cần đọc', 'Text to read') }, it);
     card.addEventListener('click', () => { if (locked || wrong >= 2) Speech.say([clipOf(it)]); else bounce(card, 'shake', 500); });
-    const btns = opts.map((p, n) => h('button', { class: 'choice', type: 'button', 'aria-label': 'Tranh ' + (n + 1), html: AmLib.pic(p), onclick: e => {
+    const btns = opts.map((p, n) => h('button', { class: 'choice', type: 'button', 'aria-label': tt('Tranh ', 'Picture ') + (n + 1), html: AmLib.pic(p), onclick: e => {
       if (locked) return; const el = e.currentTarget;
       if (p === it) {
         locked = true; el.classList.add('right'); UI.ok(el, yay(clipOf(it)));
@@ -122,23 +157,24 @@ function amPicChoice({ items, cls, clipOf, guideId, doneText, nOpts = 3 }) {
 /* ---------- 1. Thơ "Lên Sáu" ---------- */
 GAMES.g1 = {
   num: 1, title: 'Thơ “Lên Sáu”', icon: 'tho', desc: '', levels: ['Đọc tiếp sức', 'Xếp câu thơ'], chain: true,
+  en: { title: 'Poem “Lên Sáu”', desc: '', levels: ['Relay reading', 'Put the lines in order'] },
   start(level) { [this.relay, this.order][level].call(this); },
   relay() {
     const my = Runner.seq, N = AM.tho.length; let idx = 0;
     const lines = AM.tho.map((t, i) => h('button', { class: 'pline', type: 'button', onclick: () => { App.unlockAudio(); Speech.say([AmLib.pid(i)]); } }, h('span', { class: 'who' }), h('span', { class: 'ltxt' }, t)));
-    const btnDone = h('button', { class: 'btn', type: 'button', disabled: true }, 'Các bạn đọc xong ›');
-    const btnAll = h('button', { class: 'btn ghost small', type: 'button', onclick: () => Speech.say(['s:am-tho-title', ...AM.tho.map((_, i) => AmLib.pid(i))]) }, 'Nghe cả khổ');
+    const btnDone = h('button', { class: 'btn', type: 'button', disabled: true }, ui('Các bạn đọc xong ›', 'I have read it ›'));
+    const btnAll = h('button', { class: 'btn ghost small', type: 'button', onclick: () => Speech.say(['s:am-tho-title', ...AM.tho.map((_, i) => AmLib.pid(i))]) }, ui('Nghe cả khổ', 'Hear the whole verse'));
     const mark = () => lines.forEach((b, i) => {
       b.classList.toggle('done', i < idx);
       b.classList.toggle('turn-trau', i === idx && idx % 2 === 0);
       b.classList.toggle('turn-you', i === idx && idx % 2 === 1);
-      b.querySelector('.who').textContent = i === idx ? (idx % 2 === 0 ? 'Trâu Con đọc' : 'Các bạn đọc') : '';
+      uiText(b.querySelector('.who'), i === idx ? (idx % 2 === 0 ? 'Trâu Con đọc' : 'Các bạn đọc') : '', i === idx ? (idx % 2 === 0 ? 'Trâu Con reads' : 'You read') : '');
     });
-    const end = () => { idx = N; mark(); later(() => UI.finish(N, 'Các bạn đã đọc tiếp sức cả khổ thơ.'), 500); };
+    const end = () => { idx = N; mark(); later(() => UI.finish(N, ['Các bạn đã đọc tiếp sức cả khổ thơ.', 'You took turns reading the whole verse.']), 500); };
     const trauTurn = async () => {
       if (my !== Runner.seq) return;
       mark(); btnDone.disabled = true; UI.mascot('nod'); UI.progress(idx + ' / ' + N);
-      $('#guideText').textContent = 'Mình đọc câu ' + (idx + 1) + ' nhé!';
+      UI.say(['Mình đọc câu ' + (idx + 1) + ' nhé!', 'I\'ll read line ' + (idx + 1) + '.']);
       await Speech.say([AmLib.pid(idx)]);
       if (my !== Runner.seq) return;
       await wait(400);
@@ -160,7 +196,7 @@ GAMES.g1 = {
     });
     const half = Math.ceil(N / 2);
     UI.stage.append(h('div', { class: 'poem' },
-      h('button', { class: 'poem-head', type: 'button', onclick: () => Speech.say(['s:am-tho-title']) }, h('strong', null, 'LÊN SÁU'), h('span', null, 'Thơ: Tản Đà · Khổ ' + AM.kho)),
+      h('button', { class: 'poem-head', type: 'button', onclick: () => Speech.say(['s:am-tho-title']) }, h('strong', null, 'LÊN SÁU'), h('span', null, ui('Thơ: Tản Đà · Khổ ' + AM.kho, 'Poem by Tản Đà · Verse ' + AM.kho))),
       h('div', { class: 'poem-cols' }, h('div', null, lines.slice(0, half)), h('div', null, lines.slice(half))),
       h('div', { class: 'relay-bar' }, btnDone, btnAll)));
     mark(); UI.progress('0 / ' + N);
@@ -173,7 +209,7 @@ GAMES.g1 = {
       let order = shuffle(idxs.slice());
       if (order.every((v, k) => v === idxs[k])) order = order.reverse();
       const picker = Picker(); let placed = 0;
-      const slots = idxs.map(ix => { const s = h('div', { class: 'slot-line', 'aria-label': 'Chỗ câu ' + (ix - idxs[0] + 1) }); s._ix = ix; return s; });
+      const slots = idxs.map(ix => { const s = h('div', { class: 'slot-line', 'aria-label': tt('Chỗ câu ', 'Line ') + (ix - idxs[0] + 1) }); s._ix = ix; return s; });
       const tryPlace = (chip, slot) => {
         if (slot._filled || chip._ix !== slot._ix) { UI.no(chip, []); return false; }
         slot._filled = true; slot.classList.add('filled'); slot.append(AM.tho[chip._ix]); chip.remove(); picker.clear(); placed++; done++;
@@ -181,7 +217,7 @@ GAMES.g1 = {
         UI.progress(done + ' / ' + N);
         if (placed === idxs.length) later(() => {
           if (part === 0) { part = 1; later(show, 900); }
-          else UI.finish(N, 'Các bạn đã xếp đúng cả khổ thơ.');
+          else UI.finish(N, ['Các bạn đã xếp đúng cả khổ thơ.', 'You put the whole verse in the right order.']);
         }, 900);
         return true;
       };
@@ -202,6 +238,7 @@ GAMES.g1 = {
 /* ---------- 2. Ôn bài cũ ---------- */
 GAMES.g2 = {
   num: 2, title: 'Ôn bài cũ', icon: 'on', desc: '', levels: [], chain: true,
+  en: { title: 'Review the last lesson', desc: '', levels: [] },
   start(level) { [this.letters, this.words][level].call(this); },
   letters() {
     const pool = AM.onCu.chu; const Q = shuffle(pool.slice()).slice(0, Math.min(6, pool.length)); let i = 0;
@@ -210,16 +247,16 @@ GAMES.g2 = {
       const opts = shuffle([a, ...shuffle(pool.filter(x => x !== a)).slice(0, 2)]);
       const btns = opts.map(l => {
         const shown = Math.random() < 0.5 ? AmLib.cap(l) : l;
-        return h('button', { class: 'lbtn', type: 'button', 'aria-label': 'Chữ ' + l, onclick: e => {
+        return h('button', { class: 'lbtn', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + l, onclick: e => {
           if (locked) return; const el = e.currentTarget;
           if (l === a) {
             locked = true; el.classList.add('right'); UI.ok(el, yay(AmLib.nameOf(a)));
-            later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, 'Các bạn đã nhận ra đúng ' + Q.length + ' chữ của bài trước.'); }, 1600);
+            later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã nhận ra đúng ' + Q.length + ' chữ của bài trước.', 'You recognised ' + Q.length + ' letters from the last lesson.']); }, 1600);
           } else { wrong++; UI.no(el, [AmLib.nameOf(a)]); if (wrong >= 2) UI.hint(btns[opts.indexOf(a)]); }
         } }, shown);
       });
       UI.stage.replaceChildren(
-        h('button', { class: 'ear-btn', type: 'button', html: SPEAKER, onclick: () => Speech.say([AmLib.nameOf(a)]) }, 'Nghe lại'),
+        h('button', { class: 'ear-btn', type: 'button', html: SPEAKER, onclick: () => Speech.say([AmLib.nameOf(a)]) }, ui('Nghe lại', 'Listen again')),
         h('div', { class: 'lchoices' }, btns), dotsRow(Q.length, i));
       UI.progress((i + 1) + ' / ' + Q.length);
       UI.guide(i === 0 ? ['s:am-on-chu', AmLib.nameOf(a)] : [AmLib.nameOf(a)], { show: ['s:am-on-chu'] });
@@ -235,11 +272,11 @@ GAMES.g2 = {
         if (locked) return; const el = e.currentTarget;
         if (x === w) {
           locked = true; el.classList.add('right'); UI.ok(el, yay('w:' + w));
-          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, 'Các bạn đã đọc đúng ' + Q.length + ' từ của bài trước.'); }, 1700);
+          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã đọc đúng ' + Q.length + ' từ của bài trước.', 'You read ' + Q.length + ' words from the last lesson correctly.']); }, 1700);
         } else { wrong++; UI.no(el, ['w:' + w]); if (wrong >= 2) UI.hint(btns[opts.indexOf(w)]); }
       } }, x));
       UI.stage.replaceChildren(
-        h('button', { class: 'ear-btn', type: 'button', html: SPEAKER, onclick: () => Speech.say(['w:' + w]) }, 'Nghe lại'),
+        h('button', { class: 'ear-btn', type: 'button', html: SPEAKER, onclick: () => Speech.say(['w:' + w]) }, ui('Nghe lại', 'Listen again')),
         h('div', { class: 'lchoices words' }, btns), dotsRow(Q.length, i));
       UI.progress((i + 1) + ' / ' + Q.length);
       UI.guide(i === 0 ? ['s:am-on-tu', 'w:' + w] : ['w:' + w], { show: ['s:am-on-tu'] });
@@ -251,13 +288,14 @@ GAMES.g2 = {
 /* ---------- 3. Làm quen âm mới: âm + vần (+ thanh) = tiếng → từ khóa ---------- */
 GAMES.g3 = {
   num: 3, title: 'Làm quen âm mới', icon: 'ghep', desc: '', levels: [], chain: true,
+  en: { title: 'Meet the new sounds', desc: '', levels: [] },
   start(level) {
     const a = AM.am[level]; const items = AM.khoa.filter(k => k.am === a); let i = 0, total = 0;
     const show = () => {
       const k = items[i]; const plain = VN.stripTone(k.tieng); const tone = VN.toneOf(k.tieng);
       const need = AmLib.VAN ? [k.dau, k.am].filter(Boolean) : [k.am, ...AmLib.lettersOf(k.van)];
       const picker = Picker(); const wrongs = new Map(); let filled = 0;
-      const slots = need.map((ch, n) => { const s = h('div', { class: 'cslot' + (Array.from(ch).length > 2 ? ' wide' : ''), 'aria-label': 'Ô chữ thứ ' + (n + 1) }); s._ch = ch; return s; });
+      const slots = need.map((ch, n) => { const s = h('div', { class: 'cslot' + (Array.from(ch).length > 2 ? ' wide' : ''), 'aria-label': tt('Ô chữ thứ ', 'Letter box ') + (n + 1) }); s._ch = ch; return s; });
       const res = h('span', { class: 'cres wait' }, '?');
       const word = h('span', { class: 'cword wait' }, k.tu);
       const eq = []; slots.forEach((s, n) => { if (n) eq.push(h('span', null, '+')); eq.push(s); });
@@ -267,7 +305,7 @@ GAMES.g3 = {
       const finish = () => {
         res.textContent = k.tieng; res.classList.remove('wait'); word.classList.remove('wait');
         UI.ok([res, word], ['w:' + k.tieng, 'w:' + k.tu]); total++;
-        later(() => { i++; if (i < items.length) show(); else UI.finish(items.length * 2, 'Các bạn đã ghép đúng các tiếng có ' + AmLib.loai + ' ' + a + '.'); }, 3600);
+        later(() => { i++; if (i < items.length) show(); else UI.finish(items.length * 2, ['Các bạn đã ghép đúng các tiếng có ' + AmLib.loai + ' ' + a + '.', 'You built all the syllables with the ' + loaiEn() + ' ' + a + '.']); }, 3600);
       };
       const askTone = () => {
         res.textContent = plain; res.classList.remove('wait');
@@ -277,7 +315,7 @@ GAMES.g3 = {
           if (zone !== res) return false;
           if (card._tone === tone) { picker.clear(); tones.hidden = true; finish(); return true; }
           wrongT++; UI.no(card, ['w:' + VN.addTone(plain, card._tone)]);
-          if (wrongT >= 2) UI.hint(tones.querySelector('[aria-label="Thanh ' + TONE_NAME[tone] + '"]'));
+          if (wrongT >= 2) UI.hint(tones.querySelector('[data-tone="' + tone + '"]'));
           return false;
         };
         asZone(res, picker, place);
@@ -308,16 +346,16 @@ GAMES.g3 = {
       let letters = shuffle([...need, ...extra]);
       if (letters.slice(0, need.length).join('') === need.join('')) letters = letters.reverse();
       letters.forEach(ch => {
-        const t = h('button', { class: 'tile' + (Array.from(ch).length > 1 && !DIGRAPHS.includes(ch) ? ' wide' : ''), type: 'button', 'aria-label': (AmLib.VAN && ch === k.am ? 'Vần ' : 'Chữ ') + ch }, ch); t._ch = ch;
+        const t = h('button', { class: 'tile' + (Array.from(ch).length > 1 && !DIGRAPHS.includes(ch) ? ' wide' : ''), type: 'button', 'aria-label': (AmLib.VAN && ch === k.am ? tt('Vần ', 'Rhyme ') : tt('Chữ ', 'Letter ')) + ch }, ch); t._ch = ch;
         draggable(t, { zones: () => slots.filter(s => !s._done), onPick: () => Speech.say([AmLib.nameOf(ch)]), onTap: el => picker.toggle(el), onDrop: place });
         tray.append(t);
       });
       slots.forEach(s => asZone(s, picker, place));
       UI.stage.replaceChildren(h('div', { class: 'compose' },
-        h('button', { class: 'cpic', type: 'button', 'aria-label': 'Nghe từ ' + k.tu, html: AmLib.pic(k.tu), onclick: () => Speech.say(['w:' + k.tu]) }),
+        h('button', { class: 'cpic', type: 'button', 'aria-label': tt('Nghe từ ', 'Listen to the word ') + k.tu, html: AmLib.pic(k.tu), onclick: () => Speech.say(['w:' + k.tu]) }),
         word, h('div', { class: 'eq' }, eq), tray, tones, dotsRow(items.length, i)));
       UI.progress((i + 1) + ' / ' + items.length);
-      UI.guide(i === 0 ? ['s:am-moi-intro', 'w:' + k.tieng] : ['w:' + k.tieng], { show: i === 0 ? ['s:am-moi-intro'] : ['Ghép tiếng ' + k.tieng] });
+      UI.guide(i === 0 ? ['s:am-moi-intro', 'w:' + k.tieng] : ['w:' + k.tieng], { show: i === 0 ? ['s:am-moi-intro'] : [['Ghép tiếng', 'Build the syllable'], 'w:' + k.tieng] });
     };
     show();
   }
@@ -326,6 +364,7 @@ GAMES.g3 = {
 /* ---------- 4. Bảng ghép thanh + Đội dấu ---------- */
 GAMES.g4 = {
   num: 4, title: 'Bảng ghép thanh', icon: 'bang', desc: '', levels: [], chain: true,
+  en: { title: 'Tone table', desc: '', levels: [] },
   start(level) { if (level < AM.am.length) this.board(AM.am[level]); else this.tone(); },
   board(a) {
     const vs = AM.bang[a];
@@ -335,7 +374,7 @@ GAMES.g4 = {
       const w = AmLib.ghep(a, v, t);
       const n = Array.from(w).length; const c = h('button', { class: 'tcell' + (n >= 5 ? ' l5' : n >= 4 ? ' l4' : ''), type: 'button' }, w); c._w = w; cells.set(w, c); return c;
     })));
-    const head = h('div', { class: 'tbl-row', ...cols }, TT.map(t => h('span', { class: 'tbl-head', 'aria-label': 'Thanh ' + TONE_NAME[t], html: TONE_ICON[t] })));
+    const head = h('div', { class: 'tbl-row', ...cols }, TT.map(t => h('span', { class: 'tbl-head', 'aria-label': tt('Thanh ', 'Tone ') + TONE_NAME[t], html: TONE_ICON[t] })));
     // 6 câu hỏi, mỗi thanh một lần, vần xoay vòng
     // 6 câu hỏi: mỗi thanh một lần, vần xoay vòng; vần có c, t, p, ch thì lấy 6 ô khác nhau
     const Q = TT.length === 6 ? shuffle(TONES.slice()).map((t, n) => AmLib.ghep(a, vs[n % vs.length], t))
@@ -346,10 +385,10 @@ GAMES.g4 = {
       if (locked) return;
       if (c._w === Q[i]) {
         locked = true; c.classList.add('right'); UI.ok(c, yay('w:' + c._w));
-        later(() => { i++; if (i < Q.length) ask(false); else UI.finish(Q.length, (TT.length === 6 ? 'Các bạn đã đọc đúng 6 thanh với ' : 'Các bạn đã đọc đúng ' + Q.length + ' tiếng có ') + AmLib.loai + ' ' + a + '.'); }, 1700);
+        later(() => { i++; if (i < Q.length) ask(false); else UI.finish(Q.length, [(TT.length === 6 ? 'Các bạn đã đọc đúng 6 thanh với ' : 'Các bạn đã đọc đúng ' + Q.length + ' tiếng có ') + AmLib.loai + ' ' + a + '.', (TT.length === 6 ? 'You read all 6 tones with the ' : 'You read ' + Q.length + ' syllables with the ') + loaiEn() + ' ' + a + ' correctly.']); }, 1700);
       } else { wrong++; UI.no(c, ['w:' + c._w]); if (wrong >= 2) UI.hint(cells.get(Q[i])); }
     }));
-    UI.stage.replaceChildren(h('button', { class: 'ear-btn', type: 'button', html: SPEAKER, onclick: () => Speech.say(['w:' + Q[i]]) }, 'Nghe lại'),
+    UI.stage.replaceChildren(h('button', { class: 'ear-btn', type: 'button', html: SPEAKER, onclick: () => Speech.say(['w:' + Q[i]]) }, ui('Nghe lại', 'Listen again')),
       h('div', { class: 'tbl' }, head, rows));
     ask(true);
   },
@@ -360,7 +399,7 @@ GAMES.g4 = {
       const target = set[i]; const tone = VN.toneOf(target); const plain = VN.stripTone(target);
       const vi = VN.mainVowelIndex(plain); const cs = VN.chars(plain);
       const vowel = cs[vi];
-      const vow = h('span', { class: 'vow', 'aria-label': 'Chỗ đặt dấu trên chữ ' + vowel }, vowel);
+      const vow = h('span', { class: 'vow', 'aria-label': tt('Chỗ đặt dấu trên chữ ', 'Place the tone mark on the letter ') + vowel }, vowel);
       const syl = h('div', { class: 'syl' }, h('span', { class: 'c' }, cs.slice(0, vi).join('')), vow, cs.length > vi + 1 ? h('span', { class: 'c' }, cs.slice(vi + 1).join('')) : null);
       const picker = Picker(); let locked = false;
       const place = (card, zone) => {
@@ -369,7 +408,7 @@ GAMES.g4 = {
         if (card._tone === tone) {
           locked = true; vow.classList.add('right'); picker.clear();
           UI.ok(vow, ['w:' + target, ...(tone === 'nang' ? ['s:am-dau-nang'] : [])]);
-          later(() => { i++; if (i < set.length) show(); else UI.finish(set.length, 'Các bạn đã đặt đúng dấu cho ' + set.length + ' tiếng.'); }, tone === 'nang' ? 3400 : 2200);
+          later(() => { i++; if (i < set.length) show(); else UI.finish(set.length, ['Các bạn đã đặt đúng dấu cho ' + set.length + ' tiếng.', 'You placed the tone marks on ' + set.length + ' syllables correctly.']); }, tone === 'nang' ? 3400 : 2200);
           return true;
         }
         locked = true; vow.classList.add('wrongtry');
@@ -391,10 +430,11 @@ GAMES.g4 = {
 /* ---------- 5. Đọc từ (+ vòng luật chính tả nếu bài có) ---------- */
 GAMES.g5 = {
   num: 5, title: 'Đọc từ', icon: 'doctu', desc: '', levels: [], chain: true,
+  en: { title: 'Read the words', desc: '', levels: [] },
   start(level) {
     if (level < AM.am.length) {
       const a = AM.am[level];
-      return amPicChoice({ items: shuffle(AM.tu[a].slice()), clipOf: w => 'w:' + w, guideId: 's:am-tu-intro', doneText: n => 'Các bạn đã tự đọc đúng ' + n + ' từ có ' + AmLib.loai + ' ' + a + '.' });
+      return amPicChoice({ items: shuffle(AM.tu[a].slice()), clipOf: w => 'w:' + w, guideId: 's:am-tu-intro', doneText: n => ['Các bạn đã tự đọc đúng ' + n + ' từ có ' + AmLib.loai + ' ' + a + '.', 'You read ' + n + ' words with the ' + loaiEn() + ' ' + a + ' on your own.'] });
     }
     this.rule();
   },
@@ -404,15 +444,15 @@ GAMES.g5 = {
       const m = items[i]; let wrong = 0, locked = false;
       const rest = VN.chars(m.w).slice(Array.from(m.dung).length).join('');
       const gap = h('span', { class: 'gap' }, '?');
-      const btns = L.chon.map(c => h('button', { class: 'lbtn', type: 'button', 'aria-label': 'Chữ ' + c, onclick: e => {
+      const btns = L.chon.map(c => h('button', { class: 'lbtn', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + c, onclick: e => {
         if (locked) return; const el = e.currentTarget;
         if (c === m.dung) {
           locked = true; el.classList.add('right'); gap.textContent = c; UI.ok(el, ['w:' + m.w, ...(L.nhac && i === 0 ? ['s:' + L.nhac] : [])]);
-          later(() => { i++; if (i < items.length) show(); else UI.finish(items.length, 'Các bạn đã điền đúng ' + items.length + ' chữ.'); }, L.nhac && i === 0 ? 4200 : 1900);
+          later(() => { i++; if (i < items.length) show(); else UI.finish(items.length, ['Các bạn đã điền đúng ' + items.length + ' chữ.', 'You filled in ' + items.length + ' letters correctly.']); }, L.nhac && i === 0 ? 4200 : 1900);
         } else { wrong++; UI.no(el, L.nhac ? ['s:' + L.nhac] : []); if (wrong >= 2) UI.hint(btns[L.chon.indexOf(m.dung)]); }
       } }, c));
       UI.stage.replaceChildren(
-        h('button', { class: 'sentpic', type: 'button', 'aria-label': 'Nghe từ', html: AmLib.pic(m.w), onclick: () => Speech.say(['w:' + m.w]) }),
+        h('button', { class: 'sentpic', type: 'button', 'aria-label': tt('Nghe từ', 'Listen to the word'), html: AmLib.pic(m.w), onclick: () => Speech.say(['w:' + m.w]) }),
         h('div', { class: 'blank-word' }, gap, h('span', null, rest)),
         h('div', { class: 'lchoices' }, btns), dotsRow(items.length, i));
       UI.progress((i + 1) + ' / ' + items.length);
@@ -425,6 +465,7 @@ GAMES.g5 = {
 /* ---------- 6. Hái quả có âm mới ---------- */
 GAMES.g6 = {
   num: 6, title: 'Hái quả', icon: 'hai', desc: '', levels: [], chain: true,
+  en: { title: 'Fruit picking', desc: '', levels: [] },
   start(level) {
     const a = AM.am[level];
     const syl = new Set([...AmLib.vocab(), ...(AM.onCu.tu || [])].flatMap(AmLib.sylls));
@@ -434,7 +475,7 @@ GAMES.g6 = {
     const SPOTS = [[22, 20], [50, 12], [78, 20], [14, 44], [38, 38], [62, 38], [86, 44], [50, 60]];
     const COLORS = ['#E8743B', '#D9573F', '#F2B134', '#E8743B', '#F2B134', '#D9573F', '#E8743B', '#F2B134'];
     let got = 0;
-    const basket = h('div', { class: 'basket', 'aria-label': 'Giỏ quả' });
+    const basket = h('div', { class: 'basket', 'aria-label': tt('Giỏ quả', 'Fruit basket') });
     const fruits = shuffle([...yes, ...no]).map((t, n) => {
       const f = h('button', { class: 'fruit', type: 'button', style: `left:${SPOTS[n][0]}%; top:${SPOTS[n][1]}%; --c:${COLORS[n]}` }, t);
       f.addEventListener('click', () => {
@@ -443,7 +484,7 @@ GAMES.g6 = {
           f.classList.add('right'); UI.ok(f, yay('w:' + t)); got++;
           later(() => { f.remove(); basket.append(h('span', { class: 'bfruit', style: '--c:' + COLORS[n] }, t)); }, 650);
           UI.progress(got + ' / ' + yes.length);
-          if (got === yes.length) later(() => UI.finish(yes.length, 'Các bạn đã hái đủ ' + yes.length + ' quả có ' + AmLib.loai + ' ' + a + '.'), 1500);
+          if (got === yes.length) later(() => UI.finish(yes.length, ['Các bạn đã hái đủ ' + yes.length + ' quả có ' + AmLib.loai + ' ' + a + '.', 'You picked all ' + yes.length + ' fruits with the ' + loaiEn() + ' ' + a + '.']), 1500);
         } else UI.no(f, ['w:' + t]);
       });
       return f;
@@ -459,6 +500,7 @@ GAMES.g6 = {
 /* ---------- 7. Nối từ với tranh ---------- */
 GAMES.g7 = {
   num: 7, title: 'Nối từ với tranh', icon: 'noi', desc: '', levels: [], chain: true,
+  en: { title: 'Match words and pictures', desc: 'Read the words and match them with the right pictures', levels: [] },
   start() {
     const all = shuffle(AmLib.vocab()); const sets = [];
     for (let k = 0; k + 3 <= all.length && sets.length < 2; k += 4) sets.push(all.slice(k, k + 4));
@@ -480,7 +522,7 @@ GAMES.g7 = {
         if (wEl._w === pEl._w) {
           wEl.classList.add('right'); pEl.classList.add('right'); pairs.push([wEl, pEl]); drawLines(); matched++; done++;
           UI.ok([wEl, pEl], yay('w:' + wEl._w)); UI.progress(done + ' / ' + total);
-          if (matched === ws.length) later(() => { r++; if (r < sets.length) show(); else UI.finish(total, 'Các bạn đã nối đúng ' + total + ' từ với tranh.'); }, 1700);
+          if (matched === ws.length) later(() => { r++; if (r < sets.length) show(); else UI.finish(total, ['Các bạn đã nối đúng ' + total + ' từ với tranh.', 'You matched ' + total + ' words with their pictures.']); }, 1700);
           return true;
         }
         wEl.classList.add('wrongtry'); UI.no([wEl, pEl], []); later(() => wEl.classList.remove('wrongtry'), 700);
@@ -505,7 +547,7 @@ GAMES.g7 = {
         return el;
       });
       const picEls = pics.map((w, n) => {
-        const el = h('button', { class: 'mpic', type: 'button', 'aria-label': 'Tranh ' + (n + 1), html: AmLib.pic(w) }); el._w = w;
+        const el = h('button', { class: 'mpic', type: 'button', 'aria-label': tt('Tranh ', 'Picture ') + (n + 1), html: AmLib.pic(w) }); el._w = w;
         el.addEventListener('click', () => { if (sel && sel.classList.contains('mword')) tryPair(sel, el); else choose(el); });
         return el;
       });
@@ -522,26 +564,27 @@ GAMES.g7 = {
 /* ---------- 8. Lật thẻ tìm cặp (một thẻ chữ, một thẻ tranh) ---------- */
 GAMES.g8 = {
   num: 8, title: 'Lật thẻ tìm cặp', icon: 'lat', desc: '', levels: ['3 cặp', '4 cặp'], chain: true,
+  en: { title: 'Memory cards', desc: 'Flip the cards to find each word and its picture', levels: ['3 pairs', '4 pairs'] },
   start(level) {
     const ws = shuffle(AmLib.vocab()).slice(0, level ? 4 : 3);
     let open = [], busy = false, found = 0, misses = 0;
     const cards = shuffle(ws.flatMap((w, k) => [['w', w, k], ['p', w, k]])).map(([kind, w, k]) => {
       const front = kind === 'w' ? h('span', { class: 'mc-word' }, w) : h('span', { class: 'mc-pic', html: AmLib.pic(w) });
-      const c = h('button', { class: 'mcard', type: 'button', 'data-k': k, 'aria-label': 'Thẻ úp' },
+      const c = h('button', { class: 'mcard', type: 'button', 'data-k': k, 'aria-label': tt('Thẻ úp', 'Face-down card') },
         h('span', { class: 'mc-in' }, h('span', { class: 'mc-back', html: '<b>?</b>' }), h('span', { class: 'mc-front' }, front)));
       c._w = w; c._kind = kind;
       c.addEventListener('click', () => {
         if (busy || c.classList.contains('up')) return;
-        c.classList.add('up'); c.setAttribute('aria-label', kind === 'w' ? 'Chữ ' + w : 'Tranh'); open.push(c);
+        c.classList.add('up'); c.setAttribute('aria-label', kind === 'w' ? tt('Chữ ', 'Word ') + w : tt('Tranh', 'Picture')); open.push(c);
         if (open.length < 2) return;
         const [x, y] = open; open = [];
         if (x._w === y._w && x._kind !== y._kind) {
           found++; later(() => { x.classList.add('right'); y.classList.add('right'); UI.ok([x, y], yay('w:' + w)); }, 350);
           UI.progress(found + ' / ' + ws.length);
-          if (found === ws.length) later(() => { UI.mistakes = Math.max(0, misses - ws.length) / 2; UI.finish(ws.length, 'Các bạn đã tìm đủ ' + ws.length + ' cặp thẻ.'); }, 1900);
+          if (found === ws.length) later(() => { UI.mistakes = Math.max(0, misses - ws.length) / 2; UI.finish(ws.length, ['Các bạn đã tìm đủ ' + ws.length + ' cặp thẻ.', 'You found all ' + ws.length + ' pairs.']); }, 1900);
         } else {
           misses++; busy = true;
-          later(() => { [x, y].forEach(e => { e.classList.remove('up'); e.setAttribute('aria-label', 'Thẻ úp'); }); busy = false; }, 1100);
+          later(() => { [x, y].forEach(e => { e.classList.remove('up'); e.setAttribute('aria-label', tt('Thẻ úp', 'Face-down card')); }); busy = false; }, 1100);
         }
       });
       return c;
@@ -555,18 +598,19 @@ GAMES.g8 = {
 /* ---------- 9. Đoán tranh bí mật ---------- */
 GAMES.g9 = {
   num: 9, title: 'Đoán tranh bí mật', icon: 'doan', desc: '', levels: [], chain: true,
+  en: { title: 'Guess the secret picture', desc: 'Open the squares one by one and guess which word the secret picture shows', levels: [] },
   start() {
     const V = AmLib.vocab(); const items = shuffle(V.slice()).slice(0, 5); let i = 0;
     const show = () => {
       const w = items[i]; let locked = false, wrong = 0;
-      const covers = Array.from({ length: 9 }, (_, n) => h('button', { class: 'cover', type: 'button', 'aria-label': 'Mở ô ' + (n + 1), onclick: e => { e.currentTarget.classList.add('gone'); Sfx.ok(); } }));
+      const covers = Array.from({ length: 9 }, (_, n) => h('button', { class: 'cover', type: 'button', 'aria-label': tt('Mở ô ', 'Open square ') + (n + 1), onclick: e => { e.currentTarget.classList.add('gone'); Sfx.ok(); } }));
       const openOne = () => { const c = shuffle(covers.filter(x => !x.classList.contains('gone')))[0]; if (c) c.classList.add('gone'); };
       const opts = shuffle([w, ...shuffle(V.filter(x => x !== w)).slice(0, 2)]);
       const btns = opts.map(x => h('button', { class: 'lbtn', type: 'button', onclick: e => {
         if (locked) return; const el = e.currentTarget;
         if (x === w) {
           locked = true; el.classList.add('right'); covers.forEach(c => c.classList.add('gone')); UI.ok(el, yay('w:' + w));
-          later(() => { i++; if (i < items.length) show(); else UI.finish(items.length, 'Các bạn đã đoán đúng ' + items.length + ' tranh.'); }, 2000);
+          later(() => { i++; if (i < items.length) show(); else UI.finish(items.length, ['Các bạn đã đoán đúng ' + items.length + ' tranh.', 'You guessed ' + items.length + ' pictures correctly.']); }, 2000);
         } else { wrong++; UI.no(el, []); openOne(); openOne(); if (wrong >= 2) UI.hint(btns[opts.indexOf(w)]); }
       } }, x));
       UI.stage.replaceChildren(
@@ -583,21 +627,22 @@ GAMES.g9 = {
 /* ---------- 10. Đọc câu ---------- */
 GAMES.g10 = {
   num: 10, title: 'Đọc câu', icon: 'doccau', desc: '', levels: ['Đọc câu, chọn tranh', 'Xếp câu'], chain: true,
+  en: { title: 'Read the sentences', desc: 'Read sentences on your own, choose the picture, then put the words in order', levels: ['Read and choose a picture', 'Build the sentence'] },
   start(level) {
-    if (level === 0) return amPicChoice({ items: shuffle(AM.cau.slice()), cls: 'phrase sentence', clipOf: c => 'k:' + c, guideId: 's:am-cau-intro', doneText: n => 'Các bạn đã đọc đúng ' + n + ' câu.', nOpts: Math.min(3, AM.cau.length) });
+    if (level === 0) return amPicChoice({ items: shuffle(AM.cau.slice()), cls: 'phrase sentence', clipOf: c => 'k:' + c, guideId: 's:am-cau-intro', doneText: n => ['Các bạn đã đọc đúng ' + n + ' câu.', 'You read ' + n + ' sentences correctly.'], nOpts: Math.min(3, AM.cau.length) });
     this.build();
   },
   build() {
     const items = shuffle(AM.cau.slice()); let i = 0;
     const show = () => {
       const c = items[i]; const words = c.split(' '); const picker = Picker(); let placed = 0; const wrongs = new Map();
-      const slots = words.map((w, n) => { const s = h('div', { class: 'sslot', 'aria-label': 'Ô thứ ' + (n + 1) }); s._w = w; s._n = n; return s; });
+      const slots = words.map((w, n) => { const s = h('div', { class: 'sslot', 'aria-label': tt('Ô thứ ', 'Box ') + (n + 1) }); s._w = w; s._n = n; return s; });
       const place = (tile, slot) => {
         if (slot._done) return false;
         if (tile._w === slot._w) {
           slot._done = true; slot.textContent = tile._w; slot.classList.add('filled'); tile.remove(); picker.clear(); placed++;
           Sfx.ok(); bounce(slot, 'pop-ok'); Speech.say(['w:' + VN.letters(tile._w).toLowerCase()]);
-          if (placed === words.length) { UI.ok(slots, ['k:' + c]); later(() => { i++; if (i < items.length) show(); else UI.finish(items.length * 2, 'Các bạn đã xếp đúng ' + items.length + ' câu.'); }, 3000); }
+          if (placed === words.length) { UI.ok(slots, ['k:' + c]); later(() => { i++; if (i < items.length) show(); else UI.finish(items.length * 2, ['Các bạn đã xếp đúng ' + items.length + ' câu.', 'You built ' + items.length + ' sentences correctly.']); }, 3000); }
           return true;
         }
         const n = (wrongs.get(tile) || 0) + 1; wrongs.set(tile, n);
@@ -614,7 +659,7 @@ GAMES.g10 = {
       });
       slots.forEach(s => asZone(s, picker, place));
       UI.stage.replaceChildren(
-        h('button', { class: 'sentpic', type: 'button', 'aria-label': 'Nghe câu', html: AmLib.pic(c), onclick: () => Speech.say(['k:' + c]) }),
+        h('button', { class: 'sentpic', type: 'button', 'aria-label': tt('Nghe câu', 'Listen to the sentence'), html: AmLib.pic(c), onclick: () => Speech.say(['k:' + c]) }),
         h('div', { class: 'sent-slots' }, slots), tray, dotsRow(items.length, i));
       UI.progress((i + 1) + ' / ' + items.length);
       UI.guide(['s:am-xep-intro'], { silent: i > 0 });
@@ -626,6 +671,7 @@ GAMES.g10 = {
 /* ---------- 11. Tô chữ trên khung ô li ---------- */
 GAMES.g11 = {
   num: 11, title: 'Tô chữ', icon: 'to', desc: '', levels: [], chain: false,
+  en: { title: 'Trace the letters', desc: '', levels: [] },
   start() {
     const mp = $('#measurePath');
     const sample = d => { mp.setAttribute('d', d); const L = mp.getTotalLength(); const n = Math.max(24, Math.round(L / 0.05)); const pts = []; for (let k = 0; k <= n; k++) { const p = mp.getPointAtLength(L * k / n); pts.push({ x: p.x, y: p.y }); } return pts; };
@@ -635,10 +681,10 @@ GAMES.g11 = {
       return { a, strokes, b: { x0: Math.min(...xs), x1: Math.max(...xs), y0: Math.min(-5, ...ys), y1: Math.max(0, ...ys) } };
     });
     const doneSet = new Set(); let cur = 0;
-    const chips = LET.map((s, k) => h('button', { class: 'schip', type: 'button', 'aria-label': 'Chữ ' + s.a, onclick: () => { App.unlockAudio(); go(k); } }, s.a));
+    const chips = LET.map((s, k) => h('button', { class: 'schip', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + s.a, onclick: () => { App.unlockAudio(); go(k); } }, s.a));
     const name = h('h3', { class: 'stroke-name' });
-    const canvas = h('canvas', { id: 'traceCanvas', 'aria-label': 'Khung ô li để tô chữ' });
-    const btnReset = h('button', { class: 'btn ghost small', type: 'button', onclick: () => go(cur) }, 'Tô lại');
+    const canvas = h('canvas', { id: 'traceCanvas', 'aria-label': tt('Khung ô li để tô chữ', 'Writing grid for tracing') });
+    const btnReset = h('button', { class: 'btn ghost small', type: 'button', onclick: () => go(cur) }, ui('Tô lại', 'Trace again'));
     // Video cô viết mẫu (trang Tập viết); không tải được thì ẩn nút
     const video = h('video', { class: 'mau-video', playsinline: true, muted: true, preload: 'none', hidden: true });
     video.muted = true;
@@ -651,10 +697,10 @@ GAMES.g11 = {
         if (!video.src.endsWith('/' + id + '.mp4')) { video.src = VIDEO_GOC + id + '.mp4'; video.poster = VIDEO_GOC + id + '.jpg'; }
         video.hidden = false; video.currentTime = 0; const p = video.play(); if (p) p.catch(() => {});
       } else demo();
-    } }, 'Xem cô viết');
+    } }, ui('Xem cô viết', 'Watch the teacher write'));
     video.addEventListener('error', () => { video.hidden = true; video.dataset.loi = '1'; demo(); });
     video.addEventListener('ended', () => { later(() => { video.hidden = true; }, 1200); });
-    const btnNext = h('button', { class: 'btn small', type: 'button', onclick: () => next() }, 'Chữ tiếp theo ›');
+    const btnNext = h('button', { class: 'btn small', type: 'button', onclick: () => next() }, '');
     UI.stage.append(h('div', { class: 'trace' }, h('div', { class: 'stroke-row' }, chips), name, video, h('div', { class: 'trace-card' }, canvas), h('div', { class: 'trace-actions' }, btnVideo, btnReset, btnNext)));
     const ctx = canvas.getContext('2d');
     let st = null, W = 0, H = 0, dpr = 1, lastHint = 0;
@@ -713,12 +759,12 @@ GAMES.g11 = {
       cur = k; st = { stroke: 0, progress: 0, ink: [], drawing: false, done: false, off: false };
       video.hidden = true; try { video.pause(); } catch (e) {}
       chips.forEach((c, n) => { c.setAttribute('aria-current', String(n === k)); c.classList.toggle('done', doneSet.has(n)); });
-      name.textContent = 'Chữ ' + LET[k].a; btnNext.textContent = k === LET.length - 1 ? 'Hoàn thành ›' : 'Chữ tiếp theo ›';
+      name.textContent = tt('Chữ ', 'Letter ') + LET[k].a; uiText(btnNext, k === LET.length - 1 ? 'Hoàn thành ›' : 'Chữ tiếp theo ›', k === LET.length - 1 ? 'Finish ›' : 'Next letter ›');
       UI.progress(doneSet.size + ' / ' + LET.length);
       UI.guide(k === 0 && !doneSet.size ? ['s:am-to-intro', AmLib.nameOf(LET[k].a)] : [AmLib.nameOf(LET[k].a)]);
       resize();
     };
-    const next = () => { if (cur < LET.length - 1) go(cur + 1); else UI.finish(LET.length, 'Các bạn đã tô ' + doneSet.size + ' / ' + LET.length + ' chữ.'); };
+    const next = () => { if (cur < LET.length - 1) go(cur + 1); else UI.finish(LET.length, ['Các bạn đã tô ' + doneSet.size + ' / ' + LET.length + ' chữ.', 'You traced ' + doneSet.size + ' / ' + LET.length + ' letters.']); };
     const local = e => { const r = canvas.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
     const say = id => { const t = performance.now(); if (t - lastHint > 3500) { lastHint = t; Speech.say([id]); } };
     const advance = q => {
@@ -774,24 +820,33 @@ function amSetup() {
   // Trò 1: Thơ lễ nghĩa (chung/tho-le-nghia.js) thay cho đọc tiếp sức cả khổ thơ như trước
   const tln = typeof TLN !== 'undefined' ? TLN.game() : null;
   if (tln) GAMES.g1 = tln;
-  else GAMES.g1.desc = 'Đọc tiếp sức khổ ' + AM.kho + ' bài thơ của Tản Đà, rồi xếp câu thơ theo thứ tự';
+  else { GAMES.g1.desc = 'Đọc tiếp sức khổ ' + AM.kho + ' bài thơ của Tản Đà, rồi xếp câu thơ theo thứ tự'; GAMES.g1.en.desc = 'Take turns reading verse ' + AM.kho + ' of Tản Đà\'s poem, then put the lines in order'; }
+  const E = id => GAMES[id].en;
   GAMES.g2.levels = AM.onCu.tu && AM.onCu.tu.length ? ['Nghe chữ, chạm chữ', 'Nghe từ, chạm từ'] : [];
+  E('g2').levels = AM.onCu.tu && AM.onCu.tu.length ? ['Hear a letter, tap it', 'Hear a word, tap it'] : [];
   GAMES.g2.desc = 'Nghe Trâu Con đọc, chạm đúng chữ của bài trước: ' + AM.onCu.chu.join(', ');
-  const L = AmLib.cap(AmLib.loai);
-  if (AmLib.VAN) GAMES.g3.title = 'Làm quen vần mới';
-  GAMES.g3.levels = A.map(a => L + ' ' + a);
+  E('g2').desc = 'Listen to Trâu Con and tap the right letter from the last lesson: ' + AM.onCu.chu.join(', ');
+  const L = AmLib.cap(AmLib.loai), LE = AmLib.VAN ? 'Rhyme' : 'Sound';
+  if (AmLib.VAN) { GAMES.g3.title = 'Làm quen vần mới'; E('g3').title = 'Meet the new rhymes'; }
+  GAMES.g3.levels = A.map(a => L + ' ' + a); E('g3').levels = A.map(a => LE + ' ' + a);
   GAMES.g3.desc = (AmLib.VAN ? 'Ghép âm đầu với vần thành tiếng: ' : 'Ghép âm với vần thành tiếng: ') + AM.khoa.map(k => k.tieng).join(', ');
-  GAMES.g4.levels = [...A.map(a => 'Bảng ' + a), 'Đặt dấu thanh'];
+  E('g3').desc = (AmLib.VAN ? 'Put a first sound and a rhyme together to make syllables: ' : 'Put a sound and a rhyme together to make syllables: ') + AM.khoa.map(k => k.tieng).join(', ');
+  GAMES.g4.levels = [...A.map(a => 'Bảng ' + a), 'Đặt dấu thanh']; E('g4').levels = [...A.map(a => 'Table ' + a), 'Place the tone marks'];
   GAMES.g4.desc = 'Nghe Trâu Con đọc, tìm tiếng trong bảng 6 thanh, rồi đặt dấu thanh';
+  E('g4').desc = 'Listen to Trâu Con, find the syllable in the 6-tone table, then place the tone marks';
   GAMES.g5.levels = [...A.map(a => 'Từ có ' + a), ...(AM.luat ? [AM.luat.ten] : [])];
+  E('g5').levels = [...A.map(a => 'Words with ' + a), ...(AM.luat ? [hayEn(AM.luat.ten)] : [])];
   GAMES.g5.desc = 'Tự đọc từ có ' + list + ', rồi chọn tranh đúng' + (AM.luat ? '; ' + AM.luat.ten : '');
-  GAMES.g6.levels = A.map(a => L + ' ' + a);
+  E('g5').desc = 'Read words with ' + list + ' on your own, then choose the right picture' + (AM.luat ? '; ' + hayEn(AM.luat.ten) : '');
+  GAMES.g6.levels = A.map(a => L + ' ' + a); E('g6').levels = A.map(a => LE + ' ' + a);
   GAMES.g6.desc = 'Hái những quả có ' + AmLib.loai + ' ' + list + ' bỏ vào giỏ';
+  E('g6').desc = 'Pick the fruits with the ' + loaiEn() + ' ' + list + ' and put them in the basket';
   GAMES.g7.desc = 'Đọc từ rồi nối với tranh đúng';
   GAMES.g8.desc = 'Lật thẻ, tìm từ và tranh đi cùng nhau';
   GAMES.g9.desc = 'Mở dần các ô, đoán tranh bí mật là từ nào';
   GAMES.g10.desc = 'Tự đọc câu, chọn tranh, rồi xếp các tiếng thành câu';
   GAMES.g11.desc = 'Tô chữ ' + list + ' theo nét chấm đỏ trên khung ô li';
+  E('g11').desc = 'Trace ' + list + ' along the red dotted line on the writing grid';
   amRegisterClips();
   // Trò Tô chữ chỉ hiện khi bài đã có nét chữ chuẩn cho mọi âm
   // Bật lại Tô chữ (8/11/2026) khi đã có bộ nét chữ trích từ video hướng dẫn nét viết; đổi TO_CHU_BAT thành false để tạm ẩn

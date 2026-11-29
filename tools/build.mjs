@@ -27,6 +27,23 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replac
 const only = process.argv.slice(2);
 const slugOf = m => m.on ? 'on-tap-' + m.on : 'bai-' + m.so;
 const nhanOf = m => m.on ? 'Ôn tập ' + m.on : 'Bài ' + m.so;
+// Song ngữ (29-11-2026): nhãn, tên và mô tả bài bằng tiếng Anh (hiện khi người học chọn English)
+const nhanEnOf = m => m.on ? 'Review ' + m.on : 'Lesson ' + m.so;
+const TEN_EN = JSON.parse(readFileSync(join(ROOT, 'chung/ten-en.json'), 'utf8'));
+const tenEnOf = m => {
+  const k = m.on ? 'on-tap-' + m.on : String(m.so);
+  if (TEN_EN[k]) return TEN_EN[k];
+  const a = /^(Âm|Vần) (.+)$/.exec(m.ten);
+  if (a) { const nhieu = a[2].includes(','); return (a[1] === 'Âm' ? (nhieu ? 'Sounds ' : 'Sound ') : (nhieu ? 'Rhymes ' : 'Rhyme ')) + a[2]; }
+  return '';
+};
+// Mô tả tiếng Anh: số trò chơi lấy từ đầu mô tả tiếng Việt ("11 trò chơi …"), kèm phiếu bài tập nếu có
+const moTaEnOf = m => {
+  const n = /^(\d+) trò chơi/.exec(m.moTa || ''); if (!n) return '';
+  const r = /Bài (\d+)[–-](\d+)/.exec(m.moTa || '');
+  const ve = m.on ? (r ? `Review of Lessons ${r[1]}–${r[2]}` : 'Review') : 'Lesson ' + m.so;
+  return `${n[1]} interactive games · ${ve}` + (/phiếu bài tập/.test(m.moTa) ? ' · with a homework sheet' : '') + '.';
+};
 // Hai phần (hai góc học trên cổng, cùng tên miền baihoc.cvcec.org):
 //   "tieng-viet" – Tiếng Việt cơ bản: Bài 1–80 và các bài ôn tập (góc "baihoc" trong TTV_DANH_SACH)
 //   "van-hoa"    – Văn hoá truyền thống: Bài 81–145 (góc "vanhoa")
@@ -107,7 +124,7 @@ for (const { dir, meta } of lessons) {
   rmSync(out, { recursive: true, force: true });
   mkdirSync(join(out, 'audio'), { recursive: true });
 
-  const lesson = { so: meta.so, nhan, slug, ten: meta.ten, shortClips: meta.shortClips || [] };
+  const lesson = { so: meta.so, nhan, nhanEn: nhanEnOf(meta), on: meta.on || 0, slug, ten: meta.ten, tenEn: tenEnOf(meta), shortClips: meta.shortClips || [] };
   const mau = meta.mau ? MAU[meta.mau] : { js: '', css: '', body: '' };
   if (!mau) throw new Error(`Bài ${meta.so}: không có mẫu "${meta.mau}"`);
   const js = "'use strict';\n" +
@@ -116,7 +133,7 @@ for (const { dir, meta } of lessons) {
   const css = CSS_CHUNG + '\n' + mau.css + '\n' + (existsSync(join(ROOT, dir, 'bai.css')) ? read(join(dir, 'bai.css')) : '') + '\n' + CSS_TAP_DOC;
   const coPhieu = !!PHIEU_MAU[meta.mau] || existsSync(join(ROOT, dir, 'phieu-bai-tap.html')) || existsSync(join(ROOT, dir, 'phieu-bai-tap.pdf'));
   const phieuHref = existsSync(join(ROOT, dir, 'phieu-bai-tap.pdf')) && !existsSync(join(ROOT, dir, 'phieu-bai-tap.html')) && !PHIEU_MAU[meta.mau] ? 'phieu-bai-tap.pdf' : 'phieu-bai-tap.html';
-  const NUT_PHIEU = coPhieu ? `<a class="btn ghost small" id="btnPhieu" href="${phieuHref}">Phiếu bài tập</a>` : '';
+  const NUT_PHIEU = coPhieu ? `<a class="btn ghost small" id="btnPhieu" href="${phieuHref}" data-en="Homework sheet">Phiếu bài tập</a>` : '';
     // video bài giảng: bai-NN/video/* (không đưa vào git) được chép sang site/<slug>/
   // Website thật: video + ảnh bìa trên Cloudflare R2 (link tuyệt đối trong bai.json).
   // Bản xem trước trên claude.ai (XEM_TRUOC=1) không mở được r2.dev, nên dùng "videoXemTruoc" (/_blob/… trong kho tệp
@@ -126,13 +143,28 @@ for (const { dir, meta } of lessons) {
   const vPoster = XEM && meta.videoXemTruoc ? 'bai-hoc.jpg' : meta.poster;
   if (XEM && existsSync(join(ROOT, dir, 'video'))) cpSync(join(ROOT, dir, 'video'), out, { recursive: true, filter: f => !f.endsWith('.mp4') });
   const coVideo = vSrc && (XEM || !String(vSrc).startsWith('/_blob/'));
-  const VIDEO = coVideo ? `<section class="bai-hoc" aria-labelledby="baiHocTitle"><h2 class="menu-title" id="baiHocTitle">Bài học hôm nay</h2>` +
+  const VIDEO = coVideo ? `<section class="bai-hoc" aria-labelledby="baiHocTitle"><h2 class="menu-title" id="baiHocTitle" data-en="Today\'s lesson video">Bài học hôm nay</h2>` +
     `<video class="bai-hoc-video" controls playsinline preload="metadata"${vPoster ? ` poster="${esc(vPoster)}"` : ''} src="${esc(vSrc)}"></video></section>` +
     `<script>document.addEventListener('click', e => { if (e.target.closest('#cards, #btnStart')) document.querySelectorAll('video.bai-hoc-video').forEach(v => v.pause()); });</script>` : '';
-  const fill = { VIDEO, PHAN: phanOf(meta), SO: meta.so, NHAN: nhan, TEN: esc(meta.ten), MO_TA: esc(meta.moTa || ''), ASSET: '../chung/', HERO_THEM: meta.heroThem || '', BODY_TRUOC: mau.body + (meta.bodyTruoc || ''), NUT_PHIEU, CSS: css, JS: js };
+  const tenEn = tenEnOf(meta);
+  // Tiêu đề trang chính ở EN: "Lesson 12: Sound gi" + tên tiếng Việt (lang="vi") ở dòng dưới
+  const H1_EN = esc(`<span class="so-bai">${nhanEnOf(meta)}:</span> ` + (tenEn ? esc(tenEn) + ` <span class="ten-vi" lang="vi">${esc(meta.ten)}</span>` : `<span lang="vi">${esc(meta.ten)}</span>`));
+  // Dải chữ dưới tiêu đề: nhãn "Văn hóa truyền thống" là giao diện (dịch); âm, vần là chữ bài học (giữ, lang="vi")
+  const heroThem = (meta.heroThem || '')
+    .replace('>Văn hóa truyền thống</p>', ' data-en="Traditional Culture">Văn hóa truyền thống</p>')
+    .replace('>Tập đọc</p>', ' data-en="Reading practice">Tập đọc</p>')
+    .replace('aria-label="Tập đọc"', 'aria-label="Tập đọc" data-en-aria-label="Reading practice"')
+    .replace('aria-label="11 phụ âm ghép"', 'aria-label="11 phụ âm ghép" data-en-aria-label="11 consonant clusters"')
+    .replace('>nguyên âm · phụ âm · phụ âm ghép · 6 thanh</p>', ' data-en="vowels · consonants · consonant clusters · 6 tones">nguyên âm · phụ âm · phụ âm ghép · 6 thanh</p>')
+    .replace(/aria-label="(Âm|Vần) ([^"]*)"/, (_, l, x) => { const y = x.replace(/ và (âm|vần) /g, ' and '); const nhieu = /,| and /.test(y);
+      return `aria-label="${l} ${x}" data-en-aria-label="${l === 'Âm' ? (nhieu ? 'Sounds' : 'Sound') : (nhieu ? 'Rhymes' : 'Rhyme')} ${y}"`; })
+    .replace('aria-label="Văn hóa truyền thống"', 'aria-label="Văn hóa truyền thống" data-en-aria-label="Traditional Culture"')
+    .replace(/aria-label="Ôn (Bài [^"]*)"/, (_, x) => `aria-label="Ôn ${x}" data-en-aria-label="Review of ${x.replace('Bài', 'Lessons')}"`)
+    .replace(/<p class="digraph-strip"(?![^>]*data-en=)/, '<p class="digraph-strip" lang="vi"');
+  const fill = { VIDEO, PHAN: phanOf(meta), SO: meta.so, NHAN: nhan, NHAN_EN: nhanEnOf(meta), H1_EN, TEN: esc(meta.ten), MO_TA: esc(meta.moTa || ''), ASSET: '../chung/', HERO_THEM: heroThem, BODY_TRUOC: mau.body + (meta.bodyTruoc || ''), NUT_PHIEU, CSS: css, JS: js };
   // Thay CSS và JS sau cùng, để chữ {{…}} trong mã không bị thay nhầm
   let html = KHUNG;
-  for (const k of ['PHAN', 'NHAN', 'SO', 'TEN', 'MO_TA', 'ASSET', 'HERO_THEM', 'BODY_TRUOC', 'NUT_PHIEU', 'VIDEO']) html = html.split('{{' + k + '}}').join(String(fill[k]));
+  for (const k of ['PHAN', 'NHAN_EN', 'H1_EN', 'NHAN', 'SO', 'TEN', 'MO_TA', 'ASSET', 'HERO_THEM', 'BODY_TRUOC', 'NUT_PHIEU', 'VIDEO']) html = html.split('{{' + k + '}}').join(String(fill[k]));
   html = html.replace('{{CSS}}', () => css).replace('{{JS}}', () => js);
   writeFileSync(join(out, 'index.html'), html);
 
@@ -156,7 +188,11 @@ for (const { dir, meta } of lessons) {
 }
 
 // Trang mục lục của cả chương trình
-const items = lessons.map(({ meta }) => `      <a class="gcard${meta.on ? ' on-tap' : ''}" data-phan="${phanOf(meta)}" href="${slugOf(meta)}/"><span class="gicon"><b>${meta.on ? 'Ô' + meta.on : meta.so}</b></span><span class="gnum">${nhanOf(meta)}</span><span class="gname">${esc(meta.ten)}</span><span class="gdesc">${esc(meta.moTa || '')}</span></a>`).join('\n');
+// Song ngữ: data-en (chữ) và data-en-html (có tên tiếng Việt lang="vi" kèm theo) – script cuối trang đổi theo ngôn ngữ
+const items = lessons.map(({ meta }) => { const te = tenEnOf(meta), me = moTaEnOf(meta);
+  return `      <a class="gcard${meta.on ? ' on-tap' : ''}" data-phan="${phanOf(meta)}" href="${slugOf(meta)}/"><span class="gicon"><b${meta.on ? ` data-en="R${meta.on}"` : ''}>${meta.on ? 'Ô' + meta.on : meta.so}</b></span><span class="gnum" data-en="${nhanEnOf(meta)}">${nhanOf(meta)}</span>` +
+    `<span class="gname"${te ? ` data-en-html="${esc(esc(te) + ' <span class="ten-vi" lang="vi">' + esc(meta.ten) + '</span>')}"` : ' lang="vi"'}>${esc(meta.ten)}</span>` +
+    `<span class="gdesc"><span${me ? ` data-en="${esc(me)}"` : ''}>${esc(meta.moTa || '')}</span></span></a>`; }).join('\n');
 writeFileSync(join(OUT, 'index.html'), `<!doctype html>
 <html lang="vi">
 <head>
@@ -172,6 +208,7 @@ ${BO_MAU}
 <style>
 ${CSS_CHUNG}
 a.gcard{text-decoration:none; color:inherit}
+.gname .ten-vi{display:block; font-size:.82em; font-weight:700; opacity:.78}
 .gcard[hidden]{display:none}
 .phan-mo-ta{margin:4px 0 10px; font-weight:700}
 .gcard .gicon b{font:800 30px/1 var(--font-display); color:var(--charcoal)}
@@ -196,16 +233,16 @@ a.gcard{text-decoration:none; color:inherit}
     <section class="screen" aria-labelledby="homeTitle">
       <div class="ttv-canh hero-canh">
       <div class="hero">
-        <div class="hero-trau"><img class="trau wave" id="trauGoc" src="chung/img/trau-con.png" alt="Trâu Con" width="541" height="640"></div>
+        <div class="hero-trau"><img class="trau wave" id="trauGoc" src="chung/img/trau-con.png" alt="Trâu Con" data-en-alt="Trâu Con, the little buffalo" width="541" height="640"></div>
         <div>
-          <p class="eyebrow">Trường Tiếng Việt Của Em</p>
-          <h1 id="homeTitle">Các bài học</h1>
+          <p class="eyebrow" lang="vi">Trường Tiếng Việt Của Em</p>
+          <h1 id="homeTitle" data-en="Lessons">Các bài học</h1>
           <p class="phan-mo-ta" id="phanMoTa" hidden></p>
-          <div class="bubble"><span>Chào các bạn! Mình là Trâu Con. Các bạn chọn một bài để cùng mình học và chơi nhé!</span></div>
+          <div class="bubble"><span data-en="Hello! I'm Trâu Con, the little buffalo. Choose a lesson to learn and play with me!">Chào các bạn! Mình là Trâu Con. Các bạn chọn một bài để cùng mình học và chơi nhé!</span></div>
         </div>
       </div>
       </div>
-      <h2 class="menu-title">Chọn bài học</h2>
+      <h2 class="menu-title" data-en="Choose a lesson">Chọn bài học</h2>
       <div class="cards">
 ${items}
       </div>
@@ -214,16 +251,42 @@ ${items}
 </div>
 <script>
 // Phần đang mở (?phan=tieng-viet | van-hoa): chỉ hiện bài của phần đó, kèm tên phần
-var PHAN = { 'tieng-viet': { goc: 'baihoc', ten: 'Tiếng Việt cơ bản', moTa: 'Bài 1–80: bảng chữ cái, âm, vần, tập đọc, kèm 12 bài ôn tập.' },
-             'van-hoa': { goc: 'vanhoa', ten: 'Văn hoá truyền thống', moTa: 'Bài 81–145: lễ Tết, phong tục và đời sống Việt qua bài đọc và trò chơi.' } };
+var PHAN = { 'tieng-viet': { goc: 'baihoc', ten: 'Tiếng Việt cơ bản', moTa: 'Bài 1–80: bảng chữ cái, âm, vần, tập đọc, kèm 12 bài ôn tập.',
+                              tenEn: 'Basic Vietnamese', moTaEn: 'Lessons 1–80: the alphabet, sounds, rhymes and reading, plus 12 review lessons.' },
+             'van-hoa': { goc: 'vanhoa', ten: 'Văn hoá truyền thống', moTa: 'Bài 81–145: lễ Tết, phong tục và đời sống Việt qua bài đọc và trò chơi.',
+                          tenEn: 'Traditional Culture', moTaEn: 'Lessons 81–145: festivals, customs and everyday Vietnamese life through readings and games.' } };
 var phan = (new URLSearchParams(location.search).get('phan') || '');
 var ph = PHAN[phan] || null;
-if (ph) {
-  document.getElementById('homeTitle').textContent = ph.ten;
-  var mt = document.getElementById('phanMoTa'); mt.textContent = ph.moTa; mt.hidden = false;
-  document.title = ph.ten + ' – Trường Tiếng Việt Của Em';
-  document.querySelectorAll('.gcard').forEach(function (a) { a.hidden = a.getAttribute('data-phan') !== phan; });
+// Song ngữ VI/EN theo bộ mẫu chung (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"); trước khi bộ mẫu chạy thì đọc khoá "ttv-ngon-ngu" của bộ mẫu (chỉ đọc)
+function laEn() {
+  try { if (window.TTV && window.TTV.ngonNgu) return window.TTV.ngonNgu() === 'en'; } catch (e) {}
+  try { return localStorage.getItem('ttv-ngon-ngu') === 'en'; } catch (e) { return false; }
 }
+function dichTrang() {
+  var en = laEn();
+  document.documentElement.lang = en ? 'en' : 'vi';
+  document.querySelectorAll('[data-en]').forEach(function (el) {
+    if (!el.hasAttribute('data-vi')) el.setAttribute('data-vi', el.textContent);
+    el.textContent = en ? el.getAttribute('data-en') : el.getAttribute('data-vi');
+  });
+  document.querySelectorAll('[data-en-html]').forEach(function (el) {
+    if (!el.hasAttribute('data-vi-html')) el.setAttribute('data-vi-html', el.innerHTML);
+    el.innerHTML = en ? el.getAttribute('data-en-html') : el.getAttribute('data-vi-html');
+  });
+  ['aria-label', 'alt'].forEach(function (a) { document.querySelectorAll('[data-en-' + a + ']').forEach(function (el) {
+    if (!el.hasAttribute('data-vi-' + a)) el.setAttribute('data-vi-' + a, el.getAttribute(a) || '');
+    el.setAttribute(a, en ? el.getAttribute('data-en-' + a) : el.getAttribute('data-vi-' + a));
+  }); });
+  if (ph) {
+    document.getElementById('homeTitle').textContent = en ? ph.tenEn : ph.ten;
+    var mt = document.getElementById('phanMoTa'); mt.textContent = en ? ph.moTaEn : ph.moTa; mt.hidden = false;
+    document.title = (en ? ph.tenEn : ph.ten) + ' – Trường Tiếng Việt Của Em';
+  } else document.title = en ? 'Lessons – Trường Tiếng Việt Của Em' : 'Trường Tiếng Việt Của Em';
+}
+if (ph) document.querySelectorAll('.gcard').forEach(function (a) { a.hidden = a.getAttribute('data-phan') !== phan; });
+dichTrang();
+document.addEventListener('ttv-ngon-ngu', dichTrang);
+document.addEventListener('DOMContentLoaded', dichTrang);
 // Học thử: cổng báo chế độ qua bộ mẫu chung (TTV.cheDoHoc(), sự kiện "ttv-che-do"). Khách chỉ học bài thử của phần
 // (Bài 1 hoặc Bài 81); các bài khác ghi "Đăng nhập để học" và mở trang đăng nhập của cổng (cùng tab).
 function hocThu() {
@@ -234,19 +297,23 @@ function hocThu() {
   document.querySelectorAll('.gcard').forEach(function (a) {
     if (a.hidden) return;
     var d = a.querySelector('.gdesc');
-    if (a.getAttribute('href') === thu) { theThu = a; var t = document.createElement('span'); t.className = 'nhan-thu'; t.textContent = 'Học thử'; d.appendChild(t); return; }
+    if (a.getAttribute('href') === thu) { theThu = a; var t = document.createElement('span'); t.className = 'nhan-thu'; t.textContent = 'Học thử'; t.setAttribute('data-en', 'Try it free'); d.appendChild(t); return; }
     a.classList.add('khoa'); a.href = dn(false); a.target = '_top';
-    var k = document.createElement('span'); k.className = 'nhan-khoa'; k.textContent = '🔒 Đăng nhập để học'; d.appendChild(k);
+    var k = document.createElement('span'); k.className = 'nhan-khoa'; k.textContent = '🔒 Đăng nhập để học'; k.setAttribute('data-en', '🔒 Log in to learn'); d.appendChild(k);
   });
+  dichTrang();
   if (!theThu) return;
   var moi = document.createElement('section'); moi.className = 'moi-dn'; moi.setAttribute('aria-label', 'Mời đăng nhập');
-  moi.innerHTML = '<img src="chung/img/trau-con.png" alt=""><div><p class="bubble"><span>Các bạn học thử bài này nhé! Muốn học tiếp các bài sau, các bạn nhờ bố mẹ đăng nhập giúp, mình sẽ cất sao cho các bạn.</span></p>' +
-    '<h2>🌟 Học trọn ' + (phan === 'van-hoa' ? 'Văn hoá truyền thống' : 'Tiếng Việt cơ bản') + '?</h2>' +
-    '<p>Đây là một phần của Trường Tiếng Việt Của Em – dự án phi lợi nhuận của CVCEC. Đăng nhập một lần để mở các bài tiếp theo và lưu sao, tiến độ của bé.</p>' +
-    '<div class="hang"><a class="btn" target="_top"></a><a class="btn ghost" target="_top"></a></div></div>';
+  var vh = phan === 'van-hoa';
+  moi.setAttribute('data-en-aria-label', 'Invitation to log in');
+  moi.innerHTML = '<img src="chung/img/trau-con.png" alt=""><div><p class="bubble"><span data-en="Try this lesson for free! To continue with the next lessons, log in (younger learners: ask a parent to help) and I will keep your stars for you.">Các bạn học thử bài này nhé! Muốn học tiếp các bài sau, các bạn nhờ bố mẹ đăng nhập giúp, mình sẽ cất sao cho các bạn.</span></p>' +
+    '<h2 data-en="🌟 Want the full ' + (vh ? 'Traditional Culture' : 'Basic Vietnamese') + ' course?">🌟 Học trọn ' + (vh ? 'Văn hoá truyền thống' : 'Tiếng Việt cơ bản') + '?</h2>' +
+    '<p data-en="This is part of Trường Tiếng Việt Của Em, a non-profit project of CVCEC. Log in once to open the next lessons and save your stars and progress.">Đây là một phần của Trường Tiếng Việt Của Em – dự án phi lợi nhuận của CVCEC. Đăng nhập một lần để mở các bài tiếp theo và lưu sao, tiến độ của bé.</p>' +
+    '<div class="hang"><a class="btn" target="_top" data-en="Log in to continue">Đăng nhập để học tiếp</a><a class="btn ghost" target="_top" data-en="Create an account">Tạo tài khoản</a></div></div>';
   var nut = moi.querySelectorAll('.hang a');
-  nut[0].href = dn(false); nut[0].textContent = 'Đăng nhập để học tiếp'; nut[1].href = dn(true); nut[1].textContent = 'Tạo tài khoản';
+  nut[0].href = dn(false); nut[1].href = dn(true);
   theThu.parentNode.insertBefore(moi, theThu.nextSibling);
+  dichTrang();
 }
 document.addEventListener('ttv-che-do', hocThu);
 document.addEventListener('DOMContentLoaded', hocThu);
