@@ -101,3 +101,15 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  Ai dạy bảo các bạn?  |  Ai dạy bảo các bạn?
 1.00  Cha mẹ và thầy cô.  |  cha mẹ và thầy cô.
 1.00  Không ai cả.  |  Không ai cả
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+Lô 20 câu có đoạn cắt hỏng (hồ: đoạn quá ngắn) – chia đôi để đọc lại
+0.00  kĩ  |  Kỳ?
+0.00  cũ kĩ  |  Của kỷ?
+0.00  kệ  |  KÊ
+0.00  hồ  |  HÔ
+0.50  bờ hồ  |  Bờ hô
+0.00  hổ  |  HÔ
+0.50  hổ dữ  |  Hồ dữ?
+0.50  kì đà  |  KÝ ĐÀ
+0.50  ê ke  |  Ê kê
+0.00  kì cọ  |  KÝ CẢ
