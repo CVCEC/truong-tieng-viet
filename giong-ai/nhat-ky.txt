@@ -29,3 +29,8 @@ Lô 10 câu không cắt được, chia đôi để đọc lại
 0.00  đi bộ  |  LÌ BỒ
 0.00  dá  |  Dạ!
 0.00  dà  |  za
+0.00  dả  |  Dạ
+0.00  dã  |  Xa à?
+1.00  dạ  |  Dạ
+0.00  do  |  ZÀ
+0.00  dó  |  Sao?
