@@ -120,6 +120,7 @@ bai-02/audio/tu-troongs-ddor.mp3	Chúng đo	0.0
 bai-03/audio/cau-baf-ba-bees-bes-bi.mp3	Bà ba, bé bé bi	0.8
 bai-03/audio/cau-bes-cos-cowf-cos-car-bi.mp3	Bé có cờ, có cả bì	0.83
 bai-03/audio/cau-bof-bee-cos-ba-bos-cor.mp3	Bò bê, cõ ba bỏ cò	0.5
+bai-03/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm bờ và âm cờ nhé!	1.0
 bai-03/audio/tu-bar.mp3	BÀ!	0.0
 bai-03/audio/tu-bas.mp3	Bá!	1.0
 bai-03/audio/tu-bax.mp3	Bà ạ	0.0
@@ -205,12 +206,14 @@ chung/audio/ghep-th.mp3	Thơ	0.0
 chung/audio/ghep-tr.mp3	Chào!	0.0
 chung/audio/loi-all.mp3	Các bạn tìm được hết rồi!	1.0
 chung/audio/loi-am-bang-intro.mp3	Nghe, rồi chạm vào tiếng đúng nhé.	1.0
+chung/audio/loi-am-cau-intro.mp3	Các bạn đọc câu rồi chạm vào tranh đúng nhé!	1.0
 chung/audio/loi-am-dau-intro.mp3	Nghe, rồi đặt dấu thanh nhé!	1.0
 chung/audio/loi-am-dau-nang.mp3	Giấu nặng, đặt dưới chữ nhé!	0.83
 chung/audio/loi-am-doan-intro.mp3	Chênh gì đây? Các bạn mở O rồi chọn từ đúng nhé!	0.83
 chung/audio/loi-am-hai-intro-van.mp3	Các bạn hái quả có	1.0
 chung/audio/loi-am-hai-intro.mp3	Các bạn hái quả có âm	1.0
 chung/audio/loi-am-lat-intro.mp3	Các bạn lật thẻ, tìm từ và tranh giống nhau nhé!	1.0
+chung/audio/loi-am-luat-intro.mp3	Chọn chữ đúng để điền nhé!	1.0
 chung/audio/loi-am-moi-intro.mp3	Các bạn kéo chữ vào O để ghép tiếng nhé	0.9
 chung/audio/loi-am-moi-tone.mp3	thêm dũ thanh nhé	0.75
 chung/audio/loi-am-noi-intro.mp3	Các bạn nối từ với chăng nhé!	0.86
@@ -220,7 +223,12 @@ chung/audio/loi-am-tho-intro.mp3	Mình đọc một câu, các bạn đọc câu
 chung/audio/loi-am-tho-order.mp3	Các bạn xếp câu thơ cho đúng nhé!	1.0
 chung/audio/loi-am-tho-title.mp3	Lên xấu, thơ tản đà	0.8
 chung/audio/loi-am-tho-you.mp3	Đến lượt các bạn	1.0
+chung/audio/loi-am-to-intro.mp3	Các bạn tô theo nét.đỏ nhé!	0.93
+chung/audio/loi-am-to-next.mp3	Nét tiếp theo nhé	1.0
+chung/audio/loi-am-to-off.mp3	tosapnet.do nhé	0.22
+chung/audio/loi-am-to-start.mp3	Bắt đầu từ chấm xanh nhé!	1.0
 chung/audio/loi-am-tu-intro.mp3	Các bạn đọc từ rồi chạm vào tranh đúng nhé!	1.0
+chung/audio/loi-am-xep-intro.mp3	Các bạn xếp các tiếng thành câu nhé!	1.0
 chung/audio/loi-check.mp3	Xin chào các bạn! Các bạn có nghe thấy mình nói không?	1.0
 chung/audio/loi-chu-hoa.mp3	Chữ in hoa này là chữ thường nào?	1.0
 chung/audio/loi-chu-nghe.mp3	Nghe, rồi chạm vào chữ đúng nhé.	1.0
