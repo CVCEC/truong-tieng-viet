@@ -95,3 +95,4 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.83  Dì Ba bế bé đi đò.  |  Gì ba? Bế bé. Đi đò.
 0.71  Bé đi đá dế ở bờ đê.  |  Bé đi đã dễ, ở bờ đê
 0.86  Bà dỗ bé, dì Ba bế bé.  |  bà rỗ bé dì ba bế bé
+1.00  dì ba  |  dì ba

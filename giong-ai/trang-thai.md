@@ -2,6 +2,6 @@
 
 - Lần chạy gần nhất: 2026-11-29 08:45 UTC
 - Mô hình: gemini-3.1-flash-tts-preview · giọng Kore · miền Bắc
-- Đã có tiếng: **1134 / 12465** câu (lần này thêm 92, dùng 13 lượt gọi)
+- Đã có tiếng: **1135 / 12465** câu (lần này thêm 93, dùng 14 lượt gọi)
 - Câu Whisper nghe hơi khác chữ (cần nghe kỹ, xem kiem-tra.tsv): 257
 - Câu bỏ qua theo yêu cầu (bo.txt): 23 · câu lỗi: 0
