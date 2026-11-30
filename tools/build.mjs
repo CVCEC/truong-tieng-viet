@@ -211,6 +211,9 @@ a.gcard{text-decoration:none; color:inherit}
 .gname .ten-vi{display:block; font-size:.82em; font-weight:700; opacity:.78}
 .gcard[hidden]{display:none}
 .phan-mo-ta{margin:4px 0 10px; font-weight:700}
+.menu-dau{display:flex; align-items:center; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:8px 0 12px}
+.menu-dau .menu-title{margin:0}
+.menu-dau .ttv-nut-phu{text-decoration:none}
 .gcard .gicon b{font:800 30px/1 var(--font-display); color:var(--charcoal)}
 .hero-trau img{width:100%; height:auto; display:block}
 .hero-trau{cursor:default}
@@ -238,11 +241,14 @@ a.gcard{text-decoration:none; color:inherit}
           <p class="eyebrow" lang="vi">Trường Tiếng Việt Của Em</p>
           <h1 id="homeTitle" data-en="Lessons">Các bài học</h1>
           <p class="phan-mo-ta" id="phanMoTa" hidden></p>
-          <div class="bubble"><span data-en="Hello! I'm Trâu Con, the little buffalo. Choose a lesson to learn and play with me!">Chào các bạn! Mình là Trâu Con. Các bạn chọn một bài để cùng mình học và chơi nhé!</span></div>
         </div>
       </div>
       </div>
-      <h2 class="menu-title" data-en="Choose a lesson">Chọn bài học</h2>
+      <!-- Lời chào của Trâu Con chuyển sang Sổ tay hướng dẫn của cổng (CVCEC duyệt 30-11-2026); script dưới đổi #goc-… theo phần -->
+      <div class="menu-dau">
+        <h2 class="menu-title" data-en="Choose a lesson">Chọn bài học</h2>
+        <a class="ttv-nut-phu ttv-nut-nho" id="soTay" href="https://vietclass.cvcec.org/guide-book/#goc-baihoc" data-ttv-so-tay="baihoc" data-en="Guide book">Sổ tay hướng dẫn</a>
+      </div>
       <div class="cards">
 ${items}
       </div>
@@ -284,6 +290,8 @@ function dichTrang() {
   } else document.title = en ? 'Lessons – Trường Tiếng Việt Của Em' : 'Trường Tiếng Việt Của Em';
 }
 if (ph) document.querySelectorAll('.gcard').forEach(function (a) { a.hidden = a.getAttribute('data-phan') !== phan; });
+// Nút "Sổ tay hướng dẫn": mở đúng mục của góc trong Guide book của cổng (bộ mẫu chung bắt sự kiện bấm theo data-ttv-so-tay)
+if (ph) { var soTay = document.getElementById('soTay'); soTay.href = 'https://vietclass.cvcec.org/guide-book/#goc-' + ph.goc; soTay.setAttribute('data-ttv-so-tay', ph.goc); }
 dichTrang();
 document.addEventListener('ttv-ngon-ngu', dichTrang);
 document.addEventListener('DOMContentLoaded', dichTrang);

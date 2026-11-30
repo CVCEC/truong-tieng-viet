@@ -9,6 +9,8 @@ Trang có hai phần, là hai góc học riêng trong cổng vietclass.cvcec.org
 
 Ranh giới đặt ở `BAI_DAU_VAN_HOA = 81` trong `tools/build.mjs`; nút "‹ Tất cả bài học" của mỗi bài quay về đúng mục lục của phần mình. Màu và ảnh Trâu Con của từng phần lấy từ `TTV_DANH_SACH` (bộ mẫu chung).
 
+Mục lục của mỗi phần chỉ có tên góc, một câu mô tả và danh sách bài. Nút "Sổ tay hướng dẫn" (`data-ttv-so-tay`) mở Guide book của cổng (`https://vietclass.cvcec.org/guide-book/#goc-baihoc` hoặc `#goc-vanhoa`); lời chào của Trâu Con ở mục lục đã chuyển sang đó (CVCEC duyệt 30-11-2026).
+
 ## Thơ lễ nghĩa – trò số 1 của mọi bài (từ 16-11-2026)
 
 “Tiên học lễ, hậu học văn”: mỗi bài học một đoạn thơ của Tản Đà, trình độ cơ bản. Phần nâng cao (cô Hà giảng kỹ, viết văn) ở góc **Bài học cuộc sống** (cuocsong.cvcec.org).
