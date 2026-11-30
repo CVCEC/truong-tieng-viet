@@ -23,3 +23,10 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  hã  |  Hả?
 0.00  hạ  |  Hả?
 1.00  hô  |  Hô...
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.00  hố  |  HÔ?
+0.00  hỗ  |  Hả?
+0.00  hộ  |  Hó
+0.00  he  |  Hê!
+0.00  hé  |  Hả?
