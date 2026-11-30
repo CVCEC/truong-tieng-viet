@@ -123,3 +123,7 @@ Lô 4 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để �
 0.57  Dì Ba ca: là lá la la.  |  dì bà ca la la la la
 0.50  mì ý  |  MÌ, Ê?
 1.00  Chào các bạn! Hôm nay mình học âm lờ và âm mờ nhé!  |  Chào các bạn! Hôm nay mình học âm lờ và âm mờ nhé!
+1.00  Cha mẹ sinh ra chúng mình, bồng bế và thương yêu chúng mình hết lòng.  |  Cha mẹ sinh ra chúng mình, bồng bế và thương yêu chúng mình hết lòng.
+1.00  Ai sinh ra và thương yêu các bạn?  |  Ai sinh ra và thương yêu các bạn?
+0.33  Cha và mẹ.  |  Chá, và mê
+1.00  Con mèo.  |  Con mèo
