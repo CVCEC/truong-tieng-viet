@@ -127,3 +127,4 @@ Lô 4 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để �
 1.00  Ai sinh ra và thương yêu các bạn?  |  Ai sinh ra và thương yêu các bạn?
 0.33  Cha và mẹ.  |  Chá, và mê
 1.00  Con mèo.  |  Con mèo
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
