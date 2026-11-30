@@ -200,9 +200,11 @@ bai-04/audio/tu-dus.mp3	Su	0.0
 bai-04/audio/tu-dux.mp3	Dũ	1.0
 bai-05/audio/tu-hoor.mp3	HÔ	0.0
 bai-05/audio/tu-kee.mp3	KÊ	1.0
+bai-05/audio/tu-keex.mp3	KÊ?	0.0
 bai-05/audio/tu-kej.mp3	Kết	0.0
 bai-05/audio/tu-kes.mp3	Cái gì?	0.0
 bai-05/audio/tu-kex.mp3	Cái gì?	0.0
+bai-05/audio/tu-ki.mp3	KÝ	0.0
 bai-05/audio/tu-kix.mp3	Kỳ?	0.0
 chung/audio/cau-ai-dayj-baor-cacs-banj.mp3	Ai dạy bảo các bạn?	1.0
 chung/audio/cau-bieets-suy-nghix-vaf-yeeu-thuwowng.mp3	biết suy nghĩ và yêu thương.	1.0
@@ -428,12 +430,15 @@ chung/audio/tu-hoor-duwx.mp3	Hồ dữ?	0.5
 chung/audio/tu-ke.mp3	KÊ	0.0
 chung/audio/tu-keef.mp3	KÊ	0.0
 chung/audio/tu-keej.mp3	KÊ	0.0
+chung/audio/tu-keer.mp3	KÊ	0.0
 chung/audio/tu-kees.mp3	KÊ?	0.0
 chung/audio/tu-kef.mp3		0.0
 chung/audio/tu-ker.mp3	KÊ	0.0
 chung/audio/tu-khees.mp3	G	0.0
 chung/audio/tu-kif-coj.mp3	KÝ CẢ	0.0
 chung/audio/tu-kif-ddaf.mp3	KÝ ĐÀ	0.5
+chung/audio/tu-kif.mp3	KÝ	0.0
+chung/audio/tu-kis.mp3	Gì?	0.0
 chung/audio/tu-la.mp3	Lá	0.0
 chung/audio/tu-laf.mp3	LÀ	1.0
 chung/audio/tu-laj.mp3	LÀ	0.0
