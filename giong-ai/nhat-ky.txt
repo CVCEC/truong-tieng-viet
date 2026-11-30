@@ -50,3 +50,8 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  ho  |  Hơ...
 0.00  dữ  |  Zũ!
 1.00  ê  |  Ê
+0.71  Cô Ba có kệ đã cũ kĩ.  |  Cô ba có kệ đã củ kỹ.
+1.00  Bé bị ho, bà bế bé, bà dỗ bé.  |  Bé bị ho Bà bế bé Bà dỗ bé
+0.75  Bố bế bé đi bộ ở bờ hồ.  |  Bố bé bé đi bộ ở bờ hù
+1.00  Chào các bạn! Hôm nay mình học âm ca và âm hờ nhé!  |  Chào các bạn! Hôm nay mình học âm ca và âm hờ nhé!
+0.75  Các bạn nhớ nhé: đứng trước e, ê, i thì viết k, còn lại viết c.  |  Các bạn nhớ nhé, đứng trước E, E, Y thì viết ca, còn lại viết cờ
