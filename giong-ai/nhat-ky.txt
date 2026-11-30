@@ -18,3 +18,8 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  kỵ  |  Kỳ
 0.00  ha  |  Hmm
 0.00  há  |  Hả?
+0.00  hà  |  Hả?
+1.00  hả  |  Hả?
+0.00  hã  |  Hả?
+0.00  hạ  |  Hả?
+1.00  hô  |  Hô...
