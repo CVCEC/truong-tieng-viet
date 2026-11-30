@@ -59,3 +59,23 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  Khi cha mẹ dạy điều hay, em làm gì?  |  Khi cha mẹ dạy điều hay, em làm gì?
 0.67  Em vâng lời và làm theo.  |  Em vẫn lười và làm theo
 0.75  Em bỏ ngoài tai.  |  Em bỏ ngoài tay
+0.50  lá cờ  |  Lá cơ
+0.00  lọ  |  LÀ
+1.00  mì  |  MÌ
+0.50  mì Ý  |  Mì y?
+1.00  mẹ  |  Mẹ
+0.33  mẹ bế bé  |  Mẹ bể bẻ
+1.00  lê  |  Lê
+0.00  li  |  LÌ
+0.00  le le  |  Lê lê
+0.00  me  |  MÊ
+0.00  mơ  |  Mỡ
+1.00  lô  |  Lô
+0.00  lố  |  Lô
+0.00  lồ  |  Lô
+0.00  lổ  |  Lô
+0.00  lỗ  |  Lô?
+0.00  lộ  |  NÔ!
+0.00  lơ  |  Lô
+0.00  lớ  |  Lô
+0.00  lờ  |  Lô

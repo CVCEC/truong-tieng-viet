@@ -242,6 +242,14 @@ bai-05/audio/tu-kyj.mp3	Kỳ	0.0
 bai-05/audio/tu-kyr.mp3	Kỷ	1.0
 bai-05/audio/tu-kys.mp3	Gì?	0.0
 bai-05/audio/tu-kyx.mp3	Gì?	0.0
+bai-06/audio/tu-loo.mp3	Lô	1.0
+bai-06/audio/tu-loof.mp3	Lô	0.0
+bai-06/audio/tu-looj.mp3	NÔ!	0.0
+bai-06/audio/tu-loor.mp3	Lô	0.0
+bai-06/audio/tu-loos.mp3	Lô	0.0
+bai-06/audio/tu-low.mp3	Lô	0.0
+bai-06/audio/tu-lowf.mp3	Lô	0.0
+bai-06/audio/tu-lows.mp3	Lô	0.0
 chung/audio/cau-ai-dayj-baor-cacs-banj.mp3	Ai dạy bảo các bạn?	1.0
 chung/audio/cau-bieets-suy-nghix-vaf-yeeu-thuwowng.mp3	biết suy nghĩ và yêu thương.	1.0
 chung/audio/cau-cha-mej-vaf-thaayf-coo.mp3	cha mẹ và thầy cô.	1.0
@@ -492,10 +500,16 @@ chung/audio/tu-la.mp3	Lá	0.0
 chung/audio/tu-laf.mp3	LÀ	1.0
 chung/audio/tu-laj.mp3	LÀ	0.0
 chung/audio/tu-lar.mp3	LÀ	0.0
+chung/audio/tu-las-cowf.mp3	Lá cơ	0.5
 chung/audio/tu-las.mp3	LÀ	0.0
 chung/audio/tu-lax.mp3	LÀO?	0.0
+chung/audio/tu-le-le.mp3	Lê lê	0.0
+chung/audio/tu-lee.mp3	Lê	1.0
 chung/audio/tu-leen.mp3	Lên	1.0
+chung/audio/tu-li.mp3	LÌ	0.0
+chung/audio/tu-loj.mp3	LÀ	0.0
 chung/audio/tu-longf.mp3	Lòng	1.0
+chung/audio/tu-loox.mp3	Lô?	0.0
 chung/audio/tu-ma.mp3	MÀ!	0.0
 chung/audio/tu-maf.mp3	MÁ!	0.0
 chung/audio/tu-maj.mp3	mà	0.0
@@ -504,7 +518,13 @@ chung/audio/tu-mas.mp3	Mà...	0.0
 chung/audio/tu-mawngs.mp3	Mẵng!	0.0
 chung/audio/tu-mawts.mp3	Mát	0.0
 chung/audio/tu-max.mp3	Mà à?	0.0
+chung/audio/tu-me.mp3	MÊ	0.0
+chung/audio/tu-mej-bees-bes.mp3	Mẹ bể bẻ	0.33
+chung/audio/tu-mej.mp3	Mẹ	1.0
 chung/audio/tu-mieengj.mp3	miệng	1.0
+chung/audio/tu-mif-ys.mp3	Mì y?	0.5
+chung/audio/tu-mif.mp3	MÌ	1.0
+chung/audio/tu-mow.mp3	Mỡ	0.0
 chung/audio/tu-mux.mp3	MỒ?	0.0
 chung/audio/tu-nghe.mp3	Ngay	0.0
 chung/audio/tu-ngheej.mp3	Nghe	0.0
