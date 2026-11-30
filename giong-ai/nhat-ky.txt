@@ -121,3 +121,4 @@ Lô 4 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để �
 0.67  Mẹ bế bé.  |  mẹ, bể, bé
 0.88  Bà có lọ cà, có cả lọ đỗ.  |  Bà có lọ ca Có cả lọ đỗ
 0.57  Dì Ba ca: là lá la la.  |  dì bà ca la la la la
+0.50  mì ý  |  MÌ, Ê?
