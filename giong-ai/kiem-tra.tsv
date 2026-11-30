@@ -242,6 +242,10 @@ bai-05/audio/tu-kyj.mp3	Kỳ	0.0
 bai-05/audio/tu-kyr.mp3	Kỷ	1.0
 bai-05/audio/tu-kys.mp3	Gì?	0.0
 bai-05/audio/tu-kyx.mp3	Gì?	0.0
+bai-06/audio/tu-lef.mp3	Lê	0.0
+bai-06/audio/tu-lej.mp3	lệ	0.0
+bai-06/audio/tu-les.mp3	Lễ	0.0
+bai-06/audio/tu-lex.mp3	Lễ	0.0
 bai-06/audio/tu-loo.mp3	Lô	1.0
 bai-06/audio/tu-loof.mp3	Lô	0.0
 bai-06/audio/tu-looj.mp3	NÔ!	0.0
@@ -249,7 +253,19 @@ bai-06/audio/tu-loor.mp3	Lô	0.0
 bai-06/audio/tu-loos.mp3	Lô	0.0
 bai-06/audio/tu-low.mp3	Lô	0.0
 bai-06/audio/tu-lowf.mp3	Lô	0.0
+bai-06/audio/tu-lowj.mp3	Lỡ	0.0
+bai-06/audio/tu-lowr.mp3	Lỡ	0.0
 bai-06/audio/tu-lows.mp3	Lô	0.0
+bai-06/audio/tu-lowx.mp3	Lỡ?	1.0
+bai-06/audio/tu-luf.mp3	Lô	0.0
+bai-06/audio/tu-luj.mp3	Lô	0.0
+bai-06/audio/tu-lur.mp3	Lũ	0.0
+bai-06/audio/tu-lus.mp3	Lô	0.0
+bai-06/audio/tu-mee.mp3	MÊ!	1.0
+bai-06/audio/tu-meef.mp3	MÊ!	0.0
+bai-06/audio/tu-meer.mp3	MÊ	0.0
+bai-06/audio/tu-mees.mp3	MÊ?	0.0
+bai-06/audio/tu-meex.mp3	MÊ?	0.0
 chung/audio/cau-ai-dayj-baor-cacs-banj.mp3	Ai dạy bảo các bạn?	1.0
 chung/audio/cau-bieets-suy-nghix-vaf-yeeu-thuwowng.mp3	biết suy nghĩ và yêu thương.	1.0
 chung/audio/cau-cha-mej-vaf-thaayf-coo.mp3	cha mẹ và thầy cô.	1.0
@@ -504,12 +520,16 @@ chung/audio/tu-las-cowf.mp3	Lá cơ	0.5
 chung/audio/tu-las.mp3	LÀ	0.0
 chung/audio/tu-lax.mp3	LÀO?	0.0
 chung/audio/tu-le-le.mp3	Lê lê	0.0
+chung/audio/tu-le.mp3	Lê!	0.0
 chung/audio/tu-lee.mp3	Lê	1.0
 chung/audio/tu-leen.mp3	Lên	1.0
+chung/audio/tu-ler.mp3	LÊ	0.0
 chung/audio/tu-li.mp3	LÌ	0.0
 chung/audio/tu-loj.mp3	LÀ	0.0
 chung/audio/tu-longf.mp3	Lòng	1.0
 chung/audio/tu-loox.mp3	Lô?	0.0
+chung/audio/tu-lu.mp3	Lô	0.0
+chung/audio/tu-lux.mp3	Lô?	0.0
 chung/audio/tu-ma.mp3	MÀ!	0.0
 chung/audio/tu-maf.mp3	MÁ!	0.0
 chung/audio/tu-maj.mp3	mà	0.0
