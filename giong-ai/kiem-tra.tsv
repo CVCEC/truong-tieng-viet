@@ -263,9 +263,22 @@ bai-06/audio/tu-lur.mp3	Lũ	0.0
 bai-06/audio/tu-lus.mp3	Lô	0.0
 bai-06/audio/tu-mee.mp3	MÊ!	1.0
 bai-06/audio/tu-meef.mp3	MÊ!	0.0
+bai-06/audio/tu-meej.mp3	MÊ!	0.0
 bai-06/audio/tu-meer.mp3	MÊ	0.0
 bai-06/audio/tu-mees.mp3	MÊ?	0.0
 bai-06/audio/tu-meex.mp3	MÊ?	0.0
+bai-06/audio/tu-mij.mp3	mi	0.0
+bai-06/audio/tu-mir.mp3	Mì	0.0
+bai-06/audio/tu-mis.mp3	MÌ	0.0
+bai-06/audio/tu-mix.mp3	MỪ	0.0
+bai-06/audio/tu-mowf.mp3	Mỡ	0.0
+bai-06/audio/tu-mowj.mp3	Mỡ	0.0
+bai-06/audio/tu-mows.mp3	Mỡ?	0.0
+bai-06/audio/tu-mu.mp3	mu	1.0
+bai-06/audio/tu-muf.mp3	mù	1.0
+bai-06/audio/tu-muj.mp3	MỚC	0.0
+bai-06/audio/tu-mur.mp3	mu.	0.0
+bai-06/audio/tu-mus.mp3	Mũ	0.0
 chung/audio/cau-ai-dayj-baor-cacs-banj.mp3	Ai dạy bảo các bạn?	1.0
 chung/audio/cau-bieets-suy-nghix-vaf-yeeu-thuwowng.mp3	biết suy nghĩ và yêu thương.	1.0
 chung/audio/cau-cha-mej-vaf-thaayf-coo.mp3	cha mẹ và thầy cô.	1.0
@@ -541,10 +554,13 @@ chung/audio/tu-max.mp3	Mà à?	0.0
 chung/audio/tu-me.mp3	MÊ	0.0
 chung/audio/tu-mej-bees-bes.mp3	Mẹ bể bẻ	0.33
 chung/audio/tu-mej.mp3	Mẹ	1.0
+chung/audio/tu-mi.mp3	MÌ	0.0
 chung/audio/tu-mieengj.mp3	miệng	1.0
 chung/audio/tu-mif-ys.mp3	Mì y?	0.5
 chung/audio/tu-mif.mp3	MÌ	1.0
 chung/audio/tu-mow.mp3	Mỡ	0.0
+chung/audio/tu-mowr.mp3	Mỡ	0.0
+chung/audio/tu-mowx.mp3	Mỡ?	1.0
 chung/audio/tu-mux.mp3	MỒ?	0.0
 chung/audio/tu-nghe.mp3	Ngay	0.0
 chung/audio/tu-ngheej.mp3	Nghe	0.0
@@ -578,3 +594,4 @@ chung/audio/tu-troongs.mp3	chóng	0.0
 chung/audio/tu-vowr.mp3	Vỡ	0.0
 chung/audio/tu-vowx.mp3	Vỡ?	1.0
 chung/audio/tu-xe.mp3	Sẵn sàng!	0.0
+chung/audio/tu-ys.mp3	Ý	1.0
