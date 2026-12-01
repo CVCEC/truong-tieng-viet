@@ -23,3 +23,10 @@ Lô 2 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 0.00  nạ  |  NÀ
 0.00  nê  |  Né
 0.00  nế  |  Né!
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.00  nề  |  NÊ!
+0.00  nể  |  NÊ
+0.00  nễ  |  Né?
+0.00  nệ  |  Nè
+0.00  nớ  |  No?
