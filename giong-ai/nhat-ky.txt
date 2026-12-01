@@ -48,3 +48,6 @@ Lô 2 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – 
 Lô 2 câu không cắt được, chia đôi để đọc lại
 0.00  nu  |  NÔ
 0.00  nú  |  NÔ!
+0.00  nù  |  NÔ!
+0.00  nủ  |  NÔ
+0.00  nũ  |  Đúng không?
