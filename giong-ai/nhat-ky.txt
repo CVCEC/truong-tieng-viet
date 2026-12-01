@@ -13,3 +13,13 @@ Lô 2 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 1.00  ca nô  |  ca nô
 0.00  mũ nỉ  |  MỒ NÊ
 0.50  nụ cà  |  nụ ca
+0.00  rổ cá  |  Zô, gá.
+0.00  rò rỉ  |  ZA ZI
+0.00  nở rộ  |  No. Zô.
+1.00  ná  |  Ná!
+0.00  nà  |  Ná!
+0.00  nả  |  Ná!
+0.00  nã  |  Ná!
+0.00  nạ  |  NÀ
+0.00  nê  |  Né
+0.00  nế  |  Né!
