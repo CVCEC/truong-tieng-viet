@@ -5,3 +5,6 @@ Lô 5 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 Lô 2 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
 0.00  na  |  Ná!
 0.00  nơ  |  NÀ!
+1.00  nơ đỏ  |  nơ đỏ
+0.00  rễ  |  Z?
+0.50  bộ rễ  |  Bộ dễ
