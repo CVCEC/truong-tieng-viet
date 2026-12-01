@@ -51,3 +51,4 @@ Lô 2 câu không cắt được, chia đôi để đọc lại
 0.00  nù  |  NÔ!
 0.00  nủ  |  NÔ
 0.00  nũ  |  Đúng không?
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
