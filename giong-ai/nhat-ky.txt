@@ -8,3 +8,8 @@ Lô 2 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 1.00  nơ đỏ  |  nơ đỏ
 0.00  rễ  |  Z?
 0.50  bộ rễ  |  Bộ dễ
+1.00  rô  |  Rô
+0.50  cá rô  |  Cả rô
+1.00  ca nô  |  ca nô
+0.00  mũ nỉ  |  MỒ NÊ
+0.50  nụ cà  |  nụ ca
