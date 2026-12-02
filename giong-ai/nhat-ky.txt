@@ -38,3 +38,8 @@ Lô 3 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 0.00  rổ  |  Zô
 0.00  nô  |  Nú
 0.00  rộ  |  Zô
+Lô 4 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.67  Bé có nơ.  |  bể, có, nơ
+0.50  Bé ra bờ hồ.  |  bẻ, da, bờ, hồ
+0.80  Bà có rổ cá rô.  |  bà, có, rù, cá, rô
+0.92  Chào các bạn! Hôm nay mình học âm nờ và âm rờ nhé!  |  Chào các bạn! Hôm nay mình học âm nờ và âm rồ nhé!
