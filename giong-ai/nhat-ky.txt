@@ -54,3 +54,8 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  su  |  Su
 1.00  su su  |  Su Su
 1.00  ô tô  |  ô tô
+0.00  tò  |  Đá!
+0.00  tò mò  |  TÀ MÀ
+0.50  sơ mi  |  Sơ Mì
+0.00  ca sĩ  |  Cá xỉ
+0.00  lo sợ  |  LÀ Sỡ
