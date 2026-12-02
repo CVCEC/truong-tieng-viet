@@ -89,3 +89,23 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  sứ  |  Su
 0.00  sừ  |  Su
 0.00  sử  |  Su
+0.00  sữ  |  Su?
+0.00  sự  |  Su
+0.00  tá  |  Tạp
+0.00  tà  |  Bà
+0.00  tả  |  Bà
+0.00  tã  |  Dạ ạ
+0.00  tạ  |  xa
+0.00  tố  |  Tổ
+0.00  tồ  |  Đô
+0.00  tổ  |  TÔ
+0.00  tỗ  |  Đó ổn
+0.00  tộ  |  TÔ!
+0.00  te  |  Tạm biệt
+0.00  té  |  Thầy!
+0.00  tè  |  Thầy
+0.00  tẻ  |  Thầy!
+0.00  tẽ  |  Tạm biệt
+0.00  tẹ  |  Tạch.
+0.00  ti  |  Đi
+0.00  tí  |  Đi
