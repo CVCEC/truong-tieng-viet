@@ -109,3 +109,4 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  tẹ  |  Tạch.
 0.00  ti  |  Đi
 0.00  tí  |  Đi
+Lô 18 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
