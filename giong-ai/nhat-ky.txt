@@ -1,54 +1,7 @@
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 20 câu không cắt được, chia đôi để đọc lại
-Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 5 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 2 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-0.00  na  |  Ná!
-0.00  nơ  |  NÀ!
-1.00  nơ đỏ  |  nơ đỏ
-0.00  rễ  |  Z?
-0.50  bộ rễ  |  Bộ dễ
-1.00  rô  |  Rô
-0.50  cá rô  |  Cả rô
-1.00  ca nô  |  ca nô
-0.00  mũ nỉ  |  MỒ NÊ
-0.50  nụ cà  |  nụ ca
-0.00  rổ cá  |  Zô, gá.
-0.00  rò rỉ  |  ZA ZI
-0.00  nở rộ  |  No. Zô.
-1.00  ná  |  Ná!
-0.00  nà  |  Ná!
-0.00  nả  |  Ná!
-0.00  nã  |  Ná!
-0.00  nạ  |  NÀ
-0.00  nê  |  Né
-0.00  nế  |  Né!
 Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
 Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-0.00  nề  |  NÊ!
-0.00  nể  |  NÊ
-0.00  nễ  |  Né?
-0.00  nệ  |  Nè
-0.00  nớ  |  No?
-Lô 5 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-0.00  nờ  |  NÔ!
-0.00  nở  |  Nói
-Lô 3 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-1.00  nỡ  |  Nỡ?
-0.00  nợ  |  Nỡ
-0.00  ni  |  NÌ
-Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-0.00  ní  |  NÌ
-1.00  nì  |  NÌ
-0.00  nỉ  |  NÌ
-0.00  nĩ  |  Ní?
-0.00  nị  |  NÌ
-Lô 5 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 2 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 2 câu không cắt được, chia đôi để đọc lại
-0.00  nu  |  NÔ
-0.00  nú  |  NÔ!
-0.00  nù  |  NÔ!
-0.00  nủ  |  NÔ
-0.00  nũ  |  Đúng không?
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.00  nụ  |  Nô
+0.00  ra  |  DÀ
+0.00  rá  |  Dạ?
+0.00  rà  |  DÀ
+0.00  rả  |  Dạ
