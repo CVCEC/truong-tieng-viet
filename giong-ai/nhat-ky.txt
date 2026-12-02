@@ -27,3 +27,7 @@ Lô 3 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 0.00  rí  |  Z?
 0.00  rì  |  Z
 0.00  rỉ  |  Z
+0.00  rĩ  |  Z?
+0.00  rị  |  Z
+0.00  rư  |  ZOO
+0.00  rứ  |  zoo
