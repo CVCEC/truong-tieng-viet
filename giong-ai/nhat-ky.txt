@@ -69,3 +69,23 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  sạ  |  sát
 0.00  sô  |  Số
 0.00  số  |  sổ
+0.00  sồ  |  Số
+1.00  sổ  |  SỔ
+0.00  sỗ  |  SỐ?
+0.00  sộ  |  Số
+0.00  sê  |  xê
+0.00  sế  |  Cảm ơn mọi người.
+0.00  sề  |  C
+0.00  sể  |  4.
+0.00  sễ  |  Sẵn sàng!
+0.00  sệ  |  xin chào mọi người!
+0.00  si  |  Sí
+1.00  sí  |  Sí?
+0.00  sì  |  Sí
+0.00  sỉ  |  Sí
+0.00  sĩ  |  Sí?
+0.00  sị  |  xì
+0.00  sư  |  Su
+0.00  sứ  |  Su
+0.00  sừ  |  Su
+0.00  sử  |  Su
