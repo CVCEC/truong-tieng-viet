@@ -47,3 +47,10 @@ Lô 4 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Ăn cơm xong, em nói gì với cha mẹ?  |  Ăn cơm xong, em nói gì với cha mẹ?
 0.91  Con cảm ơn bố mẹ ạ.  |  Con cảm ơn bố mẹ
 1.00  Em đi chơi luôn, không nói gì.  |  Em đi chơi luôn, không nói gì
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.00  sả  |  xà
+0.50  lá sả  |  Lả sả
+1.00  su  |  Su
+1.00  su su  |  Su Su
+1.00  ô tô  |  ô tô
