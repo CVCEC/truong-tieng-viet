@@ -5,3 +5,8 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  rá  |  Dạ?
 0.00  rà  |  DÀ
 0.00  rả  |  Dạ
+0.00  rã  |  Xa à?
+0.00  rạ  |  Za
+0.00  ro  |  RÀ!
+0.00  ró  |  RÀ
+0.00  rò  |  Ra!
