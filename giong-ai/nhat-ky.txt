@@ -59,3 +59,13 @@ Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.50  sơ mi  |  Sơ Mì
 0.00  ca sĩ  |  Cá xỉ
 0.00  lo sợ  |  LÀ Sỡ
+0.50  ti hí  |  Tí hí
+1.00  sư tử  |  Sư tử
+0.00  cử tạ  |  Cứu. Đá.
+0.00  sa  |  Sá
+1.00  sá  |  Sá
+0.00  sà  |  xá
+0.00  sã  |  Sẵn
+0.00  sạ  |  sát
+0.00  sô  |  Số
+0.00  số  |  sổ
