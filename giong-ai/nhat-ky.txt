@@ -43,3 +43,7 @@ Lô 4 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.50  Bé ra bờ hồ.  |  bẻ, da, bờ, hồ
 0.80  Bà có rổ cá rô.  |  bà, có, rù, cá, rô
 0.92  Chào các bạn! Hôm nay mình học âm nờ và âm rờ nhé!  |  Chào các bạn! Hôm nay mình học âm nờ và âm rồ nhé!
+0.93  Áo ấm mẹ lo, cơm no cha làm ra. Ơn cha mẹ lớn lắm.  |  Áo ấm mẹ lo Cơm no cha làm da Ơn cha mẹ lớn lắm
+1.00  Ăn cơm xong, em nói gì với cha mẹ?  |  Ăn cơm xong, em nói gì với cha mẹ?
+0.91  Con cảm ơn bố mẹ ạ.  |  Con cảm ơn bố mẹ
+1.00  Em đi chơi luôn, không nói gì.  |  Em đi chơi luôn, không nói gì
