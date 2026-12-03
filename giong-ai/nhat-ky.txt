@@ -43,3 +43,8 @@ Lô 3 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 0.00  vở vẽ  |  Vờ vẻ!
 0.00  xì  |  Sí
 0.00  lì xì  |  lý xí
+0.00  xe lu  |  Sê lũ
+0.00  vỏ sò  |  VÀ, Sẵ
+0.00  võ sĩ  |  Vâng, C.I.
+0.00  vù vù  |  Vũ! Vũ!
+0.50  xe ca  |  Sê ca
