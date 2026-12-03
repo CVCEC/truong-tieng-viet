@@ -9,6 +9,14 @@ Thu bằng giọng người thật (rõ, chậm, đúng thanh), lưu MP3 đúng 
 | `chung/audio/tu-too.mp3` | tô | từ (cái tô) |
 | `chung/audio/tu-toom.mp3` | tôm | từ (con tôm) |
 
+## Tệp cần thu lại (tệp cũ đọc sai)
+
+Robot không ghi đè tệp đã có, nên các tệp dưới đây phải thu tay đè lên (hoặc xoá tệp cũ khi CVCEC đồng ý để robot tạo lại). Danh sách máy đọc: `can-thu-lai.json` – tệp có tên trong đó không vào `audio/manifest.json`, trang tạm đọc bằng giọng máy. Thu xong thì xoá dòng trong `can-thu-lai.json`.
+
+| Tệp | Đọc đúng | Tệp cũ đọc | Ghi chú |
+|---|---|---|---|
+| `chung/audio/chu-q.mp3` | quờ | quy | CVCEC quyết 03-12-2026: chữ q đọc là "quờ" (tên chữ cái theo âm, như bờ, cờ) |
+
 ## Câu thơ chờ cô Hà thu (không dùng giọng AI)
 
 Câu thơ "Lên Sáu", "Lên Tám" trong bài dùng giọng cô Hà, cắt từ bản ghi của Bài học cuộc sống (cuocsong.cvcec.org; nguồn từng tệp ghi ở `tho-co-ha.tsv`).

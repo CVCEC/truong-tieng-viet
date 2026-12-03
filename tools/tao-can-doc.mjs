@@ -34,6 +34,9 @@ const THEO_AM = new Set(['l', 'd', 't', 'v', 'dv']);
 // tiếng và từ, tên màu: đọc như từ vựng (robot không bỏ lô chỉ vì Whisper nghe kém từ ngắn)
 const TU = new Set(['w', 'm']);
 
+// Tệp đọc sai chờ thu lại (giong-ai/can-thu-lai.json): thêm cột thứ 5 (ghi chú) chỉ ở dòng đó
+// (robot giong_ai.py chỉ đọc 4 cột đầu và không ghi đè tệp có sẵn – thu tay đè tệp, xem thu-tay.md)
+const THU_LAI = JSON.parse(readFileSync(join(ROOT, 'giong-ai/can-thu-lai.json'), 'utf8')).tep;
 const dong = ['tep\tchu\tnhom\tcach'], co = new Set(), chuyen = new Map();
 const viTri = ten => ['chung', ...dirs].map(d => `${d}/audio/${ten}`).filter(p => existsSync(join(ROOT, p)));
 for (const d of Object.keys(all)) {
@@ -41,7 +44,7 @@ for (const d of Object.keys(all)) {
     const tep = (dem[ten + '|' + chu] > 1 ? 'chung' : d) + '/audio/' + ten;
     if (co.has(tep)) continue;
     co.add(tep);
-    dong.push([tep, chu.replace(/[\t\n]/g, ' '), d, THEO_AM.has(loai) ? 'van' : TU.has(loai) ? 'tu' : ''].join('\t'));
+    dong.push([tep, chu.replace(/[\t\n]/g, ' '), d, THEO_AM.has(loai) ? 'van' : TU.has(loai) ? 'tu' : '', ...(THU_LAI[tep] ? [`cần thu lại: tệp cũ đọc “${THU_LAI[tep].cu}”`] : [])].join('\t'));
     if (!existsSync(join(ROOT, tep))) {
       const cu = viTri(ten).find(p => p.startsWith('chung/') || dem[ten + '|' + chu] > 1);
       if (cu && tep.startsWith('chung/')) chuyen.set(cu, tep);

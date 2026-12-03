@@ -626,10 +626,11 @@ const loiChu = (chon, dung) => {
   return null; // khác hẳn: "Các bạn nghe lại thật kỹ nhé!"
 };
 // Tên chữ cái đưa cho giọng máy theo âm qua bộ mẫu (TTV.giong.tenChuCai); tệp ghi âm chung/audio/chu-*.mp3 vẫn được ưu tiên.
-// Riêng q: tệp chung/audio/chu-q.mp3 của trường đọc "quy" còn bộ mẫu đọc "quờ" – giữ "quy" cho khớp tệp, chờ CVCEC chọn.
+// q đọc "quờ" (CVCEC quyết 03-12-2026). Tệp cũ chung/audio/chu-q.mp3 đọc "quy" nên không vào manifest cho tới khi thu lại
+// (giong-ai/can-thu-lai.json), trang để giọng máy đọc "quờ" qua bộ mẫu.
 document.addEventListener('DOMContentLoaded', () => {
   const g = window.TTV && window.TTV.giong; if (!g || !g.tenChuCai) return;
-  [...NGUYEN_AM, ...PHU_AM_1, ...PHU_AM_2].forEach(l => { const t = l !== 'q' && g.tenChuCai(l); if (t) CLIPS['l:' + l] = t; });
+  [...NGUYEN_AM, ...PHU_AM_1, ...PHU_AM_2].forEach(l => { const t = g.tenChuCai(l); if (t) CLIPS['l:' + l] = t; });
 });
 const chuChang = (ma, ds, nhan, title, en, mucTieu, icon) => VongHoc.tao({
   ma, nhan, title: title[0], desc: title[1], en: { title: en[0], desc: en[1] }, icon, mucTieu,
