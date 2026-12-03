@@ -41,10 +41,11 @@ const KhungOn = (() => {
             h('span', { class: 'kn-bt', 'aria-hidden': 'true' }, K.mach[m].bieuTuong), h('span', { class: 'kn-ten' }, tenMach(m)))))));
   }
 
-  /* Mức 1–4 của một lượt chơi: tiLe = đúng / tổng; saoCu = sao đã lưu của trò TRƯỚC lượt này (mức 4 cần 3 sao từ trước) */
-  function tinhMuc(tiLe, saoCu) {
+  /* Mức 1–4 của một lượt chơi: tiLe = đúng / tổng (<50% 🌱, 50–79% 🌿, 80–84% 🌳, ≥85% ⭐ – CVCEC 03-12-2026).
+     Chỉ theo tỉ lệ; không còn cần 3 sao từ trước. */
+  function tinhMuc(tiLe) {
     let m = K.muc[0];
-    for (const x of K.muc) if (tiLe >= x.tu - 1e-9 && (!x.canBaSao || saoCu >= 3)) m = x;
+    for (const x of K.muc) if (tiLe >= x.tu - 1e-9) m = x;
     return m.muc;
   }
   function veMuc(el, muc) {
