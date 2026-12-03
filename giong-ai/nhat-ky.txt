@@ -60,3 +60,4 @@ Lô 10 câu có đoạn cắt hỏng (vá: đoạn quá ngắn) – chia đôi �
 0.00  vạ  |  VÀ!
 0.00  vo  |  Vâng!
 0.00  vó  |  Vâng!
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
