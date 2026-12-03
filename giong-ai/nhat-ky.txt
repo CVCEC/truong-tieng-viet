@@ -8,3 +8,8 @@ Lô 18 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  tù  |  Đô
 0.00  tủ  |  ĐỔ!
 0.00  tũ  |  Đúng không?
+Lô 9 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 4 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 4 câu không cắt được, chia đôi để đọc lại
+0.00  tụ  |  Đô
+0.00  y  |  Ý
