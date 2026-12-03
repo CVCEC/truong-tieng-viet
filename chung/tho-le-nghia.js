@@ -5,7 +5,8 @@
    Phần nâng cao (giảng kỹ, viết văn) ở góc Bài học cuộc sống: cuocsong.cvcec.org.
 
    Dữ liệu: chung/tho-le-nghia.json. tools/build.mjs gắn vào mỗi bài một hằng THO_LN:
-     { so, tho: 'lensau'|'lentam', baiCS, on, cau: [...], giai, en, hoi, dung, sai }
+     { so, tho: 'lensau'|'lentam', baiCS, on, cau: [...], giai, en, hoi, dung, sai, hoiEn, dungEn, saiEn }
+   (hoiEn/dungEn/saiEn: bản tiếng Anh của hoi/dung/sai, CVCEC giao dịch 03-12-2026; chỉ để hiện chữ, giọng đọc vẫn đọc câu tiếng Việt)
    (on = true: bài ôn lại đoạn đã học). Bài không có đoạn thơ thì THO_LN = null.
    Câu thơ đọc bằng giọng cô Hà: chung/audio/tho-ln-<so>-<câu>.mp3 (mã câu nói 'p:ln-<so>-<câu>').
    Sao lưu theo mã trò 'g1' như trò thơ cũ, nên sao đã có của bé không mất.
@@ -111,7 +112,10 @@ const TLN = (() => {
     UI.guide(['s:tln-y', 'k:' + D.giai], { show: ['s:tln-y'] });
   }
 
-  /* Vòng 3: Em làm được – chọn việc làm đúng; sai hai lần thì nháy sáng đáp án */
+  /* Vòng 3: Em làm được – chọn việc làm đúng; sai hai lần thì nháy sáng đáp án.
+     Ở English: dưới câu hỏi và mỗi lựa chọn (chữ tiếng Việt giữ nguyên) có dòng nhỏ tiếng Anh (hoiEn/dungEn/saiEn); luật chơi không đổi. */
+  const enCua = o => o === D.dung ? D.dungEn : o === D.sai ? D.saiEn : o === D.hoi ? D.hoiEn : '';
+  const dongEn = o => NgonNgu.en && enCua(o) ? h('small', { class: 'tln-en-nho', lang: 'en' }, enCua(o)) : null;
   function emLamDuoc() {
     let wrong = 0, locked = false;
     const opts = shuffle([D.dung, D.sai]);
@@ -120,9 +124,9 @@ const TLN = (() => {
       // phản hồi chung của trường: "Đúng rồi!" / "Thử lại nhé!"
       if (o === D.dung) { locked = true; el.classList.add('right'); UI.ok(el, ['s:ok1', 'k:' + o]); later(() => UI.finish(2, ['Các bạn đã chọn đúng việc làm ngoan.', 'You chose the kind thing to do.']), 2600); } // 2 lựa chọn: sai một lần vẫn được 2 sao
       else { wrong++; UI.no(el, ['s:retry1']); if (wrong >= 2) UI.hint(btns[opts.indexOf(D.dung)]); }
-    } }, h('b', null, 'AB'[n]), h('span', null, o)));
+    } }, h('b', null, 'AB'[n]), h('span', null, h('span', { lang: 'vi' }, o), dongEn(o))));
     UI.stage.append(h('div', { class: 'tln' },
-      h('button', { class: 'tln-hoi', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(['k:' + D.hoi]); } }, D.hoi),
+      h('button', { class: 'tln-hoi', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(['k:' + D.hoi]); } }, h('span', { lang: 'vi' }, D.hoi), dongEn(D.hoi)),
       h('div', { class: 'tln-chon-ds' }, btns),
       theSau()));
     UI.guide(['s:tln-lam', 'k:' + D.hoi], { show: ['s:tln-lam'] });
@@ -167,21 +171,23 @@ const TLN = (() => {
   }
   /* Thẻ nhỏ "Em làm được" ở màn kết thúc Bài 1–70 (mạch Văn hoá – lễ nghĩa; đợt F, CVCEC đồng ý 03-12-2026).
      Lấy đúng câu hỏi và việc làm đúng (hoi, dung) của vòng "Em làm được" trong đoạn thơ của bài, không viết nội dung mới.
-     Dữ liệu chưa có bản tiếng Anh của hoi/dung: ở English hiện câu giải thích tiếng Anh của đoạn thơ (en) làm gợi ý.
+     Ở English hiện bản tiếng Anh (hoiEn, dungEn; lang="en"), ở tiếng Việt hiện câu Việt (lang="vi"); nút loa luôn đọc câu tiếng Việt.
+     Đoạn nào thiếu bản tiếng Anh thì giữ câu Việt và hiện câu giải thích tiếng Anh của đoạn thơ (en) làm gợi ý.
      Không tính sao, không gọi TTV.ghiKetQua. */
   const EM_LAM_DEN = 70;
   function theEmLam() {
     if (!D || LESSON.on || LESSON.so > EM_LAM_DEN) return null;
     clips();
     const ids = ['k:' + D.hoi, 'k:' + D.dung];
+    const coEn = NgonNgu.en && !!(D.hoiEn && D.dungEn);
     return h('div', { class: 'em-lam' },
       h('button', { class: 'em-lam-loa', type: 'button', html: SPEAKER, 'aria-label': tt('Nghe', 'Listen'),
         onclick: e => { App.unlockAudio(); bounce(e.currentTarget, 'speaking', 1400); Speech.say(ids); } }),
       h('div', { class: 'em-lam-chu' },
         h('b', null, h('span', { 'aria-hidden': 'true' }, '🏮 '), tt('Em làm được', 'Good manners: I can')),
-        h('span', { class: 'em-lam-hoi', lang: 'vi' }, D.hoi),
-        h('span', { class: 'em-lam-dung', lang: 'vi' }, D.dung),
-        NgonNgu.en && D.en ? h('small', { lang: 'en' }, D.en) : null));
+        h('span', { class: 'em-lam-hoi', lang: coEn ? 'en' : 'vi' }, coEn ? D.hoiEn : D.hoi),
+        h('span', { class: 'em-lam-dung', lang: coEn ? 'en' : 'vi' }, coEn ? D.dungEn : D.dung),
+        NgonNgu.en && !coEn && D.en ? h('small', { lang: 'en' }, D.en) : null));
   }
   return { game, theTuyChon, theEmLam, get co() { return !!D; }, get tuyChon() { return tuyChon; } };
 })();

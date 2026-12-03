@@ -20,6 +20,7 @@
 .tln-nhan{margin:0; font-weight:800; font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--wood-ink)}
 .tln-giai{margin:0; font:700 clamp(20px,3.6vw,26px)/1.45 var(--font-read); color:var(--ink)}
 .tln-en{margin:0; font-size:17px; color:var(--ink-soft)}
+.tln-en-nho{display:block; margin-top:4px; font:700 15px/1.3 var(--font-body); color:var(--ink-soft)}
 .tln-hoi{display:block; width:100%; background:var(--card); border:3px solid var(--line); border-radius:20px; padding:14px 18px; font:800 clamp(22px,4vw,30px)/1.35 var(--font-read); color:var(--ink); text-align:center; cursor:pointer; min-height:56px}
 .tln-chon-ds{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px}
 .tln-chon{display:flex; align-items:center; gap:12px; min-height:72px; padding:10px 16px; background:var(--card); border:3px solid var(--charcoal); border-radius:20px; box-shadow:0 5px 0 var(--charcoal); font:700 clamp(19px,3.4vw,24px)/1.3 var(--font-read); color:var(--ink); text-align:left; cursor:pointer; touch-action:manipulation}
