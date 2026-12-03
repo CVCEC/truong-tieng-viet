@@ -15,7 +15,10 @@
    "en": "Quốc ngữ is how we write Vietnamese. Wherever we live, we should learn it.",
    "hoi": "Vì sao các bạn học chữ Việt?",
    "dung": "Vì đó là chữ của người Việt mình.",
-   "sai": "Vì không có gì để làm."
+   "sai": "Vì không có gì để làm.",
+   "hoiEn": "Why do we learn to write Vietnamese?",
+   "dungEn": "Because it is how Vietnamese people write.",
+   "saiEn": "Because there is nothing else to do."
   },
   {
    "so": 2,
@@ -31,7 +34,10 @@
    "en": "When you study, read aloud and listen carefully. No waking up crying and fussing, no rushing.",
    "hoi": "Trong giờ học, em làm gì?",
    "dung": "Em đọc to và lắng nghe cô.",
-   "sai": "Em nói chuyện riêng với bạn."
+   "sai": "Em nói chuyện riêng với bạn.",
+   "hoiEn": "What do you do in class?",
+   "dungEn": "I read aloud and listen to the teacher.",
+   "saiEn": "I chat with my friend."
   },
   {
    "so": 3,
@@ -47,7 +53,10 @@
    "en": "Age six is when we start learning letters. Understand each step and your teacher will be happy.",
    "hoi": "Học thế nào để thầy cô vui?",
    "dung": "Học đến đâu hiểu đến đó.",
-   "sai": "Học qua loa cho xong."
+   "sai": "Học qua loa cho xong.",
+   "hoiEn": "How do you study to make your teacher happy?",
+   "dungEn": "I make sure I understand each step.",
+   "saiEn": "I rush through it just to finish."
   },
   {
    "so": 4,
@@ -63,7 +72,10 @@
    "en": "People are special because we can think, love and write.",
    "hoi": "Con người hơn loài vật ở điểm nào?",
    "dung": "Biết suy nghĩ và yêu thương.",
-   "sai": "Chạy nhanh hơn."
+   "sai": "Chạy nhanh hơn.",
+   "hoiEn": "What makes people different from animals?",
+   "dungEn": "We can think and love.",
+   "saiEn": "We run faster."
   },
   {
    "so": 5,
@@ -79,7 +91,10 @@
    "en": "When we are small we know little, so parents and teachers guide us.",
    "hoi": "Ai dạy bảo các bạn?",
    "dung": "Cha mẹ và thầy cô.",
-   "sai": "Không ai cả."
+   "sai": "Không ai cả.",
+   "hoiEn": "Who guides you and teaches you?",
+   "dungEn": "My parents and teachers.",
+   "saiEn": "No one."
   },
   {
    "so": 6,
@@ -95,7 +110,10 @@
    "en": "With guidance we learn to respect our parents and be polite, and grow into good people.",
    "hoi": "Khi cha mẹ dạy điều hay, em làm gì?",
    "dung": "Em vâng lời và làm theo.",
-   "sai": "Em bỏ ngoài tai."
+   "sai": "Em bỏ ngoài tai.",
+   "hoiEn": "When your parents teach you something good, what do you do?",
+   "dungEn": "I listen and follow it.",
+   "saiEn": "I ignore it."
   },
   {
    "so": 7,
@@ -111,7 +129,10 @@
    "en": "Our parents gave us life, carried us and love us with all their heart.",
    "hoi": "Ai sinh ra và thương yêu các bạn?",
    "dung": "Cha và mẹ.",
-   "sai": "Con mèo."
+   "sai": "Con mèo.",
+   "hoiEn": "Who gave you life and loves you?",
+   "dungEn": "My father and mother.",
+   "saiEn": "The cat."
   },
   {
    "so": 8,
@@ -129,7 +150,10 @@
    "en": "Mom gives us warm clothes and Dad works for our food. We owe them so much.",
    "hoi": "Ăn cơm xong, em nói gì với cha mẹ?",
    "dung": "Con cảm ơn bố mẹ ạ.",
-   "sai": "Em đi chơi luôn, không nói gì."
+   "sai": "Em đi chơi luôn, không nói gì.",
+   "hoiEn": "After a meal, what do you say to your parents?",
+   "dungEn": "Thank you, Mom and Dad.",
+   "saiEn": "I run off to play without a word."
   },
   {
    "so": 9,
@@ -143,7 +167,10 @@
    "en": "Our parents are our two closest people.",
    "hoi": "“Hai thân” là ai?",
    "dung": "Cha và mẹ.",
-   "sai": "Hai người bạn."
+   "sai": "Hai người bạn.",
+   "hoiEn": "Who are the “two closest people” (hai thân)?",
+   "dungEn": "My father and mother.",
+   "saiEn": "Two friends."
   },
   {
    "so": 10,
@@ -159,7 +186,10 @@
    "en": "In the whole world, no one loves us more than our parents.",
    "hoi": "Ai thương các bạn nhất?",
    "dung": "Cha mẹ.",
-   "sai": "Người lạ."
+   "sai": "Người lạ.",
+   "hoiEn": "Who loves you the most?",
+   "dungEn": "My parents.",
+   "saiEn": "A stranger."
   },
   {
    "so": 11,
@@ -175,7 +205,10 @@
    "en": "Being grateful to our parents means respecting them: obey, be polite, study hard.",
    "hoi": "Hiếu thảo là làm gì?",
    "dung": "Vâng lời và giúp đỡ cha mẹ.",
-   "sai": "Cãi lại cha mẹ."
+   "sai": "Cãi lại cha mẹ.",
+   "hoiEn": "What does it mean to respect your parents?",
+   "dungEn": "To listen to them and help them.",
+   "saiEn": "To talk back to them."
   },
   {
    "so": 12,
@@ -191,7 +224,10 @@
    "en": "Wherever we go, we think of our parents so they don't worry.",
    "hoi": "Trước khi sang nhà bạn chơi, em làm gì?",
    "dung": "Em xin phép bố mẹ.",
-   "sai": "Em đi luôn không nói."
+   "sai": "Em đi luôn không nói.",
+   "hoiEn": "Before going to a friend's house, what do you do?",
+   "dungEn": "I ask my parents first.",
+   "saiEn": "I just leave without telling anyone."
   },
   {
    "so": 13,
@@ -207,7 +243,10 @@
    "en": "With our parents' care, we are happy at home and everywhere.",
    "hoi": "Nhờ ai mà các bạn được vui vẻ?",
    "dung": "Nhờ cha mẹ chăm lo.",
-   "sai": "Nhờ đồ chơi thôi."
+   "sai": "Nhờ đồ chơi thôi.",
+   "hoiEn": "Who makes your happy life possible?",
+   "dungEn": "My parents, who take care of me.",
+   "saiEn": "Only my toys."
   },
   {
    "so": 14,
@@ -223,7 +262,10 @@
    "en": "Mom loves us, so we should not whine or nag for things.",
    "hoi": "Mẹ chưa mua đồ chơi, em làm gì?",
    "dung": "Em ngoan, không mè nheo.",
-   "sai": "Em khóc ăn vạ."
+   "sai": "Em khóc ăn vạ.",
+   "hoiEn": "Mom hasn't bought you a toy yet. What do you do?",
+   "dungEn": "I stay calm and don't whine.",
+   "saiEn": "I cry and throw a tantrum."
   },
   {
    "so": 15,
@@ -239,7 +281,10 @@
    "en": "At school be good. Making trouble makes our parents sad.",
    "hoi": "Ở lớp, em làm gì?",
    "dung": "Em nghe lời cô, hoà thuận với bạn.",
-   "sai": "Em trêu chọc bạn."
+   "sai": "Em trêu chọc bạn.",
+   "hoiEn": "What do you do at school?",
+   "dungEn": "I listen to the teacher and get along with friends.",
+   "saiEn": "I tease my friends."
   },
   {
    "so": 16,
@@ -255,7 +300,10 @@
    "en": "Mom always wants our food to be tasty and clean.",
    "hoi": "Trước khi ăn, em làm gì?",
    "dung": "Em rửa tay sạch sẽ.",
-   "sai": "Em ăn luôn, tay bẩn cũng được."
+   "sai": "Em ăn luôn, tay bẩn cũng được.",
+   "hoiEn": "What do you do before eating?",
+   "dungEn": "I wash my hands well.",
+   "saiEn": "I just eat, even with dirty hands."
   },
   {
    "so": 17,
@@ -271,7 +319,10 @@
    "en": "When we are sick, Mom looks after us with medicine and care.",
    "hoi": "Khi mẹ chăm mình lúc ốm, em nói gì?",
    "dung": "Con cảm ơn mẹ ạ.",
-   "sai": "Em không nói gì."
+   "sai": "Em không nói gì.",
+   "hoiEn": "Mom took care of you when you were sick. What do you say?",
+   "dungEn": "Thank you, Mom.",
+   "saiEn": "I say nothing."
   },
   {
    "so": 18,
@@ -287,7 +338,10 @@
    "en": "Remembering Mom's love, we eat clean food on time so we stay healthy.",
    "hoi": "Em nên ăn uống thế nào?",
    "dung": "Sạch sẽ và đúng giờ.",
-   "sai": "Ăn quà vặt bừa bãi."
+   "sai": "Ăn quà vặt bừa bãi.",
+   "hoiEn": "How should you eat?",
+   "dungEn": "Clean food, at regular times.",
+   "saiEn": "Snacks anytime, anywhere."
   },
   {
    "so": 19,
@@ -303,7 +357,10 @@
    "en": "Brothers and sisters are born of the same parents.",
    "hoi": "Anh chị em ruột là ai?",
    "dung": "Người cùng cha mẹ sinh ra.",
-   "sai": "Bạn cùng lớp."
+   "sai": "Bạn cùng lớp.",
+   "hoiEn": "Who are your brothers and sisters?",
+   "dungEn": "Children of the same parents.",
+   "saiEn": "My classmates."
   },
   {
    "so": 20,
@@ -319,7 +376,10 @@
    "en": "Siblings are as close as hands and feet, so love each other and don't be jealous.",
    "hoi": "Em có món đồ chơi mới, em làm gì?",
    "dung": "Em cho anh chị em chơi cùng.",
-   "sai": "Em giấu đi, không cho ai."
+   "sai": "Em giấu đi, không cho ai.",
+   "hoiEn": "You have a new toy. What do you do?",
+   "dungEn": "I share it with my brothers and sisters.",
+   "saiEn": "I hide it and share with no one."
   },
   {
    "so": 21,
@@ -335,7 +395,10 @@
    "en": "With older siblings, love comes first, then respect.",
    "hoi": "Em nói với chị thế nào?",
    "dung": "Em nói lễ phép, nhẹ nhàng.",
-   "sai": "Em nói trống không."
+   "sai": "Em nói trống không.",
+   "hoiEn": "How do you speak to your older sister?",
+   "dungEn": "I speak politely and gently.",
+   "saiEn": "I speak rudely, without “dạ”."
   },
   {
    "so": 22,
@@ -351,7 +414,10 @@
    "en": "Aunts and uncles are our close family.",
    "hoi": "Bác, chú, cô, dì là ai?",
    "dung": "Họ hàng ruột thịt.",
-   "sai": "Người lạ."
+   "sai": "Người lạ.",
+   "hoiEn": "Who are your aunts and uncles?",
+   "dungEn": "My close family.",
+   "saiEn": "Strangers."
   },
   {
    "so": 23,
@@ -367,7 +433,10 @@
    "en": "Respect older people and be kind to younger ones.",
    "hoi": "Có em bé muốn chơi cùng, em làm gì?",
    "dung": "Em nhường em bé.",
-   "sai": "Em giành lấy đồ chơi."
+   "sai": "Em giành lấy đồ chơi.",
+   "hoiEn": "A little child wants to play too. What do you do?",
+   "dungEn": "I let the little one go first.",
+   "saiEn": "I grab the toy away."
   },
   {
    "so": 24,
@@ -383,7 +452,10 @@
    "en": "Greet adults politely, arms folded, and answer with “dạ”.",
    "hoi": "Gặp bác hàng xóm, em làm gì?",
    "dung": "Em khoanh tay chào bác.",
-   "sai": "Em đi qua không chào."
+   "sai": "Em đi qua không chào.",
+   "hoiEn": "You meet an older neighbour. What do you do?",
+   "dungEn": "I fold my arms and greet them.",
+   "saiEn": "I walk past without a greeting."
   },
   {
    "so": 25,
@@ -401,7 +473,10 @@
    "en": "Our father's side of the family is called họ nội.",
    "hoi": "Bác và chú thuộc họ nào?",
    "dung": "Họ nội, bên cha.",
-   "sai": "Họ ngoại, bên mẹ."
+   "sai": "Họ ngoại, bên mẹ.",
+   "hoiEn": "Which side of the family are bác and chú on?",
+   "dungEn": "Father's side (họ nội).",
+   "saiEn": "Mother's side (họ ngoại)."
   },
   {
    "so": 26,
@@ -415,7 +490,10 @@
    "en": "Our mother's brothers and sisters belong to họ ngoại.",
    "hoi": "Cậu và dì thuộc họ nào?",
    "dung": "Họ ngoại, bên mẹ.",
-   "sai": "Họ nội, bên cha."
+   "sai": "Họ nội, bên cha.",
+   "hoiEn": "Which side of the family are cậu and dì on?",
+   "dungEn": "Mother's side (họ ngoại).",
+   "saiEn": "Father's side (họ nội)."
   },
   {
    "so": 27,
@@ -431,7 +509,10 @@
    "en": "First we learn our close family. We'll learn distant relatives later.",
    "hoi": "Em nên học tên người thân nào trước?",
    "dung": "Người thân gần trong nhà.",
-   "sai": "Không cần học ai."
+   "sai": "Không cần học ai.",
+   "hoiEn": "Whose names should you learn first?",
+   "dungEn": "My close family at home.",
+   "saiEn": "No one's."
   },
   {
    "so": 28,
@@ -447,7 +528,10 @@
    "en": "We respect all older relatives, whether we know them well or not.",
    "hoi": "Gặp người lớn trong họ lần đầu, em làm gì?",
    "dung": "Em lễ phép chào hỏi.",
-   "sai": "Em trốn đi."
+   "sai": "Em trốn đi.",
+   "hoiEn": "Meeting an older relative for the first time, what do you do?",
+   "dungEn": "I greet them politely.",
+   "saiEn": "I hide."
   },
   {
    "so": 29,
@@ -463,7 +547,10 @@
    "en": "When guests visit, don't run around. Take gifts with both hands and say thank you.",
    "hoi": "Khách cho quà, em làm gì?",
    "dung": "Em nhận bằng hai tay và cảm ơn.",
-   "sai": "Em giật lấy rồi chạy đi."
+   "sai": "Em giật lấy rồi chạy đi.",
+   "hoiEn": "A guest gives you a gift. What do you do?",
+   "dungEn": "I take it with both hands and say thank you.",
+   "saiEn": "I grab it and run away."
   },
   {
    "so": 30,
@@ -479,7 +566,10 @@
    "en": "When grandparents call, answer “dạ” politely. Never be rude at home.",
    "hoi": "Bà gọi, em trả lời thế nào?",
    "dung": "Dạ, bà gọi cháu ạ.",
-   "sai": "Gì đấy?"
+   "sai": "Gì đấy?",
+   "hoiEn": "Grandma calls you. How do you answer?",
+   "dungEn": "“Dạ, yes, Grandma?”",
+   "saiEn": "“What?”"
   },
   {
    "so": 31,
@@ -495,7 +585,10 @@
    "en": "Kids love to play, but to grow up capable we must study hard.",
    "hoi": "Đến giờ học bài, em làm gì?",
    "dung": "Em ngồi vào bàn học.",
-   "sai": "Em xem phim tiếp."
+   "sai": "Em xem phim tiếp.",
+   "hoiEn": "It's time to study. What do you do?",
+   "dungEn": "I sit down at my desk.",
+   "saiEn": "I keep watching TV."
   },
   {
    "so": 32,
@@ -511,7 +604,10 @@
    "en": "Keep your eyes on the book. Don't give up when it gets hard.",
    "hoi": "Bài khó quá, em làm gì?",
    "dung": "Em cố gắng, hỏi cô khi cần.",
-   "sai": "Em bỏ dở, không làm nữa."
+   "sai": "Em bỏ dở, không làm nữa.",
+   "hoiEn": "The work is very hard. What do you do?",
+   "dungEn": "I keep trying and ask the teacher when I need to.",
+   "saiEn": "I give up halfway."
   },
   {
    "so": 33,
@@ -527,7 +623,10 @@
    "en": "Learning with friends helps, and respecting teachers helps us learn fast.",
    "hoi": "Gặp cô giáo ở cổng trường, em làm gì?",
    "dung": "Em khoanh tay chào cô.",
-   "sai": "Em quay mặt đi."
+   "sai": "Em quay mặt đi.",
+   "hoiEn": "You see your teacher at the school gate. What do you do?",
+   "dungEn": "I fold my arms and greet her.",
+   "saiEn": "I turn away."
   },
   {
    "so": 34,
@@ -545,7 +644,10 @@
    "en": "Stay healthy: don't eat unripe fruit or drink unboiled water.",
    "hoi": "Em khát nước, em uống gì?",
    "dung": "Nước đã đun sôi để nguội.",
-   "sai": "Nước lã chưa đun."
+   "sai": "Nước lã chưa đun.",
+   "hoiEn": "You are thirsty. What do you drink?",
+   "dungEn": "Water that has been boiled and cooled.",
+   "saiEn": "Unboiled water."
   },
   {
    "so": 35,
@@ -561,7 +663,10 @@
    "en": "Wash your clothes and your face every day.",
    "hoi": "Buổi sáng ngủ dậy, em làm gì?",
    "dung": "Em rửa mặt, đánh răng.",
-   "sai": "Em để nguyên mặt đi học."
+   "sai": "Em để nguyên mặt đi học.",
+   "hoiEn": "When you wake up in the morning, what do you do?",
+   "dungEn": "I wash my face and brush my teeth.",
+   "saiEn": "I go to school without washing."
   },
   {
    "so": 36,
@@ -575,7 +680,10 @@
    "en": "In hot summer we must keep extra clean.",
    "hoi": "Mùa hè, em làm gì cho sạch sẽ?",
    "dung": "Em tắm rửa, ăn đồ sạch.",
-   "sai": "Em ăn đồ để lâu ngoài trời."
+   "sai": "Em ăn đồ để lâu ngoài trời.",
+   "hoiEn": "In summer, how do you stay clean?",
+   "dungEn": "I bathe and eat clean food.",
+   "saiEn": "I eat food left out for a long time."
   },
   {
    "so": 37,
@@ -593,7 +701,10 @@
    "en": "There are many animals: deer live in forests, dogs guard our homes.",
    "hoi": "Con vật nào được nuôi để giữ nhà?",
    "dung": "Con chó.",
-   "sai": "Con hươu."
+   "sai": "Con hươu.",
+   "hoiEn": "Which animal is kept to guard the house?",
+   "dungEn": "The dog.",
+   "saiEn": "The deer."
   },
   {
    "so": 38,
@@ -609,7 +720,10 @@
    "en": "Soft-shell turtles are cold-blooded. Pigeons are birds with wings.",
    "hoi": "Con vật nào biết bay?",
    "dung": "Chim bồ câu.",
-   "sai": "Con ba ba."
+   "sai": "Con ba ba.",
+   "hoiEn": "Which animal can fly?",
+   "dungEn": "The pigeon.",
+   "saiEn": "The soft-shell turtle."
   },
   {
    "so": 39,
@@ -623,7 +737,10 @@
    "en": "Hairy caterpillars can sting. Never touch them.",
    "hoi": "Thấy con sâu róm, em làm gì?",
    "dung": "Em không chạm vào.",
-   "sai": "Em cầm lên chơi."
+   "sai": "Em cầm lên chơi.",
+   "hoiEn": "You see a hairy caterpillar. What do you do?",
+   "dungEn": "I don't touch it.",
+   "saiEn": "I pick it up to play."
   },
   {
    "so": 40,
@@ -639,7 +756,10 @@
    "en": "There are many kinds of plants. Look closely and you can tell them apart.",
    "hoi": "Muốn biết tên cây, em làm gì?",
    "dung": "Em quan sát kỹ và hỏi người lớn.",
-   "sai": "Em bẻ cành cho biết."
+   "sai": "Em bẻ cành cho biết.",
+   "hoiEn": "You want to know the name of a plant. What do you do?",
+   "dungEn": "I look closely and ask an adult.",
+   "saiEn": "I break off a branch."
   },
   {
    "so": 41,
@@ -655,7 +775,10 @@
    "en": "Jackfruit trees have big branches; rice and grass stems have joints.",
    "hoi": "Cây nào thân có từng đốt?",
    "dung": "Cây lúa.",
-   "sai": "Cây mít."
+   "sai": "Cây mít.",
+   "hoiEn": "Which plant has a stem with joints?",
+   "dungEn": "Rice.",
+   "saiEn": "The jackfruit tree."
   },
   {
    "so": 42,
@@ -671,7 +794,10 @@
    "en": "The inside of plants differs too. We'll learn more as we grow.",
    "hoi": "Muốn biết thêm về cây, em làm gì?",
    "dung": "Em chăm học, đọc sách.",
-   "sai": "Em không cần biết."
+   "sai": "Em không cần biết.",
+   "hoiEn": "You want to learn more about plants. What do you do?",
+   "dungEn": "I study and read books.",
+   "saiEn": "I don't need to know."
   },
   {
    "so": 43,
@@ -689,7 +815,10 @@
    "en": "A stone isn't alive and doesn't eat. It stays still unless moved.",
    "hoi": "Hòn đá có sống không?",
    "dung": "Không, hòn đá không sống.",
-   "sai": "Có, hòn đá biết ăn."
+   "sai": "Có, hòn đá biết ăn.",
+   "hoiEn": "Is a stone alive?",
+   "dungEn": "No, a stone is not alive.",
+   "saiEn": "Yes, a stone can eat."
   },
   {
    "so": 44,
@@ -705,7 +834,10 @@
    "en": "Pebbles, stones, pottery shards and clay are not alive.",
    "hoi": "Vật nào không sống?",
    "dung": "Đá cuội.",
-   "sai": "Con chim."
+   "sai": "Con chim.",
+   "hoiEn": "Which thing is not alive?",
+   "dungEn": "A pebble.",
+   "saiEn": "A bird."
   },
   {
    "so": 45,
@@ -719,7 +851,10 @@
    "en": "Long ago, people grouped rocks and soil as minerals.",
    "hoi": "Đất đá thuộc loài nào?",
    "dung": "Loài kim.",
-   "sai": "Loài cây."
+   "sai": "Loài cây.",
+   "hoiEn": "Which group do soil and rocks belong to?",
+   "dungEn": "Minerals.",
+   "saiEn": "Plants."
   },
   {
    "so": 46,
@@ -737,7 +872,10 @@
    "en": "Iron and copper come from the ground and are made into tools.",
    "hoi": "Cái nồi thường làm bằng gì?",
    "dung": "Bằng kim loại.",
-   "sai": "Bằng lá cây."
+   "sai": "Bằng lá cây.",
+   "hoiEn": "What is a cooking pot usually made of?",
+   "dungEn": "Metal.",
+   "saiEn": "Leaves."
   },
   {
    "so": 47,
@@ -753,7 +891,10 @@
    "en": "Gold and silver are precious and were once made into coins.",
    "hoi": "Ngày xưa người ta đúc tiền bằng gì?",
    "dung": "Bằng vàng, bạc.",
-   "sai": "Bằng giấy vụn."
+   "sai": "Bằng giấy vụn.",
+   "hoiEn": "What were coins made of long ago?",
+   "dungEn": "Gold and silver.",
+   "saiEn": "Scrap paper."
   },
   {
    "so": 48,
@@ -767,7 +908,10 @@
    "en": "Having much money makes you rich, but it takes hard work.",
    "hoi": "Muốn có của cải, người ta phải làm gì?",
    "dung": "Chăm chỉ làm việc.",
-   "sai": "Ngồi chơi cả ngày."
+   "sai": "Ngồi chơi cả ngày.",
+   "hoiEn": "What must people do to have wealth?",
+   "dungEn": "Work hard.",
+   "saiEn": "Sit and play all day."
   },
   {
    "so": 49,
@@ -783,7 +927,10 @@
    "en": "Vietnamese people descend from Lạc Long Quân and Âu Cơ. Our country is Việt Nam.",
    "hoi": "Nước ta tên là gì?",
    "dung": "Việt Nam.",
-   "sai": "Đông Dương."
+   "sai": "Đông Dương.",
+   "hoiEn": "What is the name of our country?",
+   "dungEn": "Việt Nam.",
+   "saiEn": "Indochina."
   },
   {
    "so": 50,
@@ -801,7 +948,10 @@
    "en": "Our country has 4,000 years of history. North and South are one land.",
    "hoi": "Miền Bắc và miền Nam là mấy nước?",
    "dung": "Một nước Việt Nam.",
-   "sai": "Hai nước khác nhau."
+   "sai": "Hai nước khác nhau.",
+   "hoiEn": "How many countries are the North and the South?",
+   "dungEn": "One country, Việt Nam.",
+   "saiEn": "Two different countries."
   },
   {
    "so": 51,
@@ -815,7 +965,10 @@
    "en": "Laos, Cambodia and Vietnam are neighbours.",
    "hoi": "Nước nào là láng giềng của Việt Nam?",
    "dung": "Lào.",
-   "sai": "Canada."
+   "sai": "Canada.",
+   "hoiEn": "Which country is Việt Nam's neighbour?",
+   "dungEn": "Laos.",
+   "saiEn": "Canada."
   },
   {
    "so": 52,
@@ -833,7 +986,10 @@
    "en": "Learn our language to grow your mind. To succeed, work hard.",
    "hoi": "Học chữ Việt giúp em điều gì?",
    "dung": "Trí óc mở mang.",
-   "sai": "Không giúp gì."
+   "sai": "Không giúp gì.",
+   "hoiEn": "How does learning Vietnamese help you?",
+   "dungEn": "It opens my mind.",
+   "saiEn": "It doesn't help at all."
   },
   {
    "so": 53,
@@ -849,7 +1005,10 @@
    "en": "Don't be lazy. Our country needs capable people.",
    "hoi": "Em muốn trở thành người thế nào?",
    "dung": "Người chăm chỉ, giỏi giang.",
-   "sai": "Người lười biếng."
+   "sai": "Người lười biếng.",
+   "hoiEn": "What kind of person do you want to be?",
+   "dungEn": "Hard-working and capable.",
+   "saiEn": "Lazy."
   },
   {
    "so": 54,
@@ -867,7 +1026,10 @@
    "en": "Study hard to help yourself and your country. Don't give up.",
    "hoi": "Gặp bài khó, em làm gì?",
    "dung": "Em kiên trì cố gắng.",
-   "sai": "Em bỏ cuộc ngay."
+   "sai": "Em bỏ cuộc ngay.",
+   "hoiEn": "When the work is hard, what do you do?",
+   "dungEn": "I keep at it.",
+   "saiEn": "I give up right away."
   },
   {
    "so": 55,
@@ -883,7 +1045,10 @@
    "en": "People are special because our minds let us care for the Earth.",
    "hoi": "Con người hơn mọi loài nhờ đâu?",
    "dung": "Nhờ có trí óc.",
-   "sai": "Nhờ có nanh vuốt."
+   "sai": "Nhờ có nanh vuốt.",
+   "hoiEn": "What makes people special among living things?",
+   "dungEn": "Our minds.",
+   "saiEn": "Fangs and claws."
   },
   {
    "so": 56,
@@ -899,7 +1064,10 @@
    "en": "Our parents gave us life and give us good food and warm clothes.",
    "hoi": "Ai cho các bạn ăn ngon, mặc ấm?",
    "dung": "Bố mẹ.",
-   "sai": "Tự nhiên mà có."
+   "sai": "Tự nhiên mà có.",
+   "hoiEn": "Who gives you good food and warm clothes?",
+   "dungEn": "My parents.",
+   "saiEn": "It all comes by itself."
   },
   {
    "so": 57,
@@ -915,7 +1083,10 @@
    "en": "We are small, yet we live so well. Why? Let's find out.",
    "hoi": "Khi chưa hiểu điều gì, em làm gì?",
    "dung": "Em hỏi bố mẹ, thầy cô.",
-   "sai": "Em bỏ qua luôn."
+   "sai": "Em bỏ qua luôn.",
+   "hoiEn": "When you don't understand something, what do you do?",
+   "dungEn": "I ask my parents or teachers.",
+   "saiEn": "I just skip it."
   },
   {
    "so": 58,
@@ -931,7 +1102,10 @@
    "en": "When you don't understand, ask your parents and teachers.",
    "hoi": "Muốn hỏi cô giáo, em làm gì?",
    "dung": "Em giơ tay rồi hỏi lễ phép.",
-   "sai": "Em nói to cắt lời cô."
+   "sai": "Em nói to cắt lời cô.",
+   "hoiEn": "You want to ask the teacher something. What do you do?",
+   "dungEn": "I raise my hand and ask politely.",
+   "saiEn": "I shout and interrupt her."
   },
   {
    "so": 59,
@@ -947,7 +1121,10 @@
    "en": "Thanks to our minds, people get wiser every day.",
    "hoi": "Mỗi ngày đi học giúp em thế nào?",
    "dung": "Mỗi ngày em khôn hơn.",
-   "sai": "Không thay đổi gì."
+   "sai": "Không thay đổi gì.",
+   "hoiEn": "How does going to school each day help you?",
+   "dungEn": "I get wiser every day.",
+   "saiEn": "Nothing changes."
   },
   {
    "so": 60,
@@ -963,7 +1140,10 @@
    "en": "People grew wiser by studying. Our ancestors worked hard to learn.",
    "hoi": "Muốn khôn lớn, em cần làm gì?",
    "dung": "Chăm chỉ học tập.",
-   "sai": "Chỉ chơi điện thoại."
+   "sai": "Chỉ chơi điện thoại.",
+   "hoiEn": "What do you need to do to grow up wise?",
+   "dungEn": "Study hard.",
+   "saiEn": "Just play on the phone."
   },
   {
    "so": 61,
@@ -979,7 +1159,10 @@
    "en": "Learning grows both our skills and our good character.",
    "hoi": "Học giúp em giỏi điều gì?",
    "dung": "Giỏi chữ và ngoan hơn.",
-   "sai": "Chỉ để được điểm cao."
+   "sai": "Chỉ để được điểm cao.",
+   "hoiEn": "What does learning help you get better at?",
+   "dungEn": "Reading and writing, and good manners.",
+   "saiEn": "Only getting high marks."
   },
   {
    "so": 62,
@@ -995,7 +1178,10 @@
    "en": "Thanks to our ancestors' learning, we live well today.",
    "hoi": "Nhờ ai mà các bạn sống sung sướng?",
    "dung": "Nhờ ông cha đi trước.",
-   "sai": "Nhờ may mắn."
+   "sai": "Nhờ may mắn.",
+   "hoiEn": "Who made your good life possible?",
+   "dungEn": "Our ancestors who came before.",
+   "saiEn": "Good luck."
   },
   {
    "so": 63,
@@ -1011,7 +1197,10 @@
    "en": "Our ancestors were like people who dug wells and planted trees for us.",
    "hoi": "Em nhớ ơn ai đã đi trước?",
    "dung": "Ông bà, tổ tiên.",
-   "sai": "Không cần nhớ ơn."
+   "sai": "Không cần nhớ ơn.",
+   "hoiEn": "Who do you remember with gratitude?",
+   "dungEn": "My grandparents and ancestors.",
+   "saiEn": "No one needs thanks."
   },
   {
    "so": 64,
@@ -1027,7 +1216,10 @@
    "en": "When you drink water, remember its source: be grateful to those who came before.",
    "hoi": "Ngày giỗ ông bà, em làm gì?",
    "dung": "Em thắp hương, nhớ ơn ông bà.",
-   "sai": "Em mải chơi, không để ý."
+   "sai": "Em mải chơi, không để ý.",
+   "hoiEn": "On a grandparent's memorial day, what do you do?",
+   "dungEn": "I light incense and remember them with gratitude.",
+   "saiEn": "I keep playing and pay no attention."
   },
   {
    "so": 65,
@@ -1043,7 +1235,10 @@
    "en": "Learning is a gift from our ancestors. Let's make it even better.",
    "hoi": "Em làm gì để giữ gìn sự học?",
    "dung": "Em chăm học mỗi ngày.",
-   "sai": "Em bỏ học."
+   "sai": "Em bỏ học.",
+   "hoiEn": "What do you do to keep up your learning?",
+   "dungEn": "I study every day.",
+   "saiEn": "I quit school."
   },
   {
    "so": 66,
@@ -1059,7 +1254,10 @@
    "en": "While young, learn what is right early.",
    "hoi": "Khi nào nên học điều hay?",
    "dung": "Từ khi còn nhỏ.",
-   "sai": "Đợi lớn rồi mới học."
+   "sai": "Đợi lớn rồi mới học.",
+   "hoiEn": "When should you learn good things?",
+   "dungEn": "From a young age.",
+   "saiEn": "Wait until I'm older."
   },
   {
    "so": 67,
@@ -1075,7 +1273,10 @@
    "en": "Our parents, our “two closest people”, gave us life.",
    "hoi": "Ai sinh ra các bạn?",
    "dung": "Cha mẹ.",
-   "sai": "Bạn bè."
+   "sai": "Bạn bè.",
+   "hoiEn": "Who gave you life?",
+   "dungEn": "My parents.",
+   "saiEn": "My friends."
   },
   {
    "so": 68,
@@ -1091,7 +1292,10 @@
    "en": "When we were born, Mom felt pain, worry and great joy.",
    "hoi": "Sinh nhật, em nói gì với mẹ?",
    "dung": "Con cảm ơn mẹ đã sinh ra con.",
-   "sai": "Em chỉ đòi quà."
+   "sai": "Em chỉ đòi quà.",
+   "hoiEn": "On your birthday, what do you say to Mom?",
+   "dungEn": "Thank you, Mom, for giving me life.",
+   "saiEn": "I only ask for presents."
   },
   {
    "so": 69,
@@ -1107,7 +1311,10 @@
    "en": "In our first three years, Mom worried over every little thing.",
    "hoi": "Mẹ chăm mình từ bé, em làm gì?",
    "dung": "Em ngoan để mẹ đỡ lo.",
-   "sai": "Em làm mẹ thêm mệt."
+   "sai": "Em làm mẹ thêm mệt.",
+   "hoiEn": "Mom has cared for you since you were a baby. What do you do?",
+   "dungEn": "I behave well so Mom worries less.",
+   "saiEn": "I make Mom more tired."
   },
   {
    "so": 70,
@@ -1123,7 +1330,10 @@
    "en": "Mom puts us first, even going cold so we stay warm.",
    "hoi": "Mẹ đi làm về mệt, em làm gì?",
    "dung": "Em lấy nước mời mẹ.",
-   "sai": "Em đòi mẹ chơi cùng ngay."
+   "sai": "Em đòi mẹ chơi cùng ngay.",
+   "hoiEn": "Mom comes home tired from work. What do you do?",
+   "dungEn": "I bring her a glass of water.",
+   "saiEn": "I make her play with me right away."
   },
   {
    "so": 71,
@@ -1139,7 +1349,10 @@
    "en": "A mother's love is too big to measure.",
    "hoi": "Em thể hiện tình yêu với mẹ thế nào?",
    "dung": "Em ôm mẹ và nói con thương mẹ.",
-   "sai": "Em không nói gì cả."
+   "sai": "Em không nói gì cả.",
+   "hoiEn": "How do you show your love for Mom?",
+   "dungEn": "I hug her and say “I love you, Mom.”",
+   "saiEn": "I say nothing at all."
   },
   {
    "so": 72,
@@ -1155,7 +1368,10 @@
    "en": "When we fall, Mom hurts too. We are part of her.",
    "hoi": "Em đi chơi thế nào để mẹ yên tâm?",
    "dung": "Em chơi cẩn thận.",
-   "sai": "Em leo trèo nguy hiểm."
+   "sai": "Em leo trèo nguy hiểm.",
+   "hoiEn": "How do you play so Mom won't worry?",
+   "dungEn": "I play carefully.",
+   "saiEn": "I climb in dangerous places."
   },
   {
    "so": 73,
@@ -1171,7 +1387,10 @@
    "en": "Mom treasures us like gold and cares for us when we're sick.",
    "hoi": "Khi mẹ ốm, em làm gì?",
    "dung": "Em hỏi thăm và giúp mẹ.",
-   "sai": "Em vẫn đòi mẹ nấu món mình thích."
+   "sai": "Em vẫn đòi mẹ nấu món mình thích.",
+   "hoiEn": "When Mom is sick, what do you do?",
+   "dungEn": "I ask how she is and help her.",
+   "saiEn": "I still ask her to cook my favourite food."
   },
   {
    "so": 74,
@@ -1187,7 +1406,10 @@
    "en": "We are small like shrimp, but Mom's love is as wide as the sea.",
    "hoi": "Lòng mẹ được ví với gì?",
    "dung": "Sông biển.",
-   "sai": "Hạt cát."
+   "sai": "Hạt cát.",
+   "hoiEn": "What is a mother's love compared to?",
+   "dungEn": "Rivers and seas.",
+   "saiEn": "A grain of sand."
   },
   {
    "so": 75,
@@ -1203,7 +1425,10 @@
    "en": "Parents' love is deeper than the sea. They hope we grow up well.",
    "hoi": "Cha mẹ mong điều gì cho em?",
    "dung": "Em lớn lên tốt đẹp.",
-   "sai": "Em lười học."
+   "sai": "Em lười học.",
+   "hoiEn": "What do parents hope for you?",
+   "dungEn": "That I grow up well.",
+   "saiEn": "That I stay lazy."
   },
   {
    "so": 76,
@@ -1219,7 +1444,10 @@
    "en": "We are like young rice. Our parents hope we will flourish.",
    "hoi": "Lúa non cần gì để lớn?",
    "dung": "Được chăm sóc mỗi ngày.",
-   "sai": "Bị bỏ mặc."
+   "sai": "Bị bỏ mặc.",
+   "hoiEn": "What do young rice plants need to grow?",
+   "dungEn": "Care every day.",
+   "saiEn": "To be left alone."
   },
   {
    "so": 77,
@@ -1235,7 +1463,10 @@
    "en": "We are like baby birds. Our parents hope we will fly high.",
    "hoi": "Muốn “bay cao” như chim, em cần làm gì?",
    "dung": "Chăm học, chăm ngoan.",
-   "sai": "Ngủ cả ngày."
+   "sai": "Ngủ cả ngày.",
+   "hoiEn": "To “fly high” like a bird, what do you need to do?",
+   "dungEn": "Study hard and be good.",
+   "saiEn": "Sleep all day."
   },
   {
    "so": 78,
@@ -1251,7 +1482,10 @@
    "en": "Our parents buy our school things so we can learn and grow.",
    "hoi": "Em giữ đồ dùng học tập thế nào?",
    "dung": "Em giữ gìn cẩn thận.",
-   "sai": "Em làm mất, làm hỏng."
+   "sai": "Em làm mất, làm hỏng.",
+   "hoiEn": "How do you take care of your school things?",
+   "dungEn": "I look after them carefully.",
+   "saiEn": "I lose them or break them."
   },
   {
    "so": 79,
@@ -1267,7 +1501,10 @@
    "en": "Our parents work so hard so we can go to school.",
    "hoi": "Biết cha mẹ vất vả, em làm gì?",
    "dung": "Em chăm học cho cha mẹ vui.",
-   "sai": "Em trốn học."
+   "sai": "Em trốn học.",
+   "hoiEn": "You know your parents work hard. What do you do?",
+   "dungEn": "I study hard to make them happy.",
+   "saiEn": "I skip school."
   },
   {
    "so": 80,
@@ -1283,7 +1520,10 @@
    "en": "Parents raise us; teachers teach us.",
    "hoi": "Ai có công dạy dỗ các bạn?",
    "dung": "Thầy cô.",
-   "sai": "Cái tivi."
+   "sai": "Cái tivi.",
+   "hoiEn": "Who teaches you and helps you learn?",
+   "dungEn": "My teachers.",
+   "saiEn": "The TV."
   },
   {
    "so": 81,
@@ -1299,7 +1539,10 @@
    "en": "What do we learn first? How to treat people well.",
    "hoi": "“Tiên học lễ” nghĩa là gì?",
    "dung": "Học lễ phép trước.",
-   "sai": "Học chơi trước."
+   "sai": "Học chơi trước.",
+   "hoiEn": "What does “Tiên học lễ” mean?",
+   "dungEn": "Learn good manners first.",
+   "saiEn": "Learn to play first."
   },
   {
    "so": 82,
@@ -1315,7 +1558,10 @@
    "en": "The first lesson in being a good person is respecting our parents.",
    "hoi": "Bài học đầu tiên của đạo làm người là gì?",
    "dung": "Hiếu thảo với cha mẹ.",
-   "sai": "Đòi quà thật nhiều."
+   "sai": "Đòi quà thật nhiều.",
+   "hoiEn": "What is the first lesson in being a good person?",
+   "dungEn": "Respecting my parents.",
+   "saiEn": "Asking for lots of presents."
   },
   {
    "so": 83,
@@ -1331,7 +1577,10 @@
    "en": "Filial respect means gratitude; our parents' love is as high as mountains.",
    "hoi": "Ơn cha mẹ được ví với gì?",
    "dung": "Núi cao, biển rộng.",
-   "sai": "Cái cốc nhỏ."
+   "sai": "Cái cốc nhỏ.",
+   "hoiEn": "What is our parents' love compared to?",
+   "dungEn": "High mountains and wide seas.",
+   "saiEn": "A small cup."
   },
   {
    "so": 84,
@@ -1347,7 +1596,10 @@
    "en": "Our parents give so much; how can we ever repay them?",
    "hoi": "Em đền đáp cha mẹ bằng cách nào?",
    "dung": "Ngoan ngoãn, chăm học.",
-   "sai": "Không cần đền đáp."
+   "sai": "Không cần đền đáp.",
+   "hoiEn": "How do you repay your parents?",
+   "dungEn": "I behave well and study hard.",
+   "saiEn": "I don't need to repay them."
   },
   {
    "so": 85,
@@ -1363,7 +1615,10 @@
    "en": "Repaying our parents isn't easy; do one good thing each day.",
    "hoi": "Hôm nay em làm việc tốt gì cho cha mẹ?",
    "dung": "Em dọn đồ chơi gọn gàng.",
-   "sai": "Em bày bừa khắp nhà."
+   "sai": "Em bày bừa khắp nhà.",
+   "hoiEn": "What good thing did you do for your parents today?",
+   "dungEn": "I tidied up my toys.",
+   "saiEn": "I made a mess all over the house."
   },
   {
    "so": 86,
@@ -1379,7 +1634,10 @@
    "en": "We are still small, so let's follow what our teachers teach.",
    "hoi": "Cô dặn làm bài tập, em làm gì?",
    "dung": "Em làm bài đầy đủ.",
-   "sai": "Em quên luôn."
+   "sai": "Em quên luôn.",
+   "hoiEn": "The teacher gives you homework. What do you do?",
+   "dungEn": "I do all of it.",
+   "saiEn": "I forget about it."
   },
   {
    "so": 87,
@@ -1395,7 +1653,10 @@
    "en": "Our hearts are small like grass, but we want to repay our parents' warm love.",
    "hoi": "Em làm gì để cha mẹ vui?",
    "dung": "Em giúp việc nhà nhỏ.",
-   "sai": "Em giận dỗi."
+   "sai": "Em giận dỗi.",
+   "hoiEn": "What do you do to make your parents happy?",
+   "dungEn": "I help with small chores.",
+   "saiEn": "I sulk."
   },
   {
    "so": 88,
@@ -1411,7 +1672,10 @@
    "en": "Parents are like spring, children like grass; together we thrive.",
    "hoi": "Cả nhà vui khi nào?",
    "dung": "Khi mọi người thương nhau.",
-   "sai": "Khi cãi nhau."
+   "sai": "Khi cãi nhau.",
+   "hoiEn": "When is the whole family happy?",
+   "dungEn": "When everyone loves each other.",
+   "saiEn": "When we argue."
   },
   {
    "so": 89,
@@ -1427,7 +1691,10 @@
    "en": "Even while playing, we think of ways to make our parents happy.",
    "hoi": "Chơi xong, em làm gì?",
    "dung": "Em cất đồ chơi gọn gàng.",
-   "sai": "Em để bừa ra sàn."
+   "sai": "Em để bừa ra sàn.",
+   "hoiEn": "When you finish playing, what do you do?",
+   "dungEn": "I put my toys away neatly.",
+   "saiEn": "I leave them all over the floor."
   },
   {
    "so": 90,
@@ -1443,7 +1710,10 @@
    "en": "When Dad worries, love him. When Mom is sad, don't bother her.",
    "hoi": "Thấy mẹ mệt, em làm gì?",
    "dung": "Em chơi nhẹ nhàng, không quấy.",
-   "sai": "Em làm ồn đòi mẹ."
+   "sai": "Em làm ồn đòi mẹ.",
+   "hoiEn": "You see that Mom is tired. What do you do?",
+   "dungEn": "I play quietly and don't bother her.",
+   "saiEn": "I make noise and pester her."
   },
   {
    "so": 91,
@@ -1459,7 +1729,10 @@
    "en": "Think of your parents: take care of your clothes and don't wander far.",
    "hoi": "Đi chơi với bạn, em làm gì?",
    "dung": "Em chơi gần nhà, về đúng giờ.",
-   "sai": "Em đi thật xa không báo."
+   "sai": "Em đi thật xa không báo.",
+   "hoiEn": "When you go out with friends, what do you do?",
+   "dungEn": "I play near home and come back on time.",
+   "saiEn": "I go far away without telling anyone."
   },
   {
    "so": 92,
@@ -1475,7 +1748,10 @@
    "en": "Our bodies come from our parents; stay safe and don't climb high.",
    "hoi": "Trời nắng to, em làm gì?",
    "dung": "Em đội mũ, chơi trong bóng râm.",
-   "sai": "Em chạy ngoài nắng cả buổi."
+   "sai": "Em chạy ngoài nắng cả buổi.",
+   "hoiEn": "The sun is very hot. What do you do?",
+   "dungEn": "I wear a hat and play in the shade.",
+   "saiEn": "I run in the sun all day."
   },
   {
    "so": 93,
@@ -1491,7 +1767,10 @@
    "en": "When parents ask for help, answer “dạ” cheerfully and do it.",
    "hoi": "Mẹ nhờ lấy đồ, em làm gì?",
    "dung": "Em “dạ” và lấy ngay.",
-   "sai": "Em làm như không nghe."
+   "sai": "Em làm như không nghe.",
+   "hoiEn": "Mom asks you to fetch something. What do you do?",
+   "dungEn": "I say “dạ” and get it right away.",
+   "saiEn": "I pretend I didn't hear."
   },
   {
    "so": 94,
@@ -1507,7 +1786,10 @@
    "en": "Filial respect is as wide as the sea; we hope to fulfil it as we grow.",
    "hoi": "Lớn lên, em muốn làm gì cho cha mẹ?",
    "dung": "Chăm sóc cha mẹ.",
-   "sai": "Bỏ mặc cha mẹ."
+   "sai": "Bỏ mặc cha mẹ.",
+   "hoiEn": "When you grow up, what do you want to do for your parents?",
+   "dungEn": "Take care of them.",
+   "saiEn": "Leave them alone."
   },
   {
    "so": 95,
@@ -1523,7 +1805,10 @@
    "en": "Loving our parents means loving our siblings too.",
    "hoi": "Em đối xử với anh chị em thế nào?",
    "dung": "Thương yêu, nhường nhịn.",
-   "sai": "Tranh giành, cãi nhau."
+   "sai": "Tranh giành, cãi nhau.",
+   "hoiEn": "How do you treat your brothers and sisters?",
+   "dungEn": "With love, and I let them go first.",
+   "saiEn": "I fight and argue with them."
   },
   {
    "so": 96,
@@ -1539,7 +1824,10 @@
    "en": "Siblings share the same blood; when one hurts, the other does too.",
    "hoi": "Em của em bị ngã, em làm gì?",
    "dung": "Em đỡ em dậy, hỏi han.",
-   "sai": "Em đứng cười."
+   "sai": "Em đứng cười.",
+   "hoiEn": "Your little brother or sister falls. What do you do?",
+   "dungEn": "I help them up and ask if they're OK.",
+   "saiEn": "I stand there laughing."
   },
   {
    "so": 97,
@@ -1555,7 +1843,10 @@
    "en": "Siblings aren't strangers; love one another.",
    "hoi": "Anh chị em là người thế nào với em?",
    "dung": "Người thân ruột thịt.",
-   "sai": "Người qua đường."
+   "sai": "Người qua đường.",
+   "hoiEn": "Who are your brothers and sisters to you?",
+   "dungEn": "My own family.",
+   "saiEn": "Strangers passing by."
   },
   {
    "so": 98,
@@ -1571,7 +1862,10 @@
    "en": "Siblings who love each other share food and clothes.",
    "hoi": "Còn một cái bánh, em làm gì?",
    "dung": "Em chia cho anh chị em.",
-   "sai": "Em ăn một mình."
+   "sai": "Em ăn một mình.",
+   "hoiEn": "There is one cake left. What do you do?",
+   "dungEn": "I share it with my brothers and sisters.",
+   "saiEn": "I eat it all myself."
   },
   {
    "so": 99,
@@ -1587,7 +1881,10 @@
    "en": "Siblings are like many flowers in one pot.",
    "hoi": "Anh chị em được ví với gì?",
    "dung": "Những cành hoa trong một chậu.",
-   "sai": "Những hòn đá rời nhau."
+   "sai": "Những hòn đá rời nhau.",
+   "hoiEn": "What are brothers and sisters compared to?",
+   "dungEn": "Flowers in one pot.",
+   "saiEn": "Stones lying apart."
   },
   {
    "so": 100,
@@ -1603,7 +1900,10 @@
    "en": "Each flower has its own look and scent; so does each sibling.",
    "hoi": "Anh chị em khác tính em, em làm gì?",
    "dung": "Em tôn trọng và thương nhau.",
-   "sai": "Em chê bai."
+   "sai": "Em chê bai.",
+   "hoiEn": "Your sibling is different from you. What do you do?",
+   "dungEn": "We respect and love each other.",
+   "saiEn": "I make fun of them."
   },
   {
    "so": 101,
@@ -1619,7 +1919,10 @@
    "en": "Good flowers make the plant precious; good siblings make a happy home.",
    "hoi": "Nhà vui hơn khi nào?",
    "dung": "Khi anh chị em ngoan, hoà thuận.",
-   "sai": "Khi anh chị em giận nhau."
+   "sai": "Khi anh chị em giận nhau.",
+   "hoiEn": "When is home happier?",
+   "dungEn": "When brothers and sisters are good and get along.",
+   "saiEn": "When brothers and sisters are angry with each other."
   },
   {
    "so": 102,
@@ -1635,7 +1938,10 @@
    "en": "Siblings who get along make their parents happy.",
    "hoi": "Anh chị em cãi nhau, em làm gì?",
    "dung": "Em làm lành, nhường nhịn.",
-   "sai": "Em cãi to hơn."
+   "sai": "Em cãi to hơn.",
+   "hoiEn": "You argue with your sibling. What do you do?",
+   "dungEn": "I make up and let them go first.",
+   "saiEn": "I shout even louder."
   },
   {
    "so": 103,
@@ -1651,7 +1957,10 @@
    "en": "Grandparents gave life to our parents; we have family on both sides.",
    "hoi": "Ai sinh ra cha mẹ của các bạn?",
    "dung": "Ông bà.",
-   "sai": "Cô giáo."
+   "sai": "Cô giáo.",
+   "hoiEn": "Who gave life to your parents?",
+   "dungEn": "My grandparents.",
+   "saiEn": "The teacher."
   },
   {
    "so": 104,
@@ -1667,7 +1976,10 @@
    "en": "Aunts, uncles and cousins are all close family.",
    "hoi": "Gặp cô chú ngày Tết, em làm gì?",
    "dung": "Em chúc Tết lễ phép.",
-   "sai": "Em không chào."
+   "sai": "Em không chào.",
+   "hoiEn": "You see your aunts and uncles at Tết. What do you do?",
+   "dungEn": "I politely wish them a happy Tết.",
+   "saiEn": "I don't greet them."
   },
   {
    "so": 105,
@@ -1683,7 +1995,10 @@
    "en": "Be polite to older relatives, teachers and friends.",
    "hoi": "Đi học về, em làm gì?",
    "dung": "Em chào ông bà, cha mẹ.",
-   "sai": "Em vào phòng luôn."
+   "sai": "Em vào phòng luôn.",
+   "hoiEn": "When you come home from school, what do you do?",
+   "dungEn": "I greet my grandparents and parents.",
+   "saiEn": "I go straight to my room."
   },
   {
    "so": 106,
@@ -1699,7 +2014,10 @@
    "en": "Cleverness is a gift, but we must learn good ways to grow.",
    "hoi": "Bạn thông minh có cần học lễ không?",
    "dung": "Có, ai cũng cần học lễ.",
-   "sai": "Không cần."
+   "sai": "Không cần.",
+   "hoiEn": "Does a clever child need to learn good manners?",
+   "dungEn": "Yes, everyone needs to learn good manners.",
+   "saiEn": "No, they don't."
   },
   {
    "so": 107,
@@ -1715,7 +2033,10 @@
    "en": "Learning starts with good manners, then knowledge.",
    "hoi": "Đi học, em học những gì?",
    "dung": "Học lễ phép và học chữ.",
-   "sai": "Chỉ học chơi game."
+   "sai": "Chỉ học chơi game.",
+   "hoiEn": "What do you learn at school?",
+   "dungEn": "Good manners and reading and writing.",
+   "saiEn": "Only video games."
   },
   {
    "so": 108,
@@ -1731,7 +2052,10 @@
    "en": "When we are good, our parents are proud; when we misbehave, they are sad.",
    "hoi": "Làm sao cho cha mẹ tự hào?",
    "dung": "Ngoan ngoãn, chăm học.",
-   "sai": "Nghịch phá."
+   "sai": "Nghịch phá.",
+   "hoiEn": "How can you make your parents proud?",
+   "dungEn": "Be good and study hard.",
+   "saiEn": "Make trouble."
   },
   {
    "so": 109,
@@ -1747,7 +2071,10 @@
    "en": "Thinking of our parents, we study hard and behave well.",
    "hoi": "Ở trường, em cư xử thế nào?",
    "dung": "Lễ phép, nết na.",
-   "sai": "Nói tục, chửi bậy."
+   "sai": "Nói tục, chửi bậy.",
+   "hoiEn": "How do you behave at school?",
+   "dungEn": "Politely and kindly.",
+   "saiEn": "I swear and say rude words."
   },
   {
    "so": 110,
@@ -1763,7 +2090,10 @@
    "en": "Talent and kindness earn respect; choose to be good and study hard.",
    "hoi": "Em chọn làm bạn nhỏ thế nào?",
    "dung": "Ngoan và chăm học.",
-   "sai": "Lười và hư."
+   "sai": "Lười và hư.",
+   "hoiEn": "What kind of child do you choose to be?",
+   "dungEn": "Good and hard-working.",
+   "saiEn": "Lazy and naughty."
   },
   {
    "so": 111,
@@ -1779,7 +2109,10 @@
    "en": "Treasure your books and keep them clean and whole.",
    "hoi": "Em giữ sách vở thế nào?",
    "dung": "Bọc sách, giữ sạch sẽ.",
-   "sai": "Vẽ bậy, xé giấy."
+   "sai": "Vẽ bậy, xé giấy.",
+   "hoiEn": "How do you take care of your books?",
+   "dungEn": "I cover them and keep them clean.",
+   "saiEn": "I scribble in them and tear pages."
   },
   {
    "so": 112,
@@ -1795,7 +2128,10 @@
    "en": "Teachers help us grow; be grateful to them.",
    "hoi": "Ngày Nhà giáo, em làm gì?",
    "dung": "Em làm thiệp cảm ơn thầy cô.",
-   "sai": "Em không nhớ đến thầy cô."
+   "sai": "Em không nhớ đến thầy cô.",
+   "hoiEn": "On Teachers' Day, what do you do?",
+   "dungEn": "I make a thank-you card for my teachers.",
+   "saiEn": "I forget about my teachers."
   },
   {
    "so": 113,
@@ -1811,7 +2147,10 @@
    "en": "School is fun with friends; choose kind friends.",
    "hoi": "Bạn rủ em trốn học, em làm gì?",
    "dung": "Em không đi và khuyên bạn.",
-   "sai": "Em đi theo bạn."
+   "sai": "Em đi theo bạn.",
+   "hoiEn": "A friend asks you to skip school. What do you do?",
+   "dungEn": "I say no and talk my friend out of it.",
+   "saiEn": "I go with my friend."
   },
   {
    "so": 114,
@@ -1827,7 +2166,10 @@
    "en": "Thank teachers and value friends, but your own effort matters most.",
    "hoi": "Ai làm bài tập của em?",
    "dung": "Em tự làm.",
-   "sai": "Nhờ bạn làm hộ."
+   "sai": "Nhờ bạn làm hộ.",
+   "hoiEn": "Who does your homework?",
+   "dungEn": "I do it myself.",
+   "saiEn": "A friend does it for me."
   },
   {
    "so": 115,
@@ -1843,7 +2185,10 @@
    "en": "Now is the best time to learn; don't regret it later.",
    "hoi": "Khi nào là lúc tốt để học?",
    "dung": "Ngay bây giờ.",
-   "sai": "Để mai tính."
+   "sai": "Để mai tính.",
+   "hoiEn": "When is a good time to learn?",
+   "dungEn": "Right now.",
+   "saiEn": "Maybe tomorrow."
   },
   {
    "so": 116,
@@ -1859,7 +2204,10 @@
    "en": "Many people struggle not for lack of brains, but because they didn't study.",
    "hoi": "Vì sao có người làm gì cũng dở dang?",
    "dung": "Vì ngày nhỏ lười học.",
-   "sai": "Vì trời mưa."
+   "sai": "Vì trời mưa.",
+   "hoiEn": "Why do some people never finish what they start?",
+   "dungEn": "Because they were lazy about learning when young.",
+   "saiEn": "Because it rained."
   },
   {
    "so": 117,
@@ -1875,7 +2223,10 @@
    "en": "Being clever isn't enough; hard work matters most.",
    "hoi": "Điều gì quan trọng nhất để học giỏi?",
    "dung": "Siêng năng.",
-   "sai": "Chỉ cần thông minh."
+   "sai": "Chỉ cần thông minh.",
+   "hoiEn": "What matters most for doing well at school?",
+   "dungEn": "Hard work.",
+   "saiEn": "Just being clever."
   },
   {
    "so": 118,
@@ -1891,7 +2242,10 @@
    "en": "Time flies like a bird; learn today.",
    "hoi": "Em dùng thời gian thế nào?",
    "dung": "Học và chơi đúng giờ.",
-   "sai": "Chơi cả ngày, để học sau."
+   "sai": "Chơi cả ngày, để học sau.",
+   "hoiEn": "How do you use your time?",
+   "dungEn": "I study and play at the right times.",
+   "saiEn": "I play all day and study later."
   }
  ],
  "bai": {
