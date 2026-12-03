@@ -40,6 +40,17 @@ Bình duyệt: Bài 1 dạy cùng lúc 29 chữ cái, dấu thanh và các nét 
 - Lượt nghe – chạm không để hai chữ đọc gần giống nhau cùng một lượt (i/y; s/x và d/r ở giọng miền Bắc).
 - Tên chữ cái cho giọng máy lấy theo âm từ `TTV.giong.tenChuCai`; tệp `chung/audio/chu-*.mp3` vẫn được ưu tiên.
 
+## Khung chương trình tham chiếu Ontario (từ 03-12-2026)
+
+Yêu cầu của CVCEC: lồng ghép thiết kế chương trình cho người học dưới 15 tuổi, đi theo khung chung của Ontario. Chi tiết, bảng 80 bài × mạch: **[KHUNG-ONTARIO.md](KHUNG-ONTARIO.md)**.
+
+- **Chỉ tham chiếu**: Ontario không có chương trình tiếng Việt cấp tỉnh; khung mượn cấu trúc *Language, lớp 1–8 (2023)* và thang 4 mức *Growing Success*. Không phải chương trình của Bộ Giáo dục Ontario, không được Bộ công nhận.
+- 6 mạch: N0 Chữ và âm · N1 Nghe · N2 Nói · N3 Đọc · N4 Viết · N5 Văn hoá – lễ nghĩa. 3 chặng theo trình độ: Hạt mầm (Bài 1–21), Cây non (22–70), Cây lớn (71–80). Mạch của mỗi bài lấy đúng từ các trò trong `GAME_ORDER` (bảng `troMach`).
+- Dữ liệu: `chung/khung-ontario.js` (`window.TTV_KHUNG_ONTARIO`). Hiển thị: `chung/khung-ontario-hien.js`, `.css`; `tools/build.mjs` chỉ ghép vào Bài 1–80.
+- Trang chính của bài: thẻ "Mình làm được…" (1–3 câu, nút loa) và biểu tượng mạch. Màn kết thúc: mức 🌱 Đang làm quen / 🌿 Đang tiến bộ / 🌳 Làm được (từ 80%) / ⭐ Làm rất tốt (từ 95% và trò đã có 3 sao từ trước) **cạnh sao**, không thay sao. Không hiện nhãn bậc, chặng hay mã tham chiếu cho trẻ.
+- Không thêm khoá localStorage (mức tính từ điểm lượt chơi và sao đã lưu `ttvce-bN-stars`); `TTV.ghiKetQua` không đổi.
+- Câu Trâu Con đọc: `loi-kn-b<số bài>-<thứ tự>.mp3` trong `bai-NN/audio/` (đã thêm vào `AM-THANH.md` và `giong-ai/can-doc.tsv`).
+
 ## Song ngữ VI / EN (từ 29-11-2026)
 
 Người học chọn English (nút VI/EN của bộ mẫu chung, hoặc cổng báo vào khung) thì **toàn bộ hướng dẫn, nút, nhãn, lời Trâu Con trên bong bóng, màn kết quả** hiện tiếng Anh; **chữ bài học** (âm, vần, tiếng, từ, câu, thơ, bài đọc, câu hỏi đọc hiểu, lời giải nghĩa từ) giữ tiếng Việt, bọc `lang="vi"`. Giọng Trâu Con vẫn đọc tiếng Việt.
@@ -52,13 +63,15 @@ Người học chọn English (nút VI/EN của bộ mẫu chung, hoặc cổng 
 ## Cấu trúc
 
 ```
-chung/                 PHẦN CHUNG — sửa một lần, cả 70 bài cùng được cập nhật
+chung/                 PHẦN CHUNG — sửa một lần, mọi bài cùng được cập nhật (80 bài Tiếng Việt cơ bản, Bài 81–145 Văn hoá truyền thống, bài ôn tập)
   khung.html           khung trang: nạp bộ mẫu chung, trang chính (cảnh trời – mây – ruộng), màn chơi, màn hoàn thành
   giao-dien.css        biến cũ trỏ sang biến --ttv-* của bộ mẫu, màu chức năng, nút, Trâu Con, thẻ chữ, vùng thả, màn hình hẹp
   tap-doc.css          phông tập đọc Andika cho chữ, tiếng, từ (ghép sau cùng)
   chu-viet.js          chuẩn chữ tiếng Việt: NFC/NFD, bỏ thanh, tách thanh, đặt dấu, phân tích tiếng
   dong-co.js           giọng Trâu Con, âm hiệu, kéo – thả, điều khiển trò chơi, trang chính, #g1-2
   vong-hoc.js/.css     vòng học 5 bước cho chặng ngắn (Bài 1 từ 03-12-2026); thẻ "Nghe thơ (tuỳ chọn)"
+  khung-ontario.js     khung chương trình Bài 1–80 tham chiếu Ontario (mạch, câu "Mình làm được…", thang 4 mức) – KHUNG-ONTARIO.md
+  khung-ontario-hien.js/.css  thẻ "Mình làm được…" ở trang chính và mức 1–4 ở màn kết thúc (chỉ ghép vào Bài 1–80)
   img/                 ảnh gốc Trâu Con và logo chữ (không vẽ lại, không kéo giãn)
   audio/               file ghi âm dùng chung cho mọi bài (lời khen, chữ cái, thanh…)
   mau/bo-am.*          bộ trò chơi chung cho bài âm, vần (Bài 3–70)
@@ -84,6 +97,7 @@ tests/                 (bo-mau.mjs: lấy bộ mẫu từ raw.githubusercontent.
 | Chỉ đóng gói Bài 3 / Ôn tập 7 | `node tools/build.mjs 3` / `node tools/build.mjs on-tap-7` |
 | Tự chơi hết mọi vòng | `node tests/choi-het.mjs 3 on-tap-7` |
 | Kiểm thử chuẩn chữ | `node --test tests/chu-viet.test.mjs` |
+| Kiểm khung tham chiếu Ontario (thêm `--trang` sau khi đóng gói: mạch khớp trò thật) | `node tests/khung-ontario.mjs --trang` |
 | Mở thử mọi trò chơi, mọi vòng, chụp màn hình | `node tests/choi-thu.mjs` (cần Playwright) |
 | Cập nhật AM-THANH.md | `node tools/am-thanh.mjs` |
 

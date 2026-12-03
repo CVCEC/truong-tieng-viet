@@ -86,7 +86,7 @@ const DIGRAPH_SOUND = { ch:'chờ', gh:'gờ kép', gi:'di', kh:'khờ', ng:'ng�
 const TONES = ['ngang', 'sac', 'huyen', 'hoi', 'nga', 'nang'];
 const TONE_NAME = { ngang: 'ngang', sac: 'sắc', huyen: 'huyền', hoi: 'hỏi', nga: 'ngã', nang: 'nặng' };
 
-/* Lời thoại chung: Trâu Con luôn xưng "mình", gọi "các bạn". File ghi âm của các câu này dùng chung cho cả 70 bài (chung/audio/). */
+/* Lời thoại chung: Trâu Con luôn xưng "mình", gọi "các bạn". File ghi âm của các câu này dùng chung cho mọi bài (Bài 1–80 Tiếng Việt cơ bản, Bài 81–145 Văn hoá truyền thống, bài ôn tập; chung/audio/). */
 const COMMON_PHRASES = {
   'check': 'Xin chào các bạn! Các bạn có nghe thấy mình nói không?',
   'menu': 'Các bạn chọn một trò chơi để bắt đầu nhé!',
@@ -403,6 +403,8 @@ const UI = {
     $('#finStars').hidden = f.stars == null;
     if (f.stars != null) $('#finStars').setAttribute('aria-label', tt(f.stars + ' trên 3 sao', f.stars + ' of 3 stars'));
     $('#finText').textContent = pickL(f.text) || '';
+    // Mức 1–4 (khung tham chiếu Ontario, chỉ Bài 1–80: chung/khung-ontario-hien.js), hiện cạnh sao
+    const fm = $('#finMuc'); if (fm) { if (typeof KhungOn !== 'undefined' && KhungOn) KhungOn.veMuc(fm, f.muc); else fm.hidden = true; }
     $('#finNext').textContent = f.kieu === 'vong' ? tt('Vòng tiếp theo ›', 'Next round ›') : f.kieu === 'chang' ? tt('Chặng tiếp ›', 'Next stage ›') : f.kieu === 'tro' ? tt('Trò chơi tiếp theo ›', 'Next game ›') : tt('Về trang chính', 'Back to lesson home');
     $('#finAgain').textContent = f.onLai ? tt('Ôn lại', 'Practise again') : tt('Chơi lại', 'Play again');
   },
@@ -416,16 +418,20 @@ const UI = {
     const ratio = this.mistakes / Math.max(1, total);
     const stars = tuyChon ? null : o.sao != null ? o.sao : ratio <= 0.15 ? 3 : ratio <= 0.5 ? 2 : 1;
     const dat = o.dat == null ? true : !!o.dat;
+    const n = Math.max(1, Math.round(total) || 1);
+    const diem = o.diem != null ? Math.max(0, Math.min(n, o.diem)) : Math.max(0, Math.min(n, Math.round(n - this.mistakes)));
+    // Mức 1–4 của lượt này (Bài 1–80): tỉ lệ đúng + sao đã lưu TRƯỚC lượt này (mức 4 cần 3 sao từ trước). Không thêm khoá.
+    const muc = !tuyChon && typeof KhungOn !== 'undefined' && KhungOn ? KhungOn.tinhMuc(diem / n, Store.get('stars', {})[Runner.id] || 0) : null;
     if (!tuyChon) {
       const best = Store.get('stars', {});
       if ((best[Runner.id] || 0) < stars) { best[Runner.id] = stars; Store.set('stars', best); }
     }
     // Ghi kết quả học lên cổng (bộ mẫu tự bỏ qua khi ngoài cổng hoặc học thử). Không tạo khoá localStorage mới.
     if (!tuyChon && tinh) try {
-      const T = window.TTV, n = Math.max(1, Math.round(total) || 1);
+      const T = window.TTV;
       if (T && T.ghiKetQua) T.ghiKetQua({
         bai: LESSON.slug, hoatDong: Runner.id, soTroChoi: GAME_ORDER.length,
-        diem: o.diem != null ? Math.max(0, Math.min(n, o.diem)) : Math.max(0, Math.min(n, Math.round(n - this.mistakes))), diemToiDa: n, sao: stars,
+        diem, diemToiDa: n, sao: stars,
         thoiGianGiay: Math.round((Date.now() - (Runner.batDau || Date.now())) / 1000)
       });
     } catch (e) { /* không để việc ghi kết quả làm hỏng màn hoàn thành */ }
@@ -436,7 +442,7 @@ const UI = {
     const nb = $('#finNext'), ab = $('#finAgain');
     // 0 sao: Trâu Con động viên, không khen
     const tieuDe = tuyChon ? ['Xong rồi!', 'All done!'] : stars === 0 ? ['Mình cùng thử lại nhé!', 'Let\'s try again together!'] : !dat ? ['Các bạn cố lên nhé!', 'Keep going!'] : ['Các bạn giỏi quá!', 'Great job!'];
-    this.fin = { stars, text, tieuDe, onLai: !dat, kieu: hasNextLevel ? 'vong' : nextGame ? (g.nhan ? 'chang' : 'tro') : 'nha' };
+    this.fin = { stars, text, tieuDe, muc, onLai: !dat, kieu: hasNextLevel ? 'vong' : nextGame ? (g.nhan ? 'chang' : 'tro') : 'nha' };
     this.veFinish();
     // Dưới 80%: "Ôn lại" là nút chính, vẫn đi tiếp được (không chặn)
     nb.className = dat ? 'btn' : 'btn ghost small'; ab.className = dat ? 'btn ghost small' : 'btn';
@@ -562,6 +568,8 @@ const App = {
     if (GAME_THEM.length) tc.append(h('h2', { class: 'menu-title' }, ui('Chơi thêm (tuỳ chọn)', 'More practice (optional)')), h('div', { class: 'cards' }, GAME_THEM.map(id => the(id, true))));
     if (typeof TLN !== 'undefined' && TLN.tuyChon) tc.append(TLN.theTuyChon());
     tc.hidden = !tc.children.length;
+    // Thẻ "Mình làm được…" và biểu tượng mạch (khung tham chiếu Ontario, chỉ Bài 1–80)
+    if (typeof KhungOn !== 'undefined' && KhungOn) KhungOn.veTrangChinh();
   },
   go(id) {
     const url = id ? '#' + id : location.pathname + location.search;

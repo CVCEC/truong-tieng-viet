@@ -9,9 +9,9 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **241 đoạn**.
+Tổng cộng: **244 đoạn**.
 
-## Lời thoại (52)
+## Lời thoại (55)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -34,6 +34,9 @@ Tổng cộng: **241 đoạn**.
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
+| `loi-kn-b6-1.mp3` | Mình ghép được tiếng có âm lờ, âm mờ. |  |
+| `loi-kn-b6-2.mp3` | Mình đọc được từ và câu có âm lờ, âm mờ. |  |
+| `loi-kn-b6-3.mp3` | Mình tô và viết được lờ, mờ. |  |
 | `loi-nhanh-intro.mp3` | Nghe mình đọc, các bạn chạm thật nhanh vào từ đúng nhé! | dùng chung |
 | `loi-nghe-intro.mp3` | Nghe mình đọc, rồi ghép các mảnh chữ thành từ nhé! | dùng chung |
 | `loi-chu-nghe.mp3` | Nghe rồi chạm vào chữ đúng nhé! | dùng chung |

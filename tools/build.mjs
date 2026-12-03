@@ -70,7 +70,7 @@ if (process.env.TU_TIM_VIDEO) {
 
 // Phần chung
 const KHUNG = read('chung/khung.html');
-const CSS_CHUNG = read('chung/giao-dien.css') + '\n' + read('chung/tho-le-nghia.css') + '\n' + read('chung/vong-hoc.css');
+const CSS_CHUNG = read('chung/giao-dien.css') + '\n' + read('chung/tho-le-nghia.css') + '\n' + read('chung/vong-hoc.css') + '\n' + read('chung/khung-ontario.css');
 // Phông tập đọc (Andika) cho chữ, tiếng, từ: ghép sau cùng để thắng phông trong mau/*.css và bai-NN/bai.css
 const CSS_TAP_DOC = read('chung/tap-doc.css');
 // Bộ mẫu chung "Làng Trâu Con": hai dòng này luôn là link ngoài (không gộp, không bỏ) trong mọi trang đóng gói
@@ -80,6 +80,10 @@ const JS_CHUNG = read('chung/chu-viet.js').replace(/^'use strict';\n/, '') + '\n
 // Thơ lễ nghĩa: mỗi bài một đoạn thơ (chung/tho-le-nghia.json, mục "bai")
 const THO_LN = JSON.parse(read('chung/tho-le-nghia.json'));
 const thoLnOf = meta => { const m = !meta.on && THO_LN.bai[String(meta.so)]; if (!m) return null; const d = THO_LN.doan[m.doan - 1]; return { ...d, on: !!m.on }; };
+// Khung tham chiếu Ontario (03-12-2026): dữ liệu 80 bài (chung/khung-ontario.js) + phần hiển thị, chỉ ghép vào Bài 1–80
+const JS_KHUNG = read('chung/khung-ontario.js') + '\n' + read('chung/khung-ontario-hien.js');
+const KHUNG_ON = (() => { const ctx = { window: {} }; vm.createContext(ctx); vm.runInContext(read('chung/khung-ontario.js'), ctx); return ctx.window.TTV_KHUNG_ONTARIO; })();
+const coKhung = meta => !meta.on && !!KHUNG_ON.bai[meta.so];
 const sharedAudio = listMp3(join(ROOT, 'chung/audio'));
 const MAU = {
   'bo-am': { js: read('chung/tranh.js') + '\n' + read('chung/net-chu.js') + '\n' + read('chung/tro-on.js') + '\n' + read('chung/mau/bo-am.js'), css: read('chung/mau/bo-am.css') + '\n' + read('chung/mau/tro-on.css'), body: '<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><path id="measurePath" d="M0 0"/></svg>' },
@@ -130,7 +134,7 @@ for (const { dir, meta } of lessons) {
   if (!mau) throw new Error(`Bài ${meta.so}: không có mẫu "${meta.mau}"`);
   const js = "'use strict';\n" +
     `const LESSON = ${JSON.stringify(lesson)};\nconst ASSET = '../chung/';\nconst TU_CU = ${JSON.stringify(meta.mau ? tuCuOf(meta.so) : [])};\nconst THO_LN = ${JSON.stringify(thoLnOf(meta))};\n` +
-    JS_CHUNG + '\n' + mau.js + '\n' + read(join(dir, 'bai.js')) + '\nApp.init();';
+    JS_CHUNG + '\n' + (coKhung(meta) ? JS_KHUNG + '\n' : '') + mau.js + '\n' + read(join(dir, 'bai.js')) + '\nApp.init();';
   const css = CSS_CHUNG + '\n' + mau.css + '\n' + (existsSync(join(ROOT, dir, 'bai.css')) ? read(join(dir, 'bai.css')) : '') + '\n' + CSS_TAP_DOC;
   const coPhieu = !!PHIEU_MAU[meta.mau] || existsSync(join(ROOT, dir, 'phieu-bai-tap.html')) || existsSync(join(ROOT, dir, 'phieu-bai-tap.pdf'));
   const phieuHref = existsSync(join(ROOT, dir, 'phieu-bai-tap.pdf')) && !existsSync(join(ROOT, dir, 'phieu-bai-tap.html')) && !PHIEU_MAU[meta.mau] ? 'phieu-bai-tap.pdf' : 'phieu-bai-tap.html';

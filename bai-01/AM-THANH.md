@@ -9,9 +9,9 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **176 đoạn**.
+Tổng cộng: **178 đoạn**.
 
-## Lời thoại (67)
+## Lời thoại (69)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -38,6 +38,8 @@ Tổng cộng: **176 đoạn**.
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
+| `loi-kn-b1-1.mp3` | Mình nghe và chạm đúng nguyên âm, phụ âm. |  |
+| `loi-kn-b1-2.mp3` | Mình nghe và tìm đúng dấu thanh. |  |
 | `loi-welcome.mp3` | Chào các bạn! Mình là Trâu Con. Hôm nay mình cùng các bạn học Bài 1: bảng chữ cái, nguyên âm và phụ âm nhé! |  |
 | `loi-g1-intro.mp3` | Các bạn ơi, mình cùng đọc bài thơ Lên Sáu của nhà thơ Tản Đà nhé. Các bạn chạm vào từng câu thơ để nghe mình đọc. |  |
 | `loi-g1-title.mp3` | Lên Sáu. Thơ Tản Đà. | dùng chung |
