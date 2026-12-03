@@ -165,5 +165,23 @@ const TLN = (() => {
         h('button', { class: 'btn ghost small ttc-nghe', type: 'button', onclick: ngheCaDoan, 'aria-label': tt('Nghe đoạn thơ ', 'Listen to the poem ') + ten() }, h('span', { class: 'ttc-loa', html: SPEAKER }), tt('Nghe', 'Listen')),
         h('a', { class: 'btn ghost small', href: '#g1', onclick: e => { e.preventDefault(); App.unlockAudio(); App.go('g1'); } }, tt('Đọc cùng Trâu Con ›', 'Read along ›'))));
   }
-  return { game, theTuyChon, get co() { return !!D; }, get tuyChon() { return tuyChon; } };
+  /* Thẻ nhỏ "Em làm được" ở màn kết thúc Bài 1–70 (mạch Văn hoá – lễ nghĩa; đợt F, CVCEC đồng ý 03-12-2026).
+     Lấy đúng câu hỏi và việc làm đúng (hoi, dung) của vòng "Em làm được" trong đoạn thơ của bài, không viết nội dung mới.
+     Dữ liệu chưa có bản tiếng Anh của hoi/dung: ở English hiện câu giải thích tiếng Anh của đoạn thơ (en) làm gợi ý.
+     Không tính sao, không gọi TTV.ghiKetQua. */
+  const EM_LAM_DEN = 70;
+  function theEmLam() {
+    if (!D || LESSON.on || LESSON.so > EM_LAM_DEN) return null;
+    clips();
+    const ids = ['k:' + D.hoi, 'k:' + D.dung];
+    return h('div', { class: 'em-lam' },
+      h('button', { class: 'em-lam-loa', type: 'button', html: SPEAKER, 'aria-label': tt('Nghe', 'Listen'),
+        onclick: e => { App.unlockAudio(); bounce(e.currentTarget, 'speaking', 1400); Speech.say(ids); } }),
+      h('div', { class: 'em-lam-chu' },
+        h('b', null, h('span', { 'aria-hidden': 'true' }, '🏮 '), tt('Em làm được', 'Good manners: I can')),
+        h('span', { class: 'em-lam-hoi', lang: 'vi' }, D.hoi),
+        h('span', { class: 'em-lam-dung', lang: 'vi' }, D.dung),
+        NgonNgu.en && D.en ? h('small', { lang: 'en' }, D.en) : null));
+  }
+  return { game, theTuyChon, theEmLam, get co() { return !!D; }, get tuyChon() { return tuyChon; } };
 })();

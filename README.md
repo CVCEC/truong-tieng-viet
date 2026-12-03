@@ -39,16 +39,40 @@ Bình duyệt: Bài 1 dạy cùng lúc 29 chữ cái, dấu thanh và các nét 
 - Các trò cũ `g2`–`g6` (Chuyến tàu chữ cái, Tìm bạn cho chữ, Chữ trốn ở đâu?, Xây nhà cho tiếng, Đội dấu cho chữ) giữ nguyên ở mục **"Chơi thêm (tuỳ chọn)"** (`GAME_THEM`): vẫn lưu sao trên máy, không gọi `TTV.ghiKetQua`. Mã trò cũ không đổi nên sao đã lưu vẫn hiện.
 - Lượt nghe – chạm không để hai chữ đọc gần giống nhau cùng một lượt (i/y; s/x và d/r ở giọng miền Bắc).
 - Tên chữ cái cho giọng máy lấy theo âm từ `TTV.giong.tenChuCai`; tệp `chung/audio/chu-*.mp3` vẫn được ưu tiên.
+- **q đọc là "quờ"** (CVCEC quyết 03-12-2026; bỏ ngoại lệ "quy"). Tệp cũ `chung/audio/chu-q.mp3` đọc "quy" nên `tools/build.mjs` không đưa vào `audio/manifest.json` (danh sách `giong-ai/can-thu-lai.json`; tệp vẫn giữ, không xoá): trang đọc "quờ" bằng giọng máy qua bộ mẫu cho tới khi có bản thu mới. `AM-THANH.md` và `giong-ai/can-doc.tsv` ghi "cần thu lại". Robot `tools/giong_ai.py` không ghi đè tệp đã có, nên phải thu tay đè lên tệp (xem `giong-ai/thu-tay.md`), rồi bỏ dòng trong `can-thu-lai.json`.
+
+## Đợt F (03-12-2026): trò chính, Bài 2 chia chặng, Nghe – nói lại, Em làm được
+
+**Trò chính của từng bộ trò.** Chỉ trò chính tính vào tiến độ (`GAME_ORDER` → `soTroChoi`, bộ đếm "Trò chơi n / N", `TTV.ghiKetQua`). Các trò khác chuyển sang **"Chơi thêm (tuỳ chọn)"** (`GAME_THEM`): vẫn lưu sao vào khoá cũ `ttvce-bN-stars`, không gọi `TTV.ghiKetQua`. Mã trò không đổi, nên địa chỉ cũ `#gN`, `#gN-vòng` và sao đã lưu vẫn còn.
+
+| Bộ trò | Bài | Trò chính (theo thứ tự) | Bước không tính điểm | Chơi thêm |
+|---|---|---|---|---|
+| `bai-01` | 1 | 1a `g8` nguyên âm · 1b `g9` phụ âm nhóm 1 · 1c `g10` phụ âm nhóm 2 · 1d `g11` dấu thanh | – | `g7` (1e Nét viết), `g2`–`g6` |
+| `bai-02` | 2 | 2a `g8` ch kh nh ph th · 2b `g9` gh gi ng ngh qu tr | Nghe – nói lại `g17` ("Đây là …") sau 2b | `g2`–`g7` |
+| `bo-am` | 3–70 | `g3` làm quen âm/vần (nghe, ghép tiếng) · `g5` đọc từ (+ luật chính tả nếu có) · `g10` đọc câu, xếp câu · `g11` tô chữ (bài chưa có nét chữ chuẩn: `g13` nghe – viết, không có nữa thì `g4` bảng 6 thanh) | Nghe – nói lại `g17` (từ khoá + câu của bài) sau `g3` | `g2`, `g4`, `g6`–`g9`, `g12`–`g15` |
+| `bo-doc` | 71–80 | giữ nguyên | – | – |
+
+- Bộ âm – vần chọn trò chính bằng cấu hình chung `TRO_CHINH_AM` / `TRO_VIET_AM` và hàm `troChinhAm` trong `chung/mau/bo-am.js` (không sửa 68 tệp bài). Hiện cả 68 bài đều có nét chữ chuẩn nên trò viết là `g11` Tô chữ: mỗi bài 4 trò chính.
+- Thơ "Lên Sáu" (`g1`) vẫn tuỳ chọn như trước.
+- **Bài 2 chia chặng** như Bài 1 (`chung/vong-hoc.js`): 2a `/bai-2/#2a`, 2b `/bai-2/#2b` (mỗi chặng 5 lượt nghe – chạm, gọi `TTV.ghiKetQua`). Gợi ý theo loại lỗi: 2a "nhìn kỹ chữ cái đầu tiên" (các phụ âm ghép đều có h ở sau), 2b "hai chữ trông giống nhau" (ng/ngh, gh/ngh). `/bai-2/#noi` mở bước Nghe – nói lại.
+
+**Nghe – nói lại** (`chung/nghe-noi.js`, `.css`; mạch N2 Nói). Theo phần tự luyện không micro của Luyện nói ở cổng: 🔊 Nghe mẫu → 🐢 Nghe chậm (tệp giọng phát chậm hơn; giọng máy đọc chậm qua bộ mẫu) → tự nói → tự chọn 😀 Dễ / 🙂 Tạm được / 😐 Còn khó (phản hồi động viên). **Không micro, không ghi âm, không gửi gì đi, không nhận dạng giọng nói, không chấm điểm Nói**; không tính sao, không gọi `TTV.ghiKetQua` (bước nằm trong `GAME_BUOC` của `chung/dong-co.js`, không nằm trong `GAME_ORDER`). Mặt cười chỉ giữ trong trang, không lưu.
+
+**Em làm được** (mạch N5). Màn kết thúc mọi trò của Bài 1–70 (trừ thơ) có thẻ nhỏ "🏮 Em làm được": câu hỏi và câu trả lời đúng của đoạn thơ lễ nghĩa của bài (`hoi`, `dung` trong `chung/tho-le-nghia.json`, có nút loa). Ở English hiện kèm câu giải thích tiếng Anh của đoạn thơ (`en`), vì `hoi`/`dung` chưa có bản tiếng Anh. Không tính sao.
+
+**Thang mức** (KHUNG-ONTARIO.md mục 4): dưới 50% 🌱 · 50–79% 🌿 · 80–84% 🌳 · từ 85% ⭐, chỉ theo tỉ lệ đúng của lượt chơi.
+
+**Phông chữ:** bỏ Google Fonts. `chung/khung.html` và mục lục (`tools/build.mjs`) đã nạp `cvcec-chung.css` (có `@font-face` Baloo 2, Nunito, Andika từ `https://mau.cvcec.org/v1/phong/`) nên chỉ bỏ link; phiếu bài tập `chung/mau/phieu-*.html` không nạp bộ mẫu nên tự khai `@font-face` trỏ về `https://mau.cvcec.org/v1/phong/`.
 
 ## Khung chương trình tham chiếu Ontario (từ 03-12-2026)
 
 Yêu cầu của CVCEC: lồng ghép thiết kế chương trình cho người học dưới 15 tuổi, đi theo khung chung của Ontario. Chi tiết, bảng 80 bài × mạch: **[KHUNG-ONTARIO.md](KHUNG-ONTARIO.md)**.
 
 - **Chỉ tham chiếu**: Ontario không có chương trình tiếng Việt cấp tỉnh; khung mượn cấu trúc *Language, lớp 1–8 (2023)* và thang 4 mức *Growing Success*. Không phải chương trình của Bộ Giáo dục Ontario, không được Bộ công nhận.
-- 6 mạch: N0 Chữ và âm · N1 Nghe · N2 Nói · N3 Đọc · N4 Viết · N5 Văn hoá – lễ nghĩa. 3 chặng theo trình độ: Hạt mầm (Bài 1–21), Cây non (22–70), Cây lớn (71–80). Mạch của mỗi bài lấy đúng từ các trò trong `GAME_ORDER` (bảng `troMach`).
+- 6 mạch: N0 Chữ và âm · N1 Nghe · N2 Nói · N3 Đọc · N4 Viết · N5 Văn hoá – lễ nghĩa. 3 chặng theo trình độ: Hạt mầm (Bài 1–21), Cây non (22–70), Cây lớn (71–80). Mạch của mỗi bài lấy đúng từ các trò trong `GAME_ORDER` và bước Nghe – nói lại (`GAME_BUOC`) (bảng `troMach`).
 - Dữ liệu: `chung/khung-ontario.js` (`window.TTV_KHUNG_ONTARIO`). Hiển thị: `chung/khung-ontario-hien.js`, `.css`; `tools/build.mjs` chỉ ghép vào Bài 1–80.
-- Trang chính của bài: thẻ "Mình làm được…" (1–3 câu, nút loa) và biểu tượng mạch. Màn kết thúc: mức 🌱 Đang làm quen / 🌿 Đang tiến bộ / 🌳 Làm được (từ 80%) / ⭐ Làm rất tốt (từ 95% và trò đã có 3 sao từ trước) **cạnh sao**, không thay sao. Không hiện nhãn bậc, chặng hay mã tham chiếu cho trẻ.
-- Không thêm khoá localStorage (mức tính từ điểm lượt chơi và sao đã lưu `ttvce-bN-stars`); `TTV.ghiKetQua` không đổi.
+- Trang chính của bài: thẻ "Mình làm được…" (1–3 câu, nút loa) và biểu tượng mạch. Màn kết thúc: mức 🌱 Đang làm quen / 🌿 Đang tiến bộ / 🌳 Làm được (80–84%) / ⭐ Làm rất tốt (từ 85%; CVCEC 03-12-2026, chỉ theo tỉ lệ đúng) **cạnh sao**, không thay sao. Không hiện nhãn bậc, chặng hay mã tham chiếu cho trẻ.
+- Không thêm khoá localStorage (mức chỉ tính từ điểm lượt chơi); `TTV.ghiKetQua` không đổi.
 - Câu Trâu Con đọc: `loi-kn-b<số bài>-<thứ tự>.mp3` trong `bai-NN/audio/` (đã thêm vào `AM-THANH.md` và `giong-ai/can-doc.tsv`).
 
 ## Song ngữ VI / EN (từ 29-11-2026)
@@ -69,7 +93,8 @@ chung/                 PHẦN CHUNG — sửa một lần, mọi bài cùng đư
   tap-doc.css          phông tập đọc Andika cho chữ, tiếng, từ (ghép sau cùng)
   chu-viet.js          chuẩn chữ tiếng Việt: NFC/NFD, bỏ thanh, tách thanh, đặt dấu, phân tích tiếng
   dong-co.js           giọng Trâu Con, âm hiệu, kéo – thả, điều khiển trò chơi, trang chính, #g1-2
-  vong-hoc.js/.css     vòng học 5 bước cho chặng ngắn (Bài 1 từ 03-12-2026); thẻ "Nghe thơ (tuỳ chọn)"
+  vong-hoc.js/.css     vòng học 5 bước cho chặng ngắn (Bài 1, Bài 2 từ 03-12-2026); thẻ "Nghe thơ (tuỳ chọn)"
+  nghe-noi.js/.css     bước "Nghe – nói lại" (không micro, không tính điểm) và thẻ "Em làm được" ở màn kết thúc (đợt F)
   khung-ontario.js     khung chương trình Bài 1–80 tham chiếu Ontario (mạch, câu "Mình làm được…", thang 4 mức) – KHUNG-ONTARIO.md
   khung-ontario-hien.js/.css  thẻ "Mình làm được…" ở trang chính và mức 1–4 ở màn kết thúc (chỉ ghép vào Bài 1–80)
   img/                 ảnh gốc Trâu Con và logo chữ (không vẽ lại, không kéo giãn)

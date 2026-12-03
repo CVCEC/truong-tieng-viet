@@ -715,5 +715,42 @@ if (typeof TLN !== 'undefined' && TLN.co) GAMES.g1 = TLN.game();
 // Thơ "Lên Sáu" là tuỳ chọn từ 03-12-2026 (thẻ "Nghe thơ" cuối trang chính): không nằm trong GAME_ORDER, không tính sao
 const THO_TC = !(typeof TLN !== 'undefined' && TLN.co) || TLN.tuyChon;
 if (THO_TC) GAMES.g1.tuyChon = true;
-GAME_ORDER.push(...(THO_TC ? [] : ['g1']), 'g2', 'g3', 'g4', 'g5', 'g6', 'g7');
+
+/* =====================================================================
+   CHIA CHẶNG (đợt F, CVCEC 03-12-2026) – như Bài 1: hai chặng theo vòng học 5 bước (chung/vong-hoc.js),
+   mỗi chặng gọi TTV.ghiKetQua qua UI.finish. Các trò cũ g2–g7 chuyển sang "Chơi thêm (tuỳ chọn)": vẫn lưu sao vào
+   khoá cũ (ttvce-b2-stars), không gọi ghiKetQua. Địa chỉ cũ #g2 … #g7 và #gN-vòng vẫn mở được.
+     2a  ch kh nh ph th            2b  gh gi ng ngh qu tr
+   Bước "Nghe – nói lại" (chung/nghe-noi.js) đứng sau chặng 2b: không micro, không tính sao, không gửi kết quả.
+   ===================================================================== */
+const CHANG_2A = ['ch', 'kh', 'nh', 'ph', 'th'];
+const CHANG_2B = ['gh', 'gi', 'ng', 'ngh', 'qu', 'tr'];
+Object.assign(PHRASES, { 'vh-chu-dau': 'Các bạn nhìn kỹ chữ cái đầu tiên nhé!' });
+Object.assign(PHRASES_EN, { 'vh-chu-dau': 'Look closely at the first letter!' });
+// Gợi ý theo loại lỗi: 2a – các phụ âm ghép đều có h ở sau, khác nhau ở chữ đầu; 2b – ng/ngh, gh/ngh trông giống nhau
+const GIONG_2A = { ch: ['th', 'kh'], kh: ['ch', 'th'], nh: ['ph', 'th'], ph: ['nh', 'th'], th: ['ch', 'ph'] };
+const GIONG_2B = { ng: ['ngh'], ngh: ['ng', 'gh'], gh: ['ngh', 'gi'], gi: ['gh'], qu: ['tr'], tr: ['qu'] };
+const loi2a = () => 's:vh-chu-dau';
+const loi2b = (chon, dung) => (GIONG_2B[dung] || []).includes(chon) && /^n?gh?$/.test(chon) && /^n?gh?$/.test(dung) ? 's:vh-nhin-ky' : null;
+const ghepChang = (ma, ds, giong, loi, nhom, mucTieu, icon) => VongHoc.tao({
+  ma, nhan: ['Chặng ' + ma, 'Stage ' + ma], title: 'Phụ âm ghép (nhóm ' + nhom + ')', desc: 'Nghe và chạm đúng phụ âm ghép: ' + ds.join(' '),
+  en: { title: 'Consonant clusters (group ' + nhom + ')', desc: 'Listen and tap the right consonant cluster: ' + ds.join(' ') }, icon, mucTieu,
+  lamQuen: ds, nhanMuc: d => d, ngheMuc: d => 'd:' + d, loi,
+  luot: () => VongHoc.luotNgauNhien(ds, { n: 5, soChon: 3, giong })
+});
+GAMES.g8 = ghepChang('2a', CHANG_2A, GIONG_2A, loi2a, 1, ['Mình làm được: nghe và chạm đúng phụ âm ghép.', 'I can hear and tap the right consonant cluster.'], 'cGhep1');
+GAMES.g9 = ghepChang('2b', CHANG_2B, GIONG_2B, loi2b, 2, ['Mình làm được: nghe thêm phụ âm ghép và chạm đúng.', 'I can hear more consonant clusters and tap the right one.'], 'cGhep2');
+GAMES.g17 = NgheNoi.tao({
+  muc: () => shuffle(SAY_THIS.slice()).slice(0, 4).map(([pic, cau]) => ({ chu: cau, clip: 'k:' + cau, tranh: ICONS[pic] })),
+  desc: 'Nghe mẫu câu “Đây là …”, tự nói theo rồi chọn mặt cười. Không dùng micro.',
+  en: { desc: 'Listen to “Đây là …” (This is …), say it yourself, then pick a face. No microphone.' }
+});
+Object.assign(ICONS, {
+  cGhep1: SV(`<rect x="4" y="22" width="30" height="40" rx="8" fill="#CFE6C0"/><rect x="35" y="22" width="30" height="40" rx="8" fill="#FFFCF6"/><rect x="66" y="22" width="30" height="40" rx="8" fill="#CFE6C0"/>${TXT(19, 51, 20, 'ch')}${TXT(50, 51, 20, 'kh')}${TXT(81, 51, 20, 'th')}<path d="M30 78 H70" stroke="#6FAE4F" stroke-width="4"/>`),
+  cGhep2: SV(`<rect x="4" y="22" width="30" height="40" rx="8" fill="#F6E3BC"/><rect x="35" y="22" width="30" height="40" rx="8" fill="#FFFCF6"/><rect x="66" y="22" width="30" height="40" rx="8" fill="#F6E3BC"/>${TXT(19, 51, 20, 'gh')}${TXT(50, 51, 18, 'ngh')}${TXT(81, 51, 20, 'qu')}<path d="M30 78 H70" stroke="#DDAA55" stroke-width="4"/>`)
+});
+GAME_ORDER.push(...(THO_TC ? [] : ['g1']), 'g8', 'g9');
 GAME_ORDER.forEach((id, k) => { GAMES[id].num = k + 1; });
+GAME_BUOC.push({ id: 'g17', sau: 'g9' });
+GAME_THEM.push('g2', 'g3', 'g4', 'g5', 'g6', 'g7');
+Object.assign(GAME_ALIAS, { '2a': 'g8', '2b': 'g9', 'noi': 'g17' });

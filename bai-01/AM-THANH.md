@@ -74,16 +74,16 @@ Tổng cộng: **178 đoạn**.
 | `loi-g7-intro.mp3` | Các bạn đặt ngón tay vào chấm xanh, rồi tô theo nét chấm đỏ nhé! |  |
 | `loi-g7-start.mp3` | Các bạn bắt đầu từ chấm xanh nhé! |  |
 | `loi-g7-off.mp3` | Các bạn tô sát theo nét chấm đỏ nhé! |  |
-| `loi-vh-xem.mp3` | Các bạn xem mình làm mẫu nhé! |  |
-| `loi-vh-choi.mp3` | Đến lượt các bạn! Các bạn nghe rồi chạm nhé! |  |
-| `loi-vh-nghe-lai.mp3` | Các bạn nghe lại thật kỹ nhé! |  |
-| `loi-vh-dau-phu.mp3` | Các bạn nhìn kỹ dấu trên đầu chữ nhé! |  |
-| `loi-vh-nhin-ky.mp3` | Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé! |  |
-| `loi-vh-d-dd.mp3` | Chữ đờ có thêm một nét ngang các bạn nhé! |  |
-| `loi-vh-sac-huyen.mp3` | Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé! |  |
-| `loi-vh-hoi-nga.mp3` | Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé! |  |
-| `loi-vh-nang.mp3` | Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé! |  |
-| `loi-vh-ngang.mp3` | Thanh ngang thì không có dấu các bạn nhé! |  |
+| `loi-vh-xem.mp3` | Các bạn xem mình làm mẫu nhé! | dùng chung |
+| `loi-vh-choi.mp3` | Đến lượt các bạn! Các bạn nghe rồi chạm nhé! | dùng chung |
+| `loi-vh-nghe-lai.mp3` | Các bạn nghe lại thật kỹ nhé! | dùng chung |
+| `loi-vh-dau-phu.mp3` | Các bạn nhìn kỹ dấu trên đầu chữ nhé! | dùng chung |
+| `loi-vh-nhin-ky.mp3` | Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé! | dùng chung |
+| `loi-vh-d-dd.mp3` | Chữ đờ có thêm một nét ngang các bạn nhé! | dùng chung |
+| `loi-vh-sac-huyen.mp3` | Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé! | dùng chung |
+| `loi-vh-hoi-nga.mp3` | Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé! | dùng chung |
+| `loi-vh-nang.mp3` | Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé! | dùng chung |
+| `loi-vh-ngang.mp3` | Thanh ngang thì không có dấu các bạn nhé! | dùng chung |
 
 ## Chữ cái (đọc theo âm) (29)
 
@@ -109,7 +109,7 @@ Tổng cộng: **178 đoạn**.
 | `chu-oo.mp3` | ô | dùng chung |
 | `chu-ow.mp3` | ơ | dùng chung |
 | `chu-p.mp3` | pờ | dùng chung |
-| `chu-q.mp3` | quy | dùng chung |
+| `chu-q.mp3` | quờ | dùng chung · cần thu lại (tệp cũ đọc “quy”) |
 | `chu-r.mp3` | rờ | dùng chung |
 | `chu-s.mp3` | sờ | dùng chung |
 | `chu-t.mp3` | tờ | dùng chung |

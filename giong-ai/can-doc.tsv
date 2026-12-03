@@ -19,7 +19,7 @@ chung/audio/chu-o.mp3	o	bai-01	van
 chung/audio/chu-oo.mp3	ô	bai-01	van
 chung/audio/chu-ow.mp3	ơ	bai-01	van
 chung/audio/chu-p.mp3	pờ	bai-01	van
-chung/audio/chu-q.mp3	quy	bai-01	van
+chung/audio/chu-q.mp3	quờ	bai-01	van	cần thu lại: tệp cũ đọc “quy”
 chung/audio/chu-r.mp3	rờ	bai-01	van
 chung/audio/chu-s.mp3	sờ	bai-01	van
 chung/audio/chu-t.mp3	tờ	bai-01	van
@@ -167,16 +167,16 @@ bai-01/audio/loi-g6-nang.mp3	Dấu nặng thì đặt ở dưới chữ a các b
 bai-01/audio/loi-g7-intro.mp3	Các bạn đặt ngón tay vào chấm xanh, rồi tô theo nét chấm đỏ nhé!	bai-01	
 bai-01/audio/loi-g7-start.mp3	Các bạn bắt đầu từ chấm xanh nhé!	bai-01	
 bai-01/audio/loi-g7-off.mp3	Các bạn tô sát theo nét chấm đỏ nhé!	bai-01	
-bai-01/audio/loi-vh-xem.mp3	Các bạn xem mình làm mẫu nhé!	bai-01	
-bai-01/audio/loi-vh-choi.mp3	Đến lượt các bạn! Các bạn nghe rồi chạm nhé!	bai-01	
-bai-01/audio/loi-vh-nghe-lai.mp3	Các bạn nghe lại thật kỹ nhé!	bai-01	
-bai-01/audio/loi-vh-dau-phu.mp3	Các bạn nhìn kỹ dấu trên đầu chữ nhé!	bai-01	
-bai-01/audio/loi-vh-nhin-ky.mp3	Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé!	bai-01	
-bai-01/audio/loi-vh-d-dd.mp3	Chữ đờ có thêm một nét ngang các bạn nhé!	bai-01	
-bai-01/audio/loi-vh-sac-huyen.mp3	Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé!	bai-01	
-bai-01/audio/loi-vh-hoi-nga.mp3	Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé!	bai-01	
-bai-01/audio/loi-vh-nang.mp3	Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!	bai-01	
-bai-01/audio/loi-vh-ngang.mp3	Thanh ngang thì không có dấu các bạn nhé!	bai-01	
+chung/audio/loi-vh-xem.mp3	Các bạn xem mình làm mẫu nhé!	bai-01	
+chung/audio/loi-vh-choi.mp3	Đến lượt các bạn! Các bạn nghe rồi chạm nhé!	bai-01	
+chung/audio/loi-vh-nghe-lai.mp3	Các bạn nghe lại thật kỹ nhé!	bai-01	
+chung/audio/loi-vh-dau-phu.mp3	Các bạn nhìn kỹ dấu trên đầu chữ nhé!	bai-01	
+chung/audio/loi-vh-nhin-ky.mp3	Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé!	bai-01	
+chung/audio/loi-vh-d-dd.mp3	Chữ đờ có thêm một nét ngang các bạn nhé!	bai-01	
+chung/audio/loi-vh-sac-huyen.mp3	Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé!	bai-01	
+chung/audio/loi-vh-hoi-nga.mp3	Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé!	bai-01	
+chung/audio/loi-vh-nang.mp3	Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!	bai-01	
+chung/audio/loi-vh-ngang.mp3	Thanh ngang thì không có dấu các bạn nhé!	bai-01	
 chung/audio/tu-chos.mp3	chó	bai-02	tu
 chung/audio/tu-ghees.mp3	ghế	bai-02	tu
 chung/audio/tu-gios.mp3	gió	bai-02	tu
@@ -256,13 +256,14 @@ chung/audio/tho-ln-2-1.mp3	Miệng thì đọc,	bai-02
 chung/audio/tho-ln-2-2.mp3	Tai thì nghe.	bai-02	
 chung/audio/tho-ln-2-3.mp3	Chớ ngủ nhè,	bai-02	
 chung/audio/tho-ln-2-4.mp3	Chớ láu táu.	bai-02	
-chung/audio/cau-khi-hocj-mieengj-ddocj-to-tai-nghe-kyx-khoong-khocs-nhef-khoong-vooij-vangf.mp3	Khi học, miệng đọc to, tai nghe kỹ. Không khóc nhè, không vội vàng.	bai-02	
+chung/audio/cau-khi-hocj-mieengj-ddocj-to-tai-nghe-kyx-khoong-ngur-daayj-conf-khocs-mef-nheo-khoong-vooij-vangf.mp3	Khi học, miệng đọc to, tai nghe kỹ. Không ngủ dậy còn khóc, mè nheo; không vội vàng.	bai-02	
 chung/audio/cau-trong-giowf-hocj-em-lamf-gif.mp3	Trong giờ học, em làm gì?	bai-02	
 chung/audio/cau-em-ddocj-to-vaf-lawngs-nghe-coo.mp3	Em đọc to và lắng nghe cô.	bai-02	
 chung/audio/cau-em-nois-chuyeenj-rieeng-vowis-banj.mp3	Em nói chuyện riêng với bạn.	bai-02	
-bai-02/audio/loi-kn-b2-1.mp3	Mình đọc được 11 phụ âm ghép.	bai-02	
-bai-02/audio/loi-kn-b2-2.mp3	Mình đọc được từ và cụm từ.	bai-02	
-bai-02/audio/loi-kn-b2-3.mp3	Mình nói được câu “Đây là …”.	bai-02	
+bai-02/audio/loi-vh-mt-2a.mp3	Mình làm được: nghe và chạm đúng phụ âm ghép.	bai-02	
+bai-02/audio/loi-vh-mt-2b.mp3	Mình làm được: nghe thêm phụ âm ghép và chạm đúng.	bai-02	
+bai-02/audio/loi-kn-b2-1.mp3	Mình nghe và chạm đúng phụ âm ghép.	bai-02	
+bai-02/audio/loi-kn-b2-2.mp3	Mình nói được câu “Đây là …”.	bai-02	
 bai-02/audio/loi-welcome.mp3	Chào các bạn! Mình là Trâu Con. Hôm nay mình cùng các bạn học Bài 2: phụ âm ghép nhé!	bai-02	
 bai-02/audio/loi-nam-bap.mp3	Miền Nam gọi là bắp.	bai-02	
 bai-02/audio/loi-nam-trai.mp3	Miền Nam gọi là trái.	bai-02	
@@ -301,6 +302,9 @@ bai-02/audio/loi-g6-paint.mp3	Các bạn nghe mình nói, rồi tô đúng màu 
 bai-02/audio/loi-g7-intro.mp3	Phụ âm ghép đang trốn trong bài thơ! Các bạn chạm vào các tiếng có phụ âm ghép đứng đầu nhé!	bai-02	
 bai-02/audio/loi-g7-end.mp3	Chữ này đứng ở cuối tiếng. Mình tìm phụ âm ghép đứng đầu tiếng nhé!	bai-02	
 bai-02/audio/loi-g7-none.mp3	Tiếng này không có phụ âm ghép đứng đầu. Thử lại nhé!	bai-02	
+bai-02/audio/loi-vh-chu-dau.mp3	Các bạn nhìn kỹ chữ cái đầu tiên nhé!	bai-02	
+chung/audio/loi-nn-intro.mp3	Các bạn nghe mẫu, rồi nói theo nhé!	bai-02	
+chung/audio/loi-nn-luot.mp3	Đến lượt các bạn nói!	bai-02	
 chung/audio/tho-ln-3-1.mp3	Con lên sáu,	bai-03	
 chung/audio/tho-ln-3-2.mp3	Đang vỡ lòng,	bai-03	
 chung/audio/tho-ln-3-3.mp3	Học cho thông,	bai-03	

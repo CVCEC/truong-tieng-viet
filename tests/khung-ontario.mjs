@@ -1,7 +1,7 @@
 // Kiểm khung tham chiếu Ontario (chung/khung-ontario.js) cho Tiếng Việt cơ bản, Bài 1–80.
 //   node tests/khung-ontario.mjs            → kiểm dữ liệu (không cần trình duyệt)
 //   node tools/build.mjs && node tests/khung-ontario.mjs --trang
-//                                            → kiểm thêm: mạch của mỗi bài khớp GAME_ORDER thật trong site/ (cần Playwright)
+//                                            → kiểm thêm: mạch của mỗi bài khớp GAME_ORDER + GAME_BUOC thật, mạch tuỳ chọn khớp "Chơi thêm" (cần Playwright)
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -25,6 +25,10 @@ if (/đạt chuẩn|công nhận|certif|accredit|recogni[sz]ed|chứng chỉ|B�
 if (!/không được Bộ công nhận/.test(K.ghiChu.vi) || !/not recognized/.test(K.ghiChu.en)) sai('thiếu lời "không được Bộ công nhận" trong ghiChu');
 // Thang 4 mức: mức 3 bắt đầu đúng ở 80%
 if (K.muc.length !== 4 || K.muc[2].tu !== 0.8) sai('thang 4 mức: mức 3 phải bắt đầu ở 80%');
+// CVCEC 03-12-2026: <50% 🌱 · 50–79% 🌿 · 80–84% 🌳 · ≥85% ⭐; chỉ theo tỉ lệ, không còn điều kiện 3 sao
+if (K.muc[0].tu !== 0 || K.muc[1].tu !== 0.5 || K.muc[3].tu !== 0.85) sai('thang 4 mức: ngưỡng phải là 0 / 50% / 80% / 85%');
+if (K.muc.some(x => 'canBaSao' in x)) sai('thang 4 mức: đã bỏ điều kiện canBaSao (mức chỉ theo tỉ lệ đúng)');
+if (K.muc.map(x => x.bieuTuong).join('') !== '🌱🌿🌳⭐') sai('thang 4 mức: biểu tượng phải là 🌱 🌿 🌳 ⭐');
 
 for (const n of so) {
   const b = K.bai[n], t = `Bài ${n}`;
@@ -56,13 +60,21 @@ if (process.argv.includes('--trang')) {
     const f = join(ROOT, 'site', 'bai-' + n, 'index.html');
     if (!existsSync(f)) { sai(`Bài ${n}: chưa dựng site/bai-${n}/ (chạy node tools/build.mjs)`); continue; }
     await page.goto('file://' + f);
-    const r = await page.evaluate(() => ({ order: GAME_ORDER.slice(), them: GAME_THEM.slice(), co: typeof KhungOn !== 'undefined' && !!KhungOn }));
-    const b = K.bai[n], tro = K.troMach[b.mau];
+    const r = await page.evaluate(() => ({ order: GAME_ORDER.slice(), buoc: GAME_BUOC.map(x => x.id), them: GAME_THEM.slice(), tc: Object.keys(GAMES).filter(id => GAMES[id].tuyChon), co: typeof KhungOn !== 'undefined' && !!KhungOn }));
+    const b = K.bai[n], tro = K.troMach[b.mau], troTC = K.troTuyChon[b.mau] || {};
     if (!r.co) sai(`Bài ${n}: trang không có KhungOn`);
-    const thieu = r.order.filter(id => !tro[id]);
+    // Mạch chính = trò tính tiến độ (GAME_ORDER) + bước không tính điểm trong vòng học (GAME_BUOC, vd. Nghe – nói lại)
+    const chinh = [...r.order, ...r.buoc];
+    const thieu = chinh.filter(id => !tro[id]);
     if (thieu.length) { sai(`Bài ${n}: trò ${thieu} chưa có trong troMach["${b.mau}"]`); continue; }
-    const m = MACH.filter(x => r.order.some(id => tro[id].includes(x)));
+    const m = MACH.filter(x => chinh.some(id => tro[id].includes(x)));
     if (m.join() !== b.mach.join()) sai(`Bài ${n}: mạch ghi ${b.mach} nhưng trò thật luyện ${m}`);
+    // Mạch tuỳ chọn = mạch của "Chơi thêm" + trò tuỳ chọn (thơ), trừ mạch chính
+    const phu = [...r.them, ...r.tc];
+    const khongCo = phu.filter(id => !troTC[id] && !tro[id]);
+    if (khongCo.length) sai(`Bài ${n}: trò tuỳ chọn ${khongCo} chưa có trong troTuyChon/troMach["${b.mau}"]`);
+    const mt = MACH.filter(x => !m.includes(x) && phu.some(id => (troTC[id] || tro[id] || []).includes(x)));
+    if (mt.join() !== b.tuyChon.join()) sai(`Bài ${n}: mạch tuỳ chọn ghi ${b.tuyChon} nhưng trò tuỳ chọn thật luyện ${mt}`);
   }
   // Bài ngoài 1–80 không ghép khung
   for (const s of ['bai-81', 'on-tap-1']) {
