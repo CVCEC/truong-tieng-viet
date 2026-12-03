@@ -1,7 +1,7 @@
 # Giọng đọc AI – trạng thái (Tiếng Việt cơ bản (Bài 1–145))
 
-- Lần chạy gần nhất: 2026-12-03 08:50 UTC
+- Lần chạy gần nhất: 2026-12-03 08:51 UTC
 - Mô hình: gemini-3.1-flash-tts-preview · giọng Kore · miền Bắc
-- Đã có tiếng: **1440 / 12465** câu (lần này thêm 15, dùng 8 lượt gọi)
-- Câu Whisper nghe hơi khác chữ (cần nghe kỹ, xem kiem-tra.tsv): 508
+- Đã có tiếng: **1443 / 12465** câu (lần này thêm 18, dùng 9 lượt gọi)
+- Câu Whisper nghe hơi khác chữ (cần nghe kỹ, xem kiem-tra.tsv): 511
 - Câu bỏ qua theo yêu cầu (bo.txt): 23 · câu lỗi: 0
