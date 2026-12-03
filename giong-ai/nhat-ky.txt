@@ -15,3 +15,7 @@ Lô 4 câu không cắt được, chia đôi để đọc lại
 0.00  y  |  Ý
 0.00  to  |  Đô
 0.00  mò  |  MÀ
+Lô 5 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 5 câu không cắt được, chia đôi để đọc lại
+0.00  sơ  |  SỐ
+0.00  lo  |  LÀ
