@@ -399,38 +399,54 @@ const UI = {
   // Chữ của màn hoàn thành (vẽ lại được khi đổi ngôn ngữ); text là chuỗi hoặc [vi, en]
   veFinish() {
     const f = this.fin; if (!f) return;
-    $('#finStars').setAttribute('aria-label', tt(f.stars + ' trên 3 sao', f.stars + ' of 3 stars'));
+    $('#finTitle').textContent = pickL(f.tieuDe);
+    $('#finStars').hidden = f.stars == null;
+    if (f.stars != null) $('#finStars').setAttribute('aria-label', tt(f.stars + ' trên 3 sao', f.stars + ' of 3 stars'));
     $('#finText').textContent = pickL(f.text) || '';
-    $('#finNext').textContent = f.kieu === 'vong' ? tt('Vòng tiếp theo ›', 'Next round ›') : f.kieu === 'tro' ? tt('Trò chơi tiếp theo ›', 'Next game ›') : tt('Về trang chính', 'Back to lesson home');
+    $('#finNext').textContent = f.kieu === 'vong' ? tt('Vòng tiếp theo ›', 'Next round ›') : f.kieu === 'chang' ? tt('Chặng tiếp ›', 'Next stage ›') : f.kieu === 'tro' ? tt('Trò chơi tiếp theo ›', 'Next game ›') : tt('Về trang chính', 'Back to lesson home');
+    $('#finAgain').textContent = f.onLai ? tt('Ôn lại', 'Practise again') : tt('Chơi lại', 'Play again');
   },
-  finish(total, text) {
-    const ratio = this.mistakes / Math.max(1, total);
-    const stars = ratio <= 0.15 ? 3 : ratio <= 0.5 ? 2 : 1;
-    const best = Store.get('stars', {});
-    if ((best[Runner.id] || 0) < stars) { best[Runner.id] = stars; Store.set('stars', best); }
+  /* Màn hoàn thành. o (không bắt buộc, dùng cho chặng theo vòng học 5 bước – chung/vong-hoc.js):
+     o.sao = số sao 0–3 tính sẵn; o.diem = số lượt đúng ngay lần đầu; o.dat = đạt ngưỡng 80% (dưới 80% thì nút chính là "Ôn lại").
+     Trò TUỲ CHỌN (g.tuyChon, vd. thơ "Lên Sáu" từ 03-12-2026) và trò "Chơi thêm" (GAME_THEM): không tính vào tiến độ của bài,
+     nên không gọi TTV.ghiKetQua; trò tuỳ chọn còn không tính sao (sao cũ đã lưu vẫn giữ nguyên trong ttvce-bN-stars). */
+  finish(total, text, o = {}) {
     const g = GAMES[Runner.id];
+    const tuyChon = !!g.tuyChon, tinh = GAME_ORDER.includes(Runner.id);
+    const ratio = this.mistakes / Math.max(1, total);
+    const stars = tuyChon ? null : o.sao != null ? o.sao : ratio <= 0.15 ? 3 : ratio <= 0.5 ? 2 : 1;
+    const dat = o.dat == null ? true : !!o.dat;
+    if (!tuyChon) {
+      const best = Store.get('stars', {});
+      if ((best[Runner.id] || 0) < stars) { best[Runner.id] = stars; Store.set('stars', best); }
+    }
     // Ghi kết quả học lên cổng (bộ mẫu tự bỏ qua khi ngoài cổng hoặc học thử). Không tạo khoá localStorage mới.
-    try {
+    if (!tuyChon && tinh) try {
       const T = window.TTV, n = Math.max(1, Math.round(total) || 1);
       if (T && T.ghiKetQua) T.ghiKetQua({
         bai: LESSON.slug, hoatDong: Runner.id, soTroChoi: GAME_ORDER.length,
-        diem: Math.max(0, Math.min(n, Math.round(n - this.mistakes))), diemToiDa: n, sao: stars,
+        diem: o.diem != null ? Math.max(0, Math.min(n, o.diem)) : Math.max(0, Math.min(n, Math.round(n - this.mistakes))), diemToiDa: n, sao: stars,
         thoiGianGiay: Math.round((Date.now() - (Runner.batDau || Date.now())) / 1000)
       });
     } catch (e) { /* không để việc ghi kết quả làm hỏng màn hoàn thành */ }
-    $('#finStars').innerHTML = '★'.repeat(stars) + '<span class="off">' + '★'.repeat(3 - stars) + '</span>';
+    if (stars != null) $('#finStars').innerHTML = '★'.repeat(stars) + '<span class="off">' + '★'.repeat(3 - stars) + '</span>';
     const hasNextLevel = g.chain && Runner.level < g.levels.length - 1;
-    const nextGame = GAME_ORDER[GAME_ORDER.indexOf(Runner.id) + 1];
-    const nb = $('#finNext');
-    this.fin = { stars, text, kieu: hasNextLevel ? 'vong' : nextGame ? 'tro' : 'nha' };
+    const ds = tinh ? GAME_ORDER : GAME_THEM.includes(Runner.id) ? GAME_THEM : [];
+    const nextGame = ds.length ? ds[ds.indexOf(Runner.id) + 1] : null;
+    const nb = $('#finNext'), ab = $('#finAgain');
+    // 0 sao: Trâu Con động viên, không khen
+    const tieuDe = tuyChon ? ['Xong rồi!', 'All done!'] : stars === 0 ? ['Mình cùng thử lại nhé!', 'Let\'s try again together!'] : !dat ? ['Các bạn cố lên nhé!', 'Keep going!'] : ['Các bạn giỏi quá!', 'Great job!'];
+    this.fin = { stars, text, tieuDe, onLai: !dat, kieu: hasNextLevel ? 'vong' : nextGame ? (g.nhan ? 'chang' : 'tro') : 'nha' };
     this.veFinish();
+    // Dưới 80%: "Ôn lại" là nút chính, vẫn đi tiếp được (không chặn)
+    nb.className = dat ? 'btn' : 'btn ghost small'; ab.className = dat ? 'btn ghost small' : 'btn';
     if (hasNextLevel) nb.onclick = () => { App.closeFinish(); Runner.open(Runner.id, Runner.level + 1); };
     else if (nextGame) nb.onclick = () => { App.closeFinish(); App.go(nextGame); };
     else nb.onclick = () => { App.closeFinish(); App.go(''); };
-    $('#finAgain').onclick = () => { App.closeFinish(); Runner.open(Runner.id, Runner.level); };
+    ab.onclick = () => { App.closeFinish(); Runner.open(Runner.id, Runner.level); };
     $('#finHome').onclick = () => { App.closeFinish(); App.go(''); };
-    $('#finish').hidden = false; nb.focus({ preventScroll: true });
-    Sfx.win(); Speech.say(['s:finish']);
+    $('#finish').hidden = false; (dat ? nb : ab).focus({ preventScroll: true });
+    if (stars === 0 || !dat) Speech.say(['s:retry3']); else { Sfx.win(); Speech.say(['s:finish']); }
   }
 };
 const Runner = {
@@ -438,7 +454,8 @@ const Runner = {
   // Đầu màn chơi: số trò, số vòng, tên trò, các nút vòng (vẽ lại khi đổi ngôn ngữ)
   header() {
     const g = GAMES[this.id]; if (!g) return; const id = this.id;
-    $('#gEyebrow').textContent = tt('Trò chơi ', 'Game ') + g.num + ' / ' + GAME_ORDER.length + (g.levels.length > 1 ? tt(' · Vòng ', ' · Round ') + (this.level + 1) + ' / ' + g.levels.length : '');
+    const dau = g.tuyChon ? tt('Tuỳ chọn', 'Optional') : g.nhan ? pickL(g.nhan) : GAME_ORDER.includes(id) ? tt('Trò chơi ', 'Game ') + g.num + ' / ' + GAME_ORDER.length : tt('Chơi thêm', 'More practice');
+    $('#gEyebrow').textContent = dau + (g.levels.length > 1 ? tt(' · Vòng ', ' · Round ') + (this.level + 1) + ' / ' + g.levels.length : '');
     $('#gTitle').textContent = gx(g, 'title');
     document.title = gx(g, 'title') + ' · Trường Tiếng Việt Của Em · ' + nhanBai();
     const lv = $('#gLevels'); lv.replaceChildren(); lv.hidden = g.levels.length < 2;
@@ -465,7 +482,9 @@ const Runner = {
    ===================================================================== */
 const GAMES = {};
 const nhanBai = () => tt(LESSON.nhan || ('Bài ' + LESSON.so), LESSON.nhanEn || LESSON.nhan || ('Lesson ' + LESSON.so));
-const GAME_ORDER = []; // mỗi bài điền: GAME_ORDER.push('g1', 'g2', …)
+const GAME_ORDER = []; // mỗi bài điền: GAME_ORDER.push('g1', 'g2', …) – các trò TÍNH vào tiến độ của bài (soTroChoi)
+const GAME_THEM = [];  // trò "Chơi thêm" (không bắt buộc, không tính tiến độ), vd. các trò cũ của Bài 1 sau khi chia chặng (03-12-2026)
+const GAME_ALIAS = {}; // tên khác trên địa chỉ, vd. { '1a': 'g8' } → /bai-1/#1a
 
 /* =====================================================================
    ỨNG DỤNG: trang chính, điều hướng (#g1, #g1-2 …), mở khóa âm thanh
@@ -523,15 +542,26 @@ const App = {
   },
   renderHome() {
     const best = Store.get('stars', {});
-    $('#cards').replaceChildren(...GAME_ORDER.map(id => {
+    const the = (id, them) => {
       const g = GAMES[id]; const s = best[id] || 0;
-      return h('button', { class: 'gcard', type: 'button', onclick: () => { this.unlockAudio(); this.go(id); } },
+      const so = g.nhan ? pickL(g.nhan) : them ? tt('Chơi thêm', 'More practice') : tt('Trò chơi ', 'Game ') + g.num;
+      return h('button', { class: 'gcard' + (them ? ' them' : ''), type: 'button', onclick: () => { this.unlockAudio(); this.go(id); } },
         h('span', { class: 'gicon', html: typeof ICONS[g.icon] === 'function' ? ICONS[g.icon]('vowel') : ICONS[g.icon] }),
-        h('span', { class: 'gnum' }, tt('Trò chơi ', 'Game ') + g.num + (g.levels.length > 1 ? ' · ' + g.levels.length + tt(' vòng', ' rounds') : '')),
+        h('span', { class: 'gnum' }, so + (g.levels.length > 1 ? ' · ' + g.levels.length + tt(' vòng', ' rounds') : '')),
         h('span', { class: 'gname' }, gx(g, 'title')),
         h('span', { class: 'gdesc' }, gx(g, 'desc')),
         h('span', { class: 'gstars', 'aria-label': s ? tt(s + ' trên 3 sao', s + ' of 3 stars') : tt('Chưa chơi', 'Not played yet'), html: s ? '★'.repeat(s) + '<span class="off">' + '★'.repeat(3 - s) + '</span>' : '' }));
-    }));
+    };
+    const chang = GAME_ORDER.some(id => GAMES[id].nhan);
+    uiText($('#menuTitle'), chang ? 'Chọn chặng' : 'Chọn trò chơi', chang ? 'Choose a stage' : 'Choose a game');
+    $('#cards').replaceChildren(...GAME_ORDER.map(id => the(id, false)));
+    // Phần tuỳ chọn ở cuối trang: trò "Chơi thêm" và thẻ "Nghe thơ (tuỳ chọn)" (chung/tho-le-nghia.js)
+    let tc = $('#tuyChon');
+    if (!tc) { tc = h('section', { id: 'tuyChon', class: 'tuy-chon' }); $('#cards').after(tc); }
+    tc.replaceChildren();
+    if (GAME_THEM.length) tc.append(h('h2', { class: 'menu-title' }, ui('Chơi thêm (tuỳ chọn)', 'More practice (optional)')), h('div', { class: 'cards' }, GAME_THEM.map(id => the(id, true))));
+    if (typeof TLN !== 'undefined' && TLN.tuyChon) tc.append(TLN.theTuyChon());
+    tc.hidden = !tc.children.length;
   },
   go(id) {
     const url = id ? '#' + id : location.pathname + location.search;
@@ -539,9 +569,10 @@ const App = {
     this.route();
   },
   route() {
-    const m = location.hash.match(/^#(g\d{1,2})(?:-(\d{1,2}))?$/); // #g1 mở trò 1, #g1-2 mở vòng 2 (đếm từ 1)
+    const m = location.hash.match(/^#(g\d{1,2}|[0-9a-z]{1,4})(?:-(\d{1,2}))?$/); // #g1 mở trò 1, #g1-2 mở vòng 2 (đếm từ 1); #1a: tên khác (GAME_ALIAS)
     $('#finish').hidden = true;
-    if (m && GAMES[m[1]]) { Runner.open(m[1], m[2] ? Math.max(0, +m[2] - 1) : 0); return; }
+    const id = m && (GAMES[m[1]] ? m[1] : GAME_ALIAS[m[1]]);
+    if (id && GAMES[id]) { Runner.open(id, m[2] ? Math.max(0, +m[2] - 1) : 0); return; }
     Runner.clear(); Runner.id = null;
     $('#game').hidden = true; $('#home').hidden = false;
     document.title = 'Trường Tiếng Việt Của Em · ' + nhanBai();
@@ -577,7 +608,7 @@ const App = {
     $('#soundHelpClose').addEventListener('click', () => { this.helpDismissed = true; $('#soundHelp').hidden = true; });
     window.__speechFail = () => { this.soundHelp(true); this.updateVoiceNote(true); };
     window.__speechOk = () => { this.soundHelp(false); this.updateVoiceNote(); };
-    $('#btnStart').addEventListener('click', () => { this.unlockAudio(); this.welcomeNext = true; this.go('g1'); });
+    $('#btnStart').addEventListener('click', () => { this.unlockAudio(); this.welcomeNext = true; this.go(GAME_ORDER[0] || 'g1'); });
     $('#btnCheck').addEventListener('click', () => this.soundCheck());
     $('#btnSayHero').addEventListener('click', e => { this.unlockAudio(); Speech.say(['s:welcome', 's:menu']); bounce(e.currentTarget, 'speaking', 1600); });
     $('#btnSay').addEventListener('click', e => { this.unlockAudio(); Speech.say(UI.guideIds); UI.mascot('nod'); bounce(e.currentTarget, 'speaking', 1600); });

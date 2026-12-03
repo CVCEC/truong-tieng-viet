@@ -855,6 +855,8 @@ function amSetup() {
   // Trò thêm theo slide (Đọc nhanh, Nghe – viết) và trò ôn (chữ cái, từ vựng): chung/tro-on.js
   Object.assign(ICONS, ICONS_THEM);
   const them = OnThem.setup({ tu: [...AM.khoa.map(k => k.tu), ...AmLib.allWords()], vao: ['g12', 'g13', 'g14', 'g15'] });
-  GAME_ORDER.push('g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', ...them.filter(x => x === 'g12' || x === 'g13'), ...(coNet ? ['g11'] : []), ...them.filter(x => x === 'g14' || x === 'g15'));
+  // Thơ "Lên Sáu" là tuỳ chọn từ 03-12-2026: g1 vẫn mở được (#g1, thẻ "Nghe thơ" cuối trang chính) nhưng không nằm trong GAME_ORDER
+  const thoTuyChon = !!(tln && tln.tuyChon);
+  GAME_ORDER.push(...(thoTuyChon ? [] : ['g1']), 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', ...them.filter(x => x === 'g12' || x === 'g13'), ...(coNet ? ['g11'] : []), ...them.filter(x => x === 'g14' || x === 'g15'));
   GAME_ORDER.forEach((id, k) => { GAMES[id].num = k + 1; });
 }

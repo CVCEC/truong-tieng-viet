@@ -11,15 +11,34 @@ Ranh giới đặt ở `BAI_DAU_VAN_HOA = 81` trong `tools/build.mjs`; nút "‹
 
 Mục lục của mỗi phần chỉ có tên góc, một câu mô tả và danh sách bài. Nút "Sổ tay hướng dẫn" (`data-ttv-so-tay`) mở Guide book của cổng (`https://vietclass.cvcec.org/guide-book/#goc-baihoc` hoặc `#goc-vanhoa`); lời chào của Trâu Con ở mục lục đã chuyển sang đó (CVCEC duyệt 30-11-2026).
 
-## Thơ lễ nghĩa – trò số 1 của mọi bài (từ 16-11-2026)
+## Thơ lễ nghĩa (từ 16-11-2026) – “Lên Sáu” thành tuỳ chọn (từ 03-12-2026)
 
 “Tiên học lễ, hậu học văn”: mỗi bài học một đoạn thơ của Tản Đà, trình độ cơ bản. Phần nâng cao (cô Hà giảng kỹ, viết văn) ở góc **Bài học cuộc sống** (cuocsong.cvcec.org).
+
+**Tuỳ chọn (CVCEC duyệt 03-12-2026, theo bình duyệt chuyên môn "Bậc 0 đang quá tải"):** ở Bài 1–70 (thơ “Lên Sáu”, chính bài thơ góc Bài học cuộc sống gắn nhãn Bậc 3), thơ không còn là trò số 1. Bài vào thẳng phần học chính (nút "Bắt đầu chơi" mở trò đầu tiên của `GAME_ORDER`). Thơ còn ở thẻ nhỏ **"Nghe thơ (tuỳ chọn)"** (EN "Listen to the poem (optional)") cuối trang chính: nút "Nghe" phát cả đoạn, nút "Đọc cùng Trâu Con ›" mở `#g1` (ba vòng như cũ). Trò thơ không nằm trong `GAME_ORDER`, nên không tính vào `soTroChoi`, không gọi `TTV.ghiKetQua` và không tính sao; sao `g1` đã lưu trong `ttvce-bN-stars` vẫn giữ nguyên, chỉ thôi tính. Nội dung thơ và âm thanh không đổi. Thơ “Lên Tám” (Bài 71–145) vẫn là trò số 1; phạm vi đặt ở `THO_TUY_CHON` trong `chung/tho-le-nghia.js`.
 
 - Bài 1–54: 54 đoạn “Lên Sáu”; Bài 55–70 ôn lại. Bài 71–135: 64 đoạn “Lên Tám” (bỏ qua Bài 122); Bài 136–145 ôn lại. Bài ôn tập (on-tap-N) giữ trò cũ.
 - Ba vòng: Nghe và đọc theo (đọc tiếp sức với Trâu Con) → Thơ nói gì? (Trâu Con giải thích ngắn, nút EN) → Em làm được (chọn việc làm đúng).
 - Dữ liệu: `chung/tho-le-nghia.json` (đã duyệt 16-11-2026). Trò chơi: `chung/tho-le-nghia.js`, `.css`. `tools/build.mjs` gắn vào mỗi bài hằng `THO_LN` là đoạn của bài.
 - Câu thơ đọc bằng giọng cô Hà: `chung/audio/tho-ln-<đoạn>-<câu>.mp3`, cắt từ bản ghi âm của Bài học cuộc sống. Lời giải thích và câu hỏi chưa có ghi âm (dùng giọng máy dự phòng, xem ngoại lệ trong CLAUDE.md).
 - Sao lưu theo mã trò `g1` như trò thơ cũ, nên sao đã có của bé không mất.
+
+## Bài 1 chia chặng – vòng học 5 bước (từ 03-12-2026)
+
+Bình duyệt: Bài 1 dạy cùng lúc 29 chữ cái, dấu thanh và các nét viết. Nay Bài 1 có **4 chặng ngắn** (3–5 phút, chơi độc lập), mỗi chặng theo vòng học 5 bước của trường (`chung/vong-hoc.js`, `chung/vong-hoc.css`): nghe câu "Mình làm được…" (nút loa) và chạm làm quen các chữ → xem mẫu (hình động khoảng 2 giây) → chơi 5 lượt nghe – chạm ("Đúng rồi!" / "Thử lại nhé" + gợi ý theo loại lỗi: dấu trên đầu chữ, d/đ, chữ trông giống nhau, sắc/huyền, hỏi/ngã, nặng, ngang) → sao 0–3 theo số lượt đúng ngay lần đầu → "Chặng tiếp ›", hoặc nút chính "Ôn lại" khi dưới 80% (vẫn đi tiếp được).
+
+| Chặng | Mã trò | Địa chỉ | Nội dung |
+|---|---|---|---|
+| 1a | `g8` | `/bai-1/#1a` | 12 nguyên âm |
+| 1b | `g9` | `/bai-1/#1b` | phụ âm nhóm 1: b c d đ g h k l |
+| 1c | `g10` | `/bai-1/#1c` | phụ âm nhóm 2: m n p q r s t v x |
+| 1d | `g11` | `/bai-1/#1d` | dấu thanh: la, là, lá, lả, lã, lạ (ma…) |
+| 1e (tuỳ chọn) | `g7` | `/bai-1/#1e` | Nét viết (trò Tô nét cơ bản cũ) |
+
+- `/bai-1/` giữ nguyên; "Bắt đầu chơi" mở chặng 1a. Chỉ 1a–1d tính vào tiến độ (`GAME_ORDER`, `soTroChoi` = 4); mỗi chặng xong gọi `TTV.ghiKetQua` (`diem` = số lượt đúng ngay, `diemToiDa` = 5).
+- Các trò cũ `g2`–`g6` (Chuyến tàu chữ cái, Tìm bạn cho chữ, Chữ trốn ở đâu?, Xây nhà cho tiếng, Đội dấu cho chữ) giữ nguyên ở mục **"Chơi thêm (tuỳ chọn)"** (`GAME_THEM`): vẫn lưu sao trên máy, không gọi `TTV.ghiKetQua`. Mã trò cũ không đổi nên sao đã lưu vẫn hiện.
+- Lượt nghe – chạm không để hai chữ đọc gần giống nhau cùng một lượt (i/y; s/x và d/r ở giọng miền Bắc).
+- Tên chữ cái cho giọng máy lấy theo âm từ `TTV.giong.tenChuCai`; tệp `chung/audio/chu-*.mp3` vẫn được ưu tiên.
 
 ## Song ngữ VI / EN (từ 29-11-2026)
 
@@ -39,6 +58,7 @@ chung/                 PHẦN CHUNG — sửa một lần, cả 70 bài cùng đ
   tap-doc.css          phông tập đọc Andika cho chữ, tiếng, từ (ghép sau cùng)
   chu-viet.js          chuẩn chữ tiếng Việt: NFC/NFD, bỏ thanh, tách thanh, đặt dấu, phân tích tiếng
   dong-co.js           giọng Trâu Con, âm hiệu, kéo – thả, điều khiển trò chơi, trang chính, #g1-2
+  vong-hoc.js/.css     vòng học 5 bước cho chặng ngắn (Bài 1 từ 03-12-2026); thẻ "Nghe thơ (tuỳ chọn)"
   img/                 ảnh gốc Trâu Con và logo chữ (không vẽ lại, không kéo giãn)
   audio/               file ghi âm dùng chung cho mọi bài (lời khen, chữ cái, thanh…)
   mau/bo-am.*          bộ trò chơi chung cho bài âm, vần (Bài 3–70)

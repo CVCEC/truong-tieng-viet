@@ -712,4 +712,8 @@ GAMES.g7 = {
 };
 // Trò 1: Thơ lễ nghĩa (chung/tho-le-nghia.js), đoạn thơ của bài do tools/build.mjs gắn vào
 if (typeof TLN !== 'undefined' && TLN.co) GAMES.g1 = TLN.game();
-GAME_ORDER.push('g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7');
+// Thơ "Lên Sáu" là tuỳ chọn từ 03-12-2026 (thẻ "Nghe thơ" cuối trang chính): không nằm trong GAME_ORDER, không tính sao
+const THO_TC = !(typeof TLN !== 'undefined' && TLN.co) || TLN.tuyChon;
+if (THO_TC) GAMES.g1.tuyChon = true;
+GAME_ORDER.push(...(THO_TC ? [] : ['g1']), 'g2', 'g3', 'g4', 'g5', 'g6', 'g7');
+GAME_ORDER.forEach((id, k) => { GAMES[id].num = k + 1; });

@@ -1,7 +1,8 @@
 {
   "so": 1,
   "ten": "Bảng chữ cái, nguyên âm và phụ âm",
-  "moTa": "7 trò chơi tương tác cho Bài 1: Bảng chữ cái, nguyên âm, phụ âm, mô hình tiếng, dấu thanh và các nét cơ bản.",
+  "moTa": "4 chặng ngắn cho Bài 1: nguyên âm, phụ âm nhóm 1, phụ âm nhóm 2, dấu thanh; thêm nét viết, trò ôn và thơ Lên Sáu (tuỳ chọn).",
+  "moTaEn": "4 short stages · Lesson 1: vowels, consonants (two groups) and tone marks; writing strokes, extra games and the poem are optional.",
   "heroThem": "",
   "bodyTruoc": "<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\" focusable=\"false\"><path id=\"measurePath\" d=\"M0 0\"/></svg>",
   "video": "https://pub-f10d5d0124a3402a9705e80939aba1da.r2.dev/bai-1/bai-hoc.mp4",

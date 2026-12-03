@@ -100,6 +100,10 @@ bai-01/audio/net-cong-ho-trai.mp3	Nét cong hở trái	bai-01
 bai-01/audio/net-cong-kin.mp3	Nét cong kín	bai-01	
 bai-01/audio/net-khuyet-tren.mp3	Nét khuyết trên	bai-01	
 bai-01/audio/net-khuyet-duoi.mp3	Nét khuyết dưới	bai-01	
+bai-01/audio/loi-vh-mt-1a.mp3	Mình làm được: nghe và chạm đúng nguyên âm.	bai-01	
+bai-01/audio/loi-vh-mt-1b.mp3	Mình làm được: nghe và chạm đúng phụ âm.	bai-01	
+bai-01/audio/loi-vh-mt-1c.mp3	Mình làm được: nghe thêm phụ âm và chạm đúng.	bai-01	
+bai-01/audio/loi-vh-mt-1d.mp3	Mình làm được: nghe và tìm đúng dấu thanh.	bai-01	
 chung/audio/tho-ln-1-1.mp3	Sách quốc ngữ,	bai-01	
 chung/audio/tho-ln-1-2.mp3	Chữ nước ta.	bai-01	
 chung/audio/tho-ln-1-3.mp3	Con cái nhà,	bai-01	
@@ -161,6 +165,16 @@ bai-01/audio/loi-g6-nang.mp3	Dấu nặng thì đặt ở dưới chữ a các b
 bai-01/audio/loi-g7-intro.mp3	Các bạn đặt ngón tay vào chấm xanh, rồi tô theo nét chấm đỏ nhé!	bai-01	
 bai-01/audio/loi-g7-start.mp3	Các bạn bắt đầu từ chấm xanh nhé!	bai-01	
 bai-01/audio/loi-g7-off.mp3	Các bạn tô sát theo nét chấm đỏ nhé!	bai-01	
+bai-01/audio/loi-vh-xem.mp3	Các bạn xem mình làm mẫu nhé!	bai-01	
+bai-01/audio/loi-vh-choi.mp3	Đến lượt các bạn! Các bạn nghe rồi chạm nhé!	bai-01	
+bai-01/audio/loi-vh-nghe-lai.mp3	Các bạn nghe lại thật kỹ nhé!	bai-01	
+bai-01/audio/loi-vh-dau-phu.mp3	Các bạn nhìn kỹ dấu trên đầu chữ nhé!	bai-01	
+bai-01/audio/loi-vh-nhin-ky.mp3	Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé!	bai-01	
+bai-01/audio/loi-vh-d-dd.mp3	Chữ đờ có thêm một nét ngang các bạn nhé!	bai-01	
+bai-01/audio/loi-vh-sac-huyen.mp3	Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé!	bai-01	
+bai-01/audio/loi-vh-hoi-nga.mp3	Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé!	bai-01	
+bai-01/audio/loi-vh-nang.mp3	Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!	bai-01	
+bai-01/audio/loi-vh-ngang.mp3	Thanh ngang thì không có dấu các bạn nhé!	bai-01	
 chung/audio/tu-chos.mp3	chó	bai-02	tu
 chung/audio/tu-ghees.mp3	ghế	bai-02	tu
 chung/audio/tu-gios.mp3	gió	bai-02	tu

@@ -39,9 +39,10 @@ for (const n of lessons) {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   await page.goto(`${base}/${n}/`);
-  const games = await page.evaluate(() => GAME_ORDER.map(id => [id, GAMES[id].levels.length || 1]));
-  for (const [id, levels] of games.filter(g => !process.env.CHI || process.env.CHI.split(',').includes(g[0]))) {
-    for (let lv = 1; lv <= levels; lv++) {
+  // Chặng theo vòng học 5 bước (chung/vong-hoc.js): chỉ vòng cuối (Chơi) mới tới màn hoàn thành
+  const games = await page.evaluate(() => GAME_ORDER.map(id => [id, GAMES[id].levels.length || 1, !!GAMES[id].vongHoc]));
+  for (const [id, levels, vong] of games.filter(g => !process.env.CHI || process.env.CHI.split(',').includes(g[0]))) {
+    for (let lv = vong ? levels : 1; lv <= levels; lv++) {
       await page.goto(`${base}/${n}/#${id}-${lv}`); await page.reload(); await page.waitForTimeout(150);
       const ok = (await page.evaluate(id => GAMES[id].icon, id)) === 'to' ? await trace(page) : await play(page);
       const fin = await page.evaluate(() => !document.querySelector('#finish').hidden && document.querySelector('#finText').textContent);

@@ -39,6 +39,7 @@ const tenEnOf = m => {
 };
 // Mô tả tiếng Anh: số trò chơi lấy từ đầu mô tả tiếng Việt ("11 trò chơi …"), kèm phiếu bài tập nếu có
 const moTaEnOf = m => {
+  if (m.moTaEn) return m.moTaEn;
   const n = /^(\d+) trò chơi/.exec(m.moTa || ''); if (!n) return '';
   const r = /Bài (\d+)[–-](\d+)/.exec(m.moTa || '');
   const ve = m.on ? (r ? `Review of Lessons ${r[1]}–${r[2]}` : 'Review') : 'Lesson ' + m.so;
@@ -69,13 +70,13 @@ if (process.env.TU_TIM_VIDEO) {
 
 // Phần chung
 const KHUNG = read('chung/khung.html');
-const CSS_CHUNG = read('chung/giao-dien.css') + '\n' + read('chung/tho-le-nghia.css');
+const CSS_CHUNG = read('chung/giao-dien.css') + '\n' + read('chung/tho-le-nghia.css') + '\n' + read('chung/vong-hoc.css');
 // Phông tập đọc (Andika) cho chữ, tiếng, từ: ghép sau cùng để thắng phông trong mau/*.css và bai-NN/bai.css
 const CSS_TAP_DOC = read('chung/tap-doc.css');
 // Bộ mẫu chung "Làng Trâu Con": hai dòng này luôn là link ngoài (không gộp, không bỏ) trong mọi trang đóng gói
 const BO_MAU = '<link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">\n<script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>';
 if (!KHUNG.includes(BO_MAU)) throw new Error('chung/khung.html thiếu hai dòng nạp bộ mẫu chung mau.cvcec.org/v1');
-const JS_CHUNG = read('chung/chu-viet.js').replace(/^'use strict';\n/, '') + '\n' + read('chung/dong-co.js') + '\n' + read('chung/tho-le-nghia.js');
+const JS_CHUNG = read('chung/chu-viet.js').replace(/^'use strict';\n/, '') + '\n' + read('chung/dong-co.js') + '\n' + read('chung/vong-hoc.js') + '\n' + read('chung/tho-le-nghia.js');
 // Thơ lễ nghĩa: mỗi bài một đoạn thơ (chung/tho-le-nghia.json, mục "bai")
 const THO_LN = JSON.parse(read('chung/tho-le-nghia.json'));
 const thoLnOf = meta => { const m = !meta.on && THO_LN.bai[String(meta.so)]; if (!m) return null; const d = THO_LN.doan[m.doan - 1]; return { ...d, on: !!m.on }; };
