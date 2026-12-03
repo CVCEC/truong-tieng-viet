@@ -9,13 +9,15 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **201 đoạn**.
+Tổng cộng: **218 đoạn**.
 
-## Lời thoại (58)
+## Lời thoại (75)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
 | `loi-tln-tieu-de.mp3` | Lên Sáu. Thơ Tản Đà. | dùng chung |
+| `loi-vh-mt-2a.mp3` | Mình làm được: nghe và chạm đúng phụ âm ghép. |  |
+| `loi-vh-mt-2b.mp3` | Mình làm được: nghe thêm phụ âm ghép và chạm đúng. |  |
 | `loi-check.mp3` | Xin chào các bạn! Các bạn có nghe thấy mình nói không? | dùng chung |
 | `loi-menu.mp3` | Các bạn chọn một trò chơi để bắt đầu nhé! | dùng chung |
 | `loi-ok1.mp3` | Đúng rồi! | dùng chung |
@@ -34,6 +36,8 @@ Tổng cộng: **201 đoạn**.
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
+| `loi-kn-b2-1.mp3` | Mình nghe và chạm đúng phụ âm ghép. |  |
+| `loi-kn-b2-2.mp3` | Mình nói được câu “Đây là …”. |  |
 | `loi-welcome.mp3` | Chào các bạn! Mình là Trâu Con. Hôm nay mình cùng các bạn học Bài 2: phụ âm ghép nhé! |  |
 | `loi-nam-bap.mp3` | Miền Nam gọi là bắp. |  |
 | `loi-nam-trai.mp3` | Miền Nam gọi là trái. |  |
@@ -73,6 +77,19 @@ Tổng cộng: **201 đoạn**.
 | `loi-g7-intro.mp3` | Phụ âm ghép đang trốn trong bài thơ! Các bạn chạm vào các tiếng có phụ âm ghép đứng đầu nhé! |  |
 | `loi-g7-end.mp3` | Chữ này đứng ở cuối tiếng. Mình tìm phụ âm ghép đứng đầu tiếng nhé! |  |
 | `loi-g7-none.mp3` | Tiếng này không có phụ âm ghép đứng đầu. Thử lại nhé! |  |
+| `loi-vh-chu-dau.mp3` | Các bạn nhìn kỹ chữ cái đầu tiên nhé! |  |
+| `loi-vh-xem.mp3` | Các bạn xem mình làm mẫu nhé! | dùng chung |
+| `loi-vh-choi.mp3` | Đến lượt các bạn! Các bạn nghe rồi chạm nhé! | dùng chung |
+| `loi-vh-nghe-lai.mp3` | Các bạn nghe lại thật kỹ nhé! | dùng chung |
+| `loi-vh-dau-phu.mp3` | Các bạn nhìn kỹ dấu trên đầu chữ nhé! | dùng chung |
+| `loi-vh-nhin-ky.mp3` | Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé! | dùng chung |
+| `loi-vh-d-dd.mp3` | Chữ đờ có thêm một nét ngang các bạn nhé! | dùng chung |
+| `loi-vh-sac-huyen.mp3` | Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé! | dùng chung |
+| `loi-vh-hoi-nga.mp3` | Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé! | dùng chung |
+| `loi-vh-nang.mp3` | Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé! | dùng chung |
+| `loi-vh-ngang.mp3` | Thanh ngang thì không có dấu các bạn nhé! | dùng chung |
+| `loi-nn-intro.mp3` | Các bạn nghe mẫu, rồi nói theo nhé! | dùng chung |
+| `loi-nn-luot.mp3` | Đến lượt các bạn nói! | dùng chung |
 
 ## Chữ cái (đọc theo âm) (29)
 
@@ -98,7 +115,7 @@ Tổng cộng: **201 đoạn**.
 | `chu-oo.mp3` | ô | dùng chung |
 | `chu-ow.mp3` | ơ | dùng chung |
 | `chu-p.mp3` | pờ | dùng chung |
-| `chu-q.mp3` | quy | dùng chung |
+| `chu-q.mp3` | quờ | dùng chung · cần thu lại (tệp cũ đọc “quy”) |
 | `chu-r.mp3` | rờ | dùng chung |
 | `chu-s.mp3` | sờ | dùng chung |
 | `chu-t.mp3` | tờ | dùng chung |
@@ -237,7 +254,7 @@ Tổng cộng: **201 đoạn**.
 | `cau-bawps-ngoo-mauf-vangf.mp3` | Bắp ngô màu vàng. |  |
 | `cau-quar-cam-mauf-cam.mp3` | Quả cam màu cam. |  |
 | `cau-caay-tre-mauf-xanh.mp3` | Cây tre màu xanh. |  |
-| `cau-khi-hocj-mieengj-ddocj-to-tai-nghe-kyx-khoong-khocs-nhef-khoong-vooij-vangf.mp3` | Khi học, miệng đọc to, tai nghe kỹ. Không khóc nhè, không vội vàng. | dùng chung |
+| `cau-khi-hocj-mieengj-ddocj-to-tai-nghe-kyx-khoong-ngur-daayj-conf-khocs-mef-nheo-khoong-vooij-vangf.mp3` | Khi học, miệng đọc to, tai nghe kỹ. Không ngủ dậy còn khóc, mè nheo; không vội vàng. | dùng chung |
 | `cau-trong-giowf-hocj-em-lamf-gif.mp3` | Trong giờ học, em làm gì? | dùng chung |
 | `cau-em-ddocj-to-vaf-lawngs-nghe-coo.mp3` | Em đọc to và lắng nghe cô. | dùng chung |
 | `cau-em-nois-chuyeenj-rieeng-vowis-banj.mp3` | Em nói chuyện riêng với bạn. | dùng chung |

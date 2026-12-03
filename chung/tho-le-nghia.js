@@ -9,6 +9,12 @@
    (on = true: bài ôn lại đoạn đã học). Bài không có đoạn thơ thì THO_LN = null.
    Câu thơ đọc bằng giọng cô Hà: chung/audio/tho-ln-<so>-<câu>.mp3 (mã câu nói 'p:ln-<so>-<câu>').
    Sao lưu theo mã trò 'g1' như trò thơ cũ, nên sao đã có của bé không mất.
+
+   TUỲ CHỌN (CVCEC duyệt 03-12-2026 theo bình duyệt chuyên môn: "Bậc 0 đang quá tải"): thơ "Lên Sáu" (Bài 1–70)
+   không còn là trò số 1. Bài vào thẳng phần học chính; thơ còn ở thẻ nhỏ "Nghe thơ (tuỳ chọn)" cuối trang chính
+   (nút nghe cả đoạn + mở #g1 để đọc cùng Trâu Con). Trò thơ không nằm trong GAME_ORDER, nên không tính vào soTroChoi,
+   không gọi TTV.ghiKetQua và không tính sao (sao g1 đã lưu vẫn giữ nguyên, chỉ thôi tính). Thơ "Lên Tám" (Bài 71–145)
+   giữ nguyên là trò số 1. Muốn đổi phạm vi: sửa THO_TUY_CHON dưới đây.
    ===================================================================== */
 Object.assign(PHRASES, {
   'tln-doc': 'Mình đọc một câu, các bạn đọc câu tiếp theo nhé!',
@@ -17,6 +23,8 @@ Object.assign(PHRASES, {
   'tln-lam': 'Các bạn chọn việc làm đúng nhé!',
   'tln-sau': 'Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé!'
 });
+// Bài thơ nào là tuỳ chọn (không tính sao, không chặn đi tiếp): 03-12-2026 chỉ "Lên Sáu"
+const THO_TUY_CHON = ['lensau'];
 
 Object.assign(PHRASES_EN, {
   'tln-doc': 'I read one line, then you read the next line!',
@@ -134,12 +142,46 @@ const TLN = (() => {
     return {
       num: 1, title: (D.on ? 'Ôn thơ lễ nghĩa' : 'Thơ lễ nghĩa') + ': “' + ten() + '”', icon: 'tln',
       desc: 'Tiên học lễ, hậu học văn: đọc đoạn thơ ' + ten() + ' của Tản Đà, nghe Trâu Con giải thích, rồi chọn việc làm ngoan',
-      levels: ['Nghe và đọc theo', 'Thơ nói gì?', 'Em làm được'], chain: true,
+      levels: ['Nghe và đọc theo', 'Thơ nói gì?', 'Em làm được'], chain: true, tuyChon,
       en: { title: (D.on ? 'Review: poem of good manners' : 'Poem of good manners') + ': “' + ten() + '”',
         desc: '“Manners first, then learning”: read a part of Tản Đà\'s poem ' + ten() + ', hear Trâu Con explain it, then choose the kind thing to do',
         levels: ['Listen and read along', 'What does the poem say?', 'I can do it'] },
       start(level) { [docTheo, thoNoiGi, emLamDuoc][level](); }
     };
   }
-  return { game, get co() { return !!D; } };
+  const tuyChon = !!(D && THO_TUY_CHON.includes(D.tho));
+  // Nghe cả đoạn thơ (giọng cô Hà: chung/audio/tho-ln-…mp3; chưa có tệp thì giọng máy dự phòng qua bộ mẫu)
+  function ngheCaDoan(e) { App.unlockAudio(); clips(); Speech.say(['s:tln-tieu-de', ...D.cau.map((_, i) => pid(i))]); if (e) bounce(e.currentTarget, 'speaking', 1600); }
+  // Thẻ nhỏ "Nghe thơ (tuỳ chọn)" ở cuối trang chính của bài
+  function theTuyChon() {
+    clips();
+    return h('div', { class: 'tho-tuy-chon' },
+      h('span', { class: 'ttc-icon', html: ICON }),
+      h('div', { class: 'ttc-chu' },
+        h('b', null, tt('Nghe thơ (tuỳ chọn)', 'Listen to the poem (optional)')),
+        h('span', { lang: 'vi' }, '“' + ten() + '” · Tản Đà'),
+        h('small', null, tt('Không tính sao', 'No stars, just for fun'))),
+      h('div', { class: 'ttc-nut' },
+        h('button', { class: 'btn ghost small ttc-nghe', type: 'button', onclick: ngheCaDoan, 'aria-label': tt('Nghe đoạn thơ ', 'Listen to the poem ') + ten() }, h('span', { class: 'ttc-loa', html: SPEAKER }), tt('Nghe', 'Listen')),
+        h('a', { class: 'btn ghost small', href: '#g1', onclick: e => { e.preventDefault(); App.unlockAudio(); App.go('g1'); } }, tt('Đọc cùng Trâu Con ›', 'Read along ›'))));
+  }
+  /* Thẻ nhỏ "Em làm được" ở màn kết thúc Bài 1–70 (mạch Văn hoá – lễ nghĩa; đợt F, CVCEC đồng ý 03-12-2026).
+     Lấy đúng câu hỏi và việc làm đúng (hoi, dung) của vòng "Em làm được" trong đoạn thơ của bài, không viết nội dung mới.
+     Dữ liệu chưa có bản tiếng Anh của hoi/dung: ở English hiện câu giải thích tiếng Anh của đoạn thơ (en) làm gợi ý.
+     Không tính sao, không gọi TTV.ghiKetQua. */
+  const EM_LAM_DEN = 70;
+  function theEmLam() {
+    if (!D || LESSON.on || LESSON.so > EM_LAM_DEN) return null;
+    clips();
+    const ids = ['k:' + D.hoi, 'k:' + D.dung];
+    return h('div', { class: 'em-lam' },
+      h('button', { class: 'em-lam-loa', type: 'button', html: SPEAKER, 'aria-label': tt('Nghe', 'Listen'),
+        onclick: e => { App.unlockAudio(); bounce(e.currentTarget, 'speaking', 1400); Speech.say(ids); } }),
+      h('div', { class: 'em-lam-chu' },
+        h('b', null, h('span', { 'aria-hidden': 'true' }, '🏮 '), tt('Em làm được', 'Good manners: I can')),
+        h('span', { class: 'em-lam-hoi', lang: 'vi' }, D.hoi),
+        h('span', { class: 'em-lam-dung', lang: 'vi' }, D.dung),
+        NgonNgu.en && D.en ? h('small', { lang: 'en' }, D.en) : null));
+  }
+  return { game, theTuyChon, theEmLam, get co() { return !!D; }, get tuyChon() { return tuyChon; } };
 })();

@@ -599,6 +599,80 @@ GAMES.g7 = {
     go(0);
   }
 };
-// Trò 1: Thơ lễ nghĩa (chung/tho-le-nghia.js), đoạn thơ của bài do tools/build.mjs gắn vào
+/* =====================================================================
+   CHIA CHẶNG (CVCEC duyệt 03-12-2026 theo bình duyệt chuyên môn: Bài 1 dạy cùng lúc 29 chữ cái, dấu thanh và các nét
+   viết – quá tải cho Bậc 0). Bài 1 nay có 4 chặng ngắn, mỗi chặng 3–5 phút, chơi độc lập, theo vòng học 5 bước
+   (chung/vong-hoc.js):
+     1a Nguyên âm (12) · 1b Phụ âm nhóm 1 (b c d đ g h k l) · 1c Phụ âm nhóm 2 (m n p q r s t v x) · 1d Dấu thanh
+   Chặng 1e Nét viết (Tô nét cơ bản, g7) là tuỳ chọn. Các trò cũ g2–g6 giữ nguyên, ở mục "Chơi thêm (tuỳ chọn)".
+   Thơ "Lên Sáu" (g1) là tuỳ chọn (thẻ "Nghe thơ" cuối trang chính).
+   Mã trò cũ giữ nguyên (g1–g7), nên sao đã lưu trong ttvce-b1-stars vẫn đọc được; chặng mới dùng mã mới g8–g11.
+   Địa chỉ /bai-1/ giữ nguyên; nút "Bắt đầu chơi" mở chặng 1a. Địa chỉ ngắn: #1a #1b #1c #1d #1e.
+   Chỉ 4 chặng 1a–1d tính vào tiến độ (soTroChoi = 4).
+   ===================================================================== */
+const NGUYEN_AM = ['a', 'ă', 'â', 'e', 'ê', 'i', 'o', 'ô', 'ơ', 'u', 'ư', 'y'];
+const PHU_AM_1 = ['b', 'c', 'd', 'đ', 'g', 'h', 'k', 'l'];
+const PHU_AM_2 = ['m', 'n', 'p', 'q', 'r', 's', 't', 'v', 'x'];
+// Chữ dễ nhầm (hình giống nhau): dùng làm lựa chọn sai để luyện nhìn kỹ, và để chọn lời gợi ý
+const GIONG_HINH = { a: ['ă', 'â'], ă: ['a', 'â'], â: ['a', 'ă'], o: ['ô', 'ơ'], ô: ['o', 'ơ'], ơ: ['o', 'ô'], e: ['ê'], ê: ['e'], u: ['ư'], ư: ['u'],
+  b: ['d', 'đ'], d: ['b', 'đ'], đ: ['d'], p: ['q'], q: ['p'], m: ['n'], n: ['m'], h: ['k'], k: ['h'] };
+const DAU_PHU = new Set(['a', 'ă', 'â', 'o', 'ô', 'ơ', 'e', 'ê', 'u', 'ư']);
+// Không để hai chữ đọc gần giống nhau cùng một lượt nghe – chạm: i / y (i, i dài); s / x và d / r (giọng miền Bắc đọc như nhau)
+const NGHE_GIONG = [['i', 'y'], ['s', 'x'], ['d', 'r']];
+const tranhNghe = (a, b) => NGHE_GIONG.some(([x, y]) => (a === x && b === y) || (a === y && b === x));
+const loiChu = (chon, dung) => {
+  if ((chon === 'd' && dung === 'đ') || (chon === 'đ' && dung === 'd')) return 's:vh-d-dd';
+  if ((GIONG_HINH[dung] || []).includes(chon)) return DAU_PHU.has(chon) && DAU_PHU.has(dung) ? 's:vh-dau-phu' : 's:vh-nhin-ky';
+  return null; // khác hẳn: "Các bạn nghe lại thật kỹ nhé!"
+};
+// Tên chữ cái đưa cho giọng máy theo âm qua bộ mẫu (TTV.giong.tenChuCai); tệp ghi âm chung/audio/chu-*.mp3 vẫn được ưu tiên.
+// q đọc "quờ" (CVCEC quyết 03-12-2026). Tệp cũ chung/audio/chu-q.mp3 đọc "quy" nên không vào manifest cho tới khi thu lại
+// (giong-ai/can-thu-lai.json), trang để giọng máy đọc "quờ" qua bộ mẫu.
+document.addEventListener('DOMContentLoaded', () => {
+  const g = window.TTV && window.TTV.giong; if (!g || !g.tenChuCai) return;
+  [...NGUYEN_AM, ...PHU_AM_1, ...PHU_AM_2].forEach(l => { const t = g.tenChuCai(l); if (t) CLIPS['l:' + l] = t; });
+});
+const chuChang = (ma, ds, nhan, title, en, mucTieu, icon) => VongHoc.tao({
+  ma, nhan, title: title[0], desc: title[1], en: { title: en[0], desc: en[1] }, icon, mucTieu,
+  lamQuen: ds, nhanMuc: l => l, ngheMuc: l => 'l:' + l, loi: loiChu,
+  luot: () => VongHoc.luotNgauNhien(ds, { n: 5, soChon: 3, giong: GIONG_HINH, tranh: tranhNghe })
+});
+GAMES.g8 = chuChang('1a', NGUYEN_AM, ['Chặng 1a', 'Stage 1a'], ['Nguyên âm', 'Nghe và chạm đúng nguyên âm: ' + NGUYEN_AM.join(' ')],
+  ['Vowels', 'Listen and tap the right vowel: ' + NGUYEN_AM.join(' ')], ['Mình làm được: nghe và chạm đúng nguyên âm.', 'I can hear and tap the right vowel.'], 'cNguyenAm');
+GAMES.g9 = chuChang('1b', PHU_AM_1, ['Chặng 1b', 'Stage 1b'], ['Phụ âm (nhóm 1)', 'Nghe và chạm đúng phụ âm: ' + PHU_AM_1.join(' ')],
+  ['Consonants (group 1)', 'Listen and tap the right consonant: ' + PHU_AM_1.join(' ')], ['Mình làm được: nghe và chạm đúng phụ âm.', 'I can hear and tap the right consonant.'], 'cPhuAm1');
+GAMES.g10 = chuChang('1c', PHU_AM_2, ['Chặng 1c', 'Stage 1c'], ['Phụ âm (nhóm 2)', 'Nghe và chạm đúng phụ âm: ' + PHU_AM_2.join(' ')],
+  ['Consonants (group 2)', 'Listen and tap the right consonant: ' + PHU_AM_2.join(' ')], ['Mình làm được: nghe thêm phụ âm và chạm đúng.', 'I can hear more consonants and tap the right one.'], 'cPhuAm2');
+// 1d Dấu thanh: nghe tiếng (la, là, lá…), chạm tiếng viết đúng dấu
+const loiThanh = (chon, dung) => {
+  const a = VN.toneOf(chon), b = VN.toneOf(dung), cap = [a, b].sort().join('-');
+  if (cap === 'huyen-sac') return 's:vh-sac-huyen';
+  if (cap === 'hoi-nga') return 's:vh-hoi-nga';
+  if (b === 'nang') return 's:vh-nang';
+  if (b === 'ngang') return 's:vh-ngang';
+  return null;
+};
+GAMES.g11 = VongHoc.tao({
+  ma: '1d', nhan: ['Chặng 1d', 'Stage 1d'], title: 'Dấu thanh', desc: 'Nghe tiếng, chạm đúng dấu thanh: la, là, lá, lả, lã, lạ',
+  en: { title: 'Tone marks', desc: 'Listen and tap the syllable with the right tone mark: la, là, lá, lả, lã, lạ' }, icon: 'cDauThanh',
+  mucTieu: ['Mình làm được: nghe và tìm đúng dấu thanh.', 'I can hear and find the right tone mark.'],
+  lamQuen: TONE_SETS[0], nhanMuc: w => w, ngheMuc: w => 'w:' + w, loi: loiThanh,
+  luot: () => { const bo = pick(TONE_SETS); return VongHoc.luotNgauNhien(bo, { n: 5, soChon: 3, giong: { 'lá': ['là'], 'là': ['lá'], 'lả': ['lã'], 'lã': ['lả'], 'má': ['mà'], 'mà': ['má'], 'mả': ['mã'], 'mã': ['mả'] } }); }
+});
+// 1e Nét viết (tuỳ chọn): trò Tô nét cơ bản (g7) giữ nguyên
+GAMES.g7.nhan = ['Chặng 1e · tuỳ chọn', 'Stage 1e · optional'];
+GAMES.g7.title = 'Nét viết'; GAMES.g7.en.title = 'Writing strokes';
+Object.assign(ICONS, {
+  cNguyenAm: SV(`<rect x="4" y="22" width="30" height="40" rx="8" fill="#F6E3BC"/><rect x="35" y="22" width="30" height="40" rx="8" fill="#FFFCF6"/><rect x="66" y="22" width="30" height="40" rx="8" fill="#F6E3BC"/>${TXT(19, 52, 26, 'a')}${TXT(50, 52, 26, 'ă')}${TXT(81, 52, 26, 'â')}<path d="M30 78 H70" stroke="#DDAA55" stroke-width="4"/>`),
+  cPhuAm1: SV(`<rect x="4" y="22" width="30" height="40" rx="8" fill="#CFE6C0"/><rect x="35" y="22" width="30" height="40" rx="8" fill="#FFFCF6"/><rect x="66" y="22" width="30" height="40" rx="8" fill="#CFE6C0"/>${TXT(19, 52, 26, 'b')}${TXT(50, 52, 26, 'c')}${TXT(81, 52, 26, 'd')}<path d="M30 78 H70" stroke="#6FAE4F" stroke-width="4"/>`),
+  cPhuAm2: SV(`<rect x="4" y="22" width="30" height="40" rx="8" fill="#CFE6C0"/><rect x="35" y="22" width="30" height="40" rx="8" fill="#FFFCF6"/><rect x="66" y="22" width="30" height="40" rx="8" fill="#CFE6C0"/>${TXT(19, 52, 26, 'm')}${TXT(50, 52, 26, 'n')}${TXT(81, 52, 26, 'p')}<path d="M30 78 H70" stroke="#6FAE4F" stroke-width="4"/>`),
+  cDauThanh: SV(`<rect x="14" y="10" width="72" height="80" rx="14" fill="#F6E3BC"/>${TXT(50, 72, 46, 'lá')}<path d="M70 20 l8 -8" stroke="#D9573F" stroke-width="5"/>`)
+});
+// Trò 1 cũ: Thơ lễ nghĩa (chung/tho-le-nghia.js) – nay là tuỳ chọn, không nằm trong GAME_ORDER
 if (typeof TLN !== 'undefined' && TLN.co) GAMES.g1 = TLN.game();
-GAME_ORDER.push('g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7');
+GAME_ORDER.push('g8', 'g9', 'g10', 'g11');
+GAME_ORDER.forEach((id, k) => { GAMES[id].num = k + 1; });
+GAME_THEM.push('g7', 'g2', 'g3', 'g4', 'g5', 'g6');
+Object.assign(GAME_ALIAS, { '1a': 'g8', '1b': 'g9', '1c': 'g10', '1d': 'g11', '1e': 'g7' });
+// Thơ "Lên Sáu" vẫn còn (tuỳ chọn) khi bài không có đoạn thơ lễ nghĩa
+if (!(typeof TLN !== 'undefined' && TLN.co)) GAMES.g1.tuyChon = true;

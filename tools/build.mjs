@@ -39,7 +39,10 @@ const tenEnOf = m => {
 };
 // Mô tả tiếng Anh: số trò chơi lấy từ đầu mô tả tiếng Việt ("11 trò chơi …"), kèm phiếu bài tập nếu có
 const moTaEnOf = m => {
+  if (m.moTaEn) return m.moTaEn;
   const n = /^(\d+) trò chơi/.exec(m.moTa || ''); if (!n) return '';
+  // Bài 3–70 (đợt F, 03-12-2026): "4 trò chơi chính … nghe – nói lại; chơi thêm (tuỳ chọn) …"
+  if (/^\d+ trò chơi chính/.test(m.moTa)) return `${n[1]} main games · Lesson ${m.so} · listen and say; more games are optional` + (/phiếu bài tập/.test(m.moTa) ? ' · with a homework sheet' : '') + '.';
   const r = /Bài (\d+)[–-](\d+)/.exec(m.moTa || '');
   const ve = m.on ? (r ? `Review of Lessons ${r[1]}–${r[2]}` : 'Review') : 'Lesson ' + m.so;
   return `${n[1]} interactive games · ${ve}` + (/phiếu bài tập/.test(m.moTa) ? ' · with a homework sheet' : '') + '.';
@@ -69,17 +72,25 @@ if (process.env.TU_TIM_VIDEO) {
 
 // Phần chung
 const KHUNG = read('chung/khung.html');
-const CSS_CHUNG = read('chung/giao-dien.css') + '\n' + read('chung/tho-le-nghia.css');
+const CSS_CHUNG = read('chung/giao-dien.css') + '\n' + read('chung/tho-le-nghia.css') + '\n' + read('chung/vong-hoc.css') + '\n' + read('chung/nghe-noi.css') + '\n' + read('chung/khung-ontario.css');
 // Phông tập đọc (Andika) cho chữ, tiếng, từ: ghép sau cùng để thắng phông trong mau/*.css và bai-NN/bai.css
 const CSS_TAP_DOC = read('chung/tap-doc.css');
 // Bộ mẫu chung "Làng Trâu Con": hai dòng này luôn là link ngoài (không gộp, không bỏ) trong mọi trang đóng gói
 const BO_MAU = '<link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">\n<script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>';
 if (!KHUNG.includes(BO_MAU)) throw new Error('chung/khung.html thiếu hai dòng nạp bộ mẫu chung mau.cvcec.org/v1');
-const JS_CHUNG = read('chung/chu-viet.js').replace(/^'use strict';\n/, '') + '\n' + read('chung/dong-co.js') + '\n' + read('chung/tho-le-nghia.js');
+const JS_CHUNG = read('chung/chu-viet.js').replace(/^'use strict';\n/, '') + '\n' + read('chung/dong-co.js') + '\n' + read('chung/vong-hoc.js') + '\n' + read('chung/nghe-noi.js') + '\n' + read('chung/tho-le-nghia.js');
 // Thơ lễ nghĩa: mỗi bài một đoạn thơ (chung/tho-le-nghia.json, mục "bai")
 const THO_LN = JSON.parse(read('chung/tho-le-nghia.json'));
 const thoLnOf = meta => { const m = !meta.on && THO_LN.bai[String(meta.so)]; if (!m) return null; const d = THO_LN.doan[m.doan - 1]; return { ...d, on: !!m.on }; };
-const sharedAudio = listMp3(join(ROOT, 'chung/audio'));
+// Khung tham chiếu Ontario (03-12-2026): dữ liệu 80 bài (chung/khung-ontario.js) + phần hiển thị, chỉ ghép vào Bài 1–80
+const JS_KHUNG = read('chung/khung-ontario.js') + '\n' + read('chung/khung-ontario-hien.js');
+const KHUNG_ON = (() => { const ctx = { window: {} }; vm.createContext(ctx); vm.runInContext(read('chung/khung-ontario.js'), ctx); return ctx.window.TTV_KHUNG_ONTARIO; })();
+const coKhung = meta => !meta.on && !!KHUNG_ON.bai[meta.so];
+// Tệp ghi âm cũ đọc sai, đang chờ thu lại: vẫn giữ trong kho (không xoá) nhưng không đưa vào manifest, để trang dùng giọng máy
+// đọc đúng chữ qua bộ mẫu. Thu lại xong (đè đúng tên tệp) thì bỏ tên khỏi danh sách này. Xem giong-ai/thu-tay.md.
+// Danh sách: giong-ai/can-thu-lai.json (vd. chung/audio/chu-q.mp3 đọc "quy"; CVCEC quyết 03-12-2026 chữ q đọc là "quờ").
+const CAN_THU_LAI = Object.keys(JSON.parse(read('giong-ai/can-thu-lai.json')).tep);
+const sharedAudio = listMp3(join(ROOT, 'chung/audio')).filter(f => !CAN_THU_LAI.includes('chung/audio/' + f));
 const MAU = {
   'bo-am': { js: read('chung/tranh.js') + '\n' + read('chung/net-chu.js') + '\n' + read('chung/tro-on.js') + '\n' + read('chung/mau/bo-am.js'), css: read('chung/mau/bo-am.css') + '\n' + read('chung/mau/tro-on.css'), body: '<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><path id="measurePath" d="M0 0"/></svg>' },
   // Bài tập đọc (71–80) và văn hóa truyền thống (81–145): bộ 10 trò chơi đọc hiểu, dùng lại khung giao diện của bo-am.css
@@ -129,7 +140,7 @@ for (const { dir, meta } of lessons) {
   if (!mau) throw new Error(`Bài ${meta.so}: không có mẫu "${meta.mau}"`);
   const js = "'use strict';\n" +
     `const LESSON = ${JSON.stringify(lesson)};\nconst ASSET = '../chung/';\nconst TU_CU = ${JSON.stringify(meta.mau ? tuCuOf(meta.so) : [])};\nconst THO_LN = ${JSON.stringify(thoLnOf(meta))};\n` +
-    JS_CHUNG + '\n' + mau.js + '\n' + read(join(dir, 'bai.js')) + '\nApp.init();';
+    JS_CHUNG + '\n' + (coKhung(meta) ? JS_KHUNG + '\n' : '') + mau.js + '\n' + read(join(dir, 'bai.js')) + '\nApp.init();';
   const css = CSS_CHUNG + '\n' + mau.css + '\n' + (existsSync(join(ROOT, dir, 'bai.css')) ? read(join(dir, 'bai.css')) : '') + '\n' + CSS_TAP_DOC;
   const coPhieu = !!PHIEU_MAU[meta.mau] || existsSync(join(ROOT, dir, 'phieu-bai-tap.html')) || existsSync(join(ROOT, dir, 'phieu-bai-tap.pdf'));
   const phieuHref = existsSync(join(ROOT, dir, 'phieu-bai-tap.pdf')) && !existsSync(join(ROOT, dir, 'phieu-bai-tap.html')) && !PHIEU_MAU[meta.mau] ? 'phieu-bai-tap.pdf' : 'phieu-bai-tap.html';
@@ -169,7 +180,7 @@ for (const { dir, meta } of lessons) {
   writeFileSync(join(out, 'index.html'), html);
 
   // File ghi âm riêng của bài + manifest tự tạo (không cần sửa tay)
-  const own = listMp3(join(ROOT, dir, 'audio'));
+  const own = listMp3(join(ROOT, dir, 'audio')).filter(f => !CAN_THU_LAI.includes(dir + '/audio/' + f));
   own.forEach(f => cpSync(join(ROOT, dir, 'audio', f), join(out, 'audio', f)));
   writeFileSync(join(out, 'audio/manifest.json'), JSON.stringify({ files: own, chung: sharedAudio }, null, 2) + '\n');
   // Phiếu bài tập về nhà dùng chung cho bài dạy âm (dựng từ dữ liệu AM); bài có file phiếu riêng thì dùng file riêng
@@ -201,9 +212,6 @@ writeFileSync(join(OUT, 'index.html'), `<!doctype html>
 <title>Trường Tiếng Việt Của Em</title>
 <meta name="description" content="Trò chơi tương tác cho từng bài học tiếng Việt, dành cho trẻ em kiều bào và mọi người học tiếng Việt.">
 <link rel="icon" type="image/png" href="chung/img/trau-con.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap">
 ${BO_MAU}
 <style>
 ${CSS_CHUNG}

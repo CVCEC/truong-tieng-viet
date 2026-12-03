@@ -39,9 +39,12 @@ for (const n of lessons) {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   await page.goto(`${base}/${n}/`);
-  const games = await page.evaluate(() => GAME_ORDER.map(id => [id, GAMES[id].levels.length || 1]));
-  for (const [id, levels] of games.filter(g => !process.env.CHI || process.env.CHI.split(',').includes(g[0]))) {
-    for (let lv = 1; lv <= levels; lv++) {
+  // Chặng theo vòng học 5 bước (chung/vong-hoc.js): chỉ vòng cuối (Chơi) mới tới màn hoàn thành
+  // Trò tính tiến độ (GAME_ORDER) và bước không tính điểm trong vòng học (GAME_BUOC, vd. Nghe – nói lại – đợt F);
+  // THEM=1 chơi thêm các trò "Chơi thêm (tuỳ chọn)" (GAME_THEM)
+  const games = await page.evaluate(them => [...thuTuHoc(), ...(them ? GAME_THEM : [])].map(id => [id, GAMES[id].levels.length || 1, !!GAMES[id].vongHoc]), !!process.env.THEM);
+  for (const [id, levels, vong] of games.filter(g => !process.env.CHI || process.env.CHI.split(',').includes(g[0]))) {
+    for (let lv = vong ? levels : 1; lv <= levels; lv++) {
       await page.goto(`${base}/${n}/#${id}-${lv}`); await page.reload(); await page.waitForTimeout(150);
       const ok = (await page.evaluate(id => GAMES[id].icon, id)) === 'to' ? await trace(page) : await play(page);
       const fin = await page.evaluate(() => !document.querySelector('#finish').hidden && document.querySelector('#finText').textContent);
@@ -63,6 +66,9 @@ async function play(page) {
     if (await finished(page)) return true;
     const did = await page.evaluate(async () => {
       const S = document.querySelector('#stage'); const sleep = ms => new Promise(r => setTimeout(r, ms * 10));
+      // Nghe – nói lại (chung/nghe-noi.js): chọn mặt cười rồi bấm Tiếp / Xong
+      const mat = S.querySelector('.nn-mat-nut');
+      if (mat) { if (mat.getAttribute('aria-pressed') !== 'true') { mat.click(); await sleep(5); } S.querySelector('.nn-tiep').click(); await sleep(20); return 'noi'; }
       const done = S.querySelector('.relay-bar .btn:not([disabled])');
       if (done && done.textContent.includes('đọc xong')) { done.click(); return 'relay'; }
       if (S.querySelector('.relay-bar')) { await sleep(40); return 'wait'; }

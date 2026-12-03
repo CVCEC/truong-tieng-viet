@@ -9,9 +9,9 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **717 đoạn**.
+Tổng cộng: **722 đoạn**.
 
-## Lời thoại (52)
+## Lời thoại (57)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -34,6 +34,9 @@ Tổng cộng: **717 đoạn**.
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
+| `loi-kn-b56-1.mp3` | Mình ghép được tiếng có vần ươc, ươt. |  |
+| `loi-kn-b56-2.mp3` | Mình đọc được từ và câu có ươc, ươt. |  |
+| `loi-kn-b56-3.mp3` | Mình tô và viết được ươc, ươt. |  |
 | `loi-nhanh-intro.mp3` | Nghe mình đọc, các bạn chạm thật nhanh vào từ đúng nhé! | dùng chung |
 | `loi-nghe-intro.mp3` | Nghe mình đọc, rồi ghép các mảnh chữ thành từ nhé! | dùng chung |
 | `loi-chu-nghe.mp3` | Nghe rồi chạm vào chữ đúng nhé! | dùng chung |
@@ -67,6 +70,8 @@ Tổng cộng: **717 đoạn**.
 | `loi-am-to-off.mp3` | Tô sát nét chấm đỏ nhé! | dùng chung |
 | `loi-am-to-next.mp3` | Nét tiếp theo nhé! | dùng chung |
 | `loi-welcome.mp3` | Chào các bạn! Hôm nay mình học vần ươc và vần ươt nhé! |  |
+| `loi-nn-intro.mp3` | Các bạn nghe mẫu, rồi nói theo nhé! | dùng chung |
+| `loi-nn-luot.mp3` | Đến lượt các bạn nói! | dùng chung |
 
 ## Chữ cái (đọc theo âm) (29)
 
@@ -92,7 +97,7 @@ Tổng cộng: **717 đoạn**.
 | `chu-oo.mp3` | ô | dùng chung |
 | `chu-ow.mp3` | ơ | dùng chung |
 | `chu-p.mp3` | pờ | dùng chung |
-| `chu-q.mp3` | quy | dùng chung |
+| `chu-q.mp3` | quờ | dùng chung · cần thu lại (tệp cũ đọc “quy”) |
 | `chu-r.mp3` | rờ | dùng chung |
 | `chu-s.mp3` | sờ | dùng chung |
 | `chu-t.mp3` | tờ | dùng chung |
@@ -751,7 +756,7 @@ Tổng cộng: **717 đoạn**.
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
-| `cau-khi-hocj-mieengj-ddocj-to-tai-nghe-kyx-khoong-khocs-nhef-khoong-vooij-vangf.mp3` | Khi học, miệng đọc to, tai nghe kỹ. Không khóc nhè, không vội vàng. | dùng chung |
+| `cau-khi-hocj-mieengj-ddocj-to-tai-nghe-kyx-khoong-ngur-daayj-conf-khocs-mef-nheo-khoong-vooij-vangf.mp3` | Khi học, miệng đọc to, tai nghe kỹ. Không ngủ dậy còn khóc, mè nheo; không vội vàng. | dùng chung |
 | `cau-trong-giowf-hocj-em-lamf-gif.mp3` | Trong giờ học, em làm gì? | dùng chung |
 | `cau-em-ddocj-to-vaf-lawngs-nghe-coo.mp3` | Em đọc to và lắng nghe cô. | dùng chung |
 | `cau-em-nois-chuyeenj-rieeng-vowis-banj.mp3` | Em nói chuyện riêng với bạn. | dùng chung |

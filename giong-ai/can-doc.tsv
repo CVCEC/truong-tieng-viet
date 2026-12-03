@@ -19,7 +19,7 @@ chung/audio/chu-o.mp3	o	bai-01	van
 chung/audio/chu-oo.mp3	ô	bai-01	van
 chung/audio/chu-ow.mp3	ơ	bai-01	van
 chung/audio/chu-p.mp3	pờ	bai-01	van
-chung/audio/chu-q.mp3	quy	bai-01	van
+chung/audio/chu-q.mp3	quờ	bai-01	van	cần thu lại: tệp cũ đọc “quy”
 chung/audio/chu-r.mp3	rờ	bai-01	van
 chung/audio/chu-s.mp3	sờ	bai-01	van
 chung/audio/chu-t.mp3	tờ	bai-01	van
@@ -100,6 +100,10 @@ bai-01/audio/net-cong-ho-trai.mp3	Nét cong hở trái	bai-01
 bai-01/audio/net-cong-kin.mp3	Nét cong kín	bai-01	
 bai-01/audio/net-khuyet-tren.mp3	Nét khuyết trên	bai-01	
 bai-01/audio/net-khuyet-duoi.mp3	Nét khuyết dưới	bai-01	
+bai-01/audio/loi-vh-mt-1a.mp3	Mình làm được: nghe và chạm đúng nguyên âm.	bai-01	
+bai-01/audio/loi-vh-mt-1b.mp3	Mình làm được: nghe và chạm đúng phụ âm.	bai-01	
+bai-01/audio/loi-vh-mt-1c.mp3	Mình làm được: nghe thêm phụ âm và chạm đúng.	bai-01	
+bai-01/audio/loi-vh-mt-1d.mp3	Mình làm được: nghe và tìm đúng dấu thanh.	bai-01	
 chung/audio/tho-ln-1-1.mp3	Sách quốc ngữ,	bai-01	
 chung/audio/tho-ln-1-2.mp3	Chữ nước ta.	bai-01	
 chung/audio/tho-ln-1-3.mp3	Con cái nhà,	bai-01	
@@ -127,6 +131,8 @@ chung/audio/loi-tln-you.mp3	Đến lượt các bạn!	bai-01
 chung/audio/loi-tln-y.mp3	Các bạn nghe mình giải thích đoạn thơ nhé!	bai-01	
 chung/audio/loi-tln-lam.mp3	Các bạn chọn việc làm đúng nhé!	bai-01	
 chung/audio/loi-tln-sau.mp3	Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé!	bai-01	
+bai-01/audio/loi-kn-b1-1.mp3	Mình nghe và chạm đúng nguyên âm, phụ âm.	bai-01	
+bai-01/audio/loi-kn-b1-2.mp3	Mình nghe và tìm đúng dấu thanh.	bai-01	
 bai-01/audio/loi-welcome.mp3	Chào các bạn! Mình là Trâu Con. Hôm nay mình cùng các bạn học Bài 1: bảng chữ cái, nguyên âm và phụ âm nhé!	bai-01	
 bai-01/audio/loi-g1-intro.mp3	Các bạn ơi, mình cùng đọc bài thơ Lên Sáu của nhà thơ Tản Đà nhé. Các bạn chạm vào từng câu thơ để nghe mình đọc.	bai-01	
 chung/audio/loi-g1-title.mp3	Lên Sáu. Thơ Tản Đà.	bai-01	
@@ -161,6 +167,16 @@ bai-01/audio/loi-g6-nang.mp3	Dấu nặng thì đặt ở dưới chữ a các b
 bai-01/audio/loi-g7-intro.mp3	Các bạn đặt ngón tay vào chấm xanh, rồi tô theo nét chấm đỏ nhé!	bai-01	
 bai-01/audio/loi-g7-start.mp3	Các bạn bắt đầu từ chấm xanh nhé!	bai-01	
 bai-01/audio/loi-g7-off.mp3	Các bạn tô sát theo nét chấm đỏ nhé!	bai-01	
+chung/audio/loi-vh-xem.mp3	Các bạn xem mình làm mẫu nhé!	bai-01	
+chung/audio/loi-vh-choi.mp3	Đến lượt các bạn! Các bạn nghe rồi chạm nhé!	bai-01	
+chung/audio/loi-vh-nghe-lai.mp3	Các bạn nghe lại thật kỹ nhé!	bai-01	
+chung/audio/loi-vh-dau-phu.mp3	Các bạn nhìn kỹ dấu trên đầu chữ nhé!	bai-01	
+chung/audio/loi-vh-nhin-ky.mp3	Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé!	bai-01	
+chung/audio/loi-vh-d-dd.mp3	Chữ đờ có thêm một nét ngang các bạn nhé!	bai-01	
+chung/audio/loi-vh-sac-huyen.mp3	Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé!	bai-01	
+chung/audio/loi-vh-hoi-nga.mp3	Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé!	bai-01	
+chung/audio/loi-vh-nang.mp3	Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!	bai-01	
+chung/audio/loi-vh-ngang.mp3	Thanh ngang thì không có dấu các bạn nhé!	bai-01	
 chung/audio/tu-chos.mp3	chó	bai-02	tu
 chung/audio/tu-ghees.mp3	ghế	bai-02	tu
 chung/audio/tu-gios.mp3	gió	bai-02	tu
@@ -240,10 +256,14 @@ chung/audio/tho-ln-2-1.mp3	Miệng thì đọc,	bai-02
 chung/audio/tho-ln-2-2.mp3	Tai thì nghe.	bai-02	
 chung/audio/tho-ln-2-3.mp3	Chớ ngủ nhè,	bai-02	
 chung/audio/tho-ln-2-4.mp3	Chớ láu táu.	bai-02	
-chung/audio/cau-khi-hocj-mieengj-ddocj-to-tai-nghe-kyx-khoong-khocs-nhef-khoong-vooij-vangf.mp3	Khi học, miệng đọc to, tai nghe kỹ. Không khóc nhè, không vội vàng.	bai-02	
+chung/audio/cau-khi-hocj-mieengj-ddocj-to-tai-nghe-kyx-khoong-ngur-daayj-conf-khocs-mef-nheo-khoong-vooij-vangf.mp3	Khi học, miệng đọc to, tai nghe kỹ. Không ngủ dậy còn khóc, mè nheo; không vội vàng.	bai-02	
 chung/audio/cau-trong-giowf-hocj-em-lamf-gif.mp3	Trong giờ học, em làm gì?	bai-02	
 chung/audio/cau-em-ddocj-to-vaf-lawngs-nghe-coo.mp3	Em đọc to và lắng nghe cô.	bai-02	
 chung/audio/cau-em-nois-chuyeenj-rieeng-vowis-banj.mp3	Em nói chuyện riêng với bạn.	bai-02	
+bai-02/audio/loi-vh-mt-2a.mp3	Mình làm được: nghe và chạm đúng phụ âm ghép.	bai-02	
+bai-02/audio/loi-vh-mt-2b.mp3	Mình làm được: nghe thêm phụ âm ghép và chạm đúng.	bai-02	
+bai-02/audio/loi-kn-b2-1.mp3	Mình nghe và chạm đúng phụ âm ghép.	bai-02	
+bai-02/audio/loi-kn-b2-2.mp3	Mình nói được câu “Đây là …”.	bai-02	
 bai-02/audio/loi-welcome.mp3	Chào các bạn! Mình là Trâu Con. Hôm nay mình cùng các bạn học Bài 2: phụ âm ghép nhé!	bai-02	
 bai-02/audio/loi-nam-bap.mp3	Miền Nam gọi là bắp.	bai-02	
 bai-02/audio/loi-nam-trai.mp3	Miền Nam gọi là trái.	bai-02	
@@ -282,6 +302,9 @@ bai-02/audio/loi-g6-paint.mp3	Các bạn nghe mình nói, rồi tô đúng màu 
 bai-02/audio/loi-g7-intro.mp3	Phụ âm ghép đang trốn trong bài thơ! Các bạn chạm vào các tiếng có phụ âm ghép đứng đầu nhé!	bai-02	
 bai-02/audio/loi-g7-end.mp3	Chữ này đứng ở cuối tiếng. Mình tìm phụ âm ghép đứng đầu tiếng nhé!	bai-02	
 bai-02/audio/loi-g7-none.mp3	Tiếng này không có phụ âm ghép đứng đầu. Thử lại nhé!	bai-02	
+bai-02/audio/loi-vh-chu-dau.mp3	Các bạn nhìn kỹ chữ cái đầu tiên nhé!	bai-02	
+chung/audio/loi-nn-intro.mp3	Các bạn nghe mẫu, rồi nói theo nhé!	bai-02	
+chung/audio/loi-nn-luot.mp3	Đến lượt các bạn nói!	bai-02	
 chung/audio/tho-ln-3-1.mp3	Con lên sáu,	bai-03	
 chung/audio/tho-ln-3-2.mp3	Đang vỡ lòng,	bai-03	
 chung/audio/tho-ln-3-3.mp3	Học cho thông,	bai-03	
@@ -374,6 +397,9 @@ chung/audio/tho-2-11.mp3	Con sẽ khá.	bai-03
 bai-03/audio/cau-baf-ba-bees-bes-bi.mp3	Bà Ba bế bé Bi.	bai-03	
 bai-03/audio/cau-bof-bee-cos-ba-bos-cor.mp3	Bò bê có ba bó cỏ.	bai-03	
 bai-03/audio/cau-bes-cos-cowf-cos-car-bi.mp3	Bé có cờ, có cả bi.	bai-03	
+bai-03/audio/loi-kn-b3-1.mp3	Mình ghép được tiếng có âm bờ, âm cờ.	bai-03	
+bai-03/audio/loi-kn-b3-2.mp3	Mình đọc được từ và câu có âm bờ, âm cờ.	bai-03	
+bai-03/audio/loi-kn-b3-3.mp3	Mình tô và viết được bờ, cờ.	bai-03	
 chung/audio/loi-nhanh-intro.mp3	Nghe mình đọc, các bạn chạm thật nhanh vào từ đúng nhé!	bai-03	
 chung/audio/loi-nghe-intro.mp3	Nghe mình đọc, rồi ghép các mảnh chữ thành từ nhé!	bai-03	
 chung/audio/loi-chu-nghe.mp3	Nghe rồi chạm vào chữ đúng nhé!	bai-03	
@@ -496,6 +522,9 @@ bai-04/audio/cau-dif-ba-bees-bes-ddi-ddof.mp3	Dì Ba bế bé đi đò.	bai-04
 bai-04/audio/cau-bes-ddi-ddas-dees-owr-bowf-ddee.mp3	Bé đi đá dế ở bờ đê.	bai-04	
 bai-04/audio/cau-baf-doox-bes-dif-ba-bees-bes.mp3	Bà dỗ bé, dì Ba bế bé.	bai-04	
 bai-04/audio/tu-dif-ba.mp3	dì ba	bai-04	tu
+bai-04/audio/loi-kn-b4-1.mp3	Mình ghép được tiếng có âm dờ, âm đờ.	bai-04	
+bai-04/audio/loi-kn-b4-2.mp3	Mình đọc được từ và câu có âm dờ, âm đờ.	bai-04	
+bai-04/audio/loi-kn-b4-3.mp3	Mình viết đúng: dờ hay đờ.	bai-04	
 bai-04/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm dờ và âm đờ nhé!	bai-04	
 chung/audio/tho-ln-5-1.mp3	Con bé thật,	bai-05	
 chung/audio/tho-ln-5-2.mp3	Chưa biết gì.	bai-05	
@@ -587,6 +616,9 @@ chung/audio/tho-3-12.mp3	Là hai thân.	bai-05
 bai-05/audio/cau-coo-ba-cos-keej-ddax-cux-kix.mp3	Cô Ba có kệ đã cũ kĩ.	bai-05	
 bai-05/audio/cau-bes-bij-ho-baf-bees-bes-baf-doox-bes.mp3	Bé bị ho, bà bế bé, bà dỗ bé.	bai-05	
 bai-05/audio/cau-boos-bees-bes-ddi-booj-owr-bowf-hoof.mp3	Bố bế bé đi bộ ở bờ hồ.	bai-05	
+bai-05/audio/loi-kn-b5-1.mp3	Mình ghép được tiếng có âm ca, âm hờ.	bai-05	
+bai-05/audio/loi-kn-b5-2.mp3	Mình đọc được từ và câu có âm ca, âm hờ.	bai-05	
+bai-05/audio/loi-kn-b5-3.mp3	Mình viết đúng: cờ hay ca.	bai-05	
 bai-05/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm ca và âm hờ nhé!	bai-05	
 bai-05/audio/loi-am-luat-ck.mp3	Các bạn nhớ nhé: đứng trước e, ê, i thì viết k, còn lại viết c.	bai-05	
 chung/audio/tho-ln-6-1.mp3	Cho biết đạo,	bai-06	
@@ -659,6 +691,9 @@ bai-06/audio/cau-mej-bees-bes.mp3	Mẹ bế bé.	bai-06
 bai-06/audio/cau-baf-cos-loj-caf-cos-car-loj-ddoox.mp3	Bà có lọ cà, có cả lọ đỗ.	bai-06	
 bai-06/audio/cau-dif-ba-ca-laf-las-la-la.mp3	Dì Ba ca: là lá la la.	bai-06	
 bai-06/audio/tu-mif-ys.mp3	mì ý	bai-06	tu
+bai-06/audio/loi-kn-b6-1.mp3	Mình ghép được tiếng có âm lờ, âm mờ.	bai-06	
+bai-06/audio/loi-kn-b6-2.mp3	Mình đọc được từ và câu có âm lờ, âm mờ.	bai-06	
+bai-06/audio/loi-kn-b6-3.mp3	Mình tô và viết được lờ, mờ.	bai-06	
 bai-06/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm lờ và âm mờ nhé!	bai-06	
 chung/audio/tho-ln-7-1.mp3	Ai đẻ ta?	bai-07	
 chung/audio/tho-ln-7-2.mp3	Cha cùng mẹ.	bai-07	
@@ -757,6 +792,9 @@ chung/audio/tho-4-12.mp3	Nhớ hai thân.	bai-07
 bai-07/audio/cau-bes-cos-now.mp3	Bé có nơ.	bai-07	
 bai-07/audio/cau-bes-ra-bowf-hoof.mp3	Bé ra bờ hồ.	bai-07	
 bai-07/audio/cau-baf-cos-roor-cas-roo.mp3	Bà có rổ cá rô.	bai-07	
+bai-07/audio/loi-kn-b7-1.mp3	Mình ghép được tiếng có âm nờ, âm rờ.	bai-07	
+bai-07/audio/loi-kn-b7-2.mp3	Mình đọc được từ và câu có âm nờ, âm rờ.	bai-07	
+bai-07/audio/loi-kn-b7-3.mp3	Mình viết đúng: lờ hay nờ.	bai-07	
 bai-07/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm nờ và âm rờ nhé!	bai-07	
 chung/audio/tho-ln-8-1.mp3	Ơn nhường bao,	bai-08	
 chung/audio/tho-ln-8-2.mp3	Con phải ngẫm:	bai-08	
@@ -850,6 +888,9 @@ bai-08/audio/cau-bes-too-cas.mp3	Bé tô cá.	bai-08
 bai-08/audio/cau-boos-bes-laf-ca-six-mej-bes-laf-y-tas.mp3	Bố bé là ca sĩ, mẹ bé là y tá.	bai-08	
 bai-08/audio/cau-baf-coos-cos-loj-suws-coor.mp3	Bà cố có lọ sứ cổ.	bai-08	
 bai-08/audio/cau-coo-na-cos-tur-to-cos-cas-roo-cur-sar.mp3	Cô Na có tủ to, có cá rô, củ sả.	bai-08	
+bai-08/audio/loi-kn-b8-1.mp3	Mình ghép được tiếng có âm sờ, âm tờ.	bai-08	
+bai-08/audio/loi-kn-b8-2.mp3	Mình đọc được từ và câu có âm sờ, âm tờ.	bai-08	
+bai-08/audio/loi-kn-b8-3.mp3	Mình tô và viết được sờ, tờ.	bai-08	
 bai-08/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm sờ và âm tờ nhé!	bai-08	
 chung/audio/tho-ln-9-1.mp3	Cha mẹ đó,	bai-09	
 chung/audio/tho-ln-9-2.mp3	Là hai thân.	bai-09	
@@ -948,6 +989,9 @@ bai-09/audio/cau-bes-ddi-xe.mp3	Bé đi xe.	bai-09
 bai-09/audio/cau-bes-too-xe-bof-xe-lu-vaf-car-xe-ca.mp3	Bé tô xe bò, xe lu và cả xe ca.	bai-09	
 bai-09/audio/cau-hef-veef-boos-vaf-bes-ddi-booj-owr-bowf-hoof.mp3	Hè về, bố và bé đi bộ ở bờ hồ.	bai-09	
 bai-09/audio/cau-bes-cos-vowr-vex-bes-vex-bof-dee-vaf-suw-tuwr.mp3	Bé có vở vẽ, bé vẽ bò, dê và sư tử.	bai-09	
+bai-09/audio/loi-kn-b9-1.mp3	Mình ghép được tiếng có âm vờ, âm xờ.	bai-09	
+bai-09/audio/loi-kn-b9-2.mp3	Mình đọc được từ và câu có âm vờ, âm xờ.	bai-09	
+bai-09/audio/loi-kn-b9-3.mp3	Mình viết đúng: sờ hay xờ.	bai-09	
 bai-09/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm vờ và âm xờ nhé!	bai-09	
 chung/audio/tho-ln-10-1.mp3	Hai thân là,	bai-10	
 chung/audio/tho-ln-10-2.mp3	Là thân nhất,	bai-10	
@@ -999,6 +1043,9 @@ chung/audio/tu-xuf.mp3	xù	bai-10	tu
 bai-10/audio/cau-cha-cho-bes-ddi-chowj.mp3	Cha cho bé đi chợ.	bai-10	
 bai-10/audio/cau-chus-chowr-bes-vaf-chij-ddi-chowj.mp3	Chú chở bé và chị đi chợ.	bai-10	
 bai-10/audio/cau-chowj-cos-cas-cowf-cos-car-caf-vaf-char-cas.mp3	Chợ có cá cờ, có cả cà và chả cá.	bai-10	
+bai-10/audio/loi-kn-b10-1.mp3	Mình ghép được tiếng có âm chờ.	bai-10	
+bai-10/audio/loi-kn-b10-2.mp3	Mình đọc được từ và câu có âm chờ.	bai-10	
+bai-10/audio/loi-kn-b10-3.mp3	Mình tô và viết được chờ.	bai-10	
 bai-10/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm chờ nhé!	bai-10	
 chung/audio/tho-ln-11-1.mp3	Con biết ơn,	bai-11	
 chung/audio/tho-ln-11-2.mp3	Nên phải hiếu.	bai-11	
@@ -1061,6 +1108,9 @@ bai-11/audio/cau-khir-cos-khees.mp3	Khỉ có khế.	bai-11
 bai-11/audio/cau-mej-kho-cas-cho-bes.mp3	Mẹ kho cá cho bé.	bai-11	
 bai-11/audio/cau-bes-vi-ddi-khe-khex.mp3	Bé Vi đi khe khẽ.	bai-11	
 bai-11/audio/cau-baf-cos-roor-khees-to.mp3	Bà có rổ khế to.	bai-11	
+bai-11/audio/loi-kn-b11-1.mp3	Mình ghép được tiếng có âm khờ.	bai-11	
+bai-11/audio/loi-kn-b11-2.mp3	Mình đọc được từ và câu có âm khờ.	bai-11	
+bai-11/audio/loi-kn-b11-3.mp3	Mình viết đúng: chờ hay khờ.	bai-11	
 bai-11/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm khờ nhé!	bai-11	
 chung/audio/tho-ln-12-1.mp3	Con còn non,	bai-12	
 chung/audio/tho-ln-12-2.mp3	Nên học trước.	bai-12	
@@ -1111,6 +1161,9 @@ bai-12/audio/cau-baf-giuwx-gior.mp3	Bà giữ giỏ.	bai-12
 bai-12/audio/cau-bes-che-gios.mp3	Bé che gió.	bai-12	
 bai-12/audio/cau-chus-chos-xuf-giuwx-gior-cas-cho-baf.mp3	Chú chó xù giữ giỏ cá cho bà.	bai-12	
 bai-12/audio/cau-boos-ddi-gioox-cuj-veef-cos-giof-char-cho-bes.mp3	Bố đi giỗ cụ về, có giò chả cho bé.	bai-12	
+bai-12/audio/loi-kn-b12-1.mp3	Mình ghép được tiếng có âm di.	bai-12	
+bai-12/audio/loi-kn-b12-2.mp3	Mình đọc được từ và câu có âm di.	bai-12	
+bai-12/audio/loi-kn-b12-3.mp3	Mình tô và viết được di.	bai-12	
 bai-12/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm di nhé!	bai-12	
 chung/audio/tho-ln-13-1.mp3	Con còn nhỏ,	bai-13	
 chung/audio/tho-ln-13-2.mp3	Có mẹ cha,	bai-13	
@@ -1171,6 +1224,9 @@ chung/audio/tho-7-12.mp3	Sau có lễ.	bai-13
 bai-13/audio/cau-bes-gox-mox.mp3	Bé gõ mõ.	bai-13	
 bai-13/audio/cau-gaf-goo-ddi-booj-owr-bowf-ddee.mp3	Gà gô đi bộ ở bờ đê.	bai-13	
 bai-13/audio/cau-gaf-mej-cos-ba-chus-gaf-ri.mp3	Gà mẹ có ba chú gà ri.	bai-13	
+bai-13/audio/loi-kn-b13-1.mp3	Mình ghép được tiếng có âm gờ.	bai-13	
+bai-13/audio/loi-kn-b13-2.mp3	Mình đọc được từ và câu có âm gờ.	bai-13	
+bai-13/audio/loi-kn-b13-3.mp3	Mình viết đúng: gờ hay di.	bai-13	
 bai-13/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm gờ nhé!	bai-13	
 chung/audio/tho-ln-14-1.mp3	Con còn bé,	bai-14	
 chung/audio/tho-ln-14-2.mp3	Mẹ hay chiều,	bai-14	
@@ -1204,6 +1260,9 @@ bai-14/audio/tu-ghij.mp3	ghị	bai-14	tu
 bai-14/audio/cau-bes-cos-ghees-goox.mp3	Bé có ghế gỗ.	bai-14	
 bai-14/audio/cau-boos-ddi-chowj-veef-cos-ghees-goox-cho-bes.mp3	Bố đi chợ về có ghế gỗ cho bé.	bai-14	
 bai-14/audio/cau-ghej-bof-ra-bowf-ddas.mp3	Ghẹ bò ra bờ đá.	bai-14	
+bai-14/audio/loi-kn-b14-1.mp3	Mình ghép được tiếng có âm gờ kép.	bai-14	
+bai-14/audio/loi-kn-b14-2.mp3	Mình đọc được từ và câu có âm gờ kép.	bai-14	
+bai-14/audio/loi-kn-b14-3.mp3	Mình viết đúng: gờ hay gờ kép.	bai-14	
 bai-14/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm gờ kép nhé!	bai-14	
 bai-14/audio/loi-am-luat-ggh.mp3	Các bạn nhớ nhé: đứng trước e, ê, i thì viết gh, còn lại viết g.	bai-14	
 chung/audio/tho-ln-15-1.mp3	Đã đi học,	bai-15	
@@ -1267,6 +1326,9 @@ chung/audio/tho-8-12.mp3	Sau mới biết.	bai-15
 bai-15/audio/cau-boos-mej-owr-nhaf-las-nhaf-boos-mej-nho-nhor.mp3	Bố mẹ ở nhà lá, nhà bố mẹ nho nhỏ.	bai-15	
 bai-15/audio/cau-boos-chowr-bes-ddi-nhaf-ga.mp3	Bố chở bé đi nhà ga.	bai-15	
 bai-15/audio/cau-mej-nhowf-nhi-bee-ghees-nhor.mp3	Mẹ nhờ Nhi bê ghế nhỏ.	bai-15	
+bai-15/audio/loi-kn-b15-1.mp3	Mình ghép được tiếng có âm nhờ.	bai-15	
+bai-15/audio/loi-kn-b15-2.mp3	Mình đọc được từ và câu có âm nhờ.	bai-15	
+bai-15/audio/loi-kn-b15-3.mp3	Mình tô và viết được nhờ.	bai-15	
 bai-15/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm nhờ nhé!	bai-15	
 chung/audio/tho-ln-16-1.mp3	Con còn bé,	bai-16	
 chung/audio/tho-ln-16-2.mp3	Mẹ hay lo,	bai-16	
@@ -1317,6 +1379,9 @@ chung/audio/tu-ru.mp3	ru	bai-16	tu
 bai-16/audio/cau-bes-ngur.mp3	Bé ngủ.	bai-16	
 bai-16/audio/cau-nhaf-baf-owr-ngax-ba-cos-ngox-nhor.mp3	Nhà bà ở ngã ba, có ngõ nhỏ.	bai-16	
 bai-16/audio/cau-baf-ber-ngoo-cho-bes-vaf-chij-nga.mp3	Bà bẻ ngô cho bé và chị Nga.	bai-16	
+bai-16/audio/loi-kn-b16-1.mp3	Mình ghép được tiếng có âm ngờ.	bai-16	
+bai-16/audio/loi-kn-b16-2.mp3	Mình đọc được từ và câu có âm ngờ.	bai-16	
+bai-16/audio/loi-kn-b16-3.mp3	Mình tô và viết được ngờ.	bai-16	
 bai-16/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm ngờ nhé!	bai-16	
 bai-17/audio/tho-ln-17-1.mp3	Con ốm nhọc,	bai-17	
 bai-17/audio/tho-ln-17-2.mp3	Mẹ lo thương,	bai-17	
@@ -1366,6 +1431,9 @@ chung/audio/tho-9-12.mp3	Không được hỗn.	bai-17
 bai-17/audio/cau-boos-chus-tuw-laf-ngheej-six.mp3	Bố chú Tư là nghệ sĩ.	bai-17	
 bai-17/audio/cau-nhaf-coo-haf-cos-chus-nghes-tow.mp3	Nhà cô Hà có chú nghé tơ.	bai-17	
 bai-17/audio/cau-nghir-hef-bes-veef-owr-nhaf-baf-baf-cho-bes-ddi-leex.mp3	Nghỉ hè, bé về ở nhà bà, bà cho bé đi lễ.	bai-17	
+bai-17/audio/loi-kn-b17-1.mp3	Mình ghép được tiếng có âm ngờ kép.	bai-17	
+bai-17/audio/loi-kn-b17-2.mp3	Mình đọc được từ và câu có âm ngờ kép.	bai-17	
+bai-17/audio/loi-kn-b17-3.mp3	Mình viết đúng: ngờ hay ngờ kép.	bai-17	
 bai-17/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm ngờ kép nhé!	bai-17	
 bai-17/audio/loi-am-luat-ngngh.mp3	Các bạn nhớ nhé: đứng trước e, ê, i thì viết ngh, còn lại viết ng.	bai-17	
 bai-18/audio/tho-ln-18-1.mp3	Con nghĩ đó,	bai-18	
@@ -1417,6 +1485,9 @@ chung/audio/tu-trowr.mp3	trở	bai-18	tu
 bai-18/audio/cau-mej-bees-bes-ddi-nhaf-trer.mp3	Mẹ bế bé đi nhà trẻ.	bai-18	
 bai-18/audio/cau-baf-cos-traf-ddas-cho-bes.mp3	Bà có trà đá cho bé.	bai-18	
 bai-18/audio/cau-hoof-cas-nhaf-baf-cos-cas-tree-cas-mef-cas-roo.mp3	Hồ cá nhà bà có cá trê, cá mè, cá rô.	bai-18	
+bai-18/audio/loi-kn-b18-1.mp3	Mình ghép được tiếng có âm trờ.	bai-18	
+bai-18/audio/loi-kn-b18-2.mp3	Mình đọc được từ và câu có âm trờ.	bai-18	
+bai-18/audio/loi-kn-b18-3.mp3	Mình viết đúng: chờ hay trờ.	bai-18	
 bai-18/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm trờ nhé!	bai-18	
 bai-18/audio/loi-am-luat-chtr.mp3	Các bạn nghe kĩ: chờ hay trờ nhé?	bai-18	
 bai-19/audio/tho-ln-19-1.mp3	Anh em ruột,	bai-19	
@@ -1481,6 +1552,9 @@ chung/audio/tho-10-12.mp3	Học chóng biết.	bai-19
 bai-19/audio/cau-baf-cho-bes-cas-thu.mp3	Bà cho bé cá thu.	bai-19	
 bai-19/audio/cau-xe-oo-too-chowr-khir-vaf-thor-veef-sowr-thus.mp3	Xe ô tô chở khỉ và thỏ về sở thú.	bai-19	
 bai-19/audio/cau-baf-ra-thur-ddoo-bes-cos-las-thuw-cho-baf.mp3	Bà ra thủ đô, bé có lá thư cho bà.	bai-19	
+bai-19/audio/loi-kn-b19-1.mp3	Mình ghép được tiếng có âm thờ.	bai-19	
+bai-19/audio/loi-kn-b19-2.mp3	Mình đọc được từ và câu có âm thờ.	bai-19	
+bai-19/audio/loi-kn-b19-3.mp3	Mình viết đúng: tờ hay thờ.	bai-19	
 bai-19/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm thờ nhé!	bai-19	
 bai-19/audio/loi-am-luat-tth.mp3	Các bạn nghe kĩ: tờ hay thờ nhé?	bai-19	
 bai-20/audio/tho-ln-20-1.mp3	Cùng máu mủ,	bai-20	
@@ -1531,6 +1605,9 @@ bai-20/audio/tu-nuwx.mp3	nữ	bai-20	tu
 bai-20/audio/cau-hef-veef-mej-cho-bes-ra-phoos.mp3	Hè về, mẹ cho bé ra phố.	bai-20	
 bai-20/audio/cau-chus-tuw-ddi-caf-phee-owr-phoos-coor.mp3	Chú Tư đi cà phê ở phố cổ.	bai-20	
 bai-20/audio/cau-bes-bee-too-phowr-bof-cho-baf.mp3	Bé bê tô phở bò cho bà.	bai-20	
+bai-20/audio/loi-kn-b20-1.mp3	Mình ghép được tiếng có âm phờ.	bai-20	
+bai-20/audio/loi-kn-b20-2.mp3	Mình đọc được từ và câu có âm phờ.	bai-20	
+bai-20/audio/loi-kn-b20-3.mp3	Mình tô và viết được phờ.	bai-20	
 bai-20/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm phờ nhé!	bai-20	
 bai-21/audio/tho-ln-21-1.mp3	Em coi chị,	bai-21	
 bai-21/audio/tho-ln-21-2.mp3	Cũng như anh,	bai-21	
@@ -1577,6 +1654,9 @@ chung/audio/tho-11-12.mp3	Càng phải giữ.	bai-21
 bai-21/audio/cau-chus-kha-owr-quee-ra-cos-quaf-cho-bes.mp3	Chú Kha ở quê ra có quà cho bé.	bai-21	
 bai-21/audio/cau-bes-vaf-mej-qua-nhaf-dif-haf-dif-cho-bes-quar-na.mp3	Bé và mẹ qua nhà dì Hà, dì cho bé quả na.	bai-21	
 bai-21/audio/cau-dif-keer-cho-bes-nghe-veef-baf-bes-chus-ys-nghe-dif-keer.mp3	Dì kể cho bé nghe về bà, bé chú ý nghe dì kể.	bai-21	
+bai-21/audio/loi-kn-b21-1.mp3	Mình ghép được tiếng có âm quờ.	bai-21	
+bai-21/audio/loi-kn-b21-2.mp3	Mình đọc được từ và câu có âm quờ.	bai-21	
+bai-21/audio/loi-kn-b21-3.mp3	Mình viết đúng: cờ hay quờ.	bai-21	
 bai-21/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học âm quờ nhé!	bai-21	
 bai-21/audio/loi-am-luat-cqu.mp3	Các bạn nhớ nhé: âm quờ luôn viết q đi với u.	bai-21	
 bai-22/audio/tho-ln-22-1.mp3	Bác cùng chú,	bai-22	
@@ -1628,6 +1708,9 @@ bai-22/audio/cau-nhaf-coo-nghiax-cos-las-mias-vaf-las-tias-too.mp3	Nhà cô Ngh�
 bai-22/audio/cau-bes-chia-thiaf-chia-ddiax-cho-car-nhaf.mp3	Bé chia thìa, chia đĩa cho cả nhà.	bai-22	
 bai-22/audio/cau-thiaf-ddiax-to-cho-boos-mej-thiaf-ddiax-nhor-cho-bes.mp3	Thìa đĩa to cho bố mẹ, thìa đĩa nhỏ cho bé.	bai-22	
 chung/audio/tu-gia-ddinhf.mp3	gia đình	bai-22	tu
+bai-22/audio/loi-kn-b22-1.mp3	Mình ghép được tiếng có vần ia.	bai-22	
+bai-22/audio/loi-kn-b22-2.mp3	Mình đọc được từ và câu có ia.	bai-22	
+bai-22/audio/loi-kn-b22-3.mp3	Mình tô và viết được ia.	bai-22	
 bai-22/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần ia nhé!	bai-22	
 bai-23/audio/tho-ln-23-1.mp3	Người bề trên,	bai-23	
 bai-23/audio/tho-ln-23-2.mp3	Phải kính trọng.	bai-23	
@@ -1713,6 +1796,9 @@ chung/audio/tho-12-12.mp3	Như bọ róm.	bai-23
 bai-23/audio/cau-bes-mowr-cuwar-soor-ddeer-dduwa-thuw-cho-mej.mp3	Bé mở cửa sổ để đưa thư cho mẹ.	bai-23	
 bai-23/audio/cau-baf-cho-quaf-bes-chia-quaf-cho-car-nhaf.mp3	Bà cho quà, bé chia quà cho cả nhà.	bai-23	
 bai-23/audio/cau-cua-beer-cho-boos-caf-chua-cho-mej-suwax-chua-cho-chij.mp3	Cua bể cho bố, cà chua cho mẹ, sữa chua cho chị.	bai-23	
+bai-23/audio/loi-kn-b23-1.mp3	Mình ghép được tiếng có vần ua, ưa.	bai-23	
+bai-23/audio/loi-kn-b23-2.mp3	Mình đọc được từ và câu có ua, ưa.	bai-23	
+bai-23/audio/loi-kn-b23-3.mp3	Mình tô và viết được ua, ưa.	bai-23	
 bai-23/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần ua và vần ưa nhé!	bai-23	
 bai-24/audio/tho-ln-24-1.mp3	Gặp người lớn,	bai-24	
 bai-24/audio/tho-ln-24-2.mp3	Phải chào thưa.	bai-24	
@@ -1821,6 +1907,9 @@ bai-24/audio/tu-sawns.mp3	sắn	bai-24	tu
 chung/audio/cau-bes-vaan-vaf-bes-lan-laf-banj-thaan.mp3	Bé Vân và bé Lan là bạn thân.	bai-24	
 bai-24/audio/cau-ddanf-gaf-cuws-tha-thaanr-gaanf-chaan-mej.mp3	Đàn gà cứ tha thẩn gần chân mẹ.	bai-24	
 bai-24/audio/cau-cos-mej-che-chowr-car-ddanf-char-sowj-lux-quaj-duwx.mp3	Có mẹ che chở, cả đàn chả sợ lũ quạ dữ.	bai-24	
+bai-24/audio/loi-kn-b24-1.mp3	Mình ghép được tiếng có vần an, ăn, ân.	bai-24	
+bai-24/audio/loi-kn-b24-2.mp3	Mình đọc được từ và câu có an, ăn, ân.	bai-24	
+bai-24/audio/loi-kn-b24-3.mp3	Mình tô và viết được an, ăn, ân.	bai-24	
 bai-24/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần an, ăn, ân nhé!	bai-24	
 bai-25/audio/tho-ln-25-1.mp3	Người trong họ,	bai-25	
 bai-25/audio/tho-ln-25-2.mp3	Tổ sinh ra,	bai-25	
@@ -1935,6 +2024,9 @@ chung/audio/tho-13-12.mp3	Con biết kỹ.	bai-25
 chung/audio/cau-mej-cho-dif-ba-nons-las-vaf-khawn-rawnf.mp3	Mẹ cho dì Ba nón lá và khăn rằn.	bai-25	
 chung/audio/cau-nhaf-baf-cos-boons-chus-lownj-con-to-tronf.mp3	Nhà bà có bốn chú lợn con to tròn.	bai-25	
 bai-25/audio/cau-chus-sown-ddi-ddons-baf-owr-nhaf-ga.mp3	Chú Sơn đi đón bà ở nhà ga.	bai-25	
+bai-25/audio/loi-kn-b25-1.mp3	Mình ghép được tiếng có vần on, ôn, ơn.	bai-25	
+bai-25/audio/loi-kn-b25-2.mp3	Mình đọc được từ và câu có on, ôn, ơn.	bai-25	
+bai-25/audio/loi-kn-b25-3.mp3	Mình tô và viết được on, ôn, ơn.	bai-25	
 bai-25/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần on, ôn, ơn nhé!	bai-25	
 bai-26/audio/tho-ln-26-1.mp3	Cậu và dì,	bai-26	
 bai-26/audio/tho-ln-26-2.mp3	Về họ mẹ.	bai-26	
@@ -2065,6 +2157,9 @@ chung/audio/tu-phunf.mp3	phùn	bai-26	tu
 chung/audio/cau-owr-ven-hoof-cos-las-sen-to.mp3	Ở ven hồ có lá sen to.	bai-26	
 bai-26/audio/cau-chins-chus-lownj-con-awn-ddax-no-tronf-car-ddanf-ddi-ngur.mp3	Chín chú lợn con ăn đã no tròn, cả đàn đi ngủ.	bai-26	
 bai-26/audio/cau-mej-cho-cuns-con-awn.mp3	Mẹ cho cún con ăn.	bai-26	
+bai-26/audio/loi-kn-b26-1.mp3	Mình ghép được tiếng có vần en, ên, in, un.	bai-26	
+bai-26/audio/loi-kn-b26-2.mp3	Mình đọc được từ và câu có en, ên, in, un.	bai-26	
+bai-26/audio/loi-kn-b26-3.mp3	Mình tô và viết được en, ên, in, un.	bai-26	
 bai-26/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần en, ên, in, un nhé!	bai-26	
 bai-27/audio/tho-ln-27-1.mp3	Con còn bé,	bai-27	
 bai-27/audio/tho-ln-27-2.mp3	Nên dạy qua,	bai-27	
@@ -2185,6 +2280,9 @@ chung/audio/tho-14-12.mp3	Theo loài kim.	bai-27
 bai-27/audio/cau-ruaf-bof-chaamj-thor-chee-ruaf.mp3	Rùa bò chậm, thỏ chê rùa.	bai-27	
 bai-27/audio/cau-ruaf-cuws-bof-caanf-maanx.mp3	Rùa cứ bò cần mẫn.	bai-27	
 bai-27/audio/cau-thees-laf-ruaf-ddi-xa-hown-hawnr-thor.mp3	Thế là rùa đi xa hơn hẳn thỏ.	bai-27	
+bai-27/audio/loi-kn-b27-1.mp3	Mình ghép được tiếng có vần am, ăm, âm.	bai-27	
+bai-27/audio/loi-kn-b27-2.mp3	Mình đọc được từ và câu có am, ăm, âm.	bai-27	
+bai-27/audio/loi-kn-b27-3.mp3	Mình tô và viết được am, ăm, âm.	bai-27	
 bai-27/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần am, ăm, âm nhé!	bai-27	
 bai-28/audio/tho-ln-28-1.mp3	Người trong họ,	bai-28	
 bai-28/audio/tho-ln-28-2.mp3	Có bề trên,	bai-28	
@@ -2284,6 +2382,9 @@ bai-28/audio/tu-xoms.mp3	xóm	bai-28	tu
 bai-28/audio/cau-mej-oom-bes-mas-mej-keef-mas-bes.mp3	Mẹ ôm bé, má mẹ kề má bé.	bai-28	
 bai-28/audio/cau-bes-thowm-mas-mej.mp3	Bé thơm má mẹ.	bai-28	
 bai-28/audio/cau-car-nhaf-awn-cowm-cos-cas-cos-caf-chua.mp3	Cả nhà ăn cơm, có cá, có cà chua.	bai-28	
+bai-28/audio/loi-kn-b28-1.mp3	Mình ghép được tiếng có vần om, ôm, ơm.	bai-28	
+bai-28/audio/loi-kn-b28-2.mp3	Mình đọc được từ và câu có om, ôm, ơm.	bai-28	
+bai-28/audio/loi-kn-b28-3.mp3	Mình tô và viết được om, ôm, ơm.	bai-28	
 bai-28/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần om, ôm, ơm nhé!	bai-28	
 bai-29/audio/tho-ln-29-1.mp3	Có khách đến,	bai-29	
 bai-29/audio/tho-ln-29-2.mp3	Không được đùa,	bai-29	
@@ -2424,6 +2525,9 @@ chung/audio/tho-15-6.mp3	Khắp trong nước.	bai-29
 chung/audio/cau-ban-ddeem-chus-chos-ngur-owr-theemf-nhaf.mp3	Ban đêm, chú chó ngủ ở thềm nhà.	bai-29	
 bai-29/audio/cau-chowj-owr-ngox-hemr-mej-ddi-booj-ra-chowj.mp3	Chợ ở ngõ hẻm, mẹ đi bộ ra chợ.	bai-29	
 bai-29/audio/cau-mej-mua-cam-mua-kim-chir-vaf-car-chumf-nho-cho-bes.mp3	Mẹ mua cam, mua kim chỉ và cả chùm nho cho bé.	bai-29	
+bai-29/audio/loi-kn-b29-1.mp3	Mình ghép được tiếng có vần em, êm, im, um.	bai-29	
+bai-29/audio/loi-kn-b29-2.mp3	Mình đọc được từ và câu có em, êm, im, um.	bai-29	
+bai-29/audio/loi-kn-b29-3.mp3	Mình tô và viết được em, êm, im, um.	bai-29	
 bai-29/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần em, êm, im, um nhé!	bai-29	
 bai-30/audio/tho-ln-30-1.mp3	Ông bà gọi,	bai-30	
 bai-30/audio/tho-ln-30-2.mp3	Phải dạ thưa.	bai-30	
@@ -2528,6 +2632,9 @@ chung/audio/tu-xaay.mp3	xây	bai-30	tu
 chung/audio/cau-mej-hair-caays-luas-boos-hair-lais-mays-cayf.mp3	Mẹ Hải cấy lúa, bố Hải lái máy cày.	bai-30	
 bai-30/audio/cau-coo-dayj-bes-vex-mays-bay.mp3	Cô dạy bé vẽ máy bay.	bai-30	
 bai-30/audio/cau-ngayf-mai-bes-chus-ys-nghe-coo-dayj.mp3	Ngày mai, bé chú ý nghe cô dạy.	bai-30	
+bai-30/audio/loi-kn-b30-1.mp3	Mình ghép được tiếng có vần ai, ay, ây.	bai-30	
+bai-30/audio/loi-kn-b30-2.mp3	Mình đọc được từ và câu có ai, ay, ây.	bai-30	
+bai-30/audio/loi-kn-b30-3.mp3	Mình tô và viết được ai, ay, ây.	bai-30	
 bai-30/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần ai, ay, ây nhé!	bai-30	
 bai-31/audio/tho-ln-31-1.mp3	Con bé dại,	bai-31	
 bai-31/audio/tho-ln-31-2.mp3	Mải vui chơi.	bai-31	
@@ -2649,6 +2756,9 @@ chung/audio/tho-16-12.mp3	Là Đông Dương.	bai-31
 bai-31/audio/cau-bes-haf-ngooif-owr-choif-mowis-chowi-ddoof-chowi.mp3	Bé Hà ngồi ở chòi mới, chơi đồ chơi.	bai-31	
 bai-31/audio/cau-chus-ngowij-laf-booj-ddooij-chus-gioir-bowi-looij.mp3	Chú Ngợi là bộ đội, chú giỏi bơi lội.	bai-31	
 bai-31/audio/cau-hef-veef-chus-dayj-bes-bowi.mp3	Hè về, chú dạy bé bơi.	bai-31	
+bai-31/audio/loi-kn-b31-1.mp3	Mình ghép được tiếng có vần oi, ôi, ơi.	bai-31	
+bai-31/audio/loi-kn-b31-2.mp3	Mình đọc được từ và câu có oi, ôi, ơi.	bai-31	
+bai-31/audio/loi-kn-b31-3.mp3	Mình tô và viết được oi, ôi, ơi.	bai-31	
 bai-31/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần oi, ôi, ơi nhé!	bai-31	
 bai-32/audio/tho-ln-32-1.mp3	Miệng đang đọc,	bai-32	
 bai-32/audio/tho-ln-32-2.mp3	Đừng trông ngang.	bai-32	
@@ -2720,6 +2830,9 @@ chung/audio/tu-dduif.mp3	đùi	bai-32	tu
 bai-32/audio/cau-baf-guwir-cho-bes-muif-cais-tuis-ddor.mp3	Bà gửi cho bé Mùi cái túi đỏ.	bai-32	
 bai-32/audio/cau-muif-guwir-thuw-cho-mai-keer-veef-quee-muif.mp3	Mùi gửi thư cho Mai, kể về quê Mùi.	bai-32	
 bai-32/audio/cau-quee-muif-cos-nuis-ddooif-cos-car-ngheef-ddan-nons.mp3	Quê Mùi có núi đồi, có cả nghề đan nón.	bai-32	
+bai-32/audio/loi-kn-b32-1.mp3	Mình ghép được tiếng có vần ui, ưi.	bai-32	
+bai-32/audio/loi-kn-b32-2.mp3	Mình đọc được từ và câu có ui, ưi.	bai-32	
+bai-32/audio/loi-kn-b32-3.mp3	Mình tô và viết được ui, ưi.	bai-32	
 bai-32/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần ui và vần ưi nhé!	bai-32	
 bai-33/audio/tho-ln-33-1.mp3	Học có bạn,	bai-33	
 bai-33/audio/tho-ln-33-2.mp3	Con dễ hay.	bai-33	
@@ -2809,6 +2922,9 @@ chung/audio/tho-17-12.mp3	Là nước Việt.	bai-33
 bai-33/audio/cau-meof-con-leo-caay-cao.mp3	Mèo con leo cây cao.	bai-33	
 bai-33/audio/cau-nai-con-thaays-thees-ddoif-leo-theo-meof.mp3	Nai con thấy thế, đòi leo theo mèo.	bai-33	
 bai-33/audio/cau-bes-cos-aos-mowis-bes-chaof-baf.mp3	Bé có áo mới, bé chào bà.	bai-33	
+bai-33/audio/loi-kn-b33-1.mp3	Mình ghép được tiếng có vần eo, ao.	bai-33	
+bai-33/audio/loi-kn-b33-2.mp3	Mình đọc được từ và câu có eo, ao.	bai-33	
+bai-33/audio/loi-kn-b33-3.mp3	Mình tô và viết được eo, ao.	bai-33	
 bai-33/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần eo và vần ao nhé!	bai-33	
 bai-34/audio/tho-ln-34-1.mp3	Dạy con biết,	bai-34	
 bai-34/audio/tho-ln-34-2.mp3	Phép vệ sinh:	bai-34	
@@ -2917,6 +3033,9 @@ bai-34/audio/tu-meeus.mp3	mếu	bai-34	tu
 bai-34/audio/cau-aos-mej-mauf-ddor-aos-bes-mauf-naau.mp3	Áo mẹ màu đỏ, áo bé màu nâu.	bai-34	
 bai-34/audio/cau-nhaf-dif-theeu-owr-quee-cos-caay-cau-caay-daau-quar-baauf.mp3	Nhà dì Thêu ở quê có cây cau, cây dâu, quả bầu.	bai-34	
 bai-34/audio/cau-ddanf-boof-caau-bay-treen-caay-cau.mp3	Đàn bồ câu bay trên cây cau.	bai-34	
+bai-34/audio/loi-kn-b34-1.mp3	Mình ghép được tiếng có vần au, âu, êu.	bai-34	
+bai-34/audio/loi-kn-b34-2.mp3	Mình đọc được từ và câu có au, âu, êu.	bai-34	
+bai-34/audio/loi-kn-b34-3.mp3	Mình tô và viết được au, âu, êu.	bai-34	
 bai-34/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần au, âu, êu nhé!	bai-34	
 bai-35/audio/tho-ln-35-1.mp3	Áo mặc lâu,	bai-35	
 bai-35/audio/tho-ln-35-2.mp3	Sinh ghẻ lở.	bai-35	
@@ -3009,6 +3128,9 @@ chung/audio/tho-18-16.mp3	Là kẻ hèn.	bai-35
 bai-35/audio/cau-caay-vair-vaf-caay-luwuj-ddeeuf-triux-quar.mp3	Cây vải và cây lựu đều trĩu quả.	bai-35	
 bai-35/audio/cau-baf-ddax-giaf-nay-baf-ddax-nghir-huwu.mp3	Bà đã già, nay bà đã nghỉ hưu.	bai-35	
 bai-35/audio/cau-lowif-baf-keer-diuj-eem-been-tai-bes.mp3	Lời bà kể dịu êm bên tai bé.	bai-35	
+bai-35/audio/loi-kn-b35-1.mp3	Mình ghép được tiếng có vần iu, ưu.	bai-35	
+bai-35/audio/loi-kn-b35-2.mp3	Mình đọc được từ và câu có iu, ưu.	bai-35	
+bai-35/audio/loi-kn-b35-3.mp3	Mình tô và viết được iu, ưu.	bai-35	
 bai-35/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần iu và vần ưu nhé!	bai-35	
 bai-36/audio/tho-ln-36-1.mp3	Đang mùa hè,	bai-36	
 bai-36/audio/tho-ln-36-2.mp3	Càng phải giữ.	bai-36	
@@ -3062,6 +3184,9 @@ bai-36/audio/tu-tawcs.mp3	tắc	bai-36	tu
 bai-36/audio/cau-bes-keer-mej-nghe-giaacs-mow-cuar-bes.mp3	Bé kể mẹ nghe giấc mơ của bé.	bai-36	
 bai-36/audio/cau-baf-nhawcs-mej-mawcj-aos-aams-cho-bes.mp3	Bà nhắc mẹ mặc áo ấm cho bé.	bai-36	
 bai-36/audio/cau-bacs-lacj-laf-bacs-six.mp3	Bác Lạc là bác sĩ.	bai-36	
+bai-36/audio/loi-kn-b36-1.mp3	Mình ghép được tiếng có vần ac, ăc, âc.	bai-36	
+bai-36/audio/loi-kn-b36-2.mp3	Mình đọc được từ và câu có ac, ăc, âc.	bai-36	
+bai-36/audio/loi-kn-b36-3.mp3	Mình tô và viết được ac, ăc, âc.	bai-36	
 bai-36/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần ac, ăc, âc nhé!	bai-36	
 bai-37/audio/tho-ln-37-1.mp3	Các giống vật,	bai-37	
 bai-37/audio/tho-ln-37-2.mp3	Thật là nhiều:	bai-37	
@@ -3133,6 +3258,9 @@ chung/audio/tu-daayj.mp3	dậy	bai-37	tu
 bai-37/audio/cau-sau-nhaf-cucs-vanj-thoj-ddax-nowr-rooj.mp3	Sau nhà, cúc vạn thọ đã nở rộ.	bai-37	
 bai-37/audio/cau-mej-mua-loj-muwcj-tims-cho-bes-owr-chowj-gaanf-nhaf.mp3	Mẹ mua lọ mực tím cho bé ở chợ gần nhà.	bai-37	
 bai-37/audio/cau-chus-tuw-laf-thowj-moocj-chus-mua-goocs-caay-veef-xer-goox.mp3	Chú Tư là thợ mộc, chú mua gốc cây về xẻ gỗ.	bai-37	
+bai-37/audio/loi-kn-b37-1.mp3	Mình ghép được tiếng có vần oc, ôc, uc, ưc.	bai-37	
+bai-37/audio/loi-kn-b37-2.mp3	Mình đọc được từ và câu có oc, ôc, uc, ưc.	bai-37	
+bai-37/audio/loi-kn-b37-3.mp3	Mình tô và viết được oc, ôc, uc, ưc.	bai-37	
 bai-37/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần oc, ôc, uc, ưc nhé!	bai-37	
 bai-38/audio/tho-ln-38-1.mp3	Con ba ba,	bai-38	
 bai-38/audio/tho-ln-38-2.mp3	Loài máu lạnh.	bai-38	
@@ -3190,6 +3318,9 @@ bai-38/audio/tu-baatj.mp3	bật	bai-38	tu
 bai-38/audio/cau-mawtj-trowif-lawnj-owr-phias-taay.mp3	Mặt trời lặn ở phía tây.	bai-38	
 bai-38/audio/cau-bes-nga-cos-ddooi-mawts-to-tronf-dden-lays.mp3	Bé Nga có đôi mắt to tròn, đen láy.	bai-38	
 bai-38/audio/cau-nghir-hef-nhaf-bes-cucs-ddi-nghir-mats-owr-cats-baf.mp3	Nghỉ hè, nhà bé Cúc đi nghỉ mát ở Cát Bà.	bai-38	
+bai-38/audio/loi-kn-b38-1.mp3	Mình ghép được tiếng có vần at, ăt, ât.	bai-38	
+bai-38/audio/loi-kn-b38-2.mp3	Mình đọc được từ và câu có at, ăt, ât.	bai-38	
+bai-38/audio/loi-kn-b38-3.mp3	Mình tô và viết được at, ăt, ât.	bai-38	
 bai-38/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần at, ăt, ât nhé!	bai-38	
 bai-39/audio/tho-ln-39-1.mp3	Còn loài sâu,	bai-39	
 bai-39/audio/tho-ln-39-2.mp3	Như bọ róm.	bai-39	
@@ -3244,6 +3375,9 @@ bai-39/audio/tu-boots.mp3	bốt	bai-39	tu
 bai-39/audio/cau-sau-nhaf-baf-laf-caay-nhots-caay-owts-vaf-car-caay-las-loots.mp3	Sau nhà bà là cây nhót, cây ớt và cả cây lá lốt.	bai-39	
 bai-39/audio/cau-baf-hais-cho-bes-lan-ddaayf-mootj-gior-nhots.mp3	Bà hái cho bé Lan đầy một giỏ nhót.	bai-39	
 bai-39/audio/cau-boos-mua-cho-bes-cais-vowtj-mowis.mp3	Bố mua cho bé cái vợt mới.	bai-39	
+bai-39/audio/loi-kn-b39-1.mp3	Mình ghép được tiếng có vần ot, ôt, ơt.	bai-39	
+bai-39/audio/loi-kn-b39-2.mp3	Mình đọc được từ và câu có ot, ôt, ơt.	bai-39	
+bai-39/audio/loi-kn-b39-3.mp3	Mình tô và viết được ot, ôt, ơt.	bai-39	
 bai-39/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần ot, ôt, ơt nhé!	bai-39	
 bai-40/audio/tho-ln-40-1.mp3	Cây và cỏ,	bai-40	
 bai-40/audio/tho-ln-40-2.mp3	Có khác loài,	bai-40	
@@ -3302,6 +3436,9 @@ bai-40/audio/tu-thitj.mp3	thịt	bai-40	tu
 bai-40/audio/cau-teets-ddeens-bes-vaf-boos-mej-ddi-chucs-teets-nhaf-baf-nooij.mp3	Tết đến, bé và bố mẹ đi chúc tết nhà bà nội.	bai-40	
 bai-40/audio/cau-caay-mai-ddaauf-ngox-ddax-chi-chits-loocj-non.mp3	Cây mai đầu ngõ đã chi chít lộc non.	bai-40	
 bai-40/audio/cau-trowif-trowr-rets-mej-mawcj-theem-aos-aams-cho-bes.mp3	Trời trở rét, mẹ mặc thêm áo ấm cho bé.	bai-40	
+bai-40/audio/loi-kn-b40-1.mp3	Mình ghép được tiếng có vần et, êt, it.	bai-40	
+bai-40/audio/loi-kn-b40-2.mp3	Mình đọc được từ và câu có et, êt, it.	bai-40	
+bai-40/audio/loi-kn-b40-3.mp3	Mình tô và viết được et, êt, it.	bai-40	
 bai-40/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần et, êt, it nhé!	bai-40	
 bai-41/audio/tho-ln-41-1.mp3	Như cây mít,	bai-41	
 bai-41/audio/tho-ln-41-2.mp3	Có nhiều cành.	bai-41	
@@ -3345,6 +3482,9 @@ chung/audio/tu-ner.mp3	nẻ	bai-41	tu
 bai-41/audio/cau-chij-thaor-cos-buts-chif-cos-car-buts-bi-nuwax.mp3	Chị Thảo có bút chì, có cả bút bi nữa.	bai-41	
 bai-41/audio/cau-teets-ddeens-mej-lamf-muwts-duwaf-guwir-veef-quee-cho-baf.mp3	Tết đến, mẹ làm mứt dừa gửi về quê cho bà.	bai-41	
 bai-41/audio/cau-bes-caamf-buts-chif-vex-chus-chim-cuts.mp3	Bé cầm bút chì vẽ chú chim cút.	bai-41	
+bai-41/audio/loi-kn-b41-1.mp3	Mình ghép được tiếng có vần ut, ưt.	bai-41	
+bai-41/audio/loi-kn-b41-2.mp3	Mình đọc được từ và câu có ut, ưt.	bai-41	
+bai-41/audio/loi-kn-b41-3.mp3	Mình tô và viết được ut, ưt.	bai-41	
 bai-41/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần ut và vần ưt nhé!	bai-41	
 bai-42/audio/tho-ln-42-1.mp3	Còn trong ruột,	bai-42	
 bai-42/audio/tho-ln-42-2.mp3	Lại khác nhau.	bai-42	
@@ -3400,6 +3540,9 @@ chung/audio/tu-ddawps.mp3	đắp	bai-42	tu
 bai-42/audio/cau-mej-mua-cho-bes-cawpj-da-bes-huwas-sex-hocj-taapj-thaatj-chawm-chir.mp3	Mẹ mua cho bé cặp da, bé hứa sẽ học tập thật chăm chỉ.	bai-42	
 bai-42/audio/cau-phoos-xas-ban-ddeem-thaatj-taaps-naapj.mp3	Phố xá ban đêm thật tấp nập.	bai-42	
 bai-42/audio/cau-boos-vaf-bes-ddapj-xe-khawps-phoos.mp3	Bố và bé đạp xe khắp phố.	bai-42	
+bai-42/audio/loi-kn-b42-1.mp3	Mình ghép được tiếng có vần ap, ăp, âp.	bai-42	
+bai-42/audio/loi-kn-b42-2.mp3	Mình đọc được từ và câu có ap, ăp, âp.	bai-42	
+bai-42/audio/loi-kn-b42-3.mp3	Mình tô và viết được ap, ăp, âp.	bai-42	
 bai-42/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần ap, ăp, âp nhé!	bai-42	
 bai-43/audio/tho-ln-43-1.mp3	Đá bờ sông,	bai-43	
 bai-43/audio/tho-ln-43-2.mp3	Không sống chết,	bai-43	
@@ -3461,6 +3604,9 @@ bai-43/audio/tu-mooif.mp3	mồi	bai-43	tu
 chung/audio/cau-muwa-rowi-loopj-ddoopj.mp3	Mưa rơi lộp độp.	bai-43	
 bai-43/audio/cau-hoj-nhaf-nhais-tuj-hopj-been-bowf-ao.mp3	Họ nhà nhái tụ họp bên bờ ao.	bai-43	
 bai-43/audio/cau-bes-caats-buts-vaof-hoopj-ddooij-mux-vaf-chaof-coo.mp3	Bé cất bút vào hộp, đội mũ và chào cô.	bai-43	
+bai-43/audio/loi-kn-b43-1.mp3	Mình ghép được tiếng có vần op, ôp, ơp.	bai-43	
+bai-43/audio/loi-kn-b43-2.mp3	Mình đọc được từ và câu có op, ôp, ơp.	bai-43	
+bai-43/audio/loi-kn-b43-3.mp3	Mình tô và viết được op, ôp, ơp.	bai-43	
 bai-43/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần op, ôp, ơp nhé!	bai-43	
 bai-44/audio/tho-ln-44-1.mp3	Như đá cuội,	bai-44	
 bai-44/audio/tho-ln-44-2.mp3	Như đá xanh,	bai-44	
@@ -3531,6 +3677,9 @@ bai-44/audio/tu-xups.mp3	xúp	bai-44	tu
 bai-44/audio/cau-bes-phuj-mej-donj-depj-nhaf-cuwar.mp3	Bé phụ mẹ dọn dẹp nhà cửa.	bai-44	
 bai-44/audio/cau-bes-xeeps-ghees-lau-banf-vaf-caats-ddoof-chowi-vaof-sotj.mp3	Bé xếp ghế, lau bàn và cất đồ chơi vào sọt.	bai-44	
 bai-44/audio/cau-mej-khen-bes-chawm-chir.mp3	Mẹ khen bé chăm chỉ.	bai-44	
+bai-44/audio/loi-kn-b44-1.mp3	Mình ghép được tiếng có vần ep, êp, ip, up.	bai-44	
+bai-44/audio/loi-kn-b44-2.mp3	Mình đọc được từ và câu có ep, êp, ip, up.	bai-44	
+bai-44/audio/loi-kn-b44-3.mp3	Mình tô và viết được ep, êp, ip, up.	bai-44	
 bai-44/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần ep, êp, ip, up nhé!	bai-44	
 bai-45/audio/tho-ln-45-1.mp3	Các vật đó,	bai-45	
 bai-45/audio/tho-ln-45-2.mp3	Theo loài kim.	bai-45	
@@ -3630,6 +3779,9 @@ bai-45/audio/tu-deenhf.mp3	dềnh	bai-45	tu
 bai-45/audio/cau-xe-ddapj-cuar-hair-cos-hai-banhs-mauf-xanh.mp3	Xe đạp của Hải có hai bánh màu xanh.	bai-45	
 bai-45/audio/cau-sinh-nhaatj-hair-mej-mua-cho-hair-xe-ddapj-mowis.mp3	Sinh nhật Hải, mẹ mua cho Hải xe đạp mới.	bai-45	
 bai-45/audio/cau-boos-dayj-hair-taapj-ddapj-xe.mp3	Bố dạy Hải tập đạp xe.	bai-45	
+bai-45/audio/loi-kn-b45-1.mp3	Mình ghép được tiếng có vần anh, ênh, inh.	bai-45	
+bai-45/audio/loi-kn-b45-2.mp3	Mình đọc được từ và câu có anh, ênh, inh.	bai-45	
+bai-45/audio/loi-kn-b45-3.mp3	Mình tô và viết được anh, ênh, inh.	bai-45	
 bai-45/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần anh, ênh, inh nhé!	bai-45	
 bai-46/audio/tho-ln-46-1.mp3	Các loài kim,	bai-46	
 bai-46/audio/tho-ln-46-2.mp3	Tìm ở đất.	bai-46	
@@ -3687,6 +3839,9 @@ bai-46/audio/tu-cheenh.mp3	chênh	bai-46	tu
 bai-46/audio/cau-mej-mua-xucs-xichs-cho-bes.mp3	Mẹ mua xúc xích cho bé.	bai-46	
 bai-46/audio/cau-bes-giups-mej-lau-banf-sachj-sex.mp3	Bé giúp mẹ lau bàn sạch sẽ.	bai-46	
 bai-46/audio/cau-du-khachs-ddi-tauf-goox-ra-ddaor-coo-too.mp3	Du khách đi tàu gỗ ra đảo Cô Tô.	bai-46	
+bai-46/audio/loi-kn-b46-1.mp3	Mình ghép được tiếng có vần ach, êch, ich.	bai-46	
+bai-46/audio/loi-kn-b46-2.mp3	Mình đọc được từ và câu có ach, êch, ich.	bai-46	
+bai-46/audio/loi-kn-b46-3.mp3	Mình tô và viết được ach, êch, ich.	bai-46	
 bai-46/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần ach, êch, ich nhé!	bai-46	
 bai-47/audio/tho-ln-47-1.mp3	Như vàng bạc,	bai-47	
 bai-47/audio/tho-ln-47-2.mp3	Càng quý hơn,	bai-47	
@@ -3793,6 +3948,9 @@ bai-47/audio/tu-niu.mp3	niu	bai-47	tu
 bai-47/audio/cau-hoom-nay-trowif-nawngs-chang-chang.mp3	Hôm nay trời nắng chang chang.	bai-47	
 bai-47/audio/cau-meof-con-ddi-hocj-chawngr-mang-thuws-gif.mp3	Mèo con đi học chẳng mang thứ gì.	bai-47	
 bai-47/audio/cau-chir-mang-mootj-cais-buts-chif.mp3	Chỉ mang một cái bút chì.	bai-47	
+bai-47/audio/loi-kn-b47-1.mp3	Mình ghép được tiếng có vần ang, ăng, âng.	bai-47	
+bai-47/audio/loi-kn-b47-2.mp3	Mình đọc được từ và câu có ang, ăng, âng.	bai-47	
+bai-47/audio/loi-kn-b47-3.mp3	Mình tô và viết được ang, ăng, âng.	bai-47	
 bai-47/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần ang, ăng, âng nhé!	bai-47	
 bai-48/audio/tho-ln-48-1.mp3	Ai có vạn,	bai-48	
 bai-48/audio/tho-ln-48-2.mp3	Là người giàu.	bai-48	
@@ -3924,6 +4082,9 @@ chung/audio/tu-racs.mp3	rác	bai-48	tu
 bai-48/audio/cau-trong-ddaamf-gif-ddepj-bawngf-sen.mp3	Trong đầm gì đẹp bằng sen.	bai-48	
 bai-48/audio/cau-baf-bayr-ddax-giaf-luwng-baf-ddax-congf.mp3	Bà Bảy đã già, lưng bà đã còng.	bai-48	
 bai-48/audio/cau-baf-mang-truwngs-gaf-vaf-banhs-chuwng-ra-chowj.mp3	Bà mang trứng gà và bánh chưng ra chợ.	bai-48	
+bai-48/audio/loi-kn-b48-1.mp3	Mình ghép được tiếng có vần ong, ông, ung, ưng.	bai-48	
+bai-48/audio/loi-kn-b48-2.mp3	Mình đọc được từ và câu có ong, ông, ung, ưng.	bai-48	
+bai-48/audio/loi-kn-b48-3.mp3	Mình tô và viết được ong, ông, ung, ưng.	bai-48	
 bai-48/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần ong, ông, ung, ưng nhé!	bai-48	
 bai-49/audio/tho-ln-49-1.mp3	Vốn xưa là,	bai-49	
 bai-49/audio/tho-ln-49-2.mp3	Nhà Hồng Lạc,	bai-49	
@@ -3997,6 +4158,9 @@ bai-49/audio/tu-suwcs.mp3	sức	bai-49	tu
 bai-49/audio/cau-bowf-bieenr-hair-tieens-cos-cats-vangf.mp3	Bờ biển Hải Tiến có cát vàng.	bai-49	
 bai-49/audio/cau-du-khachs-awn-sof-ddieepj-toom-muwcj.mp3	Du khách ăn sò điệp, tôm, mực.	bai-49	
 bai-49/audio/cau-car-nhaf-ddi-bieenr-bawngf-chieecs-xe-oo-too.mp3	Cả nhà đi biển bằng chiếc xe ô tô.	bai-49	
+bai-49/audio/loi-kn-b49-1.mp3	Mình ghép được tiếng có vần iên, iêc, iêp.	bai-49	
+bai-49/audio/loi-kn-b49-2.mp3	Mình đọc được từ và câu có iên, iêc, iêp.	bai-49	
+bai-49/audio/loi-kn-b49-3.mp3	Mình tô và viết được iên, iêc, iêp.	bai-49	
 bai-49/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần iên, iêc, iêp nhé!	bai-49	
 bai-50/audio/tho-ln-50-1.mp3	Bốn nghìn năm,	bai-50	
 bai-50/audio/tho-ln-50-2.mp3	Ngày mở rộng.	bai-50	
@@ -4087,6 +4251,9 @@ chung/audio/tu-nguwaj.mp3	ngựa	bai-50	tu
 bai-50/audio/cau-ddanf-chim-yeens-bay-lieengj-treen-baauf-trowif.mp3	Đàn chim yến bay liệng trên bầu trời.	bai-50	
 bai-50/audio/cau-bes-thieem-sieeng-nawng-taapj-theer-ducj-cungf-boos.mp3	Bé Thiêm siêng năng tập thể dục cùng bố.	bai-50	
 bai-50/audio/cau-chij-nghieem-thichs-awn-saauf-rieeng-vaf-hoongf-xieem.mp3	Chị Nghiêm thích ăn sầu riêng và hồng xiêm.	bai-50	
+bai-50/audio/loi-kn-b50-1.mp3	Mình ghép được tiếng có vần iêng, iêm, yên.	bai-50	
+bai-50/audio/loi-kn-b50-2.mp3	Mình đọc được từ và câu có iêng, iêm, yên.	bai-50	
+bai-50/audio/loi-kn-b50-3.mp3	Mình tô và viết được iêng, iêm, yên.	bai-50	
 bai-50/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần iêng, iêm, yên nhé!	bai-50	
 bai-51/audio/tho-ln-51-1.mp3	Lào, Miên, Việt,	bai-51	
 bai-51/audio/tho-ln-51-2.mp3	Là Đông Dương.	bai-51	
@@ -4156,6 +4323,9 @@ chung/audio/tu-thowif.mp3	thời	bai-51	tu
 bai-51/audio/cau-car-nhaf-trair-chieeus-owr-goocs-caay-lieeux.mp3	Cả nhà trải chiếu ở gốc cây liễu.	bai-51	
 bai-51/audio/cau-bes-nhinf-nhieetj-kees-thaays-trowif-nongs.mp3	Bé nhìn nhiệt kế, thấy trời nóng.	bai-51	
 bai-51/audio/cau-treen-cao-nhuwngx-canhs-dieeuf-bay.mp3	Trên cao, những cánh diều bay.	bai-51	
+bai-51/audio/loi-kn-b51-1.mp3	Mình ghép được tiếng có vần iêu, yêu, iêt.	bai-51	
+bai-51/audio/loi-kn-b51-2.mp3	Mình đọc được từ và câu có iêu, yêu, iêt.	bai-51	
+bai-51/audio/loi-kn-b51-3.mp3	Mình tô và viết được iêu, yêu, iêt.	bai-51	
 bai-51/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần iêu, yêu, iêt nhé!	bai-51	
 bai-52/audio/tho-ln-52-1.mp3	Chữ nước ta,	bai-52	
 bai-52/audio/tho-ln-52-2.mp3	Ta phải học,	bai-52	
@@ -4233,6 +4403,9 @@ chung/audio/tu-muoomx.mp3	muỗm	bai-52	tu
 bai-52/audio/cau-buooir-sangs-bes-chaof-mej.mp3	Buổi sáng bé chào mẹ.	bai-52	
 bai-52/audio/cau-chayj-towis-oom-coor-coo.mp3	Chạy tới ôm cổ cô.	bai-52	
 bai-52/audio/cau-buooir-chieeuf-bes-chaof-coo.mp3	Buổi chiều bé chào cô.	bai-52	
+bai-52/audio/loi-kn-b52-1.mp3	Mình ghép được tiếng có vần uôi, uôm.	bai-52	
+bai-52/audio/loi-kn-b52-2.mp3	Mình đọc được từ và câu có uôi, uôm.	bai-52	
+bai-52/audio/loi-kn-b52-3.mp3	Mình tô và viết được uôi, uôm.	bai-52	
 bai-52/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần uôi và vần uôm nhé!	bai-52	
 bai-53/audio/tho-ln-53-1.mp3	Đừng lêu lổng,	bai-53	
 bai-53/audio/tho-ln-53-2.mp3	Mà hư thân.	bai-53	
@@ -4276,6 +4449,9 @@ bai-53/audio/tu-raau.mp3	râu	bai-53	tu
 bai-53/audio/cau-con-meof-maf-treof-caay-cau.mp3	Con mèo mà trèo cây cau.	bai-53	
 bai-53/audio/cau-hoir-thawm-chus-chuootj-ddi-ddaau-vawngs-nhaf.mp3	Hỏi thăm chú chuột đi đâu vắng nhà.	bai-53	
 bai-53/audio/cau-mej-mua-thuoocs-cho-haf.mp3	Mẹ mua thuốc cho Hà.	bai-53	
+bai-53/audio/loi-kn-b53-1.mp3	Mình ghép được tiếng có vần uôc, uôt.	bai-53	
+bai-53/audio/loi-kn-b53-2.mp3	Mình đọc được từ và câu có uôc, uôt.	bai-53	
+bai-53/audio/loi-kn-b53-3.mp3	Mình tô và viết được uôc, uôt.	bai-53	
 bai-53/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần uôc và vần uôt nhé!	bai-53	
 bai-54/audio/tho-ln-54-1.mp3	Cố học hỏi,	bai-54	
 bai-54/audio/tho-ln-54-2.mp3	Để tiến nhanh,	bai-54	
@@ -4353,6 +4529,9 @@ chung/audio/tu-hinhf.mp3	hình	bai-54	tu
 bai-54/audio/cau-chuoonf-chuoonf-bay-thaaps-thif-muwa.mp3	Chuồn chuồn bay thấp thì mưa.	bai-54	
 bai-54/audio/cau-bay-cao-thif-nawngs-bay-vuwaf-thif-raam.mp3	Bay cao thì nắng, bay vừa thì râm.	bai-54	
 bai-54/audio/cau-caay-chuoois-been-hef-ddax-troor-buoongf.mp3	Cây chuối bên hè đã trổ buồng.	bai-54	
+bai-54/audio/loi-kn-b54-1.mp3	Mình ghép được tiếng có vần uôn, uông.	bai-54	
+bai-54/audio/loi-kn-b54-2.mp3	Mình đọc được từ và câu có uôn, uông.	bai-54	
+bai-54/audio/loi-kn-b54-3.mp3	Mình tô và viết được uôn, uông.	bai-54	
 bai-54/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần uôn và vần uông nhé!	bai-54	
 chung/audio/x-ươi.mp3	vần ươi	bai-55	van
 chung/audio/x-ươu.mp3	vần ươu	bai-55	van
@@ -4418,6 +4597,9 @@ chung/audio/tu-luwowis.mp3	lưới	bai-55	tu
 bai-55/audio/cau-bes-lan-vex-con-huwowu.mp3	Bé Lan vẽ con hươu.	bai-55	
 bai-55/audio/cau-bes-haf-thichs-vex-chim-khuwowus.mp3	Bé Hà thích vẽ chim khướu.	bai-55	
 bai-55/audio/cau-coo-cho-mooix-banj-ddieemr-muwowif-ddor-tuwowi.mp3	Cô cho mỗi bạn điểm mười đỏ tươi.	bai-55	
+bai-55/audio/loi-kn-b55-1.mp3	Mình ghép được tiếng có vần ươi, ươu.	bai-55	
+bai-55/audio/loi-kn-b55-2.mp3	Mình đọc được từ và câu có ươi, ươu.	bai-55	
+bai-55/audio/loi-kn-b55-3.mp3	Mình tô và viết được ươi, ươu.	bai-55	
 bai-55/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần ươi và vần ươu nhé!	bai-55	
 chung/audio/x-ươc.mp3	vần ươc	bai-56	van
 chung/audio/x-ươt.mp3	vần ươt	bai-56	van
@@ -4452,6 +4634,9 @@ bai-56/audio/tu-dungf.mp3	dùng	bai-56	tu
 bai-56/audio/cau-ca-noo-ddi-truwowcs-vans-luwowts-theo-sau.mp3	Ca nô đi trước, ván lướt theo sau.	bai-56	
 bai-56/audio/cau-cacs-banj-laanf-luwowtj-laays-cowm.mp3	Các bạn lần lượt lấy cơm.	bai-56	
 bai-56/audio/cau-bes-dungf-thuwowcs-ker.mp3	Bé dùng thước kẻ.	bai-56	
+bai-56/audio/loi-kn-b56-1.mp3	Mình ghép được tiếng có vần ươc, ươt.	bai-56	
+bai-56/audio/loi-kn-b56-2.mp3	Mình đọc được từ và câu có ươc, ươt.	bai-56	
+bai-56/audio/loi-kn-b56-3.mp3	Mình tô và viết được ươc, ươt.	bai-56	
 bai-56/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần ươc và vần ươt nhé!	bai-56	
 chung/audio/x-ươm.mp3	vần ươm	bai-57	van
 chung/audio/x-ươp.mp3	vần ươp	bai-57	van
@@ -4504,6 +4689,9 @@ chung/audio/tu-gianf.mp3	giàn	bai-57	tu
 bai-57/audio/cau-muaf-nayf-muwowps-sai-quar.mp3	Mùa này, mướp sai quả.	bai-57	
 bai-57/audio/cau-ddanf-buwowms-vangf-bay-qua-bay-laij.mp3	Đàn bướm vàng bay qua bay lại.	bai-57	
 bai-57/audio/cau-em-cungf-mej-hais-quar-muwowps-non.mp3	Em cùng mẹ hái quả mướp non.	bai-57	
+bai-57/audio/loi-kn-b57-1.mp3	Mình ghép được tiếng có vần ươm, ươp.	bai-57	
+bai-57/audio/loi-kn-b57-2.mp3	Mình đọc được từ và câu có ươm, ươp.	bai-57	
+bai-57/audio/loi-kn-b57-3.mp3	Mình tô và viết được ươm, ươp.	bai-57	
 bai-57/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần ươm và vần ươp nhé!	bai-57	
 chung/audio/x-ươn.mp3	vần ươn	bai-58	van
 chung/audio/x-ương.mp3	vần ương	bai-58	van
@@ -4569,6 +4757,9 @@ chung/audio/tu-khu.mp3	khu	bai-58	tu
 bai-58/audio/cau-teets-sawps-ddeens-thowif-tieets-bowts-lanhj-hown.mp3	Tết sắp đến, thời tiết bớt lạnh hơn.	bai-58	
 bai-58/audio/cau-baayf-chim-rius-rits-hots-vang-treen-canhf-caay.mp3	Bầy chim ríu rít hót vang trên cành cây.	bai-58	
 bai-58/audio/cau-treen-con-dduwowngf-ddeens-truwowngf-em-thaays-suwownf-ddooif-xanh.mp3	Trên con đường đến trường, em thấy sườn đồi xanh.	bai-58	
+bai-58/audio/loi-kn-b58-1.mp3	Mình ghép được tiếng có vần ươn, ương.	bai-58	
+bai-58/audio/loi-kn-b58-2.mp3	Mình đọc được từ và câu có ươn, ương.	bai-58	
+bai-58/audio/loi-kn-b58-3.mp3	Mình tô và viết được ươn, ương.	bai-58	
 bai-58/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần ươn và vần ương nhé!	bai-58	
 chung/audio/x-oa.mp3	vần oa	bai-59	van
 chung/audio/x-oe.mp3	vần oe	bai-59	van
@@ -4637,6 +4828,9 @@ chung/audio/tu-manhj.mp3	mạnh	bai-59	tu
 bai-59/audio/cau-coo-giaos-dayj-cacs-banj-lamf-hoa-giaays.mp3	Cô giáo dạy các bạn làm hoa giấy.	bai-59	
 bai-59/audio/cau-mooix-ddoas-hoa-ddeeuf-khoe-sawcs.mp3	Mỗi đóa hoa đều khoe sắc.	bai-59	
 bai-59/audio/cau-coo-khen-car-lowps-kheos-tay.mp3	Cô khen cả lớp khéo tay.	bai-59	
+bai-59/audio/loi-kn-b59-1.mp3	Mình ghép được tiếng có vần oa, oe.	bai-59	
+bai-59/audio/loi-kn-b59-2.mp3	Mình đọc được từ và câu có oa, oe.	bai-59	
+bai-59/audio/loi-kn-b59-3.mp3	Mình tô và viết được oa, oe.	bai-59	
 bai-59/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần oa và vần oe nhé!	bai-59	
 chung/audio/x-oan.mp3	vần oan	bai-60	van
 chung/audio/x-oăn.mp3	vần oăn	bai-60	van
@@ -4739,6 +4933,9 @@ chung/audio/tu-khucs.mp3	khúc	bai-60	tu
 bai-60/audio/cau-chus-bes-loawts-choawts-cais-xawcs-xinh-xinh.mp3	Chú bé loắt choắt, cái xắc xinh xinh.	bai-60	
 bai-60/audio/cau-cais-chaan-thoawn-thoawts-cais-ddaauf-ngheenh-ngheenh.mp3	Cái chân thoăn thoắt, cái đầu nghênh nghênh.	bai-60	
 bai-60/audio/cau-bes-toanf-raats-ngoan-laij-hocj-gioir-toans.mp3	Bé Toàn rất ngoan, lại học giỏi toán.	bai-60	
+bai-60/audio/loi-kn-b60-1.mp3	Mình ghép được tiếng có vần oan, oăn, oat, oăt.	bai-60	
+bai-60/audio/loi-kn-b60-2.mp3	Mình đọc được từ và câu có oan, oăn, oat, oăt.	bai-60	
+bai-60/audio/loi-kn-b60-3.mp3	Mình tô và viết được oan, oăn, oat, oăt.	bai-60	
 bai-60/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần oan, oăn, oat, oăt nhé!	bai-60	
 chung/audio/x-oai.mp3	vần oai	bai-61	van
 chung/audio/x-uê.mp3	vần uê	bai-61	van
@@ -4834,6 +5031,9 @@ bai-61/audio/tu-hieeuj.mp3	hiệu	bai-61	tu
 bai-61/audio/cau-mej-cho-bes-veef-quee-ngoaij.mp3	Mẹ cho bé về quê ngoại.	bai-61	
 bai-61/audio/cau-owr-quee-cos-hoa-hueej-hoa-quees.mp3	Ở quê có hoa huệ, hoa quế.	bai-61	
 bai-61/audio/cau-bes-nhows-luyx-tre-vaf-caay-vanj-tuees.mp3	Bé nhớ lũy tre và cây vạn tuế.	bai-61	
+bai-61/audio/loi-kn-b61-1.mp3	Mình ghép được tiếng có vần oai, uê, uy.	bai-61	
+bai-61/audio/loi-kn-b61-2.mp3	Mình đọc được từ và câu có oai, uê, uy.	bai-61	
+bai-61/audio/loi-kn-b61-3.mp3	Mình tô và viết được oai, uê, uy.	bai-61	
 bai-61/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần oai, uê, uy nhé!	bai-61	
 chung/audio/x-uân.mp3	vần uân	bai-62	van
 chung/audio/x-uât.mp3	vần uât	bai-62	van
@@ -4886,6 +5086,9 @@ bai-62/audio/tu-phats.mp3	phát	bai-62	tu
 bai-62/audio/cau-nghir-hef-boos-mej-cho-quaan-ddi-du-lichj.mp3	Nghỉ hè, bố mẹ cho Quân đi du lịch.	bai-62	
 bai-62/audio/cau-teets-ddeens-xuaan-veef.mp3	Tết đến, xuân về.	bai-62	
 bai-62/audio/cau-caay-mai-caay-quaats-ddons-xuaan.mp3	Cây mai, cây quất đón xuân.	bai-62	
+bai-62/audio/loi-kn-b62-1.mp3	Mình ghép được tiếng có vần uân, uât.	bai-62	
+bai-62/audio/loi-kn-b62-2.mp3	Mình đọc được từ và câu có uân, uât.	bai-62	
+bai-62/audio/loi-kn-b62-3.mp3	Mình tô và viết được uân, uât.	bai-62	
 bai-62/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần uân và vần uât nhé!	bai-62	
 chung/audio/x-uyên.mp3	vần uyên	bai-63	van
 chung/audio/x-uyêt.mp3	vần uyêt	bai-63	van
@@ -4939,6 +5142,9 @@ chung/audio/tu-tranh.mp3	tranh	bai-63	tu
 bai-63/audio/cau-trawng-khuyeets-troong-gioongs-con-thuyeenf-trooi.mp3	Trăng khuyết trông giống con thuyền trôi.	bai-63	
 bai-63/audio/cau-baf-keer-chuyeenj-coor-tichs-cho-nga-nghe.mp3	Bà kể chuyện cổ tích cho Nga nghe.	bai-63	
 bai-63/audio/cau-nga-thichs-nghe-chuyeenj-bachj-tuyeets.mp3	Nga thích nghe chuyện Bạch Tuyết.	bai-63	
+bai-63/audio/loi-kn-b63-1.mp3	Mình ghép được tiếng có vần uyên, uyêt.	bai-63	
+bai-63/audio/loi-kn-b63-2.mp3	Mình đọc được từ và câu có uyên, uyêt.	bai-63	
+bai-63/audio/loi-kn-b63-3.mp3	Mình tô và viết được uyên, uyêt.	bai-63	
 bai-63/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần uyên và vần uyêt nhé!	bai-63	
 chung/audio/x-uây.mp3	vần uây	bai-64	van
 chung/audio/x-oang.mp3	vần oang	bai-64	van
@@ -5023,6 +5229,9 @@ chung/audio/tu-choangf.mp3	choàng	bai-64	tu
 bai-64/audio/cau-hawngf-ngayf-bes-mai-ddi-hocj-bawngf-xe-buyts.mp3	Hằng ngày, bé Mai đi học bằng xe buýt.	bai-64	
 bai-64/audio/cau-bes-ngooif-ngay-ngawns-trong-khoang-xe.mp3	Bé ngồi ngay ngắn trong khoang xe.	bai-64	
 bai-64/audio/cau-boos-uoongs-nuwowcs-khoangs-rooif-giups-mej-khuaays-nooif-chaos.mp3	Bố uống nước khoáng rồi giúp mẹ khuấy nồi cháo.	bai-64	
+bai-64/audio/loi-kn-b64-1.mp3	Mình ghép được tiếng có vần uây, oang, uyt.	bai-64	
+bai-64/audio/loi-kn-b64-2.mp3	Mình đọc được từ và câu có uây, oang, uyt.	bai-64	
+bai-64/audio/loi-kn-b64-3.mp3	Mình tô và viết được uây, oang, uyt.	bai-64	
 bai-64/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần uây, oang, uyt nhé!	bai-64	
 chung/audio/x-oăng.mp3	vần oăng	bai-65	van
 chung/audio/x-oac.mp3	vần oac	bai-65	van
@@ -5086,6 +5295,9 @@ chung/audio/tu-rachs.mp3	rách	bai-65	tu
 bai-65/audio/cau-boos-tawngj-haf-chieecs-aos-khoacs-mowis.mp3	Bố tặng Hà chiếc áo khoác mới.	bai-65	
 bai-65/audio/cau-vuwownf-vair-cuar-baf-towis-muaf-thu-hoachj.mp3	Vườn vải của bà tới mùa thu hoạch.	bai-65	
 bai-65/audio/cau-nhuwngx-canhf-caay-loawngf-ngoawngf-triux-quar.mp3	Những cành cây loằng ngoằng, trĩu quả.	bai-65	
+bai-65/audio/loi-kn-b65-1.mp3	Mình ghép được tiếng có vần oăng, oac, oach.	bai-65	
+bai-65/audio/loi-kn-b65-2.mp3	Mình đọc được từ và câu có oăng, oac, oach.	bai-65	
+bai-65/audio/loi-kn-b65-3.mp3	Mình tô và viết được oăng, oac, oach.	bai-65	
 bai-65/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần oăng, oac, oach nhé!	bai-65	
 chung/audio/x-uya.mp3	vần uya	bai-66	van
 chung/audio/x-uyp.mp3	vần uyp	bai-66	van
@@ -5208,6 +5420,9 @@ bai-66/audio/tu-gaapj.mp3	gập	bai-66	tu
 bai-66/audio/cau-bes-huy-bij-ngax-ddau-khuyur-tay.mp3	Bé Huy bị ngã đau khuỷu tay.	bai-66	
 bai-66/audio/cau-boos-lau-chuif-chieecs-ddenf-tuyps.mp3	Bố lau chùi chiếc đèn tuýp.	bai-66	
 bai-66/audio/cau-ddeem-ddax-khuya-mej-vaanx-lamf-vieecj.mp3	Đêm đã khuya, mẹ vẫn làm việc.	bai-66	
+bai-66/audio/loi-kn-b66-1.mp3	Mình ghép được tiếng có vần uya, uyp, uynh, uych, uyu.	bai-66	
+bai-66/audio/loi-kn-b66-2.mp3	Mình đọc được từ và câu có uya, uyp, uynh, uych, uyu.	bai-66	
+bai-66/audio/loi-kn-b66-3.mp3	Mình tô và viết được uya, uyp, uynh, uych, uyu.	bai-66	
 bai-66/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần uya, uyp, uynh, uych, uyu nhé!	bai-66	
 chung/audio/x-oong.mp3	vần oong	bai-67	van
 chung/audio/x-yêm.mp3	vần yêm	bai-67	van
@@ -5283,6 +5498,9 @@ bai-67/audio/tu-daix.mp3	dãi	bai-67	tu
 bai-67/audio/cau-bes-thichs-xoay-chong-chongs.mp3	Bé thích xoay chong chóng.	bai-67	
 bai-67/audio/cau-baf-aau-yeems-oom-bes-vaof-longf.mp3	Bà âu yếm ôm bé vào lòng.	bai-67	
 bai-67/audio/cau-mej-naaus-canh-cair-xoong.mp3	Mẹ nấu canh cải xoong.	bai-67	
+bai-67/audio/loi-kn-b67-1.mp3	Mình ghép được tiếng có vần oong, yêm, oay.	bai-67	
+bai-67/audio/loi-kn-b67-2.mp3	Mình đọc được từ và câu có oong, yêm, oay.	bai-67	
+bai-67/audio/loi-kn-b67-3.mp3	Mình tô và viết được oong, yêm, oay.	bai-67	
 bai-67/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần oong, yêm, oay nhé!	bai-67	
 chung/audio/x-eng.mp3	vần eng	bai-68	van
 chung/audio/x-oanh.mp3	vần oanh	bai-68	van
@@ -5350,6 +5568,9 @@ chung/audio/tu-quanh.mp3	quanh	bai-68	tu
 bai-68/audio/cau-chim-oanh-hots-raats-hay.mp3	Chim oanh hót rất hay.	bai-68	
 bai-68/audio/cau-chuoong-xe-keeu-leng-keng.mp3	Chuông xe kêu leng keng.	bai-68	
 bai-68/audio/cau-nghe-mej-goij-bes-ngoanhr-laij.mp3	Nghe mẹ gọi, bé ngoảnh lại.	bai-68	
+bai-68/audio/loi-kn-b68-1.mp3	Mình ghép được tiếng có vần eng, oanh.	bai-68	
+bai-68/audio/loi-kn-b68-2.mp3	Mình đọc được từ và câu có eng, oanh.	bai-68	
+bai-68/audio/loi-kn-b68-3.mp3	Mình tô và viết được eng, oanh.	bai-68	
 bai-68/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học vần eng và vần oanh nhé!	bai-68	
 chung/audio/x-yêt.mp3	vần yêt	bai-69	van
 chung/audio/x-yêng.mp3	vần yêng	bai-69	van
@@ -5436,6 +5657,9 @@ bai-69/audio/tu-oos.mp3	ố	bai-69	tu
 bai-69/audio/cau-meof-keeu-ngoao-ngoao.mp3	Mèo kêu ngoao ngoao.	bai-69	
 bai-69/audio/cau-chim-yeengr-bieets-nois.mp3	Chim yểng biết nói.	bai-69	
 bai-69/audio/cau-bes-nhoenr-mieengj-cuwowif.mp3	Bé nhoẻn miệng cười.	bai-69	
+bai-69/audio/loi-kn-b69-1.mp3	Mình ghép được tiếng có vần yêt, yêng, oen, oao.	bai-69	
+bai-69/audio/loi-kn-b69-2.mp3	Mình đọc được từ và câu có yêt, yêng, oen, oao.	bai-69	
+bai-69/audio/loi-kn-b69-3.mp3	Mình tô và viết được yêt, yêng, oen, oao.	bai-69	
 bai-69/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần yêt, yêng, oen, oao nhé!	bai-69	
 chung/audio/x-oet.mp3	vần oet	bai-70	van
 chung/audio/x-uênh.mp3	vần uênh	bai-70	van
@@ -5501,6 +5725,9 @@ bai-70/audio/tu-row.mp3	rơ	bai-70	tu
 bai-70/audio/cau-chus-heef-mawcj-aos-loef-loetj.mp3	Chú hề mặc áo lòe loẹt.	bai-70	
 bai-70/audio/cau-muix-chus-heef-ddor-choets.mp3	Mũi chú hề đỏ choét.	bai-70	
 bai-70/audio/cau-con-voocj-soongs-trong-ruwngf.mp3	Con voọc sống trong rừng.	bai-70	
+bai-70/audio/loi-kn-b70-1.mp3	Mình ghép được tiếng có vần oet, uênh, ooc.	bai-70	
+bai-70/audio/loi-kn-b70-2.mp3	Mình đọc được từ và câu có oet, uênh, ooc.	bai-70	
+bai-70/audio/loi-kn-b70-3.mp3	Mình tô và viết được oet, uênh, ooc.	bai-70	
 bai-70/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình học các vần oet, uênh, ooc nhé!	bai-70	
 chung/audio/tho-ln-55-1.mp3	Các giống trong trời đất	bai-71	
 chung/audio/tho-ln-55-2.mp3	Giống người là hơn nhất	bai-71	
@@ -5595,6 +5822,9 @@ bai-71/audio/cau-buooir-toois-car-nhaf-awn-cowm-trof-chuyeenj-donj-depj.mp3	Bu�
 bai-71/audio/cau-cuoois-tuaanf-car-nhaf-ddi-daoj.mp3	Cuối tuần, cả nhà đi dạo.	bai-71	
 bai-71/audio/cau-mej-thu-laf-y-tas.mp3	Mẹ Thu là y tá.	bai-71	
 bai-71/audio/cau-thu-laf-hocj-sinh-lowps-hai.mp3	Thu là học sinh lớp Hai.	bai-71	
+bai-71/audio/loi-kn-b71-1.mp3	Mình đọc được bài “Gia đình của em”.	bai-71	
+bai-71/audio/loi-kn-b71-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-71	
+bai-71/audio/loi-kn-b71-3.mp3	Mình đặt được câu theo mẫu “Ai là gì?”.	bai-71	
 chung/audio/loi-doc-tho-intro.mp3	Mình đọc một câu, các bạn đọc câu tiếp theo nhé!	bai-71	
 chung/audio/loi-doc-tho-title.mp3	Lên Tám. Thơ Tản Đà.	bai-71	
 chung/audio/loi-doc-tho-you.mp3	Đến lượt các bạn!	bai-71	
@@ -5704,6 +5934,9 @@ bai-72/audio/cau-vif-nho-chins-mongj-neen-caos-raats-themf.mp3	Vì nho chín m�
 bai-72/audio/cau-vif-gianf-nho-quas-cao-neen-caos-khoong-hais-dduwowcj.mp3	Vì giàn nho quá cao nên cáo không hái được.	bai-72	
 bai-72/audio/cau-vif-khoong-laays-dduwowcj-nho-neen-caos-bor-ddi.mp3	Vì không lấy được nho nên cáo bỏ đi.	bai-72	
 bai-72/audio/cau-nhuwngx-chumf-nho-tims-chins-mongj-treo-treen-gianf-cao.mp3	Những chùm nho tím chín mọng treo trên giàn cao.	bai-72	
+bai-72/audio/loi-kn-b72-1.mp3	Mình đọc được bài “Con cáo và chùm nho”.	bai-72	
+bai-72/audio/loi-kn-b72-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-72	
+bai-72/audio/loi-kn-b72-3.mp3	Mình đặt được câu theo mẫu “Vì… nên…”.	bai-72	
 bai-72/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Con cáo và chùm nho” nhé!	bai-72	
 chung/audio/tho-ln-57-1.mp3	Lắm lúc ta ngồi nghĩ	bai-73	
 chung/audio/tho-ln-57-2.mp3	Thật cũng không biết nghĩa	bai-73	
@@ -5797,6 +6030,9 @@ bai-73/audio/cau-quaj-bor-soir-vaof-loj-neen-muwcj-nuwowcs-daang-leen.mp3	Quạ 
 bai-73/audio/cau-mieengj-loj-hepj-neen-quaj-khoong-uoongs-dduwowcj.mp3	Miệng lọ hẹp nên quạ không uống được.	bai-73	
 bai-73/audio/cau-quaj-khoong-bor-cuoocj-neen-quaj-ddax-uoongs-dduwowcj-nuwowcs.mp3	Quạ không bỏ cuộc nên quạ đã uống được nước.	bai-73	
 bai-73/audio/cau-mieengj-loj-hepj-conf-muwcj-nuwowcs-quas-thaaps.mp3	Miệng lọ hẹp, còn mực nước quá thấp.	bai-73	
+bai-73/audio/loi-kn-b73-1.mp3	Mình đọc được bài “Con quạ khôn ngoan”.	bai-73	
+bai-73/audio/loi-kn-b73-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-73	
+bai-73/audio/loi-kn-b73-3.mp3	Mình đặt được câu theo mẫu “Nguyên nhân – nên – kết quả”.	bai-73	
 bai-73/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Con quạ khôn ngoan” nhé!	bai-73	
 chung/audio/tho-ln-58-1.mp3	Ta nghĩ mãi không ra	bai-74	
 chung/audio/tho-ln-58-2.mp3	Ta về hỏi mẹ cha	bai-74	
@@ -5883,6 +6119,9 @@ bai-74/audio/cau-em-ddocj-thuw-boos-nhieeuf-laanf.mp3	Em đọc thư bố nhiề
 bai-74/audio/cau-mooix-ngayf-boos-cungf-ddoongf-ddooij-quan-sats-bieenr-trowif.mp3	Mỗi ngày, bố cùng đồng đội quan sát biển trời.	bai-74	
 bai-74/audio/cau-trong-thuw-boos-keer-veef-ngonj-hair-ddawng-vaf-songs-bieenr.mp3	Trong thư, bố kể về ngọn hải đăng và sóng biển.	bai-74	
 bai-74/audio/cau-mons-quaf-quys-nhaats-laf-tinhf-yeeu-cuar-boos.mp3	Món quà quý nhất là tình yêu của bố.	bai-74	
+bai-74/audio/loi-kn-b74-1.mp3	Mình đọc được bài “Quà của bố”.	bai-74	
+bai-74/audio/loi-kn-b74-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-74	
+bai-74/audio/loi-kn-b74-3.mp3	Mình đặt được câu theo mẫu “Ai là gì? · Ai làm gì?”.	bai-74	
 bai-74/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Quà của bố” nhé!	bai-74	
 chung/audio/tho-ln-59-1.mp3	Rằng xưa giống người này	bai-75	
 chung/audio/tho-ln-59-2.mp3	Cũng như loài chim cây	bai-75	
@@ -5973,6 +6212,9 @@ bai-75/audio/cau-em-tuwj-chuaanr-bij-sachs-vowr.mp3	Em tự chuẩn bị sách v
 bai-75/audio/cau-em-giups-em-bes-mang-deps.mp3	Em giúp em bé mang dép.	bai-75	
 bai-75/audio/cau-em-ddax-cao-hown-bieets-tuwj-mawcj-quaanf-aos.mp3	Em đã cao hơn, biết tự mặc quần áo.	bai-75	
 bai-75/audio/cau-lowns-leen-conf-laf-bieets-tuwj-laapj-bieets-nhaanj-looix.mp3	Lớn lên còn là biết tự lập, biết nhận lỗi.	bai-75	
+bai-75/audio/loi-kn-b75-1.mp3	Mình đọc được bài “Em lớn lên rồi”.	bai-75	
+bai-75/audio/loi-kn-b75-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-75	
+bai-75/audio/loi-kn-b75-3.mp3	Mình đặt được câu theo mẫu “Ai làm gì?”.	bai-75	
 bai-75/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Em lớn lên rồi” nhé!	bai-75	
 chung/audio/tho-ln-60-1.mp3	Khôn dần bởi tự học	bai-76	
 chung/audio/tho-ln-60-2.mp3	Thực mạnh ở công học	bai-76	
@@ -6064,6 +6306,9 @@ bai-76/audio/cau-hoa-muwowps-vangf-tuwowi.mp3	Hoa mướp vàng tươi.	bai-76
 chung/audio/cau-las-muwowps-xoef-nhuw-nhuwngx-chieecs-oo.mp3	Lá mướp xòe như những chiếc ô.	bai-76	
 bai-76/audio/cau-buwax-canh-muwowps-thowm-ngotj.mp3	Bữa canh mướp thơm ngọt.	bai-76	
 bai-76/audio/cau-las-lowns-xoef-nhuw-nhuwngx-chieecs-oo.mp3	Lá lớn xòe như những chiếc ô.	bai-76	
+bai-76/audio/loi-kn-b76-1.mp3	Mình đọc được bài “Giàn mướp”.	bai-76	
+bai-76/audio/loi-kn-b76-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-76	
+bai-76/audio/loi-kn-b76-3.mp3	Mình đặt được câu theo mẫu “Cái gì thế nào?”.	bai-76	
 bai-76/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Giàn mướp” nhé!	bai-76	
 chung/audio/tho-ln-61-1.mp3	Sự học đủ mọi đường	bai-77	
 chung/audio/tho-ln-61-2.mp3	Óc khôn ngày mở mang	bai-77	
@@ -6147,6 +6392,9 @@ bai-77/audio/cau-canhs-buwowms-vangf-nhuw-chieecs-las-nhor.mp3	Cánh bướm và
 bai-77/audio/cau-thaan-caay-naau-saamx.mp3	Thân cây nâu sẫm.	bai-77	
 bai-77/audio/cau-canhs-hoa-mongr-tang-nhuw-giaays.mp3	Cánh hoa mỏng tang như giấy.	bai-77	
 bai-77/audio/cau-em-yeeu-ver-ddepj-gianr-dij-beenf-bir-cuar-caay.mp3	Em yêu vẻ đẹp giản dị, bền bỉ của cây.	bai-77	
+bai-77/audio/loi-kn-b77-1.mp3	Mình đọc được bài “Hoa giấy”.	bai-77	
+bai-77/audio/loi-kn-b77-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-77	
+bai-77/audio/loi-kn-b77-3.mp3	Mình đặt được câu theo mẫu “So sánh: … như …”.	bai-77	
 bai-77/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Hoa giấy” nhé!	bai-77	
 chung/audio/tho-ln-62-1.mp3	Ấy khác người các nước	bai-78	
 chung/audio/tho-ln-62-2.mp3	Nghìn vạn năm về trước	bai-78	
@@ -6232,6 +6480,9 @@ bai-78/audio/cau-boong-hoa-giaays-thaatj-xinh.mp3	Bông hoa giấy thật xinh.	
 bai-78/audio/cau-coo-nhej-nhangf-chir-laij-ddieemr-ddawtj-buts.mp3	Cô nhẹ nhàng chỉ lại điểm đặt bút.	bai-78	
 bai-78/audio/cau-banf-tay-coo-gaaps-giaays-thanhf-boong-hoa.mp3	Bàn tay cô gấp giấy thành bông hoa.	bai-78	
 bai-78/audio/cau-coo-khen-nhuwngx-coos-gawngs-nhor.mp3	Cô khen những cố gắng nhỏ.	bai-78	
+bai-78/audio/loi-kn-b78-1.mp3	Mình đọc được bài “Bàn tay cô giáo”.	bai-78	
+bai-78/audio/loi-kn-b78-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-78	
+bai-78/audio/loi-kn-b78-3.mp3	Mình đặt được câu theo mẫu “Ai (cái gì) thế nào?”.	bai-78	
 bai-78/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Bàn tay cô giáo” nhé!	bai-78	
 chung/audio/tho-ln-63-1.mp3	Sung sướng như chúng ta	bai-79	
 chung/audio/tho-ln-63-2.mp3	Thực là nhờ ông cha	bai-79	
@@ -6318,6 +6569,9 @@ bai-79/audio/cau-tieengs-chim-rius-rits.mp3	Tiếng chim ríu rít.	bai-79
 bai-79/audio/cau-ngooi-truwowngf-thaan-quen.mp3	Ngôi trường thân quen.	bai-79	
 bai-79/audio/cau-baauf-trowif-xanh.mp3	Bầu trời xanh.	bai-79	
 bai-79/audio/cau-em-buwowcs-qua-coongr-truwowngf-trong-tieengs-chim-rius-rits.mp3	Em bước qua cổng trường trong tiếng chim ríu rít.	bai-79	
+bai-79/audio/loi-kn-b79-1.mp3	Mình đọc được bài “Em về ngôi trường em”.	bai-79	
+bai-79/audio/loi-kn-b79-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-79	
+bai-79/audio/loi-kn-b79-3.mp3	Mình đặt được câu theo mẫu “Ai (cái gì) thế nào?”.	bai-79	
 bai-79/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Em về ngôi trường em” nhé!	bai-79	
 chung/audio/tho-ln-64-1.mp3	Nước giếng uống đỡ khát	bai-80	
 chung/audio/tho-ln-64-2.mp3	Bóng cây ngồi râm mát	bai-80	
@@ -6403,6 +6657,9 @@ bai-80/audio/cau-truwowcs-ngox-cos-hangf-cau.mp3	Trước ngõ có hàng cau.	ba
 bai-80/audio/cau-been-coongr-cos-gianf-hoa-giaays.mp3	Bên cổng có giàn hoa giấy.	bai-80	
 bai-80/audio/cau-quee-em-cos-canhs-ddoongf-xanh.mp3	Quê em có cánh đồng xanh.	bai-80	
 bai-80/audio/cau-em-thaays-quee-huwowng-yeen-ar.mp3	Em thấy quê hương yên ả.	bai-80	
+bai-80/audio/loi-kn-b80-1.mp3	Mình đọc được bài “Về quê – Ngôi nhà của bà”.	bai-80	
+bai-80/audio/loi-kn-b80-2.mp3	Mình xếp các sự việc theo đúng thứ tự.	bai-80	
+bai-80/audio/loi-kn-b80-3.mp3	Mình đặt được câu theo mẫu “Câu tả cảnh: … có …”.	bai-80	
 bai-80/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Về quê – Ngôi nhà của bà” nhé!	bai-80	
 bai-81/audio/tho-ln-65-1.mp3	Ta ơn sự học này	bai-81	
 bai-81/audio/tho-ln-65-2.mp3	Như giếng lại như cây	bai-81	

@@ -855,6 +855,42 @@ function amSetup() {
   // Trò thêm theo slide (Đọc nhanh, Nghe – viết) và trò ôn (chữ cái, từ vựng): chung/tro-on.js
   Object.assign(ICONS, ICONS_THEM);
   const them = OnThem.setup({ tu: [...AM.khoa.map(k => k.tu), ...AmLib.allWords()], vao: ['g12', 'g13', 'g14', 'g15'] });
-  GAME_ORDER.push('g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', ...them.filter(x => x === 'g12' || x === 'g13'), ...(coNet ? ['g11'] : []), ...them.filter(x => x === 'g14' || x === 'g15'));
+  // Thơ "Lên Sáu" là tuỳ chọn từ 03-12-2026: g1 vẫn mở được (#g1, thẻ "Nghe thơ" cuối trang chính) nhưng không nằm trong GAME_ORDER
+  const thoTuyChon = !!(tln && tln.tuyChon);
+  // Thứ tự cũ của mọi trò (trước đợt F): giữ nguyên cho phần "Chơi thêm"
+  const tatCa = ['g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', ...them.filter(x => x === 'g12' || x === 'g13'), ...(coNet ? ['g11'] : []), ...them.filter(x => x === 'g14' || x === 'g15'), ...them.filter(x => x === 'g16')];
+  const chinh = troChinhAm({ coNet, them });
+  GAME_ORDER.push(...(thoTuyChon ? [] : ['g1']), ...chinh);
   GAME_ORDER.forEach((id, k) => { GAMES[id].num = k + 1; });
+  GAME_THEM.push(...tatCa.filter(id => !chinh.includes(id)));
+  // Bước "Nghe – nói lại" (chung/nghe-noi.js) ngay sau trò làm quen âm/vần: không micro, không tính sao, không gửi kết quả
+  GAMES.g17 = NgheNoi.tao({
+    muc: () => {
+      const tu = [...new Set(AM.khoa.map(k => k.tu))].slice(0, 4).map(w => ({ chu: w, clip: 'w:' + w, tranh: AmLib.pic(w) }));
+      const cau = AM.cau && AM.cau[0] ? [{ chu: AM.cau[0], clip: 'k:' + AM.cau[0], tranh: AmLib.pic(AM.cau[0]) }] : [];
+      return [...tu, ...cau];
+    },
+    desc: 'Nghe mẫu từ khoá và câu của bài, tự nói theo rồi chọn mặt cười. Không dùng micro.',
+    en: { desc: 'Listen to the key words and a sentence, say them yourself, then pick a face. No microphone.' }
+  });
+  GAME_BUOC.push({ id: 'g17', sau: 'g3' });
+}
+
+/* =====================================================================
+   TRÒ CHÍNH CỦA BÀI 3–70 (đợt F, CVCEC 03-12-2026) – cấu hình chung, không sửa từng bài
+   Vòng học của một bài âm/vần, khoảng 4 trò chính (tính tiến độ, soTroChoi, TTV.ghiKetQua):
+     1. Nhận âm/vần → ghép tiếng   g3  Làm quen âm/vần mới (nghe, ghép âm đầu + vần thành tiếng)
+        (sau g3 là bước "Nghe – nói lại" g17, không tính điểm)
+     2. Đọc từ                     g5  Đọc từ, chọn tranh (+ luật chính tả nếu bài có AM.luat)
+     3. Đọc câu                    g10 Đọc câu, chọn tranh, xếp tiếng thành câu
+     4. Viết / chính tả            g11 Tô chữ (bài có nét chữ chuẩn cho mọi âm/vần); không có thì g13 Nghe – viết;
+                                   không có cả hai thì g4 Bảng 6 thanh – đặt dấu thanh
+   Các trò còn lại (g2 ôn bài trước, g4, g6–g9, g12–g15, g16 đố vui…) chuyển sang "Chơi thêm (tuỳ chọn)":
+   vẫn lưu sao vào khoá cũ ttvce-bN-stars, không gọi TTV.ghiKetQua. Địa chỉ cũ #gN, #gN-vòng vẫn mở được.
+   ===================================================================== */
+const TRO_CHINH_AM = ['g3', 'g5', 'g10'];
+const TRO_VIET_AM = ['g11', 'g13', 'g4']; // ưu tiên lần lượt
+function troChinhAm({ coNet, them }) {
+  const co = id => id === 'g11' ? coNet : id === 'g13' ? them.includes('g13') : !!GAMES[id];
+  return [...TRO_CHINH_AM, TRO_VIET_AM.find(co)];
 }

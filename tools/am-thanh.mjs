@@ -9,6 +9,9 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dirs = readdirSync(ROOT).filter(d => /^(bai|on-tap)-\d{2,3}$/.test(d)).sort();
+// Tệp ghi âm cũ đọc sai, chờ thu lại (giong-ai/can-thu-lai.json): ghi chú ở cột cuối
+const THU_LAI = JSON.parse(readFileSync(join(ROOT, 'giong-ai/can-thu-lai.json'), 'utf8')).tep;
+const ghiThuLai = (d, f) => { const x = THU_LAI['chung/audio/' + f] || THU_LAI[d + '/audio/' + f]; return x ? `cần thu lại (tệp cũ đọc “${x.cu}”)` : ''; };
 const browser = await chromium.launch(); const page = await browser.newPage();
 const all = {};
 for (const d of dirs) {
@@ -33,7 +36,7 @@ for (const [d, list] of Object.entries(all)) {
   for (const [k, title] of Object.entries(GROUP)) {
     const rows = list.filter(x => x[2] === k); if (!rows.length) continue;
     out.push('', `## ${title} (${rows.length})`, '', '| Tên file | Trâu Con nói | Ghi chú |', '|---|---|---|');
-    rows.forEach(([f, t]) => out.push(`| \`${f}\` | ${t.replace(/\|/g, '\\|')} | ${count[f + '|' + t] > 1 ? 'dùng chung' : ''} |`));
+    rows.forEach(([f, t]) => out.push(`| \`${f}\` | ${t.replace(/\|/g, '\\|')} | ${[count[f + '|' + t] > 1 ? 'dùng chung' : '', ghiThuLai(d, f)].filter(Boolean).join(' · ')} |`));
   }
   out.push('', '---', '', 'Copyrighted by CVCEC Trường Tiếng Việt Của Em 2026', '');
   writeFileSync(join(ROOT, d, 'AM-THANH.md'), out.join('\n'));

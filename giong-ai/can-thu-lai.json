@@ -1,0 +1,6 @@
+{
+  "ghiChu": "Tệp ghi âm đọc sai, chờ thu lại (đè đúng tên tệp). Không xoá tệp cũ. tools/build.mjs không đưa các tệp này vào manifest.json, nên trang dùng giọng máy (qua bộ mẫu) đọc đúng chữ ở cột 'dung'. Thu lại xong thì xoá dòng ở đây. tools/am-thanh.mjs và tools/tao-can-doc.mjs ghi chú 'cần thu lại'.",
+  "tep": {
+    "chung/audio/chu-q.mp3": { "dung": "quờ", "cu": "quy", "lyDo": "CVCEC quyết 03-12-2026: chữ q đọc là \"quờ\" (không đọc \"quy\")." }
+  }
+}

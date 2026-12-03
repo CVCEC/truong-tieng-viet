@@ -8,10 +8,8 @@
 <title>Trường Tiếng Việt Của Em · {{NHAN}}</title>
 <meta name="description" content="{{MO_TA}}">
 <link rel="icon" type="image/png" href="{{ASSET}}img/trau-con.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap">
-<!-- Bộ mẫu chung "Làng Trâu Con" của trường: luôn là link ngoài, không gộp vào bản đóng gói -->
+<!-- Bộ mẫu chung "Làng Trâu Con" của trường: luôn là link ngoài, không gộp vào bản đóng gói.
+     Phông (Nunito, Baloo 2, Andika) do cvcec-chung.css khai báo @font-face, tải từ mau.cvcec.org/v1/phong/ – không gọi Google Fonts (03-12-2026). -->
 <link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
 <style>
@@ -72,8 +70,9 @@
 <div class="finish" id="finish" data-ttv-nen="don-gian" hidden role="dialog" aria-modal="true" aria-labelledby="finTitle">
   <div class="fin-card">
     <div class="fin-trau" id="finTrau"></div>
-    <h2 id="finTitle" data-en="Great job!">Các bạn giỏi quá!</h2>
+    <h2 id="finTitle">Các bạn giỏi quá!</h2>
     <p class="fin-stars" id="finStars" aria-label="Số sao"></p>
+    <p class="fin-muc" id="finMuc" hidden></p>
     <p class="fin-text" id="finText"></p>
     <div class="fin-actions">
       <button class="btn" id="finNext" type="button">Chơi tiếp</button>
