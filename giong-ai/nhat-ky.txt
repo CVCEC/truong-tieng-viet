@@ -48,3 +48,10 @@ Lô 3 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 0.00  võ sĩ  |  Vâng, C.I.
 0.00  vù vù  |  Vũ! Vũ!
 0.50  xe ca  |  Sê ca
+Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+Lô 10 câu có đoạn cắt hỏng (vá: đoạn quá ngắn) – chia đôi để đọc lại
+0.50  lò xo  |  Lò só
+0.50  vé xe  |  Vé-sé
+0.00  va  |  Vâng!
+0.00  vá  |  Vâng!
+1.00  và  |  VÀ
