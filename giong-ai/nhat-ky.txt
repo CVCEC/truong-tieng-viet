@@ -27,3 +27,6 @@ Lô 5 câu không cắt được, chia đôi để đọc lại
 0.67  Bà cố có lọ sứ cổ.  |  Bà cô có lọ xứ cổ
 0.60  Cô Na có tủ to, có cá rô, củ sả.  |  Cô ná, có tù to, có cá rô, cụ xà
 1.00  Chào các bạn! Hôm nay mình học âm sờ và âm tờ nhé!  |  Chào các bạn! Hôm nay mình học âm sờ và âm tờ nhé!
+1.00  Cha mẹ là “hai thân”, hai người thân nhất của mỗi chúng mình.  |  Cha mẹ là hai thân, hai người thân nhất của mỗi chúng mình.
+1.00  “Hai thân” là ai?  |  Hai thân là ai?
+1.00  Hai người bạn.  |  hai người bạn
