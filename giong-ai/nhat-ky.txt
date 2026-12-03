@@ -55,3 +55,8 @@ Lô 10 câu có đoạn cắt hỏng (vá: đoạn quá ngắn) – chia đôi �
 0.00  va  |  Vâng!
 0.00  vá  |  Vâng!
 1.00  và  |  VÀ
+0.00  vả  |  VÀ
+0.00  vã  |  Vâng?
+0.00  vạ  |  VÀ!
+0.00  vo  |  Vâng!
+0.00  vó  |  Vâng!
