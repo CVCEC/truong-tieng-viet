@@ -30,3 +30,11 @@ Lô 5 câu không cắt được, chia đôi để đọc lại
 1.00  Cha mẹ là “hai thân”, hai người thân nhất của mỗi chúng mình.  |  Cha mẹ là hai thân, hai người thân nhất của mỗi chúng mình.
 1.00  “Hai thân” là ai?  |  Hai thân là ai?
 1.00  Hai người bạn.  |  hai người bạn
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 10 câu không cắt được, chia đôi để đọc lại
+Lô 5 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 5 câu không cắt được, chia đôi để đọc lại
+Lô 2 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 2 câu không cắt được, chia đôi để đọc lại
+0.00  vi  |  Gà chóng Con gà chóng Chíp chíp Chíp chíp Con gà con Chíp chíp Chíp chíp Con gà con
