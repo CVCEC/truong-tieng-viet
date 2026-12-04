@@ -414,6 +414,9 @@ const UI = {
     const cu = $('#finEmLam'); if (cu) cu.remove();
     const em = f.emLam && typeof TLN !== 'undefined' && TLN.theEmLam ? TLN.theEmLam() : null;
     if (em) { em.id = 'finEmLam'; $('#finText').after(em); }
+    // Hành trình (đợt H, 04-12-2026): lần đầu học xong bài thì tặng bưu thiếp của trạm / tem của làng (chung/hanh-trinh-bai.js)
+    const th = $('#finThuong'); if (th) th.remove();
+    if (f.thuong && typeof HTBai !== 'undefined' && HTBai) (em || $('#finText')).after(HTBai.khoi());
     $('#finNext').textContent = f.kieu === 'vong' ? tt('Vòng tiếp theo ›', 'Next round ›') : f.kieu === 'chang' ? tt('Chặng tiếp ›', 'Next stage ›') : f.kieu === 'tro' ? tt('Trò chơi tiếp theo ›', 'Next game ›') : tt('Về trang chính', 'Back to lesson home');
     $('#finAgain').textContent = f.onLai ? tt('Ôn lại', 'Practise again') : tt('Chơi lại', 'Play again');
   },
@@ -435,6 +438,8 @@ const UI = {
       const best = Store.get('stars', {});
       if ((best[Runner.id] || 0) < stars) { best[Runner.id] = stars; Store.set('stars', best); }
     }
+    // Hành trình: mọi trò chính đều có sao → bài xong (khoá 'ttvce-hanh-trinh'); trả về bưu thiếp / tem khi xong lần đầu
+    const thuong = !tuyChon && tinh && typeof HTBai !== 'undefined' && HTBai ? HTBai.kiem(Store.get('stars', {})) : null;
     // Ghi kết quả học lên cổng (bộ mẫu tự bỏ qua khi ngoài cổng hoặc học thử). Không tạo khoá localStorage mới.
     if (!tuyChon && tinh) try {
       const T = window.TTV;
@@ -451,7 +456,7 @@ const UI = {
     const nb = $('#finNext'), ab = $('#finAgain');
     // 0 sao: Trâu Con động viên, không khen
     const tieuDe = tuyChon ? ['Xong rồi!', 'All done!'] : stars === 0 ? ['Mình cùng thử lại nhé!', 'Let\'s try again together!'] : !dat ? ['Các bạn cố lên nhé!', 'Keep going!'] : ['Các bạn giỏi quá!', 'Great job!'];
-    this.fin = { stars, text, tieuDe, muc, onLai: !dat, kieu: hasNextLevel ? 'vong' : nextGame ? (GAMES[nextGame].nhan && g.nhan ? 'chang' : 'tro') : 'nha', emLam: Runner.id !== 'g1' };
+    this.fin = { stars, text, tieuDe, muc, onLai: !dat, kieu: hasNextLevel ? 'vong' : nextGame ? (GAMES[nextGame].nhan && g.nhan ? 'chang' : 'tro') : 'nha', emLam: Runner.id !== 'g1', thuong };
     this.veFinish();
     // Dưới 80%: "Ôn lại" là nút chính, vẫn đi tiếp được (không chặn)
     nb.className = dat ? 'btn' : 'btn ghost small'; ab.className = dat ? 'btn ghost small' : 'btn';
@@ -478,7 +483,8 @@ const Runner = {
     const ten = gx(g, 'levels');
     g.levels.forEach((name, i) => lv.append(h('button', { class: 'chip', type: 'button', 'aria-pressed': String(i === this.level), onclick: () => { App.unlockAudio(); this.open(id, i); } }, (i + 1) + '. ' + ten[i])));
   },
-  clear() { this.seq++; this.timers.forEach(clearTimeout); this.timers = []; Speech.stop(); },
+  // Rời trò / đổi vòng: dừng tiếng, dừng ghi âm và xoá bản ghi trong bộ nhớ (chung/doc-ca-doan.js)
+  clear() { this.seq++; this.timers.forEach(clearTimeout); this.timers = []; Speech.stop(); if (typeof DocCaDoan !== 'undefined') DocCaDoan.don(); },
   open(id, level = 0) {
     const g = GAMES[id]; if (!g) return;
     this.clear(); this.id = id; this.level = Math.min(Math.max(0, level), Math.max(0, g.levels.length - 1));

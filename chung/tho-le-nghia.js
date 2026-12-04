@@ -16,20 +16,24 @@
    (nút nghe cả đoạn + mở #g1 để đọc cùng Trâu Con). Trò thơ không nằm trong GAME_ORDER, nên không tính vào soTroChoi,
    không gọi TTV.ghiKetQua và không tính sao (sao g1 đã lưu vẫn giữ nguyên, chỉ thôi tính). Thơ "Lên Tám" (Bài 71–145)
    giữ nguyên là trò số 1. Muốn đổi phạm vi: sửa THO_TUY_CHON dưới đây.
+
+   ĐỢT H (CVCEC 04-12-2026):
+   - Thơ "Lên Tám" trong Văn hoá truyền thống (Bài 81–145) cũng là TUỲ CHỌN (không sao, không chặn hành trình).
+     Bài 71–80 (Tập đọc, Tiếng Việt cơ bản) vẫn giữ "Lên Tám" là trò chính như cũ.
+   - Vòng 1 không còn đọc tiếp sức từng câu: nghe CẢ KHỔ, rồi đọc CẢ KHỔ (ghi âm nếu được dùng micro, không thì
+     "Tự đọc to") – chung/doc-ca-doan.js. Bản ghi chỉ trong bộ nhớ, không lưu, không gửi.
    ===================================================================== */
 Object.assign(PHRASES, {
-  'tln-doc': 'Mình đọc một câu, các bạn đọc câu tiếp theo nhé!',
-  'tln-you': 'Đến lượt các bạn!',
   'tln-y': 'Các bạn nghe mình giải thích đoạn thơ nhé!',
   'tln-lam': 'Các bạn chọn việc làm đúng nhé!',
   'tln-sau': 'Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé!'
 });
-// Bài thơ nào là tuỳ chọn (không tính sao, không chặn đi tiếp): 03-12-2026 chỉ "Lên Sáu"
+// Bài thơ nào là tuỳ chọn (không tính sao, không chặn đi tiếp): 03-12-2026 "Lên Sáu";
+// 04-12-2026 thêm "Lên Tám" từ Bài THO_TUY_CHON_TU (Văn hoá truyền thống)
 const THO_TUY_CHON = ['lensau'];
+const THO_TUY_CHON_TU = 81;
 
 Object.assign(PHRASES_EN, {
-  'tln-doc': 'I read one line, then you read the next line!',
-  'tln-you': 'Your turn!',
   'tln-y': 'Listen to my explanation of the poem!',
   'tln-lam': 'Choose the right thing to do!',
   'tln-sau': 'To learn more, visit the Life Lessons corner!'
@@ -59,40 +63,14 @@ const TLN = (() => {
     h('span', { class: 'tln-sau-icon', 'aria-hidden': 'true' }, '📚'),
     h('span', NgonNgu.en ? { lang: 'en' } : null, h('b', null, tt('Muốn học sâu hơn?', 'Want to go deeper?')), h('span', null, tt(' Cô Hà giảng kỹ đoạn thơ này trong góc Bài học cuộc sống (nâng cao).', ' Cô Hà explains this part of the poem in detail in the Life Lessons corner (advanced).'))));
 
-  /* Vòng 1: Trâu Con và các bạn đọc tiếp sức từng câu */
+  /* Vòng 1: nghe cả khổ, rồi các bạn đọc cả khổ (ghi âm nếu được dùng micro, không thì tự đọc to) – chung/doc-ca-doan.js */
   function docTheo() {
-    const my = Runner.seq, L = D.cau, N = L.length; let idx = 0;
+    const L = D.cau, N = L.length;
     const lines = L.map(cauBtn);
-    const btnDone = h('button', { class: 'btn', type: 'button', disabled: true }, ui('Các bạn đọc xong ›', 'I have read it ›'));
-    const btnAll = h('button', { class: 'btn ghost small', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(L.map((_, i) => pid(i))); } }, ui('Nghe cả đoạn', 'Hear the whole part'));
-    const mark = () => lines.forEach((b, i) => {
-      b.classList.toggle('done', i < idx);
-      b.classList.toggle('turn-trau', i === idx && idx % 2 === 0);
-      b.classList.toggle('turn-you', i === idx && idx % 2 === 1);
-      uiText(b.querySelector('.who'), i === idx ? (idx % 2 === 0 ? 'Trâu Con đọc' : 'Các bạn đọc') : '', i === idx ? (idx % 2 === 0 ? 'Trâu Con reads' : 'You read') : '');
-    });
-    const end = () => { idx = N; mark(); btnDone.disabled = true; later(() => UI.finish(N, ['Các bạn đã đọc tiếp sức đoạn thơ ' + ten() + '.', 'You took turns reading this part of the poem “' + ten() + '”.']), 500); };
-    const trauTurn = async () => {
-      if (my !== Runner.seq) return;
-      mark(); btnDone.disabled = true; UI.mascot('nod'); UI.progress(idx + ' / ' + N);
-      UI.say(['Mình đọc câu ' + (idx + 1) + ' nhé!', 'I\'ll read line ' + (idx + 1) + '.']);
-      await Speech.say([pid(idx)]);
-      if (my !== Runner.seq) return;
-      await wait(400);
-      idx++; UI.progress(idx + ' / ' + N);
-      if (idx >= N) return end();
-      mark(); btnDone.disabled = false; UI.guide(['s:tln-you']);
-    };
-    btnDone.addEventListener('click', () => {
-      if (btnDone.disabled) return;
-      btnDone.disabled = true; Sfx.ok(); UI.mascot('nod'); bounce(lines[idx], 'pop-ok');
-      idx++; UI.progress(idx + ' / ' + N);
-      if (idx >= N) return end();
-      later(trauTurn, 600);
-    });
-    UI.stage.append(h('div', { class: 'tln' }, khung(lines), h('div', { class: 'tln-nut' }, btnDone, btnAll)));
-    mark(); UI.progress('0 / ' + N);
-    UI.guide(['s:tln-doc']).then(() => { if (my === Runner.seq) later(trauTurn, 300); });
+    const thanh = DocCaDoan.tao({ dong: lines, ids: L.map((_, i) => pid(i)), truoc: ['s:tln-tieu-de'], ten: ['khổ thơ', 'verse'],
+      xong: () => UI.finish(N, ['Các bạn đã nghe và đọc cả khổ thơ ' + ten() + '.', 'You listened to and read the whole verse of “' + ten() + '”.']) });
+    UI.stage.append(h('div', { class: 'tln' }, khung(lines), thanh));
+    UI.progress('');
   }
 
   /* Vòng 2: Thơ nói gì? Trâu Con giải thích ngắn; nút EN hiện câu tiếng Anh.
@@ -145,15 +123,15 @@ const TLN = (() => {
     if (typeof ICONS !== 'undefined') ICONS.tln = ICON;
     return {
       num: 1, title: (D.on ? 'Ôn thơ lễ nghĩa' : 'Thơ lễ nghĩa') + ': “' + ten() + '”', icon: 'tln',
-      desc: 'Tiên học lễ, hậu học văn: đọc đoạn thơ ' + ten() + ' của Tản Đà, nghe Trâu Con giải thích, rồi chọn việc làm ngoan',
-      levels: ['Nghe và đọc theo', 'Thơ nói gì?', 'Em làm được'], chain: true, tuyChon,
+      desc: 'Tiên học lễ, hậu học văn: nghe và đọc cả khổ thơ ' + ten() + ' của Tản Đà, nghe Trâu Con giải thích, rồi chọn việc làm ngoan',
+      levels: ['Nghe và đọc cả khổ', 'Thơ nói gì?', 'Em làm được'], chain: true, tuyChon,
       en: { title: (D.on ? 'Review: poem of good manners' : 'Poem of good manners') + ': “' + ten() + '”',
-        desc: '“Manners first, then learning”: read a part of Tản Đà\'s poem ' + ten() + ', hear Trâu Con explain it, then choose the kind thing to do',
-        levels: ['Listen and read along', 'What does the poem say?', 'I can do it'] },
+        desc: '“Manners first, then learning”: listen to and read a whole verse of Tản Đà\'s poem ' + ten() + ', hear Trâu Con explain it, then choose the kind thing to do',
+        levels: ['Listen and read the whole verse', 'What does the poem say?', 'I can do it'] },
       start(level) { [docTheo, thoNoiGi, emLamDuoc][level](); }
     };
   }
-  const tuyChon = !!(D && THO_TUY_CHON.includes(D.tho));
+  const tuyChon = !!(D && (THO_TUY_CHON.includes(D.tho) || (D.tho === 'lentam' && LESSON.so >= THO_TUY_CHON_TU)));
   // Nghe cả đoạn thơ (giọng cô Hà: chung/audio/tho-ln-…mp3; chưa có tệp thì giọng máy dự phòng qua bộ mẫu)
   function ngheCaDoan(e) { App.unlockAudio(); clips(); Speech.say(['s:tln-tieu-de', ...D.cau.map((_, i) => pid(i))]); if (e) bounce(e.currentTarget, 'speaking', 1600); }
   // Thẻ nhỏ "Nghe thơ (tuỳ chọn)" ở cuối trang chính của bài

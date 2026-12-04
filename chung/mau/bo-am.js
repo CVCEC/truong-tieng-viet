@@ -156,51 +156,22 @@ function amPicChoice({ items, cls, clipOf, guideId, doneText, nOpts = 3 }) {
 
 /* ---------- 1. Thơ "Lên Sáu" ---------- */
 GAMES.g1 = {
-  num: 1, title: 'Thơ “Lên Sáu”', icon: 'tho', desc: '', levels: ['Đọc tiếp sức', 'Xếp câu thơ'], chain: true,
-  en: { title: 'Poem “Lên Sáu”', desc: '', levels: ['Relay reading', 'Put the lines in order'] },
+  num: 1, title: 'Thơ “Lên Sáu”', icon: 'tho', desc: '', levels: ['Nghe và đọc cả khổ', 'Xếp câu thơ'], chain: true,
+  en: { title: 'Poem “Lên Sáu”', desc: '', levels: ['Listen and read the whole verse', 'Put the lines in order'] },
   start(level) { [this.relay, this.order][level].call(this); },
+  // Đợt H (04-12-2026): nghe cả khổ rồi đọc cả khổ (chung/doc-ca-doan.js), thay đọc tiếp sức từng câu.
+  // (Dự phòng: mọi bài hiện đều có Thơ lễ nghĩa – chung/tho-le-nghia.js – nên trò này chỉ chạy khi bài không có đoạn thơ.)
   relay() {
-    const my = Runner.seq, N = AM.tho.length; let idx = 0;
-    const lines = AM.tho.map((t, i) => h('button', { class: 'pline', type: 'button', onclick: () => { App.unlockAudio(); Speech.say([AmLib.pid(i)]); } }, h('span', { class: 'who' }), h('span', { class: 'ltxt' }, t)));
-    const btnDone = h('button', { class: 'btn', type: 'button', disabled: true }, ui('Các bạn đọc xong ›', 'I have read it ›'));
-    const btnAll = h('button', { class: 'btn ghost small', type: 'button', onclick: () => Speech.say(['s:am-tho-title', ...AM.tho.map((_, i) => AmLib.pid(i))]) }, ui('Nghe cả khổ', 'Hear the whole verse'));
-    const mark = () => lines.forEach((b, i) => {
-      b.classList.toggle('done', i < idx);
-      b.classList.toggle('turn-trau', i === idx && idx % 2 === 0);
-      b.classList.toggle('turn-you', i === idx && idx % 2 === 1);
-      uiText(b.querySelector('.who'), i === idx ? (idx % 2 === 0 ? 'Trâu Con đọc' : 'Các bạn đọc') : '', i === idx ? (idx % 2 === 0 ? 'Trâu Con reads' : 'You read') : '');
-    });
-    const end = () => { idx = N; mark(); later(() => UI.finish(N, ['Các bạn đã đọc tiếp sức cả khổ thơ.', 'You took turns reading the whole verse.']), 500); };
-    const trauTurn = async () => {
-      if (my !== Runner.seq) return;
-      mark(); btnDone.disabled = true; UI.mascot('nod'); UI.progress(idx + ' / ' + N);
-      UI.say(['Mình đọc câu ' + (idx + 1) + ' nhé!', 'I\'ll read line ' + (idx + 1) + '.']);
-      await Speech.say([AmLib.pid(idx)]);
-      if (my !== Runner.seq) return;
-      await wait(400);
-      idx++; UI.progress(idx + ' / ' + N);
-      if (idx >= N) return end();
-      youTurn();
-    };
-    const youTurn = () => {
-      mark(); btnDone.disabled = false;
-      UI.guide(['s:am-tho-you']);
-      try { lines[idx].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
-    };
-    btnDone.addEventListener('click', () => {
-      if (btnDone.disabled) return;
-      btnDone.disabled = true; Sfx.ok(); UI.mascot('nod'); bounce(lines[idx], 'pop-ok');
-      idx++; UI.progress(idx + ' / ' + N);
-      if (idx >= N) return end();
-      later(trauTurn, 600);
-    });
+    const N = AM.tho.length;
+    const lines = AM.tho.map((t, i) => h('button', { class: 'pline', type: 'button', onclick: () => { App.unlockAudio(); Speech.say([AmLib.pid(i)]); } }, h('span', { class: 'ltxt' }, t)));
+    const thanh = DocCaDoan.tao({ dong: lines, ids: AM.tho.map((_, i) => AmLib.pid(i)), truoc: ['s:am-tho-title'], ten: ['khổ thơ', 'verse'],
+      xong: () => UI.finish(N, ['Các bạn đã nghe và đọc cả khổ thơ.', 'You listened to and read the whole verse.']) });
     const half = Math.ceil(N / 2);
     UI.stage.append(h('div', { class: 'poem' },
       h('button', { class: 'poem-head', type: 'button', onclick: () => Speech.say(['s:am-tho-title']) }, h('strong', null, 'LÊN SÁU'), h('span', null, ui('Thơ: Tản Đà · Khổ ' + AM.kho, 'Poem by Tản Đà · Verse ' + AM.kho))),
       h('div', { class: 'poem-cols' }, h('div', null, lines.slice(0, half)), h('div', null, lines.slice(half))),
-      h('div', { class: 'relay-bar' }, btnDone, btnAll)));
-    mark(); UI.progress('0 / ' + N);
-    UI.guide(['s:am-tho-intro']).then(() => { if (my === Runner.seq) later(trauTurn, 300); });
+      thanh));
+    UI.progress('');
   },
   order() {
     const N = AM.tho.length, half = Math.ceil(N / 2); let part = 0, done = 0;
@@ -820,7 +791,7 @@ function amSetup() {
   // Trò 1: Thơ lễ nghĩa (chung/tho-le-nghia.js) thay cho đọc tiếp sức cả khổ thơ như trước
   const tln = typeof TLN !== 'undefined' ? TLN.game() : null;
   if (tln) GAMES.g1 = tln;
-  else { GAMES.g1.desc = 'Đọc tiếp sức khổ ' + AM.kho + ' bài thơ của Tản Đà, rồi xếp câu thơ theo thứ tự'; GAMES.g1.en.desc = 'Take turns reading verse ' + AM.kho + ' of Tản Đà\'s poem, then put the lines in order'; }
+  else { GAMES.g1.desc = 'Nghe và đọc cả khổ ' + AM.kho + ' bài thơ của Tản Đà, rồi xếp câu thơ theo thứ tự'; GAMES.g1.en.desc = 'Listen to and read the whole of verse ' + AM.kho + ' of Tản Đà\'s poem, then put the lines in order'; }
   const E = id => GAMES[id].en;
   GAMES.g2.levels = AM.onCu.tu && AM.onCu.tu.length ? ['Nghe chữ, chạm chữ', 'Nghe từ, chạm từ'] : [];
   E('g2').levels = AM.onCu.tu && AM.onCu.tu.length ? ['Hear a letter, tap it', 'Hear a word, tap it'] : [];

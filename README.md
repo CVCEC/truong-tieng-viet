@@ -11,6 +11,18 @@ Ranh giới đặt ở `BAI_DAU_VAN_HOA = 81` trong `tools/build.mjs`; nút "‹
 
 Mục lục của mỗi phần chỉ có tên góc, một câu mô tả và danh sách bài. Nút "Sổ tay hướng dẫn" (`data-ttv-so-tay`) mở Guide book của cổng (`https://vietclass.cvcec.org/guide-book/#goc-baihoc` hoặc `#goc-vanhoa`); lời chào của Trâu Con ở mục lục đã chuyển sang đó (CVCEC duyệt 30-11-2026).
 
+## Đợt H (04-12-2026): Hành trình xe buýt, làng văn hoá, đọc cả khổ
+
+**Trang chủ là một bản đồ hành trình** (`chung/hanh-trinh*.js|css`, dữ liệu `chung/tram.json`, `chung/lang.json`; `tools/build.mjs` dựng `site/index.html`).
+- `/` và `?phan=tieng-viet`: xe buýt Trâu Con đi 80 trạm từ Thác Bản Giốc (Cao Bằng) đến Mũi Cà Mau; Bài N = trạm N. `?phan=van-hoa`: thăm 64 làng văn hoá ba miền (Bài 81–145).
+- Banner là tranh 2D (SVG phẳng, `HTT.banner`), ảnh Trâu Con chính thức của góc đặt lên trên. Nền bản đồ là tranh 2D liền mạch (`HTT.banDo`) đổi cảnh theo vùng (Bắc: núi đá, ruộng bậc thang; Trung: biển; Tây Nguyên: đồi đất đỏ, cà phê; Nam: sông, dừa), con đường uốn lượn chạy qua.
+- Mỗi trạm là một biển dừng xe tròn (số bài + tên ngắn). Đã xong: ✓; trạm đang học: Trâu Con (ảnh `trau-hiking.png` của bộ mẫu) + xe buýt; trạm sau: khoá (mờ, ổ khoá, chạm thì Trâu Con nhắc). Bài ôn tập là "trạm nghỉ" ☕ trong thẻ trạm.
+- Bấm biển → thẻ trạm (bottom sheet ở điện thoại, popover ở iPad): tranh địa danh, bài học, "Vào học", "Xem bưu thiếp" / "Xem tem". Điện thoại: đường chạy dọc, trạm so le; iPad: đường uốn hình rắn 4–5 trạm một hàng. Trang tự cuộn tới trạm đang học (hoặc `#tram-N`).
+- Mở khoá tuần tự. Học xong bài (mọi trò chính có ít nhất 1 sao) → bưu thiếp của trạm / tem của làng kèm lời chúc ở màn hoàn thành; bộ sưu tập trên trang chủ. Người học cũ: bài nào đã có sao (chụp lại lần đầu mở trang) tính là đã qua.
+- **Khoá localStorage mới duy nhất:** `ttvce-hanh-trinh` = `{ v:1, cu:[bài có sao lúc chụp], xong:[bài học xong], xem:[bưu thiếp/tem đã xem] }`. Khoá cũ `ttvce-bN-stars` và `TTV.ghiKetQua` không đổi. Trang bài vẫn mở được bằng đường dẫn trực tiếp (khoá chỉ ở bản đồ).
+
+**Đọc cả khổ** (`chung/doc-ca-doan.js`): thơ "Lên Sáu", "Lên Tám" (và bộ đọc dự phòng) không còn đọc tiếp sức từng câu: (1) nghe cả khổ, (2) đọc cả khổ. Mặc định là **"Tự đọc to"** (không ghi âm). Chỉ khi bộ mẫu báo `TTV.choMicro() === true` (cổng tính theo đăng nhập và đồng ý của cha mẹ) mới có nút ghi âm: bản ghi MediaRecorder chỉ trong bộ nhớ trình duyệt để nghe lại, không lưu, không gửi, xoá khi rời trò/bài. Không dùng nhận dạng giọng nói. Thơ "Lên Tám" ở Bài 81–145 là tuỳ chọn (`THO_TUY_CHON_TU` trong `chung/tho-le-nghia.js`), Bài 71–80 vẫn là trò chính.
+
 ## Thơ lễ nghĩa (từ 16-11-2026) – “Lên Sáu” thành tuỳ chọn (từ 03-12-2026)
 
 “Tiên học lễ, hậu học văn”: mỗi bài học một đoạn thơ của Tản Đà, trình độ cơ bản. Phần nâng cao (cô Hà giảng kỹ, viết văn) ở góc **Bài học cuộc sống** (cuocsong.cvcec.org).

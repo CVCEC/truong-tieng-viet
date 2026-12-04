@@ -117,49 +117,21 @@ function docDoanEl(text, cls = '') {
 
 /* ---------- 1. Bài thơ mở đầu (Lên Tám) ---------- */
 GAMES.g1 = {
-  num: 1, title: 'Thơ “Lên Tám”', icon: 'tho', desc: 'Đọc tiếp sức bài thơ Lên Tám của Tản Đà, rồi xếp câu thơ theo thứ tự', levels: ['Đọc tiếp sức', 'Xếp câu thơ'], chain: true,
-  en: { title: 'Poem “Lên Tám”', desc: 'Take turns reading Tản Đà\'s poem Lên Tám, then put the lines in order', levels: ['Relay reading', 'Put the lines in order'] },
+  num: 1, title: 'Thơ “Lên Tám”', icon: 'tho', desc: 'Nghe và đọc cả bài thơ Lên Tám của Tản Đà, rồi xếp câu thơ theo thứ tự', levels: ['Nghe và đọc cả bài', 'Xếp câu thơ'], chain: true,
+  en: { title: 'Poem “Lên Tám”', desc: 'Listen to and read the whole of Tản Đà\'s poem Lên Tám, then put the lines in order', levels: ['Listen and read the whole poem', 'Put the lines in order'] },
   start(level) { [this.relay, this.order][level].call(this); },
+  // Đợt H (04-12-2026): nghe cả bài rồi đọc cả bài (chung/doc-ca-doan.js), thay cách đọc nối từng câu.
+  // (Dự phòng: mọi bài hiện đều có Thơ lễ nghĩa – chung/tho-le-nghia.js – nên trò này chỉ chạy khi bài không có đoạn thơ.)
   relay() {
-    const my = Runner.seq, L = THO.lines, N = L.length; let idx = 0;
-    const lines = L.map((t, i) => h('button', { class: 'pline', type: 'button', onclick: () => { App.unlockAudio(); Speech.say([DocLib.pid(i)]); } }, h('span', { class: 'who' }), h('span', { class: 'ltxt' }, t)));
-    const btnDone = h('button', { class: 'btn', type: 'button', disabled: true }, ui('Các bạn đọc xong ›', 'I have read it ›'));
-    const btnAll = h('button', { class: 'btn ghost small', type: 'button', onclick: () => Speech.say(['s:doc-tho-title', ...L.map((_, i) => DocLib.pid(i))]) }, ui('Nghe cả bài', 'Hear the whole poem'));
-    const mark = () => lines.forEach((b, i) => {
-      b.classList.toggle('done', i < idx);
-      b.classList.toggle('turn-trau', i === idx && idx % 2 === 0);
-      b.classList.toggle('turn-you', i === idx && idx % 2 === 1);
-      uiText(b.querySelector('.who'), i === idx ? (idx % 2 === 0 ? 'Trâu Con đọc' : 'Các bạn đọc') : '', i === idx ? (idx % 2 === 0 ? 'Trâu Con reads' : 'You read') : '');
-    });
-    const end = () => { idx = N; mark(); later(() => UI.finish(N, ['Các bạn đã đọc tiếp sức cả bài thơ.', 'You took turns reading the whole poem.']), 500); };
-    const trauTurn = async () => {
-      if (my !== Runner.seq) return;
-      mark(); btnDone.disabled = true; UI.mascot('nod'); UI.progress(idx + ' / ' + N);
-      UI.say(['Mình đọc câu ' + (idx + 1) + ' nhé!', 'I\'ll read line ' + (idx + 1) + '.']);
-      await Speech.say([DocLib.pid(idx)]);
-      if (my !== Runner.seq) return;
-      await wait(400);
-      idx++; UI.progress(idx + ' / ' + N);
-      if (idx >= N) return end();
-      youTurn();
-    };
-    const youTurn = () => {
-      mark(); btnDone.disabled = false; UI.guide(['s:doc-tho-you']);
-      try { lines[idx].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
-    };
-    btnDone.addEventListener('click', () => {
-      if (btnDone.disabled) return;
-      btnDone.disabled = true; Sfx.ok(); UI.mascot('nod'); bounce(lines[idx], 'pop-ok');
-      idx++; UI.progress(idx + ' / ' + N);
-      if (idx >= N) return end();
-      later(trauTurn, 600);
-    });
+    const L = THO.lines, N = L.length;
+    const lines = L.map((t, i) => h('button', { class: 'pline', type: 'button', onclick: () => { App.unlockAudio(); Speech.say([DocLib.pid(i)]); } }, h('span', { class: 'ltxt' }, t)));
+    const thanh = DocCaDoan.tao({ dong: lines, ids: L.map((_, i) => DocLib.pid(i)), truoc: ['s:doc-tho-title'], ten: ['bài thơ', 'poem'],
+      xong: () => UI.finish(N, ['Các bạn đã nghe và đọc cả bài thơ.', 'You listened to and read the whole poem.']) });
     UI.stage.append(h('div', { class: 'poem' },
       h('button', { class: 'poem-head', type: 'button', onclick: () => Speech.say(['s:doc-tho-title']) }, h('strong', null, THO.ten), h('span', null, THO.tg === 'Thơ: Tản Đà' ? ui(THO.tg, 'Poem by Tản Đà') : THO.tg), THO.kho ? h('small', null, THO.kho) : null),
       h('div', { class: 'poem-cols' + (THO.lucBat ? ' lucbat' : '') }, h('div', null, lines.slice(0, Math.ceil(N / 2))), h('div', null, lines.slice(Math.ceil(N / 2)))),
-      h('div', { class: 'relay-bar' }, btnDone, btnAll)));
-    mark(); UI.progress('0 / ' + N);
-    UI.guide(['s:doc-tho-intro']).then(() => { if (my === Runner.seq) later(trauTurn, 300); });
+      thanh));
+    UI.progress('');
   },
   order() {
     let part = 0, done = 0; const L = THO.lines, N = L.length, P = DocLib.phan(N);
@@ -614,8 +586,8 @@ function docSetup() {
     THO = Object.assign({ tg: '', id: 'tho', lucBat: true }, DOC.tho);
     PHRASES['doc-tho-title'] = DOC.tho.doc || (THO.ten.charAt(0) + THO.ten.slice(1).toLowerCase() + '.');
     GAMES.g1.title = DOC.tho.tieuDe || 'Thơ “' + THO.ten.charAt(0) + THO.ten.slice(1).toLowerCase() + '”';
-    GAMES.g1.desc = 'Đọc tiếp sức ' + (DOC.tho.moTa || 'bài thơ') + ', rồi xếp câu thơ theo thứ tự';
-    GAMES.g1.en = { title: GAMES.g1.title, desc: 'Take turns reading the poem, then put the lines in order', levels: ['Relay reading', 'Put the lines in order'] };
+    GAMES.g1.desc = 'Nghe và đọc cả ' + (DOC.tho.moTa || 'bài thơ') + ', rồi xếp câu thơ theo thứ tự';
+    GAMES.g1.en = { title: GAMES.g1.title, desc: 'Listen to and read the whole poem, then put the lines in order', levels: ['Listen and read the whole poem', 'Put the lines in order'] };
   }
   GAMES.g2.title = DOC.khoi.every(k => DocLib.khoiPic(k)) ? 'Khởi động: nhìn tranh đọc từ' : 'Khởi động: đố vui';
   GAMES.g2.desc = (DOC.khoi.every(k => DocLib.khoiPic(k)) ? 'Nhìn tranh, chọn từ đúng: ' : 'Nhìn tranh hoặc nghe câu đố, chọn từ đúng: ') + DOC.khoi.map(k => k.tu).join(', ');
@@ -640,6 +612,9 @@ function docSetup() {
   // Trò ôn từ vựng (từ có tranh của các bài trước): chung/tro-on.js
   Object.assign(ICONS, ICONS_THEM);
   const them = OnThem.setup({ tu: (DOC.khoi || []).map(k => k.tu), vao: ['g16', 'g15'], doVui: DOC.doVui });
-  GAME_ORDER.push('g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', ...them);
+  // Đợt H (04-12-2026): thơ "Lên Tám" ở Văn hoá truyền thống (Bài 81–145) là tuỳ chọn – không nằm trong GAME_ORDER
+  // (vẫn mở được ở #g1 và thẻ "Nghe thơ (tuỳ chọn)" cuối trang chính). Bài 71–80 giữ thơ là trò 1 như cũ.
+  const thoTuyChon = !!(GAMES.g1 && GAMES.g1.tuyChon);
+  GAME_ORDER.push(...(thoTuyChon ? [] : ['g1']), 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', ...them);
   GAME_ORDER.forEach((id, k) => { GAMES[id].num = k + 1; });
 }
