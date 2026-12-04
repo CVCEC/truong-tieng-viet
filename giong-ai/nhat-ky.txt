@@ -40,3 +40,6 @@ Lô 3 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.91  Hôm nay mình học: ghép tiếng có âm lờ, âm mờ.  |  Hôm nay mình học ghếp tiếng có âm lờ, âm mờ
 1.00  đọc từ và câu có âm lờ, âm mờ.  |  Đọc từ và câu có âm lờ, âm mờ
 0.40  tô và viết lờ, mờ.  |  To và viết L, m
+0.91  Hôm nay mình học: ghép tiếng có âm nờ, âm rờ.  |  Hôm nay mình học Gép tiếng có âm nờ, âm rờ
+1.00  đọc từ và câu có âm nờ, âm rờ.  |  Đọc từ và câu có âm nờ, âm rờ
+1.00  phân biệt lờ và nờ khi viết.  |  phân biệt lờ và nờ khi viết
