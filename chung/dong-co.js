@@ -590,7 +590,7 @@ const App = {
     if (GAME_THEM.length) tc.append(h('h2', { class: 'menu-title' }, ui('Chơi thêm (tuỳ chọn)', 'More practice (optional)')), h('div', { class: 'cards' }, GAME_THEM.map(id => the(id, true))));
     if (typeof TLN !== 'undefined' && TLN.tuyChon) tc.append(TLN.theTuyChon());
     tc.hidden = !tc.children.length;
-    // Thẻ "Mình làm được…" và biểu tượng mạch (khung tham chiếu Ontario, chỉ Bài 1–80)
+    // Thẻ "Hôm nay mình học:" và biểu tượng mạch (khung tham chiếu Ontario, chỉ Bài 1–80)
     if (typeof KhungOn !== 'undefined' && KhungOn) KhungOn.veTrangChinh();
   },
   go(id) {

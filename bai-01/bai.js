@@ -638,11 +638,11 @@ const chuChang = (ma, ds, nhan, title, en, mucTieu, icon) => VongHoc.tao({
   luot: () => VongHoc.luotNgauNhien(ds, { n: 5, soChon: 3, giong: GIONG_HINH, tranh: tranhNghe })
 });
 GAMES.g8 = chuChang('1a', NGUYEN_AM, ['Chặng 1a', 'Stage 1a'], ['Nguyên âm', 'Nghe và chạm đúng nguyên âm: ' + NGUYEN_AM.join(' ')],
-  ['Vowels', 'Listen and tap the right vowel: ' + NGUYEN_AM.join(' ')], ['Mình làm được: nghe và chạm đúng nguyên âm.', 'I can hear and tap the right vowel.'], 'cNguyenAm');
+  ['Vowels', 'Listen and tap the right vowel: ' + NGUYEN_AM.join(' ')], ['Hôm nay mình học: nghe và ghi nhớ nguyên âm.', 'Today’s lesson: listening to and remembering vowels.'], 'cNguyenAm');
 GAMES.g9 = chuChang('1b', PHU_AM_1, ['Chặng 1b', 'Stage 1b'], ['Phụ âm (nhóm 1)', 'Nghe và chạm đúng phụ âm: ' + PHU_AM_1.join(' ')],
-  ['Consonants (group 1)', 'Listen and tap the right consonant: ' + PHU_AM_1.join(' ')], ['Mình làm được: nghe và chạm đúng phụ âm.', 'I can hear and tap the right consonant.'], 'cPhuAm1');
+  ['Consonants (group 1)', 'Listen and tap the right consonant: ' + PHU_AM_1.join(' ')], ['Hôm nay mình học: nghe và ghi nhớ phụ âm.', 'Today’s lesson: listening to and remembering consonants.'], 'cPhuAm1');
 GAMES.g10 = chuChang('1c', PHU_AM_2, ['Chặng 1c', 'Stage 1c'], ['Phụ âm (nhóm 2)', 'Nghe và chạm đúng phụ âm: ' + PHU_AM_2.join(' ')],
-  ['Consonants (group 2)', 'Listen and tap the right consonant: ' + PHU_AM_2.join(' ')], ['Mình làm được: nghe thêm phụ âm và chạm đúng.', 'I can hear more consonants and tap the right one.'], 'cPhuAm2');
+  ['Consonants (group 2)', 'Listen and tap the right consonant: ' + PHU_AM_2.join(' ')], ['Hôm nay mình học: nghe và ghi nhớ thêm phụ âm.', 'Today’s lesson: listening to and remembering more consonants.'], 'cPhuAm2');
 // 1d Dấu thanh: nghe tiếng (la, là, lá…), chạm tiếng viết đúng dấu
 const loiThanh = (chon, dung) => {
   const a = VN.toneOf(chon), b = VN.toneOf(dung), cap = [a, b].sort().join('-');
@@ -655,7 +655,7 @@ const loiThanh = (chon, dung) => {
 GAMES.g11 = VongHoc.tao({
   ma: '1d', nhan: ['Chặng 1d', 'Stage 1d'], title: 'Dấu thanh', desc: 'Nghe tiếng, chạm đúng dấu thanh: la, là, lá, lả, lã, lạ',
   en: { title: 'Tone marks', desc: 'Listen and tap the syllable with the right tone mark: la, là, lá, lả, lã, lạ' }, icon: 'cDauThanh',
-  mucTieu: ['Mình làm được: nghe và tìm đúng dấu thanh.', 'I can hear and find the right tone mark.'],
+  mucTieu: ['Hôm nay mình học: nghe và nhận ra các dấu thanh.', 'Today’s lesson: hearing and recognising the tone marks.'],
   lamQuen: TONE_SETS[0], nhanMuc: w => w, ngheMuc: w => 'w:' + w, loi: loiThanh,
   luot: () => { const bo = pick(TONE_SETS); return VongHoc.luotNgauNhien(bo, { n: 5, soChon: 3, giong: { 'lá': ['là'], 'là': ['lá'], 'lả': ['lã'], 'lã': ['lả'], 'má': ['mà'], 'mà': ['má'], 'mả': ['mã'], 'mã': ['mả'] } }); }
 });

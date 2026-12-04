@@ -25,7 +25,7 @@ Mục lục của mỗi phần chỉ có tên góc, một câu mô tả và danh
 
 ## Bài 1 chia chặng – vòng học 5 bước (từ 03-12-2026)
 
-Bình duyệt: Bài 1 dạy cùng lúc 29 chữ cái, dấu thanh và các nét viết. Nay Bài 1 có **4 chặng ngắn** (3–5 phút, chơi độc lập), mỗi chặng theo vòng học 5 bước của trường (`chung/vong-hoc.js`, `chung/vong-hoc.css`): nghe câu "Mình làm được…" (nút loa) và chạm làm quen các chữ → xem mẫu (hình động khoảng 2 giây) → chơi 5 lượt nghe – chạm ("Đúng rồi!" / "Thử lại nhé" + gợi ý theo loại lỗi: dấu trên đầu chữ, d/đ, chữ trông giống nhau, sắc/huyền, hỏi/ngã, nặng, ngang) → sao 0–3 theo số lượt đúng ngay lần đầu → "Chặng tiếp ›", hoặc nút chính "Ôn lại" khi dưới 80% (vẫn đi tiếp được).
+Bình duyệt: Bài 1 dạy cùng lúc 29 chữ cái, dấu thanh và các nét viết. Nay Bài 1 có **4 chặng ngắn** (3–5 phút, chơi độc lập), mỗi chặng theo vòng học 5 bước của trường (`chung/vong-hoc.js`, `chung/vong-hoc.css`): nghe câu "Hôm nay mình học: …" (nút loa) và chạm làm quen các chữ → xem mẫu (hình động khoảng 2 giây) → chơi 5 lượt nghe – chạm ("Đúng rồi!" / "Thử lại nhé" + gợi ý theo loại lỗi: dấu trên đầu chữ, d/đ, chữ trông giống nhau, sắc/huyền, hỏi/ngã, nặng, ngang) → sao 0–3 theo số lượt đúng ngay lần đầu → "Chặng tiếp ›", hoặc nút chính "Ôn lại" khi dưới 80% (vẫn đi tiếp được).
 
 | Chặng | Mã trò | Địa chỉ | Nội dung |
 |---|---|---|---|
@@ -71,7 +71,7 @@ Yêu cầu của CVCEC: lồng ghép thiết kế chương trình cho người h
 - **Chỉ tham chiếu**: Ontario không có chương trình tiếng Việt cấp tỉnh; khung mượn cấu trúc *Language, lớp 1–8 (2023)* và thang 4 mức *Growing Success*. Không phải chương trình của Bộ Giáo dục Ontario, không được Bộ công nhận.
 - 6 mạch: N0 Chữ và âm · N1 Nghe · N2 Nói · N3 Đọc · N4 Viết · N5 Văn hoá – lễ nghĩa. 3 chặng theo trình độ: Hạt mầm (Bài 1–21), Cây non (22–70), Cây lớn (71–80). Mạch của mỗi bài lấy đúng từ các trò trong `GAME_ORDER` và bước Nghe – nói lại (`GAME_BUOC`) (bảng `troMach`).
 - Dữ liệu: `chung/khung-ontario.js` (`window.TTV_KHUNG_ONTARIO`). Hiển thị: `chung/khung-ontario-hien.js`, `.css`; `tools/build.mjs` chỉ ghép vào Bài 1–80.
-- Trang chính của bài: thẻ "Mình làm được…" (1–3 câu, nút loa) và biểu tượng mạch. Màn kết thúc: mức 🌱 Đang làm quen / 🌿 Đang tiến bộ / 🌳 Làm được (80–84%) / ⭐ Làm rất tốt (từ 85%; CVCEC 03-12-2026, chỉ theo tỉ lệ đúng) **cạnh sao**, không thay sao. Không hiện nhãn bậc, chặng hay mã tham chiếu cho trẻ.
+- Trang chính của bài: thẻ "Hôm nay mình học:" (1–3 vế, nút loa; thay "Mình làm được…" theo CVCEC 04-12-2026) và biểu tượng mạch. Màn kết thúc: mức 🌱 Đang làm quen / 🌿 Đang tiến bộ / 🌳 Làm được (80–84%) / ⭐ Làm rất tốt (từ 85%; CVCEC 03-12-2026, chỉ theo tỉ lệ đúng) **cạnh sao**, không thay sao. Không hiện nhãn bậc, chặng hay mã tham chiếu cho trẻ.
 - Không thêm khoá localStorage (mức chỉ tính từ điểm lượt chơi); `TTV.ghiKetQua` không đổi.
 - Câu Trâu Con đọc: `loi-kn-b<số bài>-<thứ tự>.mp3` trong `bai-NN/audio/` (đã thêm vào `AM-THANH.md` và `giong-ai/can-doc.tsv`).
 
@@ -95,8 +95,8 @@ chung/                 PHẦN CHUNG — sửa một lần, mọi bài cùng đư
   dong-co.js           giọng Trâu Con, âm hiệu, kéo – thả, điều khiển trò chơi, trang chính, #g1-2
   vong-hoc.js/.css     vòng học 5 bước cho chặng ngắn (Bài 1, Bài 2 từ 03-12-2026); thẻ "Nghe thơ (tuỳ chọn)"
   nghe-noi.js/.css     bước "Nghe – nói lại" (không micro, không tính điểm) và thẻ "Em làm được" ở màn kết thúc (đợt F)
-  khung-ontario.js     khung chương trình Bài 1–80 tham chiếu Ontario (mạch, câu "Mình làm được…", thang 4 mức) – KHUNG-ONTARIO.md
-  khung-ontario-hien.js/.css  thẻ "Mình làm được…" ở trang chính và mức 1–4 ở màn kết thúc (chỉ ghép vào Bài 1–80)
+  khung-ontario.js     khung chương trình Bài 1–80 tham chiếu Ontario (mạch, vế "Hôm nay mình học: …", thang 4 mức) – KHUNG-ONTARIO.md
+  khung-ontario-hien.js/.css  thẻ "Hôm nay mình học:" ở trang chính và mức 1–4 ở màn kết thúc (chỉ ghép vào Bài 1–80)
   img/                 ảnh gốc Trâu Con và logo chữ (không vẽ lại, không kéo giãn)
   audio/               file ghi âm dùng chung cho mọi bài (lời khen, chữ cái, thanh…)
   mau/bo-am.*          bộ trò chơi chung cho bài âm, vần (Bài 3–70)

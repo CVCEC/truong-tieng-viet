@@ -34,9 +34,9 @@ Tổng cộng: **934 đoạn**.
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
-| `loi-kn-b77-1.mp3` | Mình đọc được bài “Hoa giấy”. |  |
-| `loi-kn-b77-2.mp3` | Mình xếp các sự việc theo đúng thứ tự. |  |
-| `loi-kn-b77-3.mp3` | Mình đặt được câu theo mẫu “So sánh: … như …”. |  |
+| `loi-kn-b77-1.mp3` | Hôm nay mình học: đọc bài “Hoa giấy”. |  |
+| `loi-kn-b77-2.mp3` | xếp các sự việc theo thứ tự. |  |
+| `loi-kn-b77-3.mp3` | đặt câu theo mẫu “So sánh: … như …”. |  |
 | `loi-nhanh-intro.mp3` | Nghe mình đọc, các bạn chạm thật nhanh vào từ đúng nhé! | dùng chung |
 | `loi-nghe-intro.mp3` | Nghe mình đọc, rồi ghép các mảnh chữ thành từ nhé! | dùng chung |
 | `loi-chu-nghe.mp3` | Nghe rồi chạm vào chữ đúng nhé! | dùng chung |

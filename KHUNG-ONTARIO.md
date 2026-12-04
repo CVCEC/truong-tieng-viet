@@ -12,13 +12,13 @@ Nguồn nghiên cứu: bản nghiên cứu Ontario của CVCEC (03-12-2026) – 
 
 | Tệp | Việc |
 |---|---|
-| `chung/khung-ontario.js` | Dữ liệu (`window.TTV_KHUNG_ONTARIO`): 6 mạch, mã tham chiếu, 3 chặng, thang 4 mức, mạch của từng trò (`troMach`), và 80 bài (`bai[N]`: chặng, mạch, mạch tuỳ chọn, mã tham chiếu, 1–3 câu "Mình làm được…" song ngữ). |
+| `chung/khung-ontario.js` | Dữ liệu (`window.TTV_KHUNG_ONTARIO`): 6 mạch, mã tham chiếu, 3 chặng, thang 4 mức, mạch của từng trò (`troMach`), và 80 bài (`bai[N]`: chặng, mạch, mạch tuỳ chọn, mã tham chiếu, 1–3 vế "Hôm nay mình học: …" song ngữ (`homNayHoc`)). |
 | `chung/khung-ontario-hien.js`, `chung/khung-ontario.css` | Hiển thị. `tools/build.mjs` chỉ ghép vào Bài 1–80 (không ghép vào bài ôn tập và Bài 81–145). |
 | `tests/khung-ontario.mjs` | Kiểm dữ liệu; thêm `--trang` (sau `node tools/build.mjs`) để kiểm mạch của mỗi bài khớp đúng các trò trong `GAME_ORDER` + `GAME_BUOC` thật, mạch tuỳ chọn khớp "Chơi thêm" và thơ. |
 
 Người học thấy gì:
 
-- **Trang chính của bài:** một thẻ trắng ngay dưới phần đầu trang có nút loa và 1–3 câu "Mình làm được…" (EN "I can…"), kèm biểu tượng các mạch bài luyện (🔤 Chữ và âm · 👂 Nghe · 🗣️ Nói · 📖 Đọc · ✏️ Viết · 🏮 Văn hoá – lễ nghĩa). Nút loa đọc câu tiếng Việt (giọng Trâu Con; tệp `loi-kn-b<số bài>-<thứ tự>.mp3`, đã có trong `AM-THANH.md` và `giong-ai/can-doc.tsv`; chưa có tệp thì tạm dùng giọng máy qua bộ mẫu như các câu khác của kho).
+- **Trang chính của bài:** một thẻ trắng ngay dưới phần đầu trang có nút loa và câu "Hôm nay mình học:" + 1–3 vế việc học (EN "Today’s lesson: …"; CVCEC 04-12-2026 bỏ câu "Mình làm được…" / "I can…" vì dễ hiểu nhầm), kèm biểu tượng các mạch bài luyện (🔤 Chữ và âm · 👂 Nghe · 🗣️ Nói · 📖 Đọc · ✏️ Viết · 🏮 Văn hoá – lễ nghĩa). Nút loa đọc câu tiếng Việt (giọng Trâu Con; tệp `loi-kn-b<số bài>-<thứ tự>.mp3`, đã có trong `AM-THANH.md` và `giong-ai/can-doc.tsv`; chưa có tệp thì tạm dùng giọng máy qua bộ mẫu như các câu khác của kho).
 - **Màn kết thúc mỗi trò:** nhãn mức cạnh sao (không thay sao): 🌱 Đang làm quen · 🌿 Đang tiến bộ · 🌳 Làm được · ⭐ Làm rất tốt (EN Getting started · Making progress · I can do it · Excellent).
 - **Không hiện** nhãn bậc, tên chặng, số chặng hay mã tham chiếu cho trẻ (Làng không hiện nhãn bậc). Chặng và mã tham chiếu chỉ để đối chiếu trong tệp này.
 
@@ -66,90 +66,90 @@ Ontario dùng 4 mức, mức 3 là chuẩn của tỉnh. Trường giữ ngưỡ
 
 ## 5. Bảng 80 bài × mạch
 
-● mạch bài luyện (trò tính tiến độ) · ○ chỉ có ở trò tuỳ chọn. Câu "Mình làm được…" bản tiếng Anh xem trong `chung/khung-ontario.js`.
+● mạch bài luyện (trò tính tiến độ) · ○ chỉ có ở trò tuỳ chọn. Vế "Hôm nay mình học: …" bản tiếng Anh xem trong `chung/khung-ontario.js`.
 
-| Bài | Tên bài | Chặng | N0 | N1 | N2 | N3 | N4 | N5 | Tham chiếu Language 2023 | "Mình làm được…" |
+| Bài | Tên bài | Chặng | N0 | N1 | N2 | N3 | N4 | N5 | Tham chiếu Language 2023 | "Hôm nay mình học: …" |
 |---|---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| 1 | Bảng chữ cái, nguyên âm và phụ âm | Hạt mầm | ● | ● |  |  | ○ | ○ | B2.1, B2.2, B2.3 | Mình nghe và chạm đúng nguyên âm, phụ âm. · Mình nghe và tìm đúng dấu thanh. |
-| 2 | Phụ âm ghép | Hạt mầm | ● | ● | ● | ○ |  | ○ | B2.3, B2.4, A | Mình nghe và chạm đúng phụ âm ghép. · Mình nói được câu “Đây là …”. |
-| 3 | Âm b, c | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | Mình ghép được tiếng có âm b, c. · Mình đọc được từ và câu có b, c. · Mình tô và viết được b, c. |
-| 4 | Âm d, đ | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | Mình ghép được tiếng có âm d, đ. · Mình đọc được từ và câu có d, đ. · Mình viết đúng: d hay đ. |
-| 5 | Âm k, h | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | Mình ghép được tiếng có âm k, h. · Mình đọc được từ và câu có k, h. · Mình viết đúng: c hay k. |
-| 6 | Âm l, m | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | Mình ghép được tiếng có âm l, m. · Mình đọc được từ và câu có l, m. · Mình tô và viết được l, m. |
-| 7 | Âm n, r | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | Mình ghép được tiếng có âm n, r. · Mình đọc được từ và câu có n, r. · Mình viết đúng: l hay n. |
-| 8 | Âm s, t | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | Mình ghép được tiếng có âm s, t. · Mình đọc được từ và câu có s, t. · Mình tô và viết được s, t. |
-| 9 | Âm v, x | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | Mình ghép được tiếng có âm v, x. · Mình đọc được từ và câu có v, x. · Mình viết đúng: s hay x. |
-| 10 | Âm ch | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm ch. · Mình đọc được từ và câu có ch. · Mình tô và viết được ch. |
-| 11 | Âm kh | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm kh. · Mình đọc được từ và câu có kh. · Mình viết đúng: ch hay kh. |
-| 12 | Âm gi | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm gi. · Mình đọc được từ và câu có gi. · Mình tô và viết được gi. |
-| 13 | Âm g | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm g. · Mình đọc được từ và câu có g. · Mình viết đúng: g hay gi. |
-| 14 | Âm gh | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm gh. · Mình đọc được từ và câu có gh. · Mình viết đúng: g hay gh. |
-| 15 | Âm nh | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm nh. · Mình đọc được từ và câu có nh. · Mình tô và viết được nh. |
-| 16 | Âm ng | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm ng. · Mình đọc được từ và câu có ng. · Mình tô và viết được ng. |
-| 17 | Âm ngh | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm ngh. · Mình đọc được từ và câu có ngh. · Mình viết đúng: ng hay ngh. |
-| 18 | Âm tr | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm tr. · Mình đọc được từ và câu có tr. · Mình viết đúng: ch hay tr. |
-| 19 | Âm th | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm th. · Mình đọc được từ và câu có th. · Mình viết đúng: t hay th. |
-| 20 | Âm ph | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm ph. · Mình đọc được từ và câu có ph. · Mình tô và viết được ph. |
-| 21 | Âm qu | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | Mình ghép được tiếng có âm qu. · Mình đọc được từ và câu có qu. · Mình viết đúng: c hay qu. |
-| 22 | Vần ia | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ia. · Mình đọc được từ và câu có ia. · Mình tô và viết được ia. |
-| 23 | Vần ua, ưa | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ua, ưa. · Mình đọc được từ và câu có ua, ưa. · Mình tô và viết được ua, ưa. |
-| 24 | Vần an, ăn, ân | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần an, ăn, ân. · Mình đọc được từ và câu có an, ăn, ân. · Mình tô và viết được an, ăn, ân. |
-| 25 | Vần on, ôn, ơn | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần on, ôn, ơn. · Mình đọc được từ và câu có on, ôn, ơn. · Mình tô và viết được on, ôn, ơn. |
-| 26 | Vần en, ên, in, un | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần en, ên, in, un. · Mình đọc được từ và câu có en, ên, in, un. · Mình tô và viết được en, ên, in, un. |
-| 27 | Vần am, ăm, âm | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần am, ăm, âm. · Mình đọc được từ và câu có am, ăm, âm. · Mình tô và viết được am, ăm, âm. |
-| 28 | Vần om, ôm, ơm | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần om, ôm, ơm. · Mình đọc được từ và câu có om, ôm, ơm. · Mình tô và viết được om, ôm, ơm. |
-| 29 | Vần em, êm, im, um | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần em, êm, im, um. · Mình đọc được từ và câu có em, êm, im, um. · Mình tô và viết được em, êm, im, um. |
-| 30 | Vần ai, ay, ây | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ai, ay, ây. · Mình đọc được từ và câu có ai, ay, ây. · Mình tô và viết được ai, ay, ây. |
-| 31 | Vần oi, ôi, ơi | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần oi, ôi, ơi. · Mình đọc được từ và câu có oi, ôi, ơi. · Mình tô và viết được oi, ôi, ơi. |
-| 32 | Vần ui, ưi | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ui, ưi. · Mình đọc được từ và câu có ui, ưi. · Mình tô và viết được ui, ưi. |
-| 33 | Vần eo, ao | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần eo, ao. · Mình đọc được từ và câu có eo, ao. · Mình tô và viết được eo, ao. |
-| 34 | Vần au, âu, êu | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần au, âu, êu. · Mình đọc được từ và câu có au, âu, êu. · Mình tô và viết được au, âu, êu. |
-| 35 | Vần iu, ưu | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần iu, ưu. · Mình đọc được từ và câu có iu, ưu. · Mình tô và viết được iu, ưu. |
-| 36 | Vần ac, ăc, âc | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ac, ăc, âc. · Mình đọc được từ và câu có ac, ăc, âc. · Mình tô và viết được ac, ăc, âc. |
-| 37 | Vần oc, ôc, uc, ưc | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần oc, ôc, uc, ưc. · Mình đọc được từ và câu có oc, ôc, uc, ưc. · Mình tô và viết được oc, ôc, uc, ưc. |
-| 38 | Vần at, ăt, ât | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần at, ăt, ât. · Mình đọc được từ và câu có at, ăt, ât. · Mình tô và viết được at, ăt, ât. |
-| 39 | Vần ot, ôt, ơt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ot, ôt, ơt. · Mình đọc được từ và câu có ot, ôt, ơt. · Mình tô và viết được ot, ôt, ơt. |
-| 40 | Vần et, êt, it | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần et, êt, it. · Mình đọc được từ và câu có et, êt, it. · Mình tô và viết được et, êt, it. |
-| 41 | Vần ut, ưt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ut, ưt. · Mình đọc được từ và câu có ut, ưt. · Mình tô và viết được ut, ưt. |
-| 42 | Vần ap, ăp, âp | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ap, ăp, âp. · Mình đọc được từ và câu có ap, ăp, âp. · Mình tô và viết được ap, ăp, âp. |
-| 43 | Vần op, ôp, ơp | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần op, ôp, ơp. · Mình đọc được từ và câu có op, ôp, ơp. · Mình tô và viết được op, ôp, ơp. |
-| 44 | Vần ep, êp, ip, up | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ep, êp, ip, up. · Mình đọc được từ và câu có ep, êp, ip, up. · Mình tô và viết được ep, êp, ip, up. |
-| 45 | Vần anh, ênh, inh | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần anh, ênh, inh. · Mình đọc được từ và câu có anh, ênh, inh. · Mình tô và viết được anh, ênh, inh. |
-| 46 | Vần ach, êch, ich | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ach, êch, ich. · Mình đọc được từ và câu có ach, êch, ich. · Mình tô và viết được ach, êch, ich. |
-| 47 | Vần ang, ăng, âng | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ang, ăng, âng. · Mình đọc được từ và câu có ang, ăng, âng. · Mình tô và viết được ang, ăng, âng. |
-| 48 | Vần ong, ông, ung, ưng | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ong, ông, ung, ưng. · Mình đọc được từ và câu có ong, ông, ung, ưng. · Mình tô và viết được ong, ông, ung, ưng. |
-| 49 | Vần iên, iêc, iêp | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần iên, iêc, iêp. · Mình đọc được từ và câu có iên, iêc, iêp. · Mình tô và viết được iên, iêc, iêp. |
-| 50 | Vần iêng, iêm, yên | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần iêng, iêm, yên. · Mình đọc được từ và câu có iêng, iêm, yên. · Mình tô và viết được iêng, iêm, yên. |
-| 51 | Vần iêu, yêu, iêt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần iêu, yêu, iêt. · Mình đọc được từ và câu có iêu, yêu, iêt. · Mình tô và viết được iêu, yêu, iêt. |
-| 52 | Vần uôi, uôm | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần uôi, uôm. · Mình đọc được từ và câu có uôi, uôm. · Mình tô và viết được uôi, uôm. |
-| 53 | Vần uôc, uôt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần uôc, uôt. · Mình đọc được từ và câu có uôc, uôt. · Mình tô và viết được uôc, uôt. |
-| 54 | Vần uôn, uông | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần uôn, uông. · Mình đọc được từ và câu có uôn, uông. · Mình tô và viết được uôn, uông. |
-| 55 | Vần ươi, ươu | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ươi, ươu. · Mình đọc được từ và câu có ươi, ươu. · Mình tô và viết được ươi, ươu. |
-| 56 | Vần ươc, ươt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ươc, ươt. · Mình đọc được từ và câu có ươc, ươt. · Mình tô và viết được ươc, ươt. |
-| 57 | Vần ươm, ươp | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ươm, ươp. · Mình đọc được từ và câu có ươm, ươp. · Mình tô và viết được ươm, ươp. |
-| 58 | Vần ươn, ương | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần ươn, ương. · Mình đọc được từ và câu có ươn, ương. · Mình tô và viết được ươn, ương. |
-| 59 | Vần oa, oe | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần oa, oe. · Mình đọc được từ và câu có oa, oe. · Mình tô và viết được oa, oe. |
-| 60 | Vần oan, oăn, oat, oăt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần oan, oăn, oat, oăt. · Mình đọc được từ và câu có oan, oăn, oat, oăt. · Mình tô và viết được oan, oăn, oat, oăt. |
-| 61 | Vần oai, uê, uy | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần oai, uê, uy. · Mình đọc được từ và câu có oai, uê, uy. · Mình tô và viết được oai, uê, uy. |
-| 62 | Vần uân, uât | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần uân, uât. · Mình đọc được từ và câu có uân, uât. · Mình tô và viết được uân, uât. |
-| 63 | Vần uyên, uyêt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần uyên, uyêt. · Mình đọc được từ và câu có uyên, uyêt. · Mình tô và viết được uyên, uyêt. |
-| 64 | Vần uây, oang, uyt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần uây, oang, uyt. · Mình đọc được từ và câu có uây, oang, uyt. · Mình tô và viết được uây, oang, uyt. |
-| 65 | Vần oăng, oac, oach | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần oăng, oac, oach. · Mình đọc được từ và câu có oăng, oac, oach. · Mình tô và viết được oăng, oac, oach. |
-| 66 | Vần uya, uyp, uynh, uych, uyu | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần uya, uyp, uynh, uych, uyu. · Mình đọc được từ và câu có uya, uyp, uynh, uych, uyu. · Mình tô và viết được uya, uyp, uynh, uych, uyu. |
-| 67 | Vần oong, yêm, oay | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần oong, yêm, oay. · Mình đọc được từ và câu có oong, yêm, oay. · Mình tô và viết được oong, yêm, oay. |
-| 68 | Vần eng, oanh | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần eng, oanh. · Mình đọc được từ và câu có eng, oanh. · Mình tô và viết được eng, oanh. |
-| 69 | Vần yêt, yêng, oen, oao | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần yêt, yêng, oen, oao. · Mình đọc được từ và câu có yêt, yêng, oen, oao. · Mình tô và viết được yêt, yêng, oen, oao. |
-| 70 | Vần oet, uênh, ooc | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | Mình ghép được tiếng có vần oet, uênh, ooc. · Mình đọc được từ và câu có oet, uênh, ooc. · Mình tô và viết được oet, uênh, ooc. |
-| 71 | Gia đình của em | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Gia đình của em”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “Ai là gì?”. |
-| 72 | Con cáo và chùm nho | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Con cáo và chùm nho”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “Vì… nên…”. |
-| 73 | Con quạ khôn ngoan | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Con quạ khôn ngoan”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “Nguyên nhân – nên – kết quả”. |
-| 74 | Quà của bố | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Quà của bố”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “Ai là gì? · Ai làm gì?”. |
-| 75 | Em lớn lên rồi | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Em lớn lên rồi”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “Ai làm gì?”. |
-| 76 | Giàn mướp | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Giàn mướp”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “Cái gì thế nào?”. |
-| 77 | Hoa giấy | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Hoa giấy”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “So sánh: … như …”. |
-| 78 | Bàn tay cô giáo | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Bàn tay cô giáo”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “Ai (cái gì) thế nào?”. |
-| 79 | Em về ngôi trường em | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Em về ngôi trường em”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “Ai (cái gì) thế nào?”. |
-| 80 | Về quê – Ngôi nhà của bà | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | Mình đọc được bài “Về quê – Ngôi nhà của bà”. · Mình xếp các sự việc theo đúng thứ tự. · Mình đặt được câu theo mẫu “Câu tả cảnh: … có …”. |
+| 1 | Bảng chữ cái, nguyên âm và phụ âm | Hạt mầm | ● | ● |  |  | ○ | ○ | B2.1, B2.2, B2.3 | nghe và ghi nhớ nguyên âm, phụ âm. · nghe và nhận ra các dấu thanh. |
+| 2 | Phụ âm ghép | Hạt mầm | ● | ● | ● | ○ |  | ○ | B2.3, B2.4, A | nghe và ghi nhớ phụ âm ghép. · nói câu “Đây là …”. |
+| 3 | Âm b, c | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | ghép tiếng có âm b, c. · đọc từ và câu có b, c. · tô và viết b, c. |
+| 4 | Âm d, đ | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | ghép tiếng có âm d, đ. · đọc từ và câu có d, đ. · phân biệt d và đ khi viết. |
+| 5 | Âm k, h | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | ghép tiếng có âm k, h. · đọc từ và câu có k, h. · phân biệt c và k khi viết. |
+| 6 | Âm l, m | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | ghép tiếng có âm l, m. · đọc từ và câu có l, m. · tô và viết l, m. |
+| 7 | Âm n, r | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | ghép tiếng có âm n, r. · đọc từ và câu có n, r. · phân biệt l và n khi viết. |
+| 8 | Âm s, t | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | ghép tiếng có âm s, t. · đọc từ và câu có s, t. · tô và viết s, t. |
+| 9 | Âm v, x | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.1, B2.2, B2.3, B2.4, B2.5, C | ghép tiếng có âm v, x. · đọc từ và câu có v, x. · phân biệt s và x khi viết. |
+| 10 | Âm ch | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm ch. · đọc từ và câu có ch. · tô và viết ch. |
+| 11 | Âm kh | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm kh. · đọc từ và câu có kh. · phân biệt ch và kh khi viết. |
+| 12 | Âm gi | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm gi. · đọc từ và câu có gi. · tô và viết gi. |
+| 13 | Âm g | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm g. · đọc từ và câu có g. · phân biệt g và gi khi viết. |
+| 14 | Âm gh | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm gh. · đọc từ và câu có gh. · phân biệt g và gh khi viết. |
+| 15 | Âm nh | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm nh. · đọc từ và câu có nh. · tô và viết nh. |
+| 16 | Âm ng | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm ng. · đọc từ và câu có ng. · tô và viết ng. |
+| 17 | Âm ngh | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm ngh. · đọc từ và câu có ngh. · phân biệt ng và ngh khi viết. |
+| 18 | Âm tr | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm tr. · đọc từ và câu có tr. · phân biệt ch và tr khi viết. |
+| 19 | Âm th | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm th. · đọc từ và câu có th. · phân biệt t và th khi viết. |
+| 20 | Âm ph | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm ph. · đọc từ và câu có ph. · tô và viết ph. |
+| 21 | Âm qu | Hạt mầm | ● | ● | ● | ● | ● | ○ | B2.3, B2.4, B2.5, B2.6, C | ghép tiếng có âm qu. · đọc từ và câu có qu. · phân biệt c và qu khi viết. |
+| 22 | Vần ia | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ia. · đọc từ và câu có ia. · tô và viết ia. |
+| 23 | Vần ua, ưa | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ua, ưa. · đọc từ và câu có ua, ưa. · tô và viết ua, ưa. |
+| 24 | Vần an, ăn, ân | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần an, ăn, ân. · đọc từ và câu có an, ăn, ân. · tô và viết an, ăn, ân. |
+| 25 | Vần on, ôn, ơn | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần on, ôn, ơn. · đọc từ và câu có on, ôn, ơn. · tô và viết on, ôn, ơn. |
+| 26 | Vần en, ên, in, un | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần en, ên, in, un. · đọc từ và câu có en, ên, in, un. · tô và viết en, ên, in, un. |
+| 27 | Vần am, ăm, âm | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần am, ăm, âm. · đọc từ và câu có am, ăm, âm. · tô và viết am, ăm, âm. |
+| 28 | Vần om, ôm, ơm | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần om, ôm, ơm. · đọc từ và câu có om, ôm, ơm. · tô và viết om, ôm, ơm. |
+| 29 | Vần em, êm, im, um | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần em, êm, im, um. · đọc từ và câu có em, êm, im, um. · tô và viết em, êm, im, um. |
+| 30 | Vần ai, ay, ây | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ai, ay, ây. · đọc từ và câu có ai, ay, ây. · tô và viết ai, ay, ây. |
+| 31 | Vần oi, ôi, ơi | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần oi, ôi, ơi. · đọc từ và câu có oi, ôi, ơi. · tô và viết oi, ôi, ơi. |
+| 32 | Vần ui, ưi | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ui, ưi. · đọc từ và câu có ui, ưi. · tô và viết ui, ưi. |
+| 33 | Vần eo, ao | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần eo, ao. · đọc từ và câu có eo, ao. · tô và viết eo, ao. |
+| 34 | Vần au, âu, êu | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần au, âu, êu. · đọc từ và câu có au, âu, êu. · tô và viết au, âu, êu. |
+| 35 | Vần iu, ưu | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần iu, ưu. · đọc từ và câu có iu, ưu. · tô và viết iu, ưu. |
+| 36 | Vần ac, ăc, âc | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ac, ăc, âc. · đọc từ và câu có ac, ăc, âc. · tô và viết ac, ăc, âc. |
+| 37 | Vần oc, ôc, uc, ưc | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần oc, ôc, uc, ưc. · đọc từ và câu có oc, ôc, uc, ưc. · tô và viết oc, ôc, uc, ưc. |
+| 38 | Vần at, ăt, ât | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần at, ăt, ât. · đọc từ và câu có at, ăt, ât. · tô và viết at, ăt, ât. |
+| 39 | Vần ot, ôt, ơt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ot, ôt, ơt. · đọc từ và câu có ot, ôt, ơt. · tô và viết ot, ôt, ơt. |
+| 40 | Vần et, êt, it | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần et, êt, it. · đọc từ và câu có et, êt, it. · tô và viết et, êt, it. |
+| 41 | Vần ut, ưt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ut, ưt. · đọc từ và câu có ut, ưt. · tô và viết ut, ưt. |
+| 42 | Vần ap, ăp, âp | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ap, ăp, âp. · đọc từ và câu có ap, ăp, âp. · tô và viết ap, ăp, âp. |
+| 43 | Vần op, ôp, ơp | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần op, ôp, ơp. · đọc từ và câu có op, ôp, ơp. · tô và viết op, ôp, ơp. |
+| 44 | Vần ep, êp, ip, up | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ep, êp, ip, up. · đọc từ và câu có ep, êp, ip, up. · tô và viết ep, êp, ip, up. |
+| 45 | Vần anh, ênh, inh | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần anh, ênh, inh. · đọc từ và câu có anh, ênh, inh. · tô và viết anh, ênh, inh. |
+| 46 | Vần ach, êch, ich | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ach, êch, ich. · đọc từ và câu có ach, êch, ich. · tô và viết ach, êch, ich. |
+| 47 | Vần ang, ăng, âng | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ang, ăng, âng. · đọc từ và câu có ang, ăng, âng. · tô và viết ang, ăng, âng. |
+| 48 | Vần ong, ông, ung, ưng | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ong, ông, ung, ưng. · đọc từ và câu có ong, ông, ung, ưng. · tô và viết ong, ông, ung, ưng. |
+| 49 | Vần iên, iêc, iêp | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần iên, iêc, iêp. · đọc từ và câu có iên, iêc, iêp. · tô và viết iên, iêc, iêp. |
+| 50 | Vần iêng, iêm, yên | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần iêng, iêm, yên. · đọc từ và câu có iêng, iêm, yên. · tô và viết iêng, iêm, yên. |
+| 51 | Vần iêu, yêu, iêt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần iêu, yêu, iêt. · đọc từ và câu có iêu, yêu, iêt. · tô và viết iêu, yêu, iêt. |
+| 52 | Vần uôi, uôm | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần uôi, uôm. · đọc từ và câu có uôi, uôm. · tô và viết uôi, uôm. |
+| 53 | Vần uôc, uôt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần uôc, uôt. · đọc từ và câu có uôc, uôt. · tô và viết uôc, uôt. |
+| 54 | Vần uôn, uông | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần uôn, uông. · đọc từ và câu có uôn, uông. · tô và viết uôn, uông. |
+| 55 | Vần ươi, ươu | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ươi, ươu. · đọc từ và câu có ươi, ươu. · tô và viết ươi, ươu. |
+| 56 | Vần ươc, ươt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ươc, ươt. · đọc từ và câu có ươc, ươt. · tô và viết ươc, ươt. |
+| 57 | Vần ươm, ươp | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ươm, ươp. · đọc từ và câu có ươm, ươp. · tô và viết ươm, ươp. |
+| 58 | Vần ươn, ương | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần ươn, ương. · đọc từ và câu có ươn, ương. · tô và viết ươn, ương. |
+| 59 | Vần oa, oe | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần oa, oe. · đọc từ và câu có oa, oe. · tô và viết oa, oe. |
+| 60 | Vần oan, oăn, oat, oăt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần oan, oăn, oat, oăt. · đọc từ và câu có oan, oăn, oat, oăt. · tô và viết oan, oăn, oat, oăt. |
+| 61 | Vần oai, uê, uy | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần oai, uê, uy. · đọc từ và câu có oai, uê, uy. · tô và viết oai, uê, uy. |
+| 62 | Vần uân, uât | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần uân, uât. · đọc từ và câu có uân, uât. · tô và viết uân, uât. |
+| 63 | Vần uyên, uyêt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần uyên, uyêt. · đọc từ và câu có uyên, uyêt. · tô và viết uyên, uyêt. |
+| 64 | Vần uây, oang, uyt | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần uây, oang, uyt. · đọc từ và câu có uây, oang, uyt. · tô và viết uây, oang, uyt. |
+| 65 | Vần oăng, oac, oach | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần oăng, oac, oach. · đọc từ và câu có oăng, oac, oach. · tô và viết oăng, oac, oach. |
+| 66 | Vần uya, uyp, uynh, uych, uyu | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần uya, uyp, uynh, uych, uyu. · đọc từ và câu có uya, uyp, uynh, uych, uyu. · tô và viết uya, uyp, uynh, uych, uyu. |
+| 67 | Vần oong, yêm, oay | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần oong, yêm, oay. · đọc từ và câu có oong, yêm, oay. · tô và viết oong, yêm, oay. |
+| 68 | Vần eng, oanh | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần eng, oanh. · đọc từ và câu có eng, oanh. · tô và viết eng, oanh. |
+| 69 | Vần yêt, yêng, oen, oao | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần yêt, yêng, oen, oao. · đọc từ và câu có yêt, yêng, oen, oao. · tô và viết yêt, yêng, oen, oao. |
+| 70 | Vần oet, uênh, ooc | Cây non | ● | ● | ● | ● | ● | ○ | B2.4, B2.5, B2.6, C | ghép tiếng có vần oet, uênh, ooc. · đọc từ và câu có oet, uênh, ooc. · tô và viết oet, uênh, ooc. |
+| 71 | Gia đình của em | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Gia đình của em”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “Ai là gì?”. |
+| 72 | Con cáo và chùm nho | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Con cáo và chùm nho”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “Vì… nên…”. |
+| 73 | Con quạ khôn ngoan | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Con quạ khôn ngoan”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “Nguyên nhân – nên – kết quả”. |
+| 74 | Quà của bố | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Quà của bố”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “Ai là gì? · Ai làm gì?”. |
+| 75 | Em lớn lên rồi | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Em lớn lên rồi”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “Ai làm gì?”. |
+| 76 | Giàn mướp | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Giàn mướp”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “Cái gì thế nào?”. |
+| 77 | Hoa giấy | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Hoa giấy”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “So sánh: … như …”. |
+| 78 | Bàn tay cô giáo | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Bàn tay cô giáo”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “Ai (cái gì) thế nào?”. |
+| 79 | Em về ngôi trường em | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Em về ngôi trường em”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “Ai (cái gì) thế nào?”. |
+| 80 | Về quê – Ngôi nhà của bà | Cây lớn |  | ● |  | ● | ● | ● | B2.7, B2.8, C, D, A | đọc bài “Về quê – Ngôi nhà của bà”. · xếp các sự việc theo thứ tự. · đặt câu theo mẫu “Câu tả cảnh: … có …”. |
 
 Số bài mỗi mạch (●): N0 70 · N1 80 · N2 69 · N3 78 · N4 78 · N5 10. Chạy `node tests/khung-ontario.mjs` để in lại.
 
@@ -164,4 +164,4 @@ Số bài mỗi mạch (●): N0 70 · N1 80 · N2 69 · N3 78 · N4 78 · N5 10
 
 - Sửa câu, mạch, mã tham chiếu ở `chung/khung-ontario.js`; thêm hay bớt trò ở một bài thì cập nhật `troMach` và `mach`, rồi chạy `node tools/build.mjs && node tests/khung-ontario.mjs --trang`.
 - Sửa câu tiếng Việt thì chạy lại `node tools/am-thanh.mjs` và `node tools/tao-can-doc.mjs` để danh sách câu cần đọc có câu mới.
-- Câu "Mình làm được…": bắt đầu bằng "Mình", một hành động thấy được (nghe, chạm, đọc, ghép, tô, viết, nói), ngắn; bản EN bắt đầu bằng "I can", chữ tiếng Việt trong câu EN đặt trong `{…}`; cột thứ ba (nếu có) là câu cho giọng đọc khi chữ cái phải đọc theo âm (bờ, cờ…).
+- Vế "Hôm nay mình học: …" (`homNayHoc`, CVCEC 04-12-2026): viết thường, nối sau "Hôm nay mình học:", nêu việc học của bài (nghe và ghi nhớ, đọc, ghép, tô, viết, nói), ngắn, không dùng "Mình… được"; bản EN nối sau "Today’s lesson:", dạng -ing, chữ tiếng Việt trong câu EN đặt trong `{…}`; cột thứ ba (nếu có) là câu cho giọng đọc khi chữ cái phải đọc theo âm (bờ, cờ…).

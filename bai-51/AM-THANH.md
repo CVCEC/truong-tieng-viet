@@ -34,9 +34,9 @@ Tổng cộng: **712 đoạn**.
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
-| `loi-kn-b51-1.mp3` | Mình ghép được tiếng có vần iêu, yêu, iêt. |  |
-| `loi-kn-b51-2.mp3` | Mình đọc được từ và câu có iêu, yêu, iêt. |  |
-| `loi-kn-b51-3.mp3` | Mình tô và viết được iêu, yêu, iêt. |  |
+| `loi-kn-b51-1.mp3` | Hôm nay mình học: ghép tiếng có vần iêu, yêu, iêt. |  |
+| `loi-kn-b51-2.mp3` | đọc từ và câu có iêu, yêu, iêt. |  |
+| `loi-kn-b51-3.mp3` | tô và viết iêu, yêu, iêt. |  |
 | `loi-nhanh-intro.mp3` | Nghe mình đọc, các bạn chạm thật nhanh vào từ đúng nhé! | dùng chung |
 | `loi-nghe-intro.mp3` | Nghe mình đọc, rồi ghép các mảnh chữ thành từ nhé! | dùng chung |
 | `loi-chu-nghe.mp3` | Nghe rồi chạm vào chữ đúng nhé! | dùng chung |
