@@ -34,3 +34,6 @@ Lô 3 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.91  Hôm nay mình học: ghép tiếng có âm dờ, âm đờ.  |  Hôm nay mình học ghép tiếng có âm giờ, âm đờ
 0.89  đọc từ và câu có âm dờ, âm đờ.  |  Đọc từ và câu có âm giờ, âm đờ
 0.86  phân biệt dờ và đờ khi viết.  |  Phân biệt giờ và đờ khi viết
+0.91  Hôm nay mình học: ghép tiếng có âm ca, âm hờ.  |  Hôm nay mình học Gép tiếng có âm ca, âm hờ
+1.00  đọc từ và câu có âm ca, âm hờ.  |  Đọc từ và câu có âm ca, âm hờ
+1.00  phân biệt cờ và ca khi viết.  |  phân biệt cờ và ca khi viết.
