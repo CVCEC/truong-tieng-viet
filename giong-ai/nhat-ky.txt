@@ -1,63 +1,11 @@
-Lô 18 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-1.00  tì  |  TÌ
-0.00  tỉ  |  1.
-0.00  tĩ  |  Tí Ý
-0.00  tị  |  Đi
-0.00  tu  |  Đô
-0.00  tú  |  Đó
-0.00  tù  |  Đô
-0.00  tủ  |  ĐỔ!
-0.00  tũ  |  Đúng không?
-Lô 9 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 4 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 4 câu không cắt được, chia đôi để đọc lại
-0.00  tụ  |  Đô
-0.00  y  |  Ý
-0.00  to  |  Đô
-0.00  mò  |  MÀ
-Lô 5 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 5 câu không cắt được, chia đôi để đọc lại
-0.00  sơ  |  SỐ
-0.00  lo  |  LÀ
-0.00  sợ  |  SỐ
-0.00  tử  |  TÔ
-0.00  cử  |  Cứu
-0.67  Bé tô cá.  |  bể tô cá
-1.00  Bố bé là ca sĩ, mẹ bé là y tá.  |  Bố bé là ca sĩ Mẹ bé là y tá
-0.67  Bà cố có lọ sứ cổ.  |  Bà cô có lọ xứ cổ
-0.60  Cô Na có tủ to, có cá rô, củ sả.  |  Cô ná, có tù to, có cá rô, cụ xà
-1.00  Chào các bạn! Hôm nay mình học âm sờ và âm tờ nhé!  |  Chào các bạn! Hôm nay mình học âm sờ và âm tờ nhé!
-1.00  Cha mẹ là “hai thân”, hai người thân nhất của mỗi chúng mình.  |  Cha mẹ là hai thân, hai người thân nhất của mỗi chúng mình.
-1.00  “Hai thân” là ai?  |  Hai thân là ai?
-1.00  Hai người bạn.  |  hai người bạn
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 10 câu không cắt được, chia đôi để đọc lại
-Lô 5 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 5 câu không cắt được, chia đôi để đọc lại
-Lô 2 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 2 câu không cắt được, chia đôi để đọc lại
-0.00  vi  |  Gà chóng Con gà chóng Chíp chíp Chíp chíp Con gà con Chíp chíp Chíp chíp Con gà con
-0.00  vi vu  |  VÝ Vũ
-Lô 3 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-0.00  vở vẽ  |  Vờ vẻ!
-0.00  xì  |  Sí
-0.00  lì xì  |  lý xí
-0.00  xe lu  |  Sê lũ
-0.00  vỏ sò  |  VÀ, Sẵ
-0.00  võ sĩ  |  Vâng, C.I.
-0.00  vù vù  |  Vũ! Vũ!
-0.50  xe ca  |  Sê ca
-Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-Lô 10 câu có đoạn cắt hỏng (vá: đoạn quá ngắn) – chia đôi để đọc lại
-0.50  lò xo  |  Lò só
-0.50  vé xe  |  Vé-sé
-0.00  va  |  Vâng!
-0.00  vá  |  Vâng!
-1.00  và  |  VÀ
-0.00  vả  |  VÀ
-0.00  vã  |  Vâng?
-0.00  vạ  |  VÀ!
-0.00  vo  |  Vâng!
-0.00  vó  |  Vâng!
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 16 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 16 câu không cắt được, chia đôi để đọc lại
+Lô 8 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Hôm nay mình học: nghe và ghi nhớ nguyên âm.  |  Hôm nay mình học, nghe và ghi nhớ nguyên âm.
+1.00  Hôm nay mình học: nghe và ghi nhớ phụ âm.  |  Hôm nay mình học Nghe và ghi nhớ phụ âm
+1.00  Hôm nay mình học: nghe và ghi nhớ thêm phụ âm.  |  Hôm nay mình học, nghe và ghi nhớ thêm phụ âm
+1.00  Hôm nay mình học: nghe và nhận ra các dấu thanh.  |  Hôm nay mình học, nghe và nhận ra các dấu thanh
+1.00  Hôm nay mình học: nghe và ghi nhớ nguyên âm, phụ âm.  |  Hôm nay mình học, nghe và ghi nhớ nguyên âm phụ âm.
+1.00  nghe và nhận ra các dấu thanh.  |  Nghe và nhận ra các dấu thanh.
+1.00  Các bạn xem mình làm mẫu nhé!  |  Các bạn xem, mình làm mẫu nhé!
+1.00  Đến lượt các bạn! Các bạn nghe rồi chạm nhé!  |  Đến lượt các bạn, các bạn nghe rồi chạm nhé!
