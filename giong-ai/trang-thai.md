@@ -5,3 +5,4 @@
 - Đã có tiếng: **1547 / 12722** câu (lần này thêm 77, dùng 25 lượt gọi)
 - Câu Whisper nghe hơi khác chữ (cần nghe kỹ, xem kiem-tra.tsv): 569
 - Câu bỏ qua theo yêu cầu (bo.txt): 23 · câu lỗi: 0
+- Ghi chú: Dừng vì đủ thời gian / số lượt của lần chạy này – lần sau làm tiếp.
