@@ -605,6 +605,8 @@ const App = {
     this.route();
   },
   route() {
+    // Khoá cả trang bài (chung/hanh-trinh-bai.js): bài chưa tới trạm thì không vào trò chơi
+    if (typeof HTBai !== 'undefined' && HTBai && HTBai.khoa()) { Runner.clear(); Runner.id = null; HTBai.veKhoa(); return; }
     const m = location.hash.match(/^#(g\d{1,2}|[0-9a-z]{1,4})(?:-(\d{1,2}))?$/); // #g1 mở trò 1, #g1-2 mở vòng 2 (đếm từ 1); #1a: tên khác (GAME_ALIAS)
     $('#finish').hidden = true;
     const id = m && (GAMES[m[1]] ? m[1] : GAME_ALIAS[m[1]]);
@@ -628,6 +630,7 @@ const App = {
     if (NgonNgu.ma === this.nnDaVe) return;
     this.nnDaVe = NgonNgu.ma;
     this.veNgonNgu(false);
+    if ($('#htKhoa') && !$('#htKhoa').hidden) { this.route(); return; }
     if (!$('#finish').hidden) { Runner.header(); UI.veFinish(); hienLoi($('#guideText'), UI.guideShow || []); return; }
     if (Runner.id) { Runner.open(Runner.id, Runner.level); return; } // vẽ lại trò đang chơi từ đầu vòng
     document.title = 'Trường Tiếng Việt Của Em · ' + nhanBai();

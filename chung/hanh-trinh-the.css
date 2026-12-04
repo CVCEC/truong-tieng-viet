@@ -35,3 +35,14 @@
 .fin-thuong .ht-tem-vien{width:min(100%,200px); justify-self:center}
 .fin-thuong-hang{display:flex; justify-content:center; margin-top:10px}
 .fin-thuong .fin-thuong-hang .btn{min-height:48px; display:inline-flex; align-items:center; text-decoration:none}
+/* Thẻ "Trạm này chưa mở" ở trang bài (khoá cả trang bài, CVCEC 04-12-2026) */
+.ht-khoa{padding:16px 0}
+.ht-khoa-the{display:grid; grid-template-columns:120px minmax(0,1fr); gap:12px 18px; align-items:start; max-width:760px; margin:8px auto; padding:18px; border-radius:26px;
+  background:var(--card,#FFF); border:3px solid var(--ttv-goc-dam,#1F5FA8); box-shadow:var(--shadow)}
+.ht-khoa-trau img{width:100%; height:auto; display:block}
+.ht-khoa-chu h1{margin:4px 0 8px; font:800 clamp(24px,4vw,32px)/1.2 var(--font-display)}
+.ht-khoa-nhan{margin:0; font-weight:800; color:var(--ink-soft)}
+.ht-khoa-chu .bubble{margin:0 0 10px}
+.ht-khoa-hang{display:flex; flex-wrap:wrap; gap:10px; margin-top:12px}
+.ht-khoa-hang .btn,.ht-khoa-chu > .btn{min-height:48px; display:inline-flex; align-items:center; text-decoration:none}
+@media (max-width:560px){.ht-khoa-the{grid-template-columns:1fr}.ht-khoa-trau{width:96px}}

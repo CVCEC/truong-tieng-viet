@@ -32,6 +32,8 @@ for (const n of lessons) {
   await ganBoMau(ctx);
   await ctx.addInitScript(() => {
     try { Object.defineProperty(window, 'speechSynthesis', { value: undefined }); } catch (e) {}
+    // Khoá cả trang bài (đợt H): coi như đã đi qua mọi trạm để thử được bài bất kỳ (khoá ttvce-hanh-trinh, xem chung/hanh-trinh-luu.js)
+    try { if (!localStorage.getItem('ttvce-hanh-trinh')) localStorage.setItem('ttvce-hanh-trinh', JSON.stringify({ v: 1, cu: Array.from({ length: 145 }, (_, i) => i + 1), xong: [], xem: [] })); } catch (e) {}
     const st = window.setTimeout; window.setTimeout = (f, ms, ...a) => st(f, Math.min(ms || 0, 4000) / 10, ...a);
     HTMLMediaElement.prototype.play = function () { setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); };
   });
@@ -69,13 +71,18 @@ async function play(page) {
       // Nghe – nói lại (chung/nghe-noi.js): chọn mặt cười rồi bấm Tiếp / Xong
       const mat = S.querySelector('.nn-mat-nut');
       if (mat) { if (mat.getAttribute('aria-pressed') !== 'true') { mat.click(); await sleep(5); } S.querySelector('.nn-tiep').click(); await sleep(20); return 'noi'; }
-      // Đọc cả khổ (chung/doc-ca-doan.js, đợt H): nghe cả khổ → "Tự đọc to" (không micro) → "Mình đọc xong"
-      if (S.querySelector('.dcd')) {
+      // Đọc cả khổ / cả đoạn / cả bộ từ (chung/doc-ca-doan.js, đợt H: thơ, g5, g17): nghe cả → "Tự đọc to" (không micro) → "Mình đọc xong"
+      const dcd = S.querySelector('.dcd');
+      if (dcd) {
         const x = S.querySelector('.dcd-xong'); if (x) { x.click(); return 'dcd-xong'; }
         const to = S.querySelector('.dcd-to'); if (to) { to.click(); await sleep(5); return 'dcd-to'; }
-        const ng = S.querySelector('.dcd-nghe:not([disabled])'); if (ng && !S.dataset.dcdNghe) { S.dataset.dcdNghe = 1; ng.click(); }
+        const ng = S.querySelector('.dcd-nghe:not([disabled])'); if (ng && !dcd.dataset.daNghe) { dcd.dataset.daNghe = 1; ng.click(); }
         await sleep(40); return 'wait';
       }
+      // Thơ lễ nghĩa vòng 2 ("Mình hiểu rồi") và vòng 3 (chọn việc làm đúng) – chung/tho-le-nghia.js
+      const hieu = [...S.querySelectorAll('.tln .btn')].find(b => /hiểu rồi|understand/.test(b.textContent)); if (hieu) { hieu.click(); await sleep(20); return 'hieu'; }
+      if (S.querySelector('.tln-chon.right')) { await sleep(40); return 'wait'; }
+      const tc = S.querySelector('.tln-chon:not([data-thu])'); if (tc) { tc.dataset.thu = 1; tc.click(); await sleep(20); return 'chon'; }
       const done = S.querySelector('.relay-bar .btn:not([disabled])');
       if (done && done.textContent.includes('đọc xong')) { done.click(); return 'relay'; }
       if (S.querySelector('.relay-bar')) { await sleep(40); return 'wait'; }

@@ -256,22 +256,27 @@ GAMES.g4 = {
   }
 };
 
-/* ---------- 5. Đọc từng đoạn, trả lời câu hỏi ---------- */
+/* ---------- 5. Đọc cả đoạn, trả lời câu hỏi ----------
+   Đợt H (CVCEC 04-12-2026): không đọc từng câu nữa – nghe CẢ ĐOẠN (câu đang đọc sáng lên), rồi đọc CẢ ĐOẠN
+   (chung/doc-ca-doan.js: mặc định "Tự đọc to"; ghi âm trong bộ nhớ chỉ khi bộ mẫu cho micro), xong thì trả lời câu hỏi.
+   Mã trò, số vòng và câu hỏi giữ nguyên (sao cũ không mất). Vẫn chạm vào một câu để nghe lại câu đó. */
 GAMES.g5 = {
-  num: 5, title: 'Đọc từng đoạn', icon: 'doan', desc: 'Đọc từng đoạn (chạm vào câu để nghe), rồi trả lời câu hỏi', levels: ['Đoạn 1', 'Đoạn 2', 'Đoạn 3'], chain: true,
-  en: { title: 'Read part by part', desc: 'Read each part (tap a sentence to hear it), then answer the questions', levels: ['Part 1', 'Part 2', 'Part 3'] },
+  num: 5, title: 'Đọc cả đoạn', icon: 'doan', desc: 'Nghe cả đoạn, tự đọc cả đoạn, rồi trả lời câu hỏi', levels: ['Đoạn 1', 'Đoạn 2', 'Đoạn 3'], chain: true,
+  en: { title: 'Read the whole part', desc: 'Listen to the whole part, read it all yourself, then answer the questions', levels: ['Part 1', 'Part 2', 'Part 3'] },
   start(level) {
     const d = DOC.doan[level]; const qs = d.hoi; let i = 0;
     const box = h('div', { class: 'qbox' });
-    const all = h('button', { class: 'btn ghost small', type: 'button', onclick: () => Speech.say(DocLib.cauOf(d.text).map(s => 'k:' + s)) }, ui('Nghe cả đoạn', 'Hear the whole part'));
-    UI.stage.replaceChildren(h('div', { class: 'reading' }, h('p', { class: 'para-head' }, ui('Đoạn ' + (level + 1), 'Part ' + (level + 1)), all), docDoanEl(d.text)), box);
+    const para = docDoanEl(d.text), cau = DocLib.cauOf(d.text);
     const next = () => {
       if (i >= qs.length) return UI.finish(qs.length, ['Các bạn đã đọc xong đoạn ' + (level + 1) + '.', 'You finished reading part ' + (level + 1) + '.']);
       UI.progress((i + 1) + ' / ' + qs.length);
       docHoi(box, qs[i], () => { i++; next(); });
       UI.guide(i === 0 && level === 0 ? ['s:doc-doan-intro', 'k:' + qs[0].q] : ['k:' + qs[i].q]);
+      if (i === 0) try { box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
     };
-    next();
+    const thanh = DocCaDoan.tao({ dong: Array.from(para.children), ids: cau.map(s => 'k:' + s), ten: ['đoạn văn', 'passage'], ma: '-doan',
+      xong: () => { thanh.remove(); next(); } });
+    UI.stage.replaceChildren(h('div', { class: 'reading' }, h('p', { class: 'para-head' }, ui('Đoạn ' + (level + 1), 'Part ' + (level + 1))), para), thanh, box);
   }
 };
 
@@ -612,9 +617,15 @@ function docSetup() {
   // Trò ôn từ vựng (từ có tranh của các bài trước): chung/tro-on.js
   Object.assign(ICONS, ICONS_THEM);
   const them = OnThem.setup({ tu: (DOC.khoi || []).map(k => k.tu), vao: ['g16', 'g15'], doVui: DOC.doVui });
-  // Đợt H (04-12-2026): thơ "Lên Tám" ở Văn hoá truyền thống (Bài 81–145) là tuỳ chọn – không nằm trong GAME_ORDER
-  // (vẫn mở được ở #g1 và thẻ "Nghe thơ (tuỳ chọn)" cuối trang chính). Bài 71–80 giữ thơ là trò 1 như cũ.
+  // Văn hoá truyền thống (Bài 81–145, CVCEC 04-12-2026): 5 TRÒ CHÍNH – thơ Lên Tám, từ mới, đọc cả đoạn, đọc hiểu,
+  // luyện câu – cần xong để qua làng; các trò còn lại là "Chơi thêm" (vẫn lưu sao vào khoá cũ, không tính tiến độ).
+  // Bài 71–80 (Tiếng Việt cơ bản) giữ mọi trò là trò chính như cũ.
   const thoTuyChon = !!(GAMES.g1 && GAMES.g1.tuyChon);
-  GAME_ORDER.push(...(thoTuyChon ? [] : ['g1']), 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', ...them);
+  const tatCa = [...(thoTuyChon ? [] : ['g1']), 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', ...them];
+  if (LESSON.so >= 81 && !LESSON.on && !DOC.nhom) {
+    const chinh = ['g1', 'g3', 'g5', 'g6', 'g8'].filter(id => tatCa.includes(id));
+    GAME_ORDER.push(...chinh);
+    GAME_THEM.push(...tatCa.filter(id => !chinh.includes(id)));
+  } else GAME_ORDER.push(...tatCa);
   GAME_ORDER.forEach((id, k) => { GAMES[id].num = k + 1; });
 }

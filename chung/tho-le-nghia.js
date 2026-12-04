@@ -18,8 +18,8 @@
    giữ nguyên là trò số 1. Muốn đổi phạm vi: sửa THO_TUY_CHON dưới đây.
 
    ĐỢT H (CVCEC 04-12-2026):
-   - Thơ "Lên Tám" trong Văn hoá truyền thống (Bài 81–145) cũng là TUỲ CHỌN (không sao, không chặn hành trình).
-     Bài 71–80 (Tập đọc, Tiếng Việt cơ bản) vẫn giữ "Lên Tám" là trò chính như cũ.
+   - Thơ "Lên Tám" là TRÒ CHÍNH ở mọi bài có thơ (Bài 71–80 và 81–145; ở Văn hoá truyền thống là một trong 5 trò chính),
+     CVCEC trả lời 04-12-2026: "cho học sinh học và chơi". Thơ "Lên Sáu" (Bài 1–70) vẫn tuỳ chọn.
    - Vòng 1 không còn đọc tiếp sức từng câu: nghe CẢ KHỔ, rồi đọc CẢ KHỔ (ghi âm nếu được dùng micro, không thì
      "Tự đọc to") – chung/doc-ca-doan.js. Bản ghi chỉ trong bộ nhớ, không lưu, không gửi.
    ===================================================================== */
@@ -28,10 +28,8 @@ Object.assign(PHRASES, {
   'tln-lam': 'Các bạn chọn việc làm đúng nhé!',
   'tln-sau': 'Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé!'
 });
-// Bài thơ nào là tuỳ chọn (không tính sao, không chặn đi tiếp): 03-12-2026 "Lên Sáu";
-// 04-12-2026 thêm "Lên Tám" từ Bài THO_TUY_CHON_TU (Văn hoá truyền thống)
+// Bài thơ nào là tuỳ chọn (không tính sao, không chặn đi tiếp): 03-12-2026 "Lên Sáu"
 const THO_TUY_CHON = ['lensau'];
-const THO_TUY_CHON_TU = 81;
 
 Object.assign(PHRASES_EN, {
   'tln-y': 'Listen to my explanation of the poem!',
@@ -131,7 +129,7 @@ const TLN = (() => {
       start(level) { [docTheo, thoNoiGi, emLamDuoc][level](); }
     };
   }
-  const tuyChon = !!(D && (THO_TUY_CHON.includes(D.tho) || (D.tho === 'lentam' && LESSON.so >= THO_TUY_CHON_TU)));
+  const tuyChon = !!(D && THO_TUY_CHON.includes(D.tho));
   // Nghe cả đoạn thơ (giọng cô Hà: chung/audio/tho-ln-…mp3; chưa có tệp thì giọng máy dự phòng qua bộ mẫu)
   function ngheCaDoan(e) { App.unlockAudio(); clips(); Speech.say(['s:tln-tieu-de', ...D.cau.map((_, i) => pid(i))]); if (e) bounce(e.currentTarget, 'speaking', 1600); }
   // Thẻ nhỏ "Nghe thơ (tuỳ chọn)" ở cuối trang chính của bài
