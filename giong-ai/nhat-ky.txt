@@ -70,3 +70,10 @@ Lô 10 câu không cắt được, chia đôi để đọc lại
 0.00  vý  |  VЫ?
 0.00  vỳ  |  V
 0.00  vỷ  |  VЫ
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.00  vỹ  |  V?
+0.00  vỵ  |  V!
+0.00  xa  |  Sá
+0.00  xá  |  Sa
+0.00  xà  |  Sá
