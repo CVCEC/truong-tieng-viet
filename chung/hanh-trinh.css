@@ -1,0 +1,129 @@
+/* Trang hành trình (site/index.html). Bưu thiếp / tem: chung/hanh-trinh-the.css */
+.ht-dau-trang{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 16px; margin:6px 0 10px}
+.ht-tien-do{flex:1 1 240px; min-width:0}
+.ht-tien-do-chu{margin:0 0 6px; font:800 18px/1.25 var(--font-display)}
+.ht-thanh{display:block; height:14px; border-radius:999px; background:var(--ttv-goc-nhat,#DEEBF9); border:2px solid var(--ttv-goc-dam,#1F5FA8); overflow:hidden}
+.ht-thanh > span{display:block; height:100%; background:var(--ttv-goc-dam,#1F5FA8); border-radius:999px}
+.ht-nut-bst{min-height:48px}
+
+/* BẢN ĐỒ hành trình (CVCEC góp ý 04-12-2026): nền tranh 2D + đường + biển dừng xe tròn, toạ độ tính trong chung/hanh-trinh.js */
+.ht-bando{position:relative; margin:6px 0 10px; border-radius:26px; overflow:hidden; border:3px solid var(--ht-net,#3A3B3C); background:var(--ht-nen-bac,#E3F1D0)}
+.ht-nen{position:absolute; left:0; top:0; display:block; pointer-events:none}
+.ht-nen path.ht-ve-le,.ht-nen path.ht-ve-mat,.ht-nen path.ht-ve-vach{fill:none; stroke-linecap:round; stroke-linejoin:round}
+.ht-ve-le{stroke:var(--ht-net,#3A3B3C); stroke-width:30}
+.ht-ve-mat{stroke:var(--ht-duong,#8C8F93); stroke-width:25}
+.ht-ve-vach{stroke:var(--ht-vach,#FFF); stroke-width:3; stroke-dasharray:10 12}
+
+.ht-mien{position:absolute; left:0; right:0; z-index:2; text-align:center; pointer-events:none}
+.ht-mien span{display:inline-block; padding:6px 20px; border-radius:999px; background:var(--ttv-goc-dam,#1F5FA8); color:#FFFFFF; box-shadow:var(--shadow); font:800 clamp(18px,3vw,22px)/1.2 var(--font-display)}
+.ht-bang{position:absolute; z-index:2; transform:translateX(-50%); display:inline-flex; align-items:center; gap:6px; padding:6px 14px; border-radius:999px; background:var(--card,#FFF);
+  border:3px solid var(--ttv-goc-dam,#1F5FA8); font:800 15px/1.2 var(--font-display); white-space:nowrap; max-width:calc(100% - 16px)}
+.ht-bang{left:50%}
+
+/* Biển dừng xe: nút tròn đặt đúng tâm trên đường; nhãn tên dưới biển (bấm nhãn cũng mở thẻ) */
+.ht-bien{position:absolute; z-index:3; width:60px; height:60px; margin:-30px 0 0 -30px; padding:0; border:0; background:none; cursor:pointer; font:inherit; color:inherit}
+.ht-tron{display:grid; place-items:center; width:60px; height:60px; border-radius:50%; background:var(--card,#FFF); border:4px solid var(--ttv-goc-dam,#1F5FA8);
+  box-shadow:0 0 0 3px var(--card,#FFF),0 0 0 5px var(--ht-net,#3A3B3C),0 6px 10px -4px rgba(0,0,0,.4)}
+.ht-so{font:800 22px/1 var(--font-display); color:var(--ttv-goc-dam,#1F5FA8)}
+.ht-nhan{position:absolute; left:50%; top:66px; transform:translateX(-50%); width:max-content; max-width:132px; padding:3px 10px; border-radius:12px; background:var(--card,#FFF);
+  border:2px solid var(--ht-net,#3A3B3C); font:800 13px/1.2 var(--font-display); color:var(--ink); text-align:center; overflow-wrap:anywhere}
+.ht-huy{position:absolute; right:-8px; top:-8px; display:grid; place-items:center; width:26px; height:26px}
+.ht-huy svg{width:26px; height:26px; display:block}
+.ht-huy-nghi{right:auto; left:-10px; width:26px; height:26px; border-radius:50%; background:var(--card,#FFF); border:2px solid var(--ht-net,#3A3B3C); font-size:13px}
+.st-xong .ht-tron{background:var(--ttv-goc-dam,#1F5FA8)}
+.st-xong .ht-so{color:#FFFFFF}
+.st-nay .ht-tron{width:68px; height:68px; margin:-4px; border-width:5px; animation:ht-sang 2.2s ease-in-out infinite}
+.st-khoa .ht-tron{background:var(--paper,#FFF8EC); border-style:dashed; border-color:var(--ht-da-dam,#6E7B80); box-shadow:0 0 0 3px var(--paper,#FFF8EC)}
+.st-khoa .ht-so{color:var(--ht-da-dam,#6E7B80)}
+.st-khoa .ht-nhan{opacity:.75; border-color:var(--ht-da,#9AA5A8)}
+.ht-bien:focus-visible .ht-tron{outline:4px solid var(--ttv-chinh,#C83818); outline-offset:6px}
+.ht-bien[aria-expanded="true"] .ht-tron{outline:4px solid var(--ttv-chinh,#C83818); outline-offset:4px}
+@keyframes ht-sang{0%,100%{box-shadow:0 0 0 3px var(--card,#FFF),0 0 0 5px var(--ht-net,#3A3B3C),0 0 0 6px rgba(255,255,255,0)}50%{box-shadow:0 0 0 3px var(--card,#FFF),0 0 0 5px var(--ht-net,#3A3B3C),0 0 0 14px rgba(255,255,255,.7)}}
+
+/* Trạm hiện tại: Trâu Con (ảnh chính thức) đứng cạnh biển, xe buýt đỗ phía bên kia */
+.ht-nay{position:absolute; z-index:4; width:0; height:0; pointer-events:none}
+.ht-nay .ht-trau{position:absolute; left:34px; top:-92px; height:96px; width:auto; filter:drop-shadow(0 4px 3px rgba(0,0,0,.25)); animation:ht-nhun 2.4s ease-in-out infinite}
+.ht-nay .ht-xe-o{position:absolute; right:30px; top:-30px; width:70px; height:44px}
+.ht-nay.trai .ht-trau{left:auto; right:34px}
+.ht-nay.trai .ht-xe-o{right:auto; left:30px}
+.ht-xe-o svg{width:100%; height:100%; display:block}
+@keyframes ht-nhun{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.ht-nay .ht-trau,.st-nay .ht-tron{animation:none}}
+
+/* Thẻ trạm: popover (iPad) / bottom sheet (điện thoại) */
+.ht-tram-the{z-index:6; display:grid; grid-template-columns:120px minmax(0,1fr); grid-template-areas:"tranh chu" "nut nut"; gap:10px 12px; padding:14px; border-radius:22px;
+  background:var(--card,#FFF); border:3px solid var(--ttv-goc-dam,#1F5FA8); box-shadow:0 18px 36px -14px rgba(0,0,0,.5)}
+.ht-pop{position:absolute}
+.ht-sheet{position:fixed; z-index:75; left:0; right:0; bottom:0; padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px)); border-radius:24px 24px 0 0; border-width:3px 0 0;
+  max-height:80vh; overflow:auto; animation:ht-len .22s ease-out}
+@keyframes ht-len{from{transform:translateY(40px); opacity:.4}to{transform:none; opacity:1}}
+@media (prefers-reduced-motion:reduce){.ht-sheet{animation:none}}
+.ht-tt-tranh{grid-area:tranh; aspect-ratio:16/10; border-radius:12px; overflow:hidden; border:2px solid var(--ht-net,#3A3B3C); background:var(--ttv-troi,#BDE5F8)}
+.ht-tt-tranh svg{display:block; width:100%; height:100%}
+.ht-tt-chu{grid-area:chu; min-width:0; padding-right:40px}
+.ht-tt-chu p{margin:0}
+.ht-tt-so{font-weight:800; font-size:13px; color:var(--ink-soft)}
+.ht-tt-chu h3{margin:2px 0; font:800 20px/1.15 var(--font-display)}
+.ht-tt-tinh{font-weight:700; font-size:14px; color:var(--ink-soft)}
+.ht-tt-bai{margin-top:4px !important; font-size:15px; line-height:1.3; overflow-wrap:anywhere}
+.ht-tt-nut{grid-area:nut}
+.ht-tram-the .ht-dong{position:absolute; right:10px; top:10px}
+.ht-tram-the .btn{min-height:48px; display:inline-flex; align-items:center; text-decoration:none}
+.ht-tram-the .ht-xem[disabled]{opacity:.6; cursor:default}
+@media (max-width:420px){.ht-tram-the{grid-template-columns:104px minmax(0,1fr)}}
+.ht-hang{display:flex; flex-wrap:wrap; gap:8px}
+.ht-nut-nho{display:inline-flex; align-items:center; min-height:48px; padding:6px 14px; border-radius:999px; border:2px solid var(--ttv-goc-dam,#1F5FA8); background:var(--card,#FFF);
+  color:var(--ttv-goc-dam,#1F5FA8); font:800 15px/1.1 var(--font-display); text-decoration:none; cursor:pointer}
+.ht-nghi{border-style:dashed}
+.ht-sang{display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:56px; margin:16px 0 4px; padding:12px 18px; border-radius:20px; text-decoration:none;
+  background:var(--ttv-goc-nhat,#DEEBF9); border:3px solid var(--ttv-goc-dam,#1F5FA8); color:var(--ink); font:800 18px/1.25 var(--font-display)}
+.ht-moi-o{margin:10px 0}
+
+/* Banner đầu trang: tranh 2D (SVG) + Trâu Con ảnh chính thức */
+.ht-banner{position:relative; height:clamp(170px,30vw,270px); border-radius:26px; overflow:hidden; border:3px solid var(--ht-net,#3A3B3C); background:var(--ttv-troi,#BDE5F8)}
+.ht-banner-svg{position:absolute; inset:0; width:100%; height:100%; display:block}
+.ht-banner .ht-banner-trau{position:absolute; left:50%; bottom:9%; height:62%; width:auto; transform:translateX(-118%); filter:drop-shadow(0 5px 4px rgba(0,0,0,.25))}
+.ht-tieu-de{position:relative; margin:-26px 14px 6px; padding:12px 18px; border-radius:22px; background:var(--card,#FFF); border:3px solid var(--ttv-goc-dam,#1F5FA8); box-shadow:var(--shadow)}
+.ht-tieu-de .eyebrow{margin:0}
+@media (max-width:699px){.ht-banner{height:230px}.ht-tieu-de{margin:10px 0 6px}.ht-nay .ht-trau{height:80px; top:-80px; left:26px}.ht-nay.trai .ht-trau{right:26px}.ht-nay .ht-xe-o{width:60px; height:38px; top:-58px}}
+.ht-tieu-de h1{margin:2px 0}
+
+/* Trâu Con nhắc (trạm khoá) */
+.ht-nhac{position:fixed; z-index:70; left:50%; transform:translateX(-50%); bottom:calc(16px + env(safe-area-inset-bottom,0px)); width:min(560px,calc(100% - 24px));
+  display:grid; grid-template-columns:60px minmax(0,1fr) 44px; grid-template-areas:"trau loi dong" "trau nut nut"; gap:6px 10px; align-items:center;
+  padding:10px 10px 12px; background:var(--card,#FFF); border:3px solid var(--ttv-goc-dam,#1F5FA8); border-radius:22px; box-shadow:0 16px 32px -12px rgba(0,0,0,.45)}
+.ht-nhac img{grid-area:trau; width:60px; height:auto}
+.ht-nhac .bubble{grid-area:loi; margin:0; font-size:16px}
+.ht-nhac .btn{grid-area:nut; justify-self:start}
+.ht-dong{grid-area:dong; width:44px; height:44px; border-radius:50%; border:2px solid var(--ink); background:var(--card,#FFF); font:800 24px/1 var(--font-display); cursor:pointer}
+
+/* Hộp bưu thiếp / bộ sưu tập */
+.ht-hop{position:fixed; inset:0; z-index:80; display:grid; place-items:center; padding:16px; background:rgba(58,59,60,.45)}
+.ht-hop-the{width:min(100%,720px); max-height:100%; overflow:auto; padding:14px; border-radius:26px; border:3px solid var(--ink); background:var(--paper,#FFF8EC); box-shadow:0 20px 40px -16px rgba(0,0,0,.5)}
+.ht-hop-dau{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px}
+.ht-hop-dau h2{margin:0; font:800 22px/1.2 var(--font-display)}
+.ht-hop-dong{min-height:44px}
+.ht-hop-hang{display:flex; justify-content:center; margin-top:12px}
+.ht-bst-dem{margin:0 0 10px; font-weight:800}
+.ht-bst{display:grid; grid-template-columns:repeat(auto-fill,minmax(104px,1fr)); gap:10px}
+.ht-bst-o{display:flex; flex-direction:column; gap:4px; min-height:44px; padding:6px; border-radius:14px; border:2px solid var(--ttv-goc,#3A86D4); background:var(--card,#FFF); font:inherit; color:inherit; cursor:pointer; text-align:center}
+.ht-bst-o.trong{border-style:dashed; border-color:var(--ttv-vien,#E2D6BF); cursor:default; background:transparent}
+.ht-bst-tranh{display:grid; place-items:center; aspect-ratio:16/10; border-radius:8px; overflow:hidden; background:var(--ttv-vien,#F3E9D6); font:800 22px/1 var(--font-display); color:var(--ink-soft)}
+.ht-bst-ten{font-weight:800; font-size:13px; line-height:1.2}
+
+/* Lời mời đăng nhập (học thử) – giữ như trang cũ */
+.moi-dn{display:grid; grid-template-columns:auto 1fr; gap:10px 16px; align-items:start; background:var(--card); border:3px solid var(--ttv-goc,#3A86D4); border-radius:24px; padding:16px 18px}
+.moi-dn img{width:84px; height:auto}
+.moi-dn h2{margin:4px 0; font:800 clamp(20px,3.4vw,24px)/1.25 var(--font-display)}
+.moi-dn p{margin:4px 0}
+.moi-dn .hang{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px}
+.moi-dn .hang a{min-height:48px; display:inline-flex; align-items:center; text-decoration:none}
+@media (max-width:560px){.moi-dn{grid-template-columns:1fr}.moi-dn img{width:70px}}
+/* iPad: popover xếp dọc (tranh trên, chữ dưới) */
+.ht-pop{grid-template-columns:minmax(0,1fr); grid-template-areas:"tranh" "chu" "nut"}
+.ht-pop .ht-tt-tranh{max-height:150px; aspect-ratio:auto; height:150px}
+.ht-pop .ht-tt-chu{padding-right:0}
+.ht-pop .ht-dong{z-index:1; background:var(--card,#FFF)}
+.ht-sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+.ht-nay.mep .ht-xe-o{right:auto; left:96px; top:-24px}
+.ht-nay.mep.trai .ht-xe-o{left:auto; right:96px}

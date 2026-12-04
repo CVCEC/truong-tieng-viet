@@ -1,0 +1,743 @@
+{
+ "ghiChu": "Hành trình xe buýt 80 trạm Cao Bằng → Cà Mau cho Tiếng Việt cơ bản (Bài N = trạm N). CVCEC yêu cầu 04-12-2026. Sửa tên/đặc điểm ở đây; tools/build.mjs đưa vào trang chủ và màn bưu thiếp của bài.",
+ "mien": {
+  "bac": [
+   "Miền Bắc",
+   "The North"
+  ],
+  "trung": [
+   "Miền Trung",
+   "The Centre"
+  ],
+  "tay-nguyen": [
+   "Tây Nguyên",
+   "The Central Highlands"
+  ],
+  "nam": [
+   "Miền Nam",
+   "The South"
+  ]
+ },
+ "tram": [
+  {
+   "so": 1,
+   "ten": "Thác Bản Giốc",
+   "tinh": "Cao Bằng",
+   "mien": "bac",
+   "canh": "thac",
+   "dac": "Thác nước lớn đổ trắng xoá giữa núi rừng biên giới.",
+   "dacEn": "A huge white waterfall among the border mountains."
+  },
+  {
+   "so": 2,
+   "ten": "Thành phố Cao Bằng",
+   "tinh": "Cao Bằng",
+   "mien": "bac",
+   "canh": "nui-da",
+   "dac": "Sông Bằng hiền hoà chảy qua thành phố giữa núi đá.",
+   "dacEn": "The gentle Bằng River flows through a city among limestone hills."
+  },
+  {
+   "so": 3,
+   "ten": "Hồ Ba Bể",
+   "tinh": "Bắc Kạn",
+   "mien": "bac",
+   "canh": "ho",
+   "dac": "Hồ nước ngọt lớn nằm giữa rừng xanh, có thuyền độc mộc.",
+   "dacEn": "A big freshwater lake in green forest, with dugout canoes."
+  },
+  {
+   "so": 4,
+   "ten": "Cao nguyên đá Đồng Văn",
+   "tinh": "Hà Giang",
+   "mien": "bac",
+   "canh": "nui-da",
+   "dac": "Núi đá xám nối nhau, hoa tam giác mạch nở tím hồng.",
+   "dacEn": "Grey rocky peaks everywhere and pink buckwheat flowers."
+  },
+  {
+   "so": 5,
+   "ten": "Đèo Mã Pì Lèng",
+   "tinh": "Hà Giang",
+   "mien": "bac",
+   "canh": "deo",
+   "dac": "Con đèo uốn lượn cao vút, nhìn xuống dòng sông Nho Quế xanh.",
+   "dacEn": "A winding high pass above the blue Nho Quế River."
+  },
+  {
+   "so": 6,
+   "ten": "Hoàng Su Phì",
+   "tinh": "Hà Giang",
+   "mien": "bac",
+   "canh": "ruong-bac-thang",
+   "dac": "Ruộng bậc thang như những bậc cầu thang khổng lồ trên núi.",
+   "dacEn": "Rice terraces like giant stairs on the mountains."
+  },
+  {
+   "so": 7,
+   "ten": "Sa Pa",
+   "tinh": "Lào Cai",
+   "mien": "bac",
+   "canh": "ruong-bac-thang",
+   "dac": "Thị trấn trong mây, mùa lúa chín vàng rực cả thung lũng.",
+   "dacEn": "A town in the clouds where ripe rice turns the valley gold."
+  },
+  {
+   "so": 8,
+   "ten": "Đỉnh Fansipan",
+   "tinh": "Lào Cai",
+   "mien": "bac",
+   "canh": "nui",
+   "dac": "Ngọn núi cao nhất Việt Nam, được gọi là \"nóc nhà Đông Dương\".",
+   "dacEn": "The highest mountain in Việt Nam, the \"roof of Indochina\"."
+  },
+  {
+   "so": 9,
+   "ten": "Mù Cang Chải",
+   "tinh": "Yên Bái",
+   "mien": "bac",
+   "canh": "ruong-bac-thang",
+   "dac": "Ruộng bậc thang uốn lượn quanh sườn đồi như sóng lúa.",
+   "dacEn": "Rice terraces curve around the hills like waves of rice."
+  },
+  {
+   "so": 10,
+   "ten": "Mộc Châu",
+   "tinh": "Sơn La",
+   "mien": "bac",
+   "canh": "doi-che",
+   "dac": "Đồi chè xanh mướt và mùa hoa mận trắng tinh.",
+   "dacEn": "Bright green tea hills and white plum blossoms."
+  },
+  {
+   "so": 11,
+   "ten": "Mai Châu",
+   "tinh": "Hoà Bình",
+   "mien": "bac",
+   "canh": "nha-san",
+   "dac": "Thung lũng có nhà sàn của người Thái giữa đồng lúa.",
+   "dacEn": "A valley of Thái stilt houses among rice fields."
+  },
+  {
+   "so": 12,
+   "ten": "Đền Hùng",
+   "tinh": "Phú Thọ",
+   "mien": "bac",
+   "canh": "den",
+   "dac": "Nơi người Việt tưởng nhớ các Vua Hùng mỗi dịp Giỗ Tổ.",
+   "dacEn": "Where Vietnamese people honour the Hùng Kings every year."
+  },
+  {
+   "so": 13,
+   "ten": "Đồi chè Tân Cương",
+   "tinh": "Thái Nguyên",
+   "mien": "bac",
+   "canh": "doi-che",
+   "dac": "Vùng chè nổi tiếng, búp chè non thơm ngát.",
+   "dacEn": "A famous tea area with fragrant young tea buds."
+  },
+  {
+   "so": 14,
+   "ten": "Tam Đảo",
+   "tinh": "Vĩnh Phúc",
+   "mien": "bac",
+   "canh": "nui",
+   "dac": "Thị trấn trên núi, mây bay qua cả con đường.",
+   "dacEn": "A mountain town where clouds float across the road."
+  },
+  {
+   "so": 15,
+   "ten": "Hồ Gươm",
+   "tinh": "Hà Nội",
+   "mien": "bac",
+   "canh": "pho",
+   "dac": "Hồ nước giữa lòng Hà Nội, có cầu Thê Húc đỏ tươi.",
+   "dacEn": "A lake in the heart of Hà Nội with the red Thê Húc Bridge."
+  },
+  {
+   "so": 16,
+   "ten": "Văn Miếu – Quốc Tử Giám",
+   "tinh": "Hà Nội",
+   "mien": "bac",
+   "canh": "den",
+   "dac": "Trường đại học đầu tiên của Việt Nam, nơi tôn vinh việc học.",
+   "dacEn": "Việt Nam's first university, a place that honours learning."
+  },
+  {
+   "so": 17,
+   "ten": "Bắc Ninh",
+   "tinh": "Bắc Ninh",
+   "mien": "bac",
+   "canh": "song",
+   "dac": "Quê hương của dân ca quan họ, hát trên thuyền giữa hồ.",
+   "dacEn": "Home of quan họ folk songs, sung on boats on the lake."
+  },
+  {
+   "so": 18,
+   "ten": "Vịnh Hạ Long",
+   "tinh": "Quảng Ninh",
+   "mien": "bac",
+   "canh": "vinh",
+   "dac": "Hàng nghìn đảo đá nhô lên giữa làn nước xanh.",
+   "dacEn": "Thousands of rocky islands rise from green water."
+  },
+  {
+   "so": 19,
+   "ten": "Đảo Cát Bà",
+   "tinh": "Hải Phòng",
+   "mien": "bac",
+   "canh": "bien",
+   "dac": "Hòn đảo có rừng xanh, bãi cát và làng chài.",
+   "dacEn": "An island with green forest, sandy beaches and fishing villages."
+  },
+  {
+   "so": 20,
+   "ten": "Đồng lúa Thái Bình",
+   "tinh": "Thái Bình",
+   "mien": "bac",
+   "canh": "ruong",
+   "dac": "Cánh đồng lúa rộng mênh mông, cò trắng bay lượn.",
+   "dacEn": "Wide rice fields with white storks flying over them."
+  },
+  {
+   "so": 21,
+   "ten": "Tràng An",
+   "tinh": "Ninh Bình",
+   "mien": "bac",
+   "canh": "song-nui",
+   "dac": "Thuyền nan chở khách len qua núi đá và hang động.",
+   "dacEn": "Little boats glide between limestone hills and through caves."
+  },
+  {
+   "so": 22,
+   "ten": "Tam Cốc",
+   "tinh": "Ninh Bình",
+   "mien": "bac",
+   "canh": "song-nui",
+   "dac": "Dòng sông uốn quanh ruộng lúa và núi đá vôi.",
+   "dacEn": "A river winding between rice fields and limestone peaks."
+  },
+  {
+   "so": 23,
+   "ten": "Biển Sầm Sơn",
+   "tinh": "Thanh Hoá",
+   "mien": "trung",
+   "canh": "bien",
+   "dac": "Bãi biển dài cát mịn, sóng vỗ rì rào.",
+   "dacEn": "A long beach of soft sand and splashing waves."
+  },
+  {
+   "so": 24,
+   "ten": "Pù Luông",
+   "tinh": "Thanh Hoá",
+   "mien": "trung",
+   "canh": "ruong-bac-thang",
+   "dac": "Bản làng yên bình, có guồng nước quay bên suối.",
+   "dacEn": "Peaceful villages with water wheels turning by the stream."
+  },
+  {
+   "so": 25,
+   "ten": "Làng Sen",
+   "tinh": "Nghệ An",
+   "mien": "trung",
+   "canh": "sen",
+   "dac": "Quê hương Bác Hồ, ao sen nở hồng thơm ngát.",
+   "dacEn": "Uncle Hồ's home village, with sweet pink lotus ponds."
+  },
+  {
+   "so": 26,
+   "ten": "Biển Cửa Lò",
+   "tinh": "Nghệ An",
+   "mien": "trung",
+   "canh": "bien",
+   "dac": "Bãi biển xanh, thuyền đánh cá về bến mỗi sáng.",
+   "dacEn": "A blue beach where fishing boats come home each morning."
+  },
+  {
+   "so": 27,
+   "ten": "Núi Hồng Lĩnh",
+   "tinh": "Hà Tĩnh",
+   "mien": "trung",
+   "canh": "nui",
+   "dac": "Dãy núi có chín mươi chín ngọn bên dòng sông Lam.",
+   "dacEn": "A mountain range of ninety-nine peaks by the Lam River."
+  },
+  {
+   "so": 28,
+   "ten": "Phong Nha – Kẻ Bàng",
+   "tinh": "Quảng Bình",
+   "mien": "trung",
+   "canh": "hang",
+   "dac": "Vùng có nhiều hang động lớn và đẹp nhất thế giới.",
+   "dacEn": "Home to some of the largest and most beautiful caves on Earth."
+  },
+  {
+   "so": 29,
+   "ten": "Đồng Hới",
+   "tinh": "Quảng Bình",
+   "mien": "trung",
+   "canh": "bien",
+   "dac": "Thành phố bên biển Nhật Lệ, cát trắng trải dài.",
+   "dacEn": "A seaside city by Nhật Lệ beach with long white sand."
+  },
+  {
+   "so": 30,
+   "ten": "Cầu Hiền Lương",
+   "tinh": "Quảng Trị",
+   "mien": "trung",
+   "canh": "song",
+   "dac": "Cây cầu bắc qua sông Bến Hải, nhắc nhớ ngày đất nước thống nhất.",
+   "dacEn": "A bridge over the Bến Hải River that reminds us of the country's reunification."
+  },
+  {
+   "so": 31,
+   "ten": "Cố đô Huế",
+   "tinh": "Huế",
+   "mien": "trung",
+   "canh": "den",
+   "dac": "Kinh thành xưa của các vua triều Nguyễn, cổng Ngọ Môn uy nghi.",
+   "dacEn": "The old capital of the Nguyễn kings, with the grand Noon Gate."
+  },
+  {
+   "so": 32,
+   "ten": "Sông Hương",
+   "tinh": "Huế",
+   "mien": "trung",
+   "canh": "song",
+   "dac": "Dòng sông thơ mộng, có thuyền rồng và chùa Thiên Mụ.",
+   "dacEn": "A poetic river with dragon boats and Thiên Mụ Pagoda."
+  },
+  {
+   "so": 33,
+   "ten": "Đèo Hải Vân",
+   "tinh": "Huế – Đà Nẵng",
+   "mien": "trung",
+   "canh": "deo",
+   "dac": "Con đèo trên núi sát biển, mây trắng phủ đỉnh đèo.",
+   "dacEn": "A pass high above the sea, often covered with white clouds."
+  },
+  {
+   "so": 34,
+   "ten": "Cầu Rồng",
+   "tinh": "Đà Nẵng",
+   "mien": "trung",
+   "canh": "pho",
+   "dac": "Cây cầu hình con rồng vàng vắt qua sông Hàn.",
+   "dacEn": "A golden dragon-shaped bridge over the Hàn River."
+  },
+  {
+   "so": 35,
+   "ten": "Ngũ Hành Sơn",
+   "tinh": "Đà Nẵng",
+   "mien": "trung",
+   "canh": "nui-da",
+   "dac": "Năm ngọn núi đá cẩm thạch có chùa và hang động.",
+   "dacEn": "Five marble mountains with pagodas and caves."
+  },
+  {
+   "so": 36,
+   "ten": "Phố cổ Hội An",
+   "tinh": "Quảng Nam",
+   "mien": "trung",
+   "canh": "pho-co",
+   "dac": "Phố cổ mái ngói vàng, đêm rằm sáng rực đèn lồng.",
+   "dacEn": "An old town of yellow houses glowing with lanterns at full moon."
+  },
+  {
+   "so": 37,
+   "ten": "Thánh địa Mỹ Sơn",
+   "tinh": "Quảng Nam",
+   "mien": "trung",
+   "canh": "thap",
+   "dac": "Những ngôi tháp gạch cổ của người Chăm giữa thung lũng.",
+   "dacEn": "Ancient Chăm brick towers in a green valley."
+  },
+  {
+   "so": 38,
+   "ten": "Cù Lao Chàm",
+   "tinh": "Quảng Nam",
+   "mien": "trung",
+   "canh": "dao",
+   "dac": "Cụm đảo xanh có làng chài và rạn san hô.",
+   "dacEn": "Green islands with a fishing village and coral reefs."
+  },
+  {
+   "so": 39,
+   "ten": "Đảo Lý Sơn",
+   "tinh": "Quảng Ngãi",
+   "mien": "trung",
+   "canh": "dao",
+   "dac": "Hòn đảo núi lửa, nổi tiếng với những ruộng tỏi.",
+   "dacEn": "A volcanic island famous for its garlic fields."
+  },
+  {
+   "so": 40,
+   "ten": "Quy Nhơn",
+   "tinh": "Bình Định",
+   "mien": "trung",
+   "canh": "bien",
+   "dac": "Thành phố biển có ghềnh đá và bãi cát vàng.",
+   "dacEn": "A seaside city with rocky coves and golden sand."
+  },
+  {
+   "so": 41,
+   "ten": "Gành Đá Đĩa",
+   "tinh": "Phú Yên",
+   "mien": "trung",
+   "canh": "bien",
+   "dac": "Những cột đá xếp sát nhau như chồng đĩa bên biển.",
+   "dacEn": "Stone columns packed together like stacks of plates by the sea."
+  },
+  {
+   "so": 42,
+   "ten": "Mũi Điện",
+   "tinh": "Phú Yên",
+   "mien": "trung",
+   "canh": "hai-dang",
+   "dac": "Nơi đón ánh bình minh sớm trên đất liền Việt Nam, có ngọn hải đăng trắng.",
+   "dacEn": "Where the sun rises early over mainland Việt Nam, with a white lighthouse."
+  },
+  {
+   "so": 43,
+   "ten": "Nha Trang",
+   "tinh": "Khánh Hoà",
+   "mien": "trung",
+   "canh": "bien",
+   "dac": "Vịnh biển xanh trong, có nhiều đảo nhỏ.",
+   "dacEn": "A clear blue bay with many little islands."
+  },
+  {
+   "so": 44,
+   "ten": "Tháp Bà Ponagar",
+   "tinh": "Khánh Hoà",
+   "mien": "trung",
+   "canh": "thap",
+   "dac": "Tháp Chăm cổ trên đồi, nhìn ra cửa sông Cái.",
+   "dacEn": "Old Chăm towers on a hill overlooking the Cái River."
+  },
+  {
+   "so": 45,
+   "ten": "Buôn Ma Thuột",
+   "tinh": "Đắk Lắk",
+   "mien": "tay-nguyen",
+   "canh": "ca-phe",
+   "dac": "Thủ phủ cà phê, hoa cà phê nở trắng đồi đất đỏ.",
+   "dacEn": "The coffee capital, with white coffee flowers on red hills."
+  },
+  {
+   "so": 46,
+   "ten": "Hồ Lắk",
+   "tinh": "Đắk Lắk",
+   "mien": "tay-nguyen",
+   "canh": "ho",
+   "dac": "Hồ nước lớn giữa núi, có buôn làng với nhà dài.",
+   "dacEn": "A big lake in the hills, with villages of long houses."
+  },
+  {
+   "so": 47,
+   "ten": "Thác Dray Nur",
+   "tinh": "Đắk Lắk",
+   "mien": "tay-nguyen",
+   "canh": "thac",
+   "dac": "Thác nước hùng vĩ trên dòng sông Sêrêpốk.",
+   "dacEn": "A mighty waterfall on the Sêrêpốk River."
+  },
+  {
+   "so": 48,
+   "ten": "Đà Lạt",
+   "tinh": "Lâm Đồng",
+   "mien": "tay-nguyen",
+   "canh": "hoa",
+   "dac": "Thành phố ngàn hoa, rừng thông xanh mát quanh năm.",
+   "dacEn": "The city of flowers, with cool pine forests all year."
+  },
+  {
+   "so": 49,
+   "ten": "Hồ Xuân Hương",
+   "tinh": "Lâm Đồng",
+   "mien": "tay-nguyen",
+   "canh": "ho",
+   "dac": "Hồ nước hình trăng khuyết giữa lòng Đà Lạt.",
+   "dacEn": "A crescent-shaped lake in the middle of Đà Lạt."
+  },
+  {
+   "so": 50,
+   "ten": "Tháp Po Klong Garai",
+   "tinh": "Ninh Thuận",
+   "mien": "trung",
+   "canh": "thap",
+   "dac": "Tháp Chăm trên đồi Trầu, nơi người Chăm mừng lễ Katê.",
+   "dacEn": "Chăm towers on a hill where the Chăm celebrate the Katê festival."
+  },
+  {
+   "so": 51,
+   "ten": "Vườn nho Ninh Thuận",
+   "tinh": "Ninh Thuận",
+   "mien": "trung",
+   "canh": "nho",
+   "dac": "Vùng nắng gió, giàn nho trĩu quả quanh năm.",
+   "dacEn": "A sunny, windy land with grapevines full of fruit."
+  },
+  {
+   "so": 52,
+   "ten": "Đồi cát Mũi Né",
+   "tinh": "Bình Thuận",
+   "mien": "trung",
+   "canh": "cat",
+   "dac": "Đồi cát đỏ, cát vàng đổi hình theo gió.",
+   "dacEn": "Red and gold sand dunes that change shape in the wind."
+  },
+  {
+   "so": 53,
+   "ten": "Hải đăng Kê Gà",
+   "tinh": "Bình Thuận",
+   "mien": "trung",
+   "canh": "hai-dang",
+   "dac": "Ngọn hải đăng bằng đá cổ, đứng trên mũi đất nhô ra biển.",
+   "dacEn": "An old stone lighthouse on a cape reaching into the sea."
+  },
+  {
+   "so": 54,
+   "ten": "Vũng Tàu",
+   "tinh": "Bà Rịa – Vũng Tàu",
+   "mien": "nam",
+   "canh": "bien",
+   "dac": "Thành phố biển có ngọn hải đăng trên núi Nhỏ.",
+   "dacEn": "A seaside city with a lighthouse on Small Mountain."
+  },
+  {
+   "so": 55,
+   "ten": "Sông Đồng Nai",
+   "tinh": "Đồng Nai",
+   "mien": "nam",
+   "canh": "song",
+   "dac": "Dòng sông lớn chảy qua thành phố Biên Hoà.",
+   "dacEn": "A big river flowing through Biên Hoà city."
+  },
+  {
+   "so": 56,
+   "ten": "Địa đạo Củ Chi",
+   "tinh": "Thành phố Hồ Chí Minh",
+   "mien": "nam",
+   "canh": "rung",
+   "dac": "Đường hầm dài dưới lòng đất, nằm giữa rừng cây.",
+   "dacEn": "Long underground tunnels hidden in the forest."
+  },
+  {
+   "so": 57,
+   "ten": "Núi Bà Đen",
+   "tinh": "Tây Ninh",
+   "mien": "nam",
+   "canh": "nui",
+   "dac": "Ngọn núi cao nhất Nam Bộ, mây trắng bao quanh đỉnh.",
+   "dacEn": "The highest mountain in the South, wrapped in white clouds."
+  },
+  {
+   "so": 58,
+   "ten": "Chợ Bến Thành",
+   "tinh": "Thành phố Hồ Chí Minh",
+   "mien": "nam",
+   "canh": "pho",
+   "dac": "Khu chợ có tháp đồng hồ, giữa thành phố nhộn nhịp.",
+   "dacEn": "A market with a clock tower in the busy city."
+  },
+  {
+   "so": 59,
+   "ten": "Rừng Sác Cần Giờ",
+   "tinh": "Thành phố Hồ Chí Minh",
+   "mien": "nam",
+   "canh": "rung-duoc",
+   "dac": "Rừng ngập mặn xanh, là nhà của nhiều chim và khỉ.",
+   "dacEn": "A green mangrove forest, home to many birds and monkeys."
+  },
+  {
+   "so": 60,
+   "ten": "Làng nổi Tân Lập",
+   "tinh": "Long An",
+   "mien": "nam",
+   "canh": "rung-tram",
+   "dac": "Con đường gỗ len giữa rừng tràm và đầm sen.",
+   "dacEn": "A wooden path through melaleuca forest and lotus ponds."
+  },
+  {
+   "so": 61,
+   "ten": "Mỹ Tho",
+   "tinh": "Tiền Giang",
+   "mien": "nam",
+   "canh": "song",
+   "dac": "Thành phố bên sông Tiền, thuyền chở trái cây qua lại.",
+   "dacEn": "A city on the Tiền River, with boats carrying fruit."
+  },
+  {
+   "so": 62,
+   "ten": "Cồn Thới Sơn",
+   "tinh": "Tiền Giang",
+   "mien": "nam",
+   "canh": "song",
+   "dac": "Cù lao xanh giữa sông, có vườn trái cây và đờn ca tài tử.",
+   "dacEn": "A green river island with orchards and southern folk music."
+  },
+  {
+   "so": 63,
+   "ten": "Bến Tre",
+   "tinh": "Bến Tre",
+   "mien": "nam",
+   "canh": "dua",
+   "dac": "Xứ dừa xanh mát, kẹo dừa thơm ngọt.",
+   "dacEn": "The land of coconuts and sweet coconut candy."
+  },
+  {
+   "so": 64,
+   "ten": "Trà Vinh",
+   "tinh": "Trà Vinh",
+   "mien": "nam",
+   "canh": "chua",
+   "dac": "Ao Bà Om và những ngôi chùa Khmer mái cong rực rỡ.",
+   "dacEn": "Bà Om Pond and bright Khmer pagodas with curved roofs."
+  },
+  {
+   "so": 65,
+   "ten": "Cù lao An Bình",
+   "tinh": "Vĩnh Long",
+   "mien": "nam",
+   "canh": "song",
+   "dac": "Cù lao xanh mướt vườn cây trái giữa sông Tiền.",
+   "dacEn": "A lush river island full of fruit gardens."
+  },
+  {
+   "so": 66,
+   "ten": "Làng hoa Sa Đéc",
+   "tinh": "Đồng Tháp",
+   "mien": "nam",
+   "canh": "hoa",
+   "dac": "Những luống hoa đặt trên giàn cao, rực rỡ mỗi dịp Tết.",
+   "dacEn": "Flower beds on raised racks, bright and colourful at Tết."
+  },
+  {
+   "so": 67,
+   "ten": "Đồng sen Tháp Mười",
+   "tinh": "Đồng Tháp",
+   "mien": "nam",
+   "canh": "sen",
+   "dac": "Cánh đồng sen bát ngát, thơm hương mùa hè.",
+   "dacEn": "Endless lotus fields, fragrant in summer."
+  },
+  {
+   "so": 68,
+   "ten": "Tràm Chim",
+   "tinh": "Đồng Tháp",
+   "mien": "nam",
+   "canh": "rung-tram",
+   "dac": "Vườn quốc gia có đàn sếu đầu đỏ bay về.",
+   "dacEn": "A national park where red-headed cranes come to visit."
+  },
+  {
+   "so": 69,
+   "ten": "Núi Sam",
+   "tinh": "An Giang",
+   "mien": "nam",
+   "canh": "nui",
+   "dac": "Ngọn núi bên cánh đồng lúa vùng Châu Đốc.",
+   "dacEn": "A mountain beside the rice fields of Châu Đốc."
+  },
+  {
+   "so": 70,
+   "ten": "Rừng tràm Trà Sư",
+   "tinh": "An Giang",
+   "mien": "nam",
+   "canh": "rung-tram",
+   "dac": "Rừng tràm phủ bèo xanh, thuyền nhỏ len lỏi bên trong.",
+   "dacEn": "A melaleuca forest carpeted with green duckweed, explored by little boats."
+  },
+  {
+   "so": 71,
+   "ten": "Hà Tiên",
+   "tinh": "Kiên Giang",
+   "mien": "nam",
+   "canh": "bien",
+   "dac": "Thị xã biển yên bình, có núi và hang đá bên bờ.",
+   "dacEn": "A peaceful seaside town with hills and stone caves."
+  },
+  {
+   "so": 72,
+   "ten": "Rạch Giá",
+   "tinh": "Kiên Giang",
+   "mien": "nam",
+   "canh": "bien",
+   "dac": "Thành phố biển nhìn ra vịnh Thái Lan, hoàng hôn đỏ rực.",
+   "dacEn": "A seaside city facing the Gulf of Thailand with bright red sunsets."
+  },
+  {
+   "so": 73,
+   "ten": "Bến Ninh Kiều",
+   "tinh": "Cần Thơ",
+   "mien": "nam",
+   "canh": "song",
+   "dac": "Bến sông thơ mộng của Cần Thơ, đêm lung linh đèn.",
+   "dacEn": "Cần Thơ's lovely river wharf, sparkling with lights at night."
+  },
+  {
+   "so": 74,
+   "ten": "Ngã Bảy",
+   "tinh": "Hậu Giang",
+   "mien": "nam",
+   "canh": "song",
+   "dac": "Nơi bảy dòng kênh gặp nhau, ghe xuồng tấp nập.",
+   "dacEn": "Where seven canals meet, busy with boats."
+  },
+  {
+   "so": 75,
+   "ten": "Chùa Dơi",
+   "tinh": "Sóc Trăng",
+   "mien": "nam",
+   "canh": "chua",
+   "dac": "Ngôi chùa Khmer cổ, trên cây có rất nhiều dơi.",
+   "dacEn": "An old Khmer pagoda whose trees are full of bats."
+  },
+  {
+   "so": 76,
+   "ten": "Cánh đồng điện gió",
+   "tinh": "Bạc Liêu",
+   "mien": "nam",
+   "canh": "dien-gio",
+   "dac": "Hàng trăm cột điện gió trắng đứng ven biển.",
+   "dacEn": "Hundreds of white wind turbines standing by the sea."
+  },
+  {
+   "so": 77,
+   "ten": "Vườn chim Bạc Liêu",
+   "tinh": "Bạc Liêu",
+   "mien": "nam",
+   "canh": "rung",
+   "dac": "Khu rừng là nhà của hàng nghìn con chim.",
+   "dacEn": "A forest that is home to thousands of birds."
+  },
+  {
+   "so": 78,
+   "ten": "Rừng U Minh Hạ",
+   "tinh": "Cà Mau",
+   "mien": "nam",
+   "canh": "rung-tram",
+   "dac": "Rừng tràm bạt ngàn, mùa hoa tràm có nhiều ong mật.",
+   "dacEn": "A vast melaleuca forest where bees make honey."
+  },
+  {
+   "so": 79,
+   "ten": "Năm Căn",
+   "tinh": "Cà Mau",
+   "mien": "nam",
+   "canh": "rung-duoc",
+   "dac": "Vùng rừng đước xanh, sông nước chằng chịt.",
+   "dacEn": "A land of green mangroves and many rivers."
+  },
+  {
+   "so": 80,
+   "ten": "Mũi Cà Mau",
+   "tinh": "Cà Mau",
+   "mien": "nam",
+   "canh": "mui",
+   "dac": "Điểm cuối cùng phía nam đất liền Việt Nam, có cột mốc tọa độ.",
+   "dacEn": "The southernmost tip of mainland Việt Nam, with a landmark post."
+  }
+ ]
+}

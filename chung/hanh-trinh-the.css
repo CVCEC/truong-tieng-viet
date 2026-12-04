@@ -1,0 +1,37 @@
+/* Hành trình – bưu thiếp, tem làng (trang hành trình và màn hoàn thành của bài).
+   Màu riêng của tranh (nước, đá, cát…) là màu chức năng của trang (biến --ht-*); màu thương hiệu lấy từ --ttv-*. */
+:root{
+  --ht-nuoc:#5BB7E0; --ht-nuoc-dam:#2F86B8; --ht-da:#9AA5A8; --ht-da-dam:#6E7B80; --ht-cat:#F2D49B; --ht-cat-dam:#D9B26A;
+  --ht-dat:#C9733F; --ht-go:#A9774A; --ht-hong:#F29BB8; --ht-tim:#B27CD6; --ht-net:#3A3B3C; --ht-ruong-muoi:#CFE6EE;
+  --ht-duong:#8C8F93; --ht-vach:#FFFFFF;
+  --ht-nen-bac:#E3F1D0; --ht-nen-trung:#FBEFD3; --ht-nen-tn:#F6E2CF; --ht-nen-nam:#DCF0E3;
+}
+.ht-tranh{display:block; width:100%; height:100%}
+.ht-bt,.ht-tem{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:14px; align-items:stretch; text-align:left;
+  background:var(--card,#FFF); border:3px solid var(--ttv-goc-dam,#1F5FA8); border-radius:20px; padding:12px; box-shadow:var(--shadow)}
+.ht-bt-tranh{border-radius:14px; overflow:hidden; aspect-ratio:16/10; border:2px solid var(--ht-net); background:var(--ttv-troi,#BDE5F8)}
+.ht-bt-chu,.ht-tem-chu{min-width:0; display:flex; flex-direction:column; gap:4px; background:repeating-linear-gradient(transparent 0 27px, var(--ttv-vien,#F3E9D6) 27px 28px)}
+.ht-bt-dau{display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0; font:800 13px/1.2 var(--font-display); letter-spacing:.06em; text-transform:uppercase; color:var(--ttv-goc-dam,#1F5FA8)}
+.ht-bt-dau-tem{width:48px; height:32px; padding:2px; border:2px dashed var(--ttv-goc-dam,#1F5FA8); border-radius:6px; background:var(--ttv-goc-nhat,#DEEBF9)}
+.ht-bt-dau-tem svg{width:100%; height:100%; display:block}
+.ht-bt h3,.ht-tem h3{margin:2px 0 0; font:800 clamp(20px,3.2vw,26px)/1.15 var(--font-display); color:var(--ink)}
+.ht-bt-noi{margin:0; font-weight:800; font-size:15px; color:var(--ink-soft)}
+.ht-bt-dac{margin:2px 0 0; font-size:17px; line-height:1.45}
+.ht-bt-en{margin:0; font-size:15px; line-height:1.4; color:var(--ink-soft)}
+.ht-bt-ky{margin:auto 0 0; padding-top:4px; font-weight:800; font-style:italic; color:var(--ttv-goc-dam,#1F5FA8)}
+/* Tem: viền răng cưa */
+.ht-tem-vien{align-self:start; padding:8px 8px 6px; border:7px dotted var(--card,#FFF); background:var(--ttv-goc-nhat,#F4E9DD); box-shadow:0 0 0 2px var(--ttv-goc,#A9774A)}
+.ht-tem-tranh{aspect-ratio:1/1; border-radius:6px; overflow:hidden; border:2px solid var(--ht-net); background:var(--ttv-troi,#BDE5F8)}
+.ht-tem-ten{margin:6px 0 0; text-align:center; font:800 14px/1.2 var(--font-display); color:var(--ttv-goc-dam,#6F4A26)}
+.ht-tem-chuc{margin:4px 0 0; font:800 18px/1.4 var(--font-display); color:var(--ttv-goc-dam,#6F4A26)}
+@media (max-width:560px){
+  .ht-bt,.ht-tem{grid-template-columns:1fr}
+  .ht-tem-vien{width:min(100%,240px); justify-self:center}
+}
+/* Màn hoàn thành của bài: phần thưởng hành trình */
+.fin-thuong{margin:12px 0 4px; text-align:left}
+.fin-thuong-nhan{margin:0 0 8px; text-align:center; font:800 18px/1.3 var(--font-display); color:var(--ttv-goc-dam,#1F5FA8)}
+.fin-thuong .ht-bt,.fin-thuong .ht-tem{grid-template-columns:1fr; gap:8px; padding:10px}
+.fin-thuong .ht-tem-vien{width:min(100%,200px); justify-self:center}
+.fin-thuong-hang{display:flex; justify-content:center; margin-top:10px}
+.fin-thuong .fin-thuong-hang .btn{min-height:48px; display:inline-flex; align-items:center; text-decoration:none}

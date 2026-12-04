@@ -1,0 +1,9 @@
+/* Đọc cả khổ (chung/doc-ca-doan.js): nghe cả khổ → ghi âm cả khổ (có micro) hoặc tự đọc to */
+.dcd{display:grid; gap:10px}
+.dcd-hang{display:flex; flex-wrap:wrap; gap:10px; align-items:center}
+.dcd-hang .btn{min-height:48px}
+.dcd-tt{margin:0; font-weight:800; color:var(--ink-soft)}
+.dcd-tt.dang-ghi{color:var(--ttv-chinh,#C83818)}
+.dcd-ghi-chu{margin:0; font-size:14px; font-weight:700; color:var(--ink-soft)}
+.dcd-sang{border-color:var(--straw)!important; background:var(--straw-soft)!important}
+.dcd-doc{border-color:var(--ok); background:var(--green)}

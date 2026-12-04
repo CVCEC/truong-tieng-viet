@@ -72,16 +72,26 @@ if (process.env.TU_TIM_VIDEO) {
 
 // Phần chung
 const KHUNG = read('chung/khung.html');
-const CSS_CHUNG = read('chung/giao-dien.css') + '\n' + read('chung/tho-le-nghia.css') + '\n' + read('chung/vong-hoc.css') + '\n' + read('chung/nghe-noi.css') + '\n' + read('chung/khung-ontario.css');
+const CSS_CHUNG = read('chung/giao-dien.css') + '\n' + read('chung/tho-le-nghia.css') + '\n' + read('chung/vong-hoc.css') + '\n' + read('chung/nghe-noi.css') + '\n' + read('chung/khung-ontario.css') + '\n' + read('chung/doc-ca-doan.css');
 // Phông tập đọc (Andika) cho chữ, tiếng, từ: ghép sau cùng để thắng phông trong mau/*.css và bai-NN/bai.css
 const CSS_TAP_DOC = read('chung/tap-doc.css');
 // Bộ mẫu chung "Làng Trâu Con": hai dòng này luôn là link ngoài (không gộp, không bỏ) trong mọi trang đóng gói
 const BO_MAU = '<link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">\n<script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>';
 if (!KHUNG.includes(BO_MAU)) throw new Error('chung/khung.html thiếu hai dòng nạp bộ mẫu chung mau.cvcec.org/v1');
-const JS_CHUNG = read('chung/chu-viet.js').replace(/^'use strict';\n/, '') + '\n' + read('chung/dong-co.js') + '\n' + read('chung/vong-hoc.js') + '\n' + read('chung/nghe-noi.js') + '\n' + read('chung/tho-le-nghia.js');
+const JS_CHUNG = read('chung/chu-viet.js').replace(/^'use strict';\n/, '') + '\n' + read('chung/dong-co.js') + '\n' + read('chung/vong-hoc.js') + '\n' + read('chung/nghe-noi.js') + '\n' + read('chung/doc-ca-doan.js') + '\n' + read('chung/tho-le-nghia.js');
 // Thơ lễ nghĩa: mỗi bài một đoạn thơ (chung/tho-le-nghia.json, mục "bai")
 const THO_LN = JSON.parse(read('chung/tho-le-nghia.json'));
 const thoLnOf = meta => { const m = !meta.on && THO_LN.bai[String(meta.so)]; if (!m) return null; const d = THO_LN.doan[m.doan - 1]; return { ...d, on: !!m.on }; };
+// Hành trình (đợt H, 04-12-2026): 80 trạm xe buýt (Bài 1–80) và 64 làng văn hoá (Bài 81–145)
+const TRAM = JSON.parse(read('chung/tram.json')), LANG = JSON.parse(read('chung/lang.json'));
+const HT_REC = so => TRAM.tram.find(t => t.so === so) || LANG.lang.find(l => l.so === so) || null;
+const CSS_HT = read('chung/hanh-trinh-the.css') + '\n' + read('chung/hanh-trinh.css');
+const CSS_HT_THE = read('chung/hanh-trinh-the.css');
+// Trang bài 1–145 (không gồm ôn tập): trạm / làng của bài + phần tặng bưu thiếp, tem ở màn hoàn thành
+const htBaiOf = meta => { if (meta.on) return null; const rec = HT_REC(meta.so); if (!rec) return null;
+  const lang = !!rec.nghe; return { loai: lang ? 'lang' : 'tram', rec, mien: (lang ? LANG : TRAM).mien[rec.mien], phan: phanOf(meta) }; };
+const JS_HT_BAI = read('chung/hanh-trinh-luu.js') + '\n' + read('chung/hanh-trinh-tranh.js') + '\n' + read('chung/hanh-trinh-the.js') + '\n' + read('chung/hanh-trinh-bai.js');
+const jsHanhTrinh = meta => { const b = htBaiOf(meta); return b ? `const HT_BAI = ${JSON.stringify(b)};\n` + JS_HT_BAI + '\n' : ''; };
 // Khung tham chiếu Ontario (03-12-2026): dữ liệu 80 bài (chung/khung-ontario.js) + phần hiển thị, chỉ ghép vào Bài 1–80
 const JS_KHUNG = read('chung/khung-ontario.js') + '\n' + read('chung/khung-ontario-hien.js');
 const KHUNG_ON = (() => { const ctx = { window: {} }; vm.createContext(ctx); vm.runInContext(read('chung/khung-ontario.js'), ctx); return ctx.window.TTV_KHUNG_ONTARIO; })();
@@ -140,8 +150,8 @@ for (const { dir, meta } of lessons) {
   if (!mau) throw new Error(`Bài ${meta.so}: không có mẫu "${meta.mau}"`);
   const js = "'use strict';\n" +
     `const LESSON = ${JSON.stringify(lesson)};\nconst ASSET = '../chung/';\nconst TU_CU = ${JSON.stringify(meta.mau ? tuCuOf(meta.so) : [])};\nconst THO_LN = ${JSON.stringify(thoLnOf(meta))};\n` +
-    JS_CHUNG + '\n' + (coKhung(meta) ? JS_KHUNG + '\n' : '') + mau.js + '\n' + read(join(dir, 'bai.js')) + '\nApp.init();';
-  const css = CSS_CHUNG + '\n' + mau.css + '\n' + (existsSync(join(ROOT, dir, 'bai.css')) ? read(join(dir, 'bai.css')) : '') + '\n' + CSS_TAP_DOC;
+    JS_CHUNG + '\n' + jsHanhTrinh(meta) + (coKhung(meta) ? JS_KHUNG + '\n' : '') + mau.js + '\n' + read(join(dir, 'bai.js')) + '\nApp.init();';
+  const css = CSS_CHUNG + '\n' + (htBaiOf(meta) ? CSS_HT_THE + '\n' : '') + mau.css + '\n' + (existsSync(join(ROOT, dir, 'bai.css')) ? read(join(dir, 'bai.css')) : '') + '\n' + CSS_TAP_DOC;
   const coPhieu = !!PHIEU_MAU[meta.mau] || existsSync(join(ROOT, dir, 'phieu-bai-tap.html')) || existsSync(join(ROOT, dir, 'phieu-bai-tap.pdf'));
   const phieuHref = existsSync(join(ROOT, dir, 'phieu-bai-tap.pdf')) && !existsSync(join(ROOT, dir, 'phieu-bai-tap.html')) && !PHIEU_MAU[meta.mau] ? 'phieu-bai-tap.pdf' : 'phieu-bai-tap.html';
   const NUT_PHIEU = coPhieu ? `<a class="btn ghost small" id="btnPhieu" href="${phieuHref}" data-en="Homework sheet">Phiếu bài tập</a>` : '';
@@ -172,10 +182,10 @@ for (const { dir, meta } of lessons) {
     .replace('aria-label="Văn hóa truyền thống"', 'aria-label="Văn hóa truyền thống" data-en-aria-label="Traditional Culture"')
     .replace(/aria-label="Ôn (Bài [^"]*)"/, (_, x) => `aria-label="Ôn ${x}" data-en-aria-label="Review of ${x.replace('Bài', 'Lessons')}"`)
     .replace(/<p class="digraph-strip"(?![^>]*data-en=)/, '<p class="digraph-strip" lang="vi"');
-  const fill = { VIDEO, PHAN: phanOf(meta), SO: meta.so, NHAN: nhan, NHAN_EN: nhanEnOf(meta), H1_EN, TEN: esc(meta.ten), MO_TA: esc(meta.moTa || ''), ASSET: '../chung/', HERO_THEM: heroThem, BODY_TRUOC: mau.body + (meta.bodyTruoc || ''), NUT_PHIEU, CSS: css, JS: js };
+  const fill = { VIDEO, PHAN: phanOf(meta), TRAM: Math.floor(meta.so), SO: meta.so, NHAN: nhan, NHAN_EN: nhanEnOf(meta), H1_EN, TEN: esc(meta.ten), MO_TA: esc(meta.moTa || ''), ASSET: '../chung/', HERO_THEM: heroThem, BODY_TRUOC: mau.body + (meta.bodyTruoc || ''), NUT_PHIEU, CSS: css, JS: js };
   // Thay CSS và JS sau cùng, để chữ {{…}} trong mã không bị thay nhầm
   let html = KHUNG;
-  for (const k of ['PHAN', 'NHAN_EN', 'H1_EN', 'NHAN', 'SO', 'TEN', 'MO_TA', 'ASSET', 'HERO_THEM', 'BODY_TRUOC', 'NUT_PHIEU', 'VIDEO']) html = html.split('{{' + k + '}}').join(String(fill[k]));
+  for (const k of ['PHAN', 'TRAM', 'NHAN_EN', 'H1_EN', 'NHAN', 'SO', 'TEN', 'MO_TA', 'ASSET', 'HERO_THEM', 'BODY_TRUOC', 'NUT_PHIEU', 'VIDEO']) html = html.split('{{' + k + '}}').join(String(fill[k]));
   html = html.replace('{{CSS}}', () => css).replace('{{JS}}', () => js);
   writeFileSync(join(out, 'index.html'), html);
 
@@ -198,79 +208,75 @@ for (const { dir, meta } of lessons) {
   console.log(`${nhan}: site/${slug}/index.html (${(statSync(join(out, 'index.html')).size / 1024).toFixed(0)} KB, ${own.length} file ghi âm riêng)`);
 }
 
-// Trang mục lục của cả chương trình
-// Song ngữ: data-en (chữ) và data-en-html (có tên tiếng Việt lang="vi" kèm theo) – script cuối trang đổi theo ngôn ngữ
-const items = lessons.map(({ meta }) => { const te = tenEnOf(meta), me = moTaEnOf(meta);
-  return `      <a class="gcard${meta.on ? ' on-tap' : ''}" data-phan="${phanOf(meta)}" href="${slugOf(meta)}/"><span class="gicon"><b${meta.on ? ` data-en="R${meta.on}"` : ''}>${meta.on ? 'Ô' + meta.on : meta.so}</b></span><span class="gnum" data-en="${nhanEnOf(meta)}">${nhanOf(meta)}</span>` +
-    `<span class="gname"${te ? ` data-en-html="${esc(esc(te) + ' <span class="ten-vi" lang="vi">' + esc(meta.ten) + '</span>')}"` : ' lang="vi"'}>${esc(meta.ten)}</span>` +
-    `<span class="gdesc"><span${me ? ` data-en="${esc(me)}"` : ''}>${esc(meta.moTa || '')}</span></span></a>`; }).join('\n');
+// Trang chủ: HÀNH TRÌNH (đợt H, CVCEC 04-12-2026) thay cho danh sách bài
+//   "/" và ?phan=tieng-viet: xe buýt 80 trạm Cao Bằng → Cà Mau (chung/tram.json, Bài N = trạm N); bài ôn tập là "trạm nghỉ"
+//   ?phan=van-hoa: thăm 64 làng văn hoá ba miền (chung/lang.json, Bài 81–145)
+// Mã trang: chung/hanh-trinh*.js, chung/hanh-trinh*.css. Khoá lưu mới duy nhất: 'ttvce-hanh-trinh' (chung/hanh-trinh-luu.js).
+const duLieuHT = phan => {
+  const ds = lessons.filter(l => !l.meta.on && phanOf(l.meta) === phan).map(({ meta }) => ({ so: meta.so, slug: slugOf(meta), ten: meta.ten, tenEn: tenEnOf(meta), rec: HT_REC(meta.so) }));
+  const thieu = ds.filter(b => !b.rec); if (thieu.length) throw new Error('Hành trình thiếu trạm/làng cho bài ' + thieu.map(b => b.so).join(', '));
+  lessons.filter(l => l.meta.on && phanOf(l.meta) === phan).forEach(({ meta }) => {
+    const b = ds.filter(x => x.so < meta.so).pop(); if (b) (b.on = b.on || []).push({ slug: slugOf(meta) });
+  });
+  ds.forEach(b => { b.rec = { ...b.rec }; delete b.rec.so; });
+  return phan === 'van-hoa'
+    ? { phan, loai: 'lang', mien: LANG.mien, ds, thu: 'bai-81' }
+    : { phan, loai: 'tram', mien: TRAM.mien, ds, thu: 'bai-1', sang: { href: '?phan=van-hoa', vi: '🏮 Đi tiếp: thăm các làng văn hoá (Văn hoá truyền thống)', en: '🏮 Next: visit the culture villages (Traditional Culture)' } };
+};
+const HT_DATA = { 'tieng-viet': duLieuHT('tieng-viet'), 'van-hoa': duLieuHT('van-hoa') };
+const JS_HT = read('chung/hanh-trinh-luu.js') + '\n' + read('chung/hanh-trinh-tranh.js') + '\n' + read('chung/hanh-trinh-the.js') + '\n' + read('chung/hanh-trinh.js');
 writeFileSync(join(OUT, 'index.html'), `<!doctype html>
 <html lang="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Trường Tiếng Việt Của Em</title>
-<meta name="description" content="Trò chơi tương tác cho từng bài học tiếng Việt, dành cho trẻ em kiều bào và mọi người học tiếng Việt.">
+<meta name="description" content="Hành trình học tiếng Việt cùng Trâu Con: 80 trạm xe buýt từ Cao Bằng đến Cà Mau và 64 làng văn hoá ba miền.">
 <link rel="icon" type="image/png" href="chung/img/trau-con.png">
 ${BO_MAU}
 <style>
 ${CSS_CHUNG}
-a.gcard{text-decoration:none; color:inherit}
-.gname .ten-vi{display:block; font-size:.82em; font-weight:700; opacity:.78}
-.gcard[hidden]{display:none}
+${CSS_HT}
 .phan-mo-ta{margin:4px 0 10px; font-weight:700}
-.menu-dau{display:flex; align-items:center; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:8px 0 12px}
+.menu-dau{display:flex; align-items:center; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:8px 0 6px}
 .menu-dau .menu-title{margin:0}
 .menu-dau .ttv-nut-phu{text-decoration:none}
-.gcard .gicon b{font:800 30px/1 var(--font-display); color:var(--charcoal)}
-.hero-trau img{width:100%; height:auto; display:block}
-.hero-trau{cursor:default}
-/* Học thử (khách chưa đăng nhập, mở trong cổng): bài thử mở, các bài khác mời đăng nhập */
-.gcard.khoa{opacity:.82}
-.gcard .nhan-khoa{display:block; margin-top:6px; font-weight:800; font-size:14px; color:var(--ink)}
-.gcard .nhan-thu{display:inline-block; margin-top:6px; padding:1px 10px; border-radius:999px; background:var(--ttv-goc-dam,#1F5FA8); color:#FFFFFF; font-weight:800; font-size:13px}
-.moi-dn{grid-column:1/-1; display:grid; grid-template-columns:auto 1fr; gap:10px 16px; align-items:start; background:var(--card); border:3px solid var(--ttv-goc,#3A86D4); border-radius:24px; padding:16px 18px}
-.moi-dn img{width:84px; height:auto}
-.moi-dn h2{margin:4px 0; font:800 clamp(20px,3.4vw,24px)/1.25 var(--font-display)}
-.moi-dn p{margin:4px 0}
-.moi-dn .hang{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px}
-.moi-dn .hang a{min-height:48px; display:inline-flex; align-items:center; text-decoration:none}
-@media (max-width:560px){.moi-dn{grid-template-columns:1fr}.moi-dn img{width:70px}}
 </style>
 </head>
 <body>
 <div class="app">
   <main>
     <section class="screen" aria-labelledby="homeTitle">
-      <div class="ttv-canh hero-canh">
-      <div class="hero">
-        <div class="hero-trau"><img class="trau wave" id="trauGoc" src="chung/img/trau-con.png" alt="Trâu Con" data-en-alt="Trâu Con, the little buffalo" width="541" height="640"></div>
-        <div>
-          <p class="eyebrow" lang="vi">Trường Tiếng Việt Của Em</p>
-          <h1 id="homeTitle" data-en="Lessons">Các bài học</h1>
-          <p class="phan-mo-ta" id="phanMoTa" hidden></p>
-        </div>
-      </div>
+      <!-- Banner: tranh 2D (SVG phẳng, chung/hanh-trinh-tranh.js HTT.banner) + Trâu Con ảnh chính thức đặt lên (CVCEC 04-12-2026) -->
+      <div class="ht-banner" id="htBanner"><img class="ht-banner-trau" id="trauGoc" alt="Trâu Con" data-en-alt="Trâu Con, the little buffalo" width="292" height="353"></div>
+      <div class="ht-tieu-de">
+        <p class="eyebrow" lang="vi">Trường Tiếng Việt Của Em</p>
+        <h1 id="homeTitle" data-en="Basic Vietnamese">Tiếng Việt cơ bản</h1>
+        <p class="phan-mo-ta" id="phanMoTa"></p>
       </div>
       <!-- Lời chào của Trâu Con chuyển sang Sổ tay hướng dẫn của cổng (CVCEC duyệt 30-11-2026); script dưới đổi #goc-… theo phần -->
       <div class="menu-dau">
-        <h2 class="menu-title" data-en="Choose a lesson">Chọn bài học</h2>
+        <h2 class="menu-title" id="menuTitle">Hành trình</h2>
         <a class="ttv-nut-phu ttv-nut-nho" id="soTay" href="https://vietclass.cvcec.org/guide-book/#goc-baihoc" data-ttv-so-tay="baihoc" data-en="Guide book">Sổ tay hướng dẫn</a>
       </div>
-      <div class="cards">
-${items}
-      </div>
+      <div id="hanhTrinh" class="hanh-trinh"></div>
+      <noscript><p>Trang hành trình cần bật JavaScript.</p></noscript>
     </section>
   </main>
 </div>
 <script>
-// Phần đang mở (?phan=tieng-viet | van-hoa): chỉ hiện bài của phần đó, kèm tên phần
-var PHAN = { 'tieng-viet': { goc: 'baihoc', ten: 'Tiếng Việt cơ bản', moTa: 'Bài 1–80: bảng chữ cái, âm, vần, tập đọc, kèm 12 bài ôn tập.',
-                              tenEn: 'Basic Vietnamese', moTaEn: 'Lessons 1–80: the alphabet, sounds, rhymes and reading, plus 12 review lessons.' },
-             'van-hoa': { goc: 'vanhoa', ten: 'Văn hoá truyền thống', moTa: 'Bài 81–145: lễ Tết, phong tục và đời sống Việt qua bài đọc và trò chơi.',
-                          tenEn: 'Traditional Culture', moTaEn: 'Lessons 81–145: festivals, customs and everyday Vietnamese life through readings and games.' } };
+var HT_DU_LIEU = ${JSON.stringify(HT_DATA)};
+${JS_HT}
+// Phần đang mở (?phan=tieng-viet | van-hoa); "/" là Tiếng Việt cơ bản
+var PHAN = { 'tieng-viet': { goc: 'baihoc', ten: 'Tiếng Việt cơ bản', moTa: 'Lên xe buýt cùng Trâu Con: 80 trạm từ Cao Bằng đến Cà Mau. Học xong mỗi trạm, các bạn nhận một tấm bưu thiếp.',
+                              tenEn: 'Basic Vietnamese', moTaEn: 'Hop on the bus with <span lang="vi">Trâu Con</span>: 80 stops from <span lang="vi">Cao Bằng</span> to <span lang="vi">Cà Mau</span>. Finish each stop to get a postcard.',
+                              menu: 'Hành trình xe buýt', menuEn: 'Bus journey' },
+             'van-hoa': { goc: 'vanhoa', ten: 'Văn hoá truyền thống', moTa: 'Đi thăm 64 làng văn hoá ba miền Bắc – Trung – Nam. Học xong mỗi làng, các bạn nhận một con tem kèm lời chúc.',
+                          tenEn: 'Traditional Culture', moTaEn: 'Visit 64 culture villages across the North, Centre and South. Finish each village to get a stamp with a wish.',
+                          menu: 'Thăm làng văn hoá', menuEn: 'Village journey' } };
 var phan = (new URLSearchParams(location.search).get('phan') || '');
-var ph = PHAN[phan] || null;
+if (!PHAN[phan]) phan = 'tieng-viet';
+var ph = PHAN[phan];
 // Song ngữ VI/EN theo bộ mẫu chung (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"); trước khi bộ mẫu chạy thì đọc khoá "ttv-ngon-ngu" của bộ mẫu (chỉ đọc)
 function laEn() {
   try { if (window.TTV && window.TTV.ngonNgu) return window.TTV.ngonNgu() === 'en'; } catch (e) {}
@@ -283,67 +289,44 @@ function dichTrang() {
     if (!el.hasAttribute('data-vi')) el.setAttribute('data-vi', el.textContent);
     el.textContent = en ? el.getAttribute('data-en') : el.getAttribute('data-vi');
   });
-  document.querySelectorAll('[data-en-html]').forEach(function (el) {
-    if (!el.hasAttribute('data-vi-html')) el.setAttribute('data-vi-html', el.innerHTML);
-    el.innerHTML = en ? el.getAttribute('data-en-html') : el.getAttribute('data-vi-html');
-  });
   ['aria-label', 'alt'].forEach(function (a) { document.querySelectorAll('[data-en-' + a + ']').forEach(function (el) {
     if (!el.hasAttribute('data-vi-' + a)) el.setAttribute('data-vi-' + a, el.getAttribute(a) || '');
     el.setAttribute(a, en ? el.getAttribute('data-en-' + a) : el.getAttribute('data-vi-' + a));
   }); });
-  if (ph) {
-    document.getElementById('homeTitle').textContent = en ? ph.tenEn : ph.ten;
-    var mt = document.getElementById('phanMoTa'); mt.textContent = en ? ph.moTaEn : ph.moTa; mt.hidden = false;
-    document.title = (en ? ph.tenEn : ph.ten) + ' – Trường Tiếng Việt Của Em';
-  } else document.title = en ? 'Lessons – Trường Tiếng Việt Của Em' : 'Trường Tiếng Việt Của Em';
+  document.getElementById('homeTitle').textContent = en ? ph.tenEn : ph.ten;
+  document.getElementById('phanMoTa').innerHTML = en ? ph.moTaEn : ph.moTa; // moTaEn có tên riêng tiếng Việt gắn lang="vi" (chuỗi cố định trong trang)
+  document.getElementById('menuTitle').textContent = en ? ph.menuEn : ph.menu;
+  document.title = (en ? ph.tenEn : ph.ten) + ' – Trường Tiếng Việt Của Em';
 }
-if (ph) document.querySelectorAll('.gcard').forEach(function (a) { a.hidden = a.getAttribute('data-phan') !== phan; });
 // Nút "Sổ tay hướng dẫn": mở đúng mục của góc trong Guide book của cổng (bộ mẫu chung bắt sự kiện bấm theo data-ttv-so-tay)
-if (ph) { var soTay = document.getElementById('soTay'); soTay.href = 'https://vietclass.cvcec.org/guide-book/#goc-' + ph.goc; soTay.setAttribute('data-ttv-so-tay', ph.goc); }
+var soTay = document.getElementById('soTay'); soTay.href = 'https://vietclass.cvcec.org/guide-book/#goc-' + ph.goc; soTay.setAttribute('data-ttv-so-tay', ph.goc);
 dichTrang();
-document.addEventListener('ttv-ngon-ngu', dichTrang);
-document.addEventListener('DOMContentLoaded', dichTrang);
+var DU = HT_DU_LIEU[phan];
+document.getElementById('htBanner').insertAdjacentHTML('afterbegin', HTT.banner(DU.loai));
+DU.dangNhap = 'https://vietclass.cvcec.org/dang-nhap/?ve=%2F'; DU.dangKy = 'https://vietclass.cvcec.org/dang-nhap/?che-do=ky&ve=%2F';
+HTDuong.bat(DU, document.getElementById('hanhTrinh'));
+document.addEventListener('ttv-ngon-ngu', function () { dichTrang(); HTDuong.ve(); });
+document.addEventListener('DOMContentLoaded', function () { dichTrang(); if (laEn() !== (document.documentElement.lang === 'en')) HTDuong.ve(); });
 // Học thử: cổng báo chế độ qua bộ mẫu chung (TTV.cheDoHoc(), sự kiện "ttv-che-do"). Khách chỉ học bài thử của phần
-// (Bài 1 hoặc Bài 81); các bài khác ghi "Đăng nhập để học" và mở trang đăng nhập của cổng (cùng tab).
+// (Bài 1 hoặc Bài 81); các trạm khác mở trang đăng nhập của cổng (cùng tab), kèm lời mời đăng nhập.
 function hocThu() {
-  var T = window.TTV; if (!T || !T.cheDoHoc || T.cheDoHoc() !== 'thu' || document.querySelector('.moi-dn')) return;
-  var thu = phan === 'van-hoa' ? 'bai-81/' : 'bai-1/';
-  var dn = function (ky) { return T.duongDangNhap ? T.duongDangNhap(ky) : 'https://vietclass.cvcec.org/dang-nhap/?' + (ky ? 'che-do=ky&' : '') + 've=%2F'; };
-  var theThu = null;
-  document.querySelectorAll('.gcard').forEach(function (a) {
-    if (a.hidden) return;
-    var d = a.querySelector('.gdesc');
-    if (a.getAttribute('href') === thu) { theThu = a; var t = document.createElement('span'); t.className = 'nhan-thu'; t.textContent = 'Học thử'; t.setAttribute('data-en', 'Try it free'); d.appendChild(t); return; }
-    a.classList.add('khoa'); a.href = dn(false); a.target = '_top';
-    var k = document.createElement('span'); k.className = 'nhan-khoa'; k.textContent = '🔒 Đăng nhập để học'; k.setAttribute('data-en', '🔒 Log in to learn'); d.appendChild(k);
-  });
-  dichTrang();
-  if (!theThu) return;
-  var moi = document.createElement('section'); moi.className = 'moi-dn'; moi.setAttribute('aria-label', 'Mời đăng nhập');
-  var vh = phan === 'van-hoa';
-  moi.setAttribute('data-en-aria-label', 'Invitation to log in');
-  moi.innerHTML = '<img src="chung/img/trau-con.png" alt=""><div><p class="bubble"><span data-en="Try this lesson for free! To continue with the next lessons, log in (younger learners: ask a parent to help) and I will keep your stars for you.">Các bạn học thử bài này nhé! Muốn học tiếp các bài sau, các bạn nhờ bố mẹ đăng nhập giúp, mình sẽ cất sao cho các bạn.</span></p>' +
-    '<h2 data-en="🌟 Want the full ' + (vh ? 'Traditional Culture' : 'Basic Vietnamese') + ' course?">🌟 Học trọn ' + (vh ? 'Văn hoá truyền thống' : 'Tiếng Việt cơ bản') + '?</h2>' +
-    '<p data-en="This is part of Trường Tiếng Việt Của Em, a non-profit project of CVCEC. Log in once to open the next lessons and save your stars and progress.">Đây là một phần của Trường Tiếng Việt Của Em – dự án phi lợi nhuận của CVCEC. Đăng nhập một lần để mở các bài tiếp theo và lưu sao, tiến độ của bé.</p>' +
-    '<div class="hang"><a class="btn" target="_top" data-en="Log in to continue">Đăng nhập để học tiếp</a><a class="btn ghost" target="_top" data-en="Create an account">Tạo tài khoản</a></div></div>';
-  var nut = moi.querySelectorAll('.hang a');
-  nut[0].href = dn(false); nut[1].href = dn(true);
-  theThu.parentNode.insertBefore(moi, theThu.nextSibling);
-  dichTrang();
+  var T = window.TTV; if (!T || !T.cheDoHoc) return;
+  var dn = function (ky) { return T.duongDangNhap ? T.duongDangNhap(ky) : null; };
+  HTDuong.datThu(T.cheDoHoc() === 'thu', dn(false), dn(true));
 }
 document.addEventListener('ttv-che-do', hocThu);
 document.addEventListener('DOMContentLoaded', hocThu);
-// Màu và ảnh Trâu Con của góc lấy từ TTV_DANH_SACH của bộ mẫu (cả khi mở ở tên miền khác)
+// Màu và ảnh Trâu Con của góc lấy từ TTV_DANH_SACH của bộ mẫu (cả khi mở ở tên miền khác).
+// Ảnh chính thức tải từ bộ mẫu (nhẹ); không có bộ mẫu thì dùng ảnh trong kho (chung/img/trau-con.png).
 document.addEventListener('DOMContentLoaded', function () {
-  var T = window.TTV, m = T && (T.goc(ph ? ph.goc : 'baihoc') || T.goc('baihoc')); if (!m) return;
+  var T = window.TTV, m = T && T.goc && (T.goc(ph.goc) || T.goc('baihoc')), img = document.getElementById('trauGoc');
+  img.onerror = function () { img.onerror = null; img.src = 'chung/img/trau-con.png'; };
+  if (!m) { img.src = 'chung/img/trau-con.png'; return; }
   if (!T.gocHienTai()) { var s = document.documentElement.style; s.setProperty('--ttv-goc', m.mau); s.setProperty('--ttv-goc-dam', m.mau_dam); s.setProperty('--ttv-goc-nhat', m.mau_nhat); }
-  var img = document.getElementById('trauGoc'), cu = img.src;
-  img.onerror = function () { img.onerror = null; img.src = cu; };
-  img.removeAttribute('width'); img.removeAttribute('height');
   img.src = T.anh(m.trau);
 });
 </script>
 </body>
 </html>
 `);
-console.log(`Mục lục: site/index.html (${lessons.length} bài)`);
+console.log(`Trang hành trình: site/index.html (${(statSync(join(OUT, 'index.html')).size / 1024).toFixed(0)} KB; ${HT_DATA['tieng-viet'].ds.length} trạm, ${HT_DATA['van-hoa'].ds.length} làng)`);
