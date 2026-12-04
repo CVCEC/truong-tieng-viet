@@ -18,3 +18,8 @@ Lô 8 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.79  Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé!  |  Dũ hỏi như cái mốc câu, dũ ngã như làn sóng các bạn nhé!
 0.92  Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!  |  Giấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!
 1.00  Thanh ngang thì không có dấu các bạn nhé!  |  Thanh ngang thì không có dấu các bạn nhé!
+Lô 8 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.94  Khi học, miệng đọc to, tai nghe kỹ. Không ngủ dậy còn khóc, mè nheo; không vội vàng.  |  Khi học, miệng đọc to, tai nghe kỹ Không ngủ dậy còn khóc, mè nhéo, không vội vàng
+1.00  Hôm nay mình học: nghe và ghi nhớ phụ âm ghép.  |  Hôm nay mình học, nghe và ghi nhớ phụ âm ghép
+1.00  Hôm nay mình học: nghe và ghi nhớ thêm phụ âm ghép.  |  Hôm nay mình học, nghe và ghi nhớ thêm phụ âm ghép
+0.91  Hôm nay mình học: nghe và ghi nhớ phụ âm ghép.  |  Hôm nay mình học, nghe và ghi nhớ phụ âm gép
