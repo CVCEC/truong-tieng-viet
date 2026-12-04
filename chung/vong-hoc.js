@@ -1,6 +1,6 @@
 /* =====================================================================
    VÒNG HỌC 5 BƯỚC – chặng ngắn 3–5 phút (CVCEC duyệt 29-11-2026; dùng cho Bài 1 chia chặng từ 03-12-2026)
-   1. Nghe câu mục tiêu "Mình làm được…" (nút loa) và làm quen các chữ của chặng (chạm để nghe)
+   1. Nghe câu mục tiêu "Hôm nay mình học: …" (nút loa; CVCEC 04-12-2026 bỏ "Mình làm được…") và làm quen các chữ của chặng (chạm để nghe)
    2. Xem mẫu: hình động khoảng 2 giây (loa → ngón tay chạm đúng → thẻ xanh)
    3. Chơi 5 lượt: nghe, chạm đúng. "Đúng rồi!" / "Thử lại nhé!" + gợi ý theo loại lỗi; sai 2 lần thì nháy sáng đáp án
    4. Sao 0–3 theo số lượt đúng ngay lần đầu (5/5 → 3 · 4/5 → 2 · 1–3/5 → 1 · 0 → 0, Trâu Con động viên)
@@ -9,7 +9,7 @@
 
    VongHoc.tao(cfg) trả về một trò chơi (đặt vào GAMES.gN):
      cfg.nhan    ['Chặng 1a', 'Stage 1a']          cfg.title / cfg.en.title / cfg.desc / cfg.en.desc / cfg.icon
-     cfg.mucTieu ['Mình làm được: …', 'I can …']   (câu tiếng Việt là câu Trâu Con đọc – mã 's:vh-mt-<ma>')
+     cfg.mucTieu ['Hôm nay mình học: …', 'Today’s lesson: …'] (câu tiếng Việt là câu Trâu Con đọc – mã 's:vh-mt-<ma>')
      cfg.ma      mã ngắn của chặng (vd. '1a') để đặt mã câu nói
      cfg.lamQuen [mục] – các mục chạm để nghe ở bước 1     cfg.luot = () => [{ dung, chon: [mục…] }, …]
      cfg.nhanMuc(mục) → chữ hiện trên thẻ   cfg.ngheMuc(mục) → mã câu nói (vd. 'l:a', 'w:lá')

@@ -1,7 +1,8 @@
 /* =====================================================================
    HIỂN THỊ KHUNG THAM CHIẾU ONTARIO (03-12-2026) – dữ liệu: chung/khung-ontario.js (window.TTV_KHUNG_ONTARIO)
    tools/build.mjs chỉ ghép tệp này vào Bài 1–80 (Tiếng Việt cơ bản, không gồm bài ôn tập).
-   - Trang chính: thẻ "Mình làm được…" (1–3 câu, nút loa đọc câu tiếng Việt) và biểu tượng các mạch bài luyện.
+   - Trang chính: thẻ "Hôm nay mình học:" + 1–3 vế (nút loa đọc câu tiếng Việt) và biểu tượng các mạch bài luyện.
+     (CVCEC 04-12-2026: thay câu "Mình làm được…" / "I can…".)
    - Màn kết thúc: mức 1–4 cạnh sao (không thay sao). Không thêm khoá localStorage: mức tính từ điểm lượt vừa chơi
      và sao đã lưu (ttvce-bN-stars). Với trẻ không hiện nhãn bậc, số chặng hay mã tham chiếu.
    Song ngữ theo TTV.ngonNgu() (NgonNgu trong dong-co.js); câu English có {…} là chữ tiếng Việt (lang="vi").
@@ -13,16 +14,18 @@ const KhungOn = (() => {
   // Câu Trâu Con đọc (cột 3 nếu có: chữ cái đọc theo âm); mã 's:kn-b<số bài>-<thứ tự>' → tệp loi-kn-b3-1.mp3 …
   // (AM-THANH.md, giong-ai/can-doc.tsv). Tên tệp riêng từng bài để câu giống nhau ở Bài 71–80 không thành tệp dùng chung
   // (tệp dùng chung cùng tên sẽ phát nhầm câu ở bài chưa có tệp riêng).
-  const ids = B.lamDuoc.map((c, i) => {
+  // Vế đầu đọc kèm "Hôm nay mình học:" (một tệp loi-kn-b<N>-1.mp3 cho cả câu mở đầu).
+  const ids = B.homNayHoc.map((c, i) => {
     const k = 'kn-b' + LESSON.so + '-' + (i + 1);
-    PHRASES[k] = c[2] || c[0]; PHRASES_EN[k] = c[1].replace(/[{}]/g, '');
+    PHRASES[k] = (i ? '' : 'Hôm nay mình học: ') + (c[2] || c[0]);
+    PHRASES_EN[k] = (i ? '' : 'Today’s lesson: ') + c[1].replace(/[{}]/g, '');
     return 's:' + k;
   });
   const chuEn = s => s.split(/\{([^}]*)\}/).map((x, i) => (i % 2 ? h('span', { lang: 'vi' }, x) : x));
   const cau = c => (NgonNgu.en ? h('li', { lang: 'en' }, chuEn(c[1])) : h('li', { lang: 'vi' }, c[0]));
   const tenMach = m => tt(K.mach[m].vi, K.mach[m].en);
 
-  /* Thẻ "Mình làm được…" ở trang chính, ngay dưới phần đầu trang (vẽ lại khi đổi ngôn ngữ) */
+  /* Thẻ "Hôm nay mình học:" ở trang chính, ngay dưới phần đầu trang (vẽ lại khi đổi ngôn ngữ) */
   function veTrangChinh() {
     let the = $('#khungMucTieu');
     if (!the) {
@@ -30,12 +33,13 @@ const KhungOn = (() => {
       const dau = $('#home .hero-canh'); if (!dau) return;
       dau.after(the);
     }
-    the.setAttribute('aria-label', tt('Mình làm được', 'I can'));
+    the.setAttribute('aria-label', tt('Hôm nay mình học', 'Today’s lesson'));
     the.replaceChildren(
-      h('button', { class: 'kn-loa', type: 'button', 'aria-label': tt('Nghe câu mục tiêu', 'Listen to the goals'), html: SPEAKER,
+      h('button', { class: 'kn-loa', type: 'button', 'aria-label': tt('Nghe: hôm nay mình học gì', 'Listen: today’s lesson'), html: SPEAKER,
         onclick: e => { App.unlockAudio(); bounce(e.currentTarget, 'speaking', 1600); Speech.say(ids); } }),
       h('div', { class: 'kn-chu' },
-        h('ul', { class: 'kn-cau' }, B.lamDuoc.map(cau)),
+        h('p', { class: 'kn-nhan', lang: NgonNgu.en ? 'en' : 'vi' }, tt('Hôm nay mình học:', 'Today’s lesson:')),
+        h('ul', { class: 'kn-cau' }, B.homNayHoc.map(cau)),
         h('ul', { class: 'kn-mach', 'aria-label': tt('Bài này luyện', 'This lesson practises') },
           B.mach.map(m => h('li', { title: tenMach(m) },
             h('span', { class: 'kn-bt', 'aria-hidden': 'true' }, K.mach[m].bieuTuong), h('span', { class: 'kn-ten' }, tenMach(m)))))));

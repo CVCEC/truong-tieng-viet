@@ -738,8 +738,8 @@ const ghepChang = (ma, ds, giong, loi, nhom, mucTieu, icon) => VongHoc.tao({
   lamQuen: ds, nhanMuc: d => d, ngheMuc: d => 'd:' + d, loi,
   luot: () => VongHoc.luotNgauNhien(ds, { n: 5, soChon: 3, giong })
 });
-GAMES.g8 = ghepChang('2a', CHANG_2A, GIONG_2A, loi2a, 1, ['Mình làm được: nghe và chạm đúng phụ âm ghép.', 'I can hear and tap the right consonant cluster.'], 'cGhep1');
-GAMES.g9 = ghepChang('2b', CHANG_2B, GIONG_2B, loi2b, 2, ['Mình làm được: nghe thêm phụ âm ghép và chạm đúng.', 'I can hear more consonant clusters and tap the right one.'], 'cGhep2');
+GAMES.g8 = ghepChang('2a', CHANG_2A, GIONG_2A, loi2a, 1, ['Hôm nay mình học: nghe và ghi nhớ phụ âm ghép.', 'Today’s lesson: listening to and remembering consonant clusters.'], 'cGhep1');
+GAMES.g9 = ghepChang('2b', CHANG_2B, GIONG_2B, loi2b, 2, ['Hôm nay mình học: nghe và ghi nhớ thêm phụ âm ghép.', 'Today’s lesson: listening to and remembering more consonant clusters.'], 'cGhep2');
 GAMES.g17 = NgheNoi.tao({
   muc: () => shuffle(SAY_THIS.slice()).slice(0, 4).map(([pic, cau]) => ({ chu: cau, clip: 'k:' + cau, tranh: ICONS[pic] })),
   desc: 'Nghe mẫu câu “Đây là …”, tự nói theo rồi chọn mặt cười. Không dùng micro.',

@@ -34,9 +34,9 @@ Tổng cộng: **909 đoạn**.
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
-| `loi-kn-b71-1.mp3` | Mình đọc được bài “Gia đình của em”. |  |
-| `loi-kn-b71-2.mp3` | Mình xếp các sự việc theo đúng thứ tự. |  |
-| `loi-kn-b71-3.mp3` | Mình đặt được câu theo mẫu “Ai là gì?”. |  |
+| `loi-kn-b71-1.mp3` | Hôm nay mình học: đọc bài “Gia đình của em”. |  |
+| `loi-kn-b71-2.mp3` | xếp các sự việc theo thứ tự. |  |
+| `loi-kn-b71-3.mp3` | đặt câu theo mẫu “Ai là gì?”. |  |
 | `loi-nhanh-intro.mp3` | Nghe mình đọc, các bạn chạm thật nhanh vào từ đúng nhé! | dùng chung |
 | `loi-nghe-intro.mp3` | Nghe mình đọc, rồi ghép các mảnh chữ thành từ nhé! | dùng chung |
 | `loi-chu-nghe.mp3` | Nghe rồi chạm vào chữ đúng nhé! | dùng chung |

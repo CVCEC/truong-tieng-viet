@@ -39,10 +39,12 @@ for (const n of so) {
   if (b.tuyChon.some(m => b.mach.includes(m))) sai(`${t}: mạch tuỳ chọn trùng mạch chính`);
   if (!K.troMach[b.mau]) sai(`${t}: không có troMach["${b.mau}"]`);
   b.thamChieu.forEach(c => { if (!K.thamChieu[c]) sai(`${t}: mã tham chiếu "${c}" không có trong danh sách`); });
-  if (b.lamDuoc.length < 1 || b.lamDuoc.length > 3) sai(`${t}: cần 1–3 câu "Mình làm được…"`);
-  b.lamDuoc.forEach(c => {
-    if (!/^Mình /.test(c[0]) || (c[2] && !/^Mình /.test(c[2]))) sai(`${t}: câu phải bắt đầu bằng "Mình": ${c[0]}`);
-    if (!/^I can /.test(c[1])) sai(`${t}: câu English phải bắt đầu bằng "I can": ${c[1]}`);
+  // CVCEC 04-12-2026: thẻ đầu bài là "Hôm nay mình học: …" / "Today’s lesson: …" (bỏ "Mình làm được…" / "I can…")
+  if (!b.homNayHoc || b.homNayHoc.length < 1 || b.homNayHoc.length > 3) sai(`${t}: cần 1–3 vế "Hôm nay mình học: …"`);
+  (b.homNayHoc || []).forEach(c => {
+    if (!/^\p{Ll}/u.test(c[0]) || (c[2] && !/^\p{Ll}/u.test(c[2]))) sai(`${t}: vế phải viết thường (nối sau "Hôm nay mình học:"): ${c[0]}`);
+    if (/^Mình |làm được|(^|\s)được(\s|[.,]|$)/.test(c[0]) || (c[2] && /làm được|(^|\s)được(\s|[.,]|$)/.test(c[2]))) sai(`${t}: vế không dùng "Mình…được": ${c[0]}`);
+    if (!/^\p{Ll}/u.test(c[1]) || /\bI can\b/.test(c[1])) sai(`${t}: vế English viết thường, không "I can": ${c[1]}`);
     if (c[0].split(/\s+/).length > 14) sai(`${t}: câu quá dài: ${c[0]}`);
     if (c[0].normalize('NFC') !== c[0] || c[1].normalize('NFC') !== c[1]) sai(`${t}: chữ chưa chuẩn NFC`);
     if ((c[1].match(/\{/g) || []).length !== (c[1].match(/\}/g) || []).length) sai(`${t}: dấu {…} không khép: ${c[1]}`);

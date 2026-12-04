@@ -16,8 +16,8 @@ Tổng cộng: **218 đoạn**.
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
 | `loi-tln-tieu-de.mp3` | Lên Sáu. Thơ Tản Đà. | dùng chung |
-| `loi-vh-mt-2a.mp3` | Mình làm được: nghe và chạm đúng phụ âm ghép. |  |
-| `loi-vh-mt-2b.mp3` | Mình làm được: nghe thêm phụ âm ghép và chạm đúng. |  |
+| `loi-vh-mt-2a.mp3` | Hôm nay mình học: nghe và ghi nhớ phụ âm ghép. |  |
+| `loi-vh-mt-2b.mp3` | Hôm nay mình học: nghe và ghi nhớ thêm phụ âm ghép. |  |
 | `loi-check.mp3` | Xin chào các bạn! Các bạn có nghe thấy mình nói không? | dùng chung |
 | `loi-menu.mp3` | Các bạn chọn một trò chơi để bắt đầu nhé! | dùng chung |
 | `loi-ok1.mp3` | Đúng rồi! | dùng chung |
@@ -36,8 +36,8 @@ Tổng cộng: **218 đoạn**.
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
-| `loi-kn-b2-1.mp3` | Mình nghe và chạm đúng phụ âm ghép. |  |
-| `loi-kn-b2-2.mp3` | Mình nói được câu “Đây là …”. |  |
+| `loi-kn-b2-1.mp3` | Hôm nay mình học: nghe và ghi nhớ phụ âm ghép. |  |
+| `loi-kn-b2-2.mp3` | nói câu “Đây là …”. |  |
 | `loi-welcome.mp3` | Chào các bạn! Mình là Trâu Con. Hôm nay mình cùng các bạn học Bài 2: phụ âm ghép nhé! |  |
 | `loi-nam-bap.mp3` | Miền Nam gọi là bắp. |  |
 | `loi-nam-trai.mp3` | Miền Nam gọi là trái. |  |

@@ -15,10 +15,10 @@ Tổng cộng: **178 đoạn**.
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
-| `loi-vh-mt-1a.mp3` | Mình làm được: nghe và chạm đúng nguyên âm. |  |
-| `loi-vh-mt-1b.mp3` | Mình làm được: nghe và chạm đúng phụ âm. |  |
-| `loi-vh-mt-1c.mp3` | Mình làm được: nghe thêm phụ âm và chạm đúng. |  |
-| `loi-vh-mt-1d.mp3` | Mình làm được: nghe và tìm đúng dấu thanh. |  |
+| `loi-vh-mt-1a.mp3` | Hôm nay mình học: nghe và ghi nhớ nguyên âm. |  |
+| `loi-vh-mt-1b.mp3` | Hôm nay mình học: nghe và ghi nhớ phụ âm. |  |
+| `loi-vh-mt-1c.mp3` | Hôm nay mình học: nghe và ghi nhớ thêm phụ âm. |  |
+| `loi-vh-mt-1d.mp3` | Hôm nay mình học: nghe và nhận ra các dấu thanh. |  |
 | `loi-tln-tieu-de.mp3` | Lên Sáu. Thơ Tản Đà. | dùng chung |
 | `loi-check.mp3` | Xin chào các bạn! Các bạn có nghe thấy mình nói không? | dùng chung |
 | `loi-menu.mp3` | Các bạn chọn một trò chơi để bắt đầu nhé! | dùng chung |
@@ -38,8 +38,8 @@ Tổng cộng: **178 đoạn**.
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
-| `loi-kn-b1-1.mp3` | Mình nghe và chạm đúng nguyên âm, phụ âm. |  |
-| `loi-kn-b1-2.mp3` | Mình nghe và tìm đúng dấu thanh. |  |
+| `loi-kn-b1-1.mp3` | Hôm nay mình học: nghe và ghi nhớ nguyên âm, phụ âm. |  |
+| `loi-kn-b1-2.mp3` | nghe và nhận ra các dấu thanh. |  |
 | `loi-welcome.mp3` | Chào các bạn! Mình là Trâu Con. Hôm nay mình cùng các bạn học Bài 1: bảng chữ cái, nguyên âm và phụ âm nhé! |  |
 | `loi-g1-intro.mp3` | Các bạn ơi, mình cùng đọc bài thơ Lên Sáu của nhà thơ Tản Đà nhé. Các bạn chạm vào từng câu thơ để nghe mình đọc. |  |
 | `loi-g1-title.mp3` | Lên Sáu. Thơ Tản Đà. | dùng chung |
