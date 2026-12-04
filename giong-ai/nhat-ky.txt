@@ -27,3 +27,7 @@ Lô 8 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 1.00  Các bạn nhìn kỹ chữ cái đầu tiên nhé!  |  Các bạn nhìn kỹ chữ cái đầu tiên nhé!
 1.00  Các bạn nghe mẫu, rồi nói theo nhé!  |  Các bạn nghe mẫu rồi nói theo nhé!
 1.00  Đến lượt các bạn nói!  |  Đến lượt các bạn nói
+Lô 3 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Hôm nay mình học: ghép tiếng có âm bờ, âm cờ.  |  Hôm nay mình học ghép tiếng có âm bờ, âm cờ
+1.00  đọc từ và câu có âm bờ, âm cờ.  |  Đọc từ và câu có âm bờ, âm cờ
+0.80  tô và viết bờ, cờ.  |  Tôn và viết Bờ Cờ
