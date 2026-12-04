@@ -9,3 +9,12 @@ Lô 8 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  nghe và nhận ra các dấu thanh.  |  Nghe và nhận ra các dấu thanh.
 1.00  Các bạn xem mình làm mẫu nhé!  |  Các bạn xem, mình làm mẫu nhé!
 1.00  Đến lượt các bạn! Các bạn nghe rồi chạm nhé!  |  Đến lượt các bạn, các bạn nghe rồi chạm nhé!
+Lô 8 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Các bạn nghe lại thật kỹ nhé!  |  Các bạn nghe lại thật kỹ nhé!
+0.89  Các bạn nhìn kỹ dấu trên đầu chữ nhé!  |  Các bạn nhìn kỹ giấu trên đầu chữ nhé!
+1.00  Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé!  |  Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé!
+0.90  Chữ đờ có thêm một nét ngang các bạn nhé!  |  Chữ đ có thêm một nét ngang các bạn nhé!
+0.82  Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé!  |  Giấu sắc đi lên, giấu huyền đi xuống các bạn nhé!
+0.79  Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé!  |  Dũ hỏi như cái mốc câu, dũ ngã như làn sóng các bạn nhé!
+0.92  Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!  |  Giấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!
+1.00  Thanh ngang thì không có dấu các bạn nhé!  |  Thanh ngang thì không có dấu các bạn nhé!
