@@ -46,3 +46,12 @@ Lô 3 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.91  Hôm nay mình học: ghép tiếng có âm sờ, âm tờ.  |  Hôm nay mình học gép tiếng có âm sờ, âm tờ
 1.00  đọc từ và câu có âm sờ, âm tờ.  |  Đọc từ và câu có âm sờ âm tờ
 1.00  tô và viết sờ, tờ.  |  Tô và viết Sờ Tờ
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 20 câu không cắt được, chia đôi để đọc lại
+Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 10 câu không cắt được, chia đôi để đọc lại
+0.00  vò  |  VÀ!
+0.00  vỏ  |  VÀ
+0.00  võ  |  Vâng?
+0.00  vọ  |  Vâng!
+0.00  ve  |  VÊ
