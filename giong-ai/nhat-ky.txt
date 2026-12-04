@@ -23,3 +23,7 @@ Lô 8 câu – Gemini không trả tiếng: không có tiếng trả về: {"can
 1.00  Hôm nay mình học: nghe và ghi nhớ phụ âm ghép.  |  Hôm nay mình học, nghe và ghi nhớ phụ âm ghép
 1.00  Hôm nay mình học: nghe và ghi nhớ thêm phụ âm ghép.  |  Hôm nay mình học, nghe và ghi nhớ thêm phụ âm ghép
 0.91  Hôm nay mình học: nghe và ghi nhớ phụ âm ghép.  |  Hôm nay mình học, nghe và ghi nhớ phụ âm gép
+1.00  nói câu “Đây là …”.  |  Nói câu Đây là
+1.00  Các bạn nhìn kỹ chữ cái đầu tiên nhé!  |  Các bạn nhìn kỹ chữ cái đầu tiên nhé!
+1.00  Các bạn nghe mẫu, rồi nói theo nhé!  |  Các bạn nghe mẫu rồi nói theo nhé!
+1.00  Đến lượt các bạn nói!  |  Đến lượt các bạn nói

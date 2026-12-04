@@ -99,10 +99,12 @@ bai-02/audio/loi-house-other.mp3	Chữ này ở phòng khá cơ. Thử lại nh�
 bai-02/audio/loi-house-tone.mp3	Tiếng này mang thanh gì? Các bạn đặt dấu thanh lên máy nhà nhé!	0.93
 bai-02/audio/loi-house-word.mp3	Mình cùng xây nhà cho tiếng.	1.0
 bai-02/audio/loi-kn-b2-1.mp3	Hôm nay mình học, nghe và ghi nhớ phụ âm gép	0.91
+bai-02/audio/loi-kn-b2-2.mp3	Nói câu Đây là	1.0
 bai-02/audio/loi-nam-bap.mp3	miền Nam gọi là Bắp	1.0
 bai-02/audio/loi-nam-trai.mp3	miền Nam gọi là trái	1.0
 bai-02/audio/loi-ng-don.mp3	Ngửa đôn.	0.0
 bai-02/audio/loi-nghe-trau.mp3	Nghe là con trâu nhỏ, giống mình đấy!	0.88
+bai-02/audio/loi-vh-chu-dau.mp3	Các bạn nhìn kỹ chữ cái đầu tiên nhé!	1.0
 bai-02/audio/loi-vh-mt-2a.mp3	Hôm nay mình học, nghe và ghi nhớ phụ âm ghép	1.0
 bai-02/audio/loi-vh-mt-2b.mp3	Hôm nay mình học, nghe và ghi nhớ thêm phụ âm ghép	1.0
 bai-02/audio/loi-welcome.mp3	Chào các bạn! Mình là Châu Con. Hôm nay mình cùng các bạn học bài 2 phụ âm ghép nhé!	0.95
@@ -523,6 +525,8 @@ chung/audio/loi-listen.mp3	Các bạn nghe nhé	1.0
 chung/audio/loi-menu.mp3	Các bạn chọn một trò chơi để bắt đầu nhé!	1.0
 chung/audio/loi-nghe-intro.mp3	Nghe mình đọc, rồi ghép các mảnh chữ thành từ nhé!	1.0
 chung/audio/loi-nhanh-intro.mp3	Nghe mình đọc, các bạn chạm thật nhanh vào từ đúng nhé!	1.0
+chung/audio/loi-nn-intro.mp3	Các bạn nghe mẫu rồi nói theo nhé!	1.0
+chung/audio/loi-nn-luot.mp3	Đến lượt các bạn nói	1.0
 chung/audio/loi-ok1.mp3	Đúng rồi!	1.0
 chung/audio/loi-ok2.mp3	Giỏi quá!	1.0
 chung/audio/loi-ok3.mp3	Các bạn làm tốt lắm!	1.0
