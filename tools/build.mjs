@@ -89,7 +89,10 @@ const CSS_HT = read('chung/hanh-trinh-the.css') + '\n' + read('chung/hanh-trinh.
 const CSS_HT_THE = read('chung/hanh-trinh-the.css');
 // Trang bài 1–145 (không gồm ôn tập): trạm / làng của bài + phần tặng bưu thiếp, tem ở màn hoàn thành
 const htBaiOf = meta => { if (meta.on) return null; const rec = HT_REC(meta.so); if (!rec) return null;
-  const lang = !!rec.nghe; return { loai: lang ? 'lang' : 'tram', rec, mien: (lang ? LANG : TRAM).mien[rec.mien], phan: phanOf(meta) }; };
+  const lang = !!rec.nghe, phan = phanOf(meta);
+  // ds: [số bài, tên trạm/làng] của cả con đường – để khoá trang bài chưa tới trạm (CVCEC 04-12-2026)
+  const ds = lessons.filter(l => !l.meta.on && phanOf(l.meta) === phan).map(l => [l.meta.so, (HT_REC(l.meta.so) || {}).ten || '']);
+  return { loai: lang ? 'lang' : 'tram', rec, mien: (lang ? LANG : TRAM).mien[rec.mien], phan, ds }; };
 const JS_HT_BAI = read('chung/hanh-trinh-luu.js') + '\n' + read('chung/hanh-trinh-tranh.js') + '\n' + read('chung/hanh-trinh-the.js') + '\n' + read('chung/hanh-trinh-bai.js');
 const jsHanhTrinh = meta => { const b = htBaiOf(meta); return b ? `const HT_BAI = ${JSON.stringify(b)};\n` + JS_HT_BAI + '\n' : ''; };
 // Khung tham chiếu Ontario (03-12-2026): dữ liệu 80 bài (chung/khung-ontario.js) + phần hiển thị, chỉ ghép vào Bài 1–80

@@ -27,3 +27,10 @@
 .em-lam-hoi{font-size:15px; font-weight:700; color:var(--ink-soft)}
 .em-lam-dung{font:800 18px/1.3 var(--font-display); color:var(--ink)}
 .em-lam-chu small{font-size:13.5px; font-weight:700; color:var(--ink-soft)}
+/* Đợt H (04-12-2026): cả bộ từ trên một màn, nghe cả bộ rồi đọc cả bộ (chung/doc-ca-doan.js) */
+.nn-bo{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:12px; width:100%}
+.nn-bo .nn-the{min-height:44px; font:inherit; color:inherit; cursor:pointer; touch-action:manipulation; padding:10px 12px}
+.nn-bo .nn-tranh{width:min(110px,30vw)}
+.nn-bo .nn-chu{font-size:clamp(26px,6vw,36px)}
+.nn .dcd{width:100%; justify-items:center}
+.nn .dcd-hang{justify-content:center}

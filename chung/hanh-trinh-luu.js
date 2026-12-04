@@ -48,6 +48,7 @@ var HTLuu = (function () {
       return true;
     },
     daXem: function (so) { var d = dam(); if (!co(d.xem, so)) { d.xem.push(so); ghi(); } },
-    laCu: function (so) { return co(dam().cu, so); }
+    laCu: function (so) { return co(dam().cu, so); },
+    khongLuu: function () { dam(); return khongLuu; }
   };
 })();

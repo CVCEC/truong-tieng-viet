@@ -33,6 +33,8 @@ for (const n of lessons) {
     const ctx = await browser.newContext({ ...ctxOpts, deviceScaleFactor: 1 });
     await ctx.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
     await ganBoMau(ctx);
+    // Khoá cả trang bài (đợt H): coi như đã đi qua mọi trạm để thử được bài bất kỳ (khoá ttvce-hanh-trinh)
+    await ctx.addInitScript(() => { try { if (!localStorage.getItem('ttvce-hanh-trinh')) localStorage.setItem('ttvce-hanh-trinh', JSON.stringify({ v: 1, cu: Array.from({ length: 145 }, (_, i) => i + 1), xong: [], xem: [] })); } catch (e) {} });
     const page = await ctx.newPage();
     const errors = [];
     page.on('pageerror', e => errors.push(e.message));

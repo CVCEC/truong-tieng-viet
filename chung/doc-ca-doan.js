@@ -10,19 +10,33 @@
    DocCaDoan.tao({ dong, ids, truoc, xong, ten }) trả về thanh nút đặt dưới bài thơ:
      dong  – các phần tử dòng thơ (để tô sáng câu đang nghe)   ids – mã câu nói của từng dòng (Speech.say)
      truoc – mã câu đọc trước (tên bài, không bắt buộc)         xong – hàm gọi khi người học bấm "Xong"
-     ten   – [vi, en] tên phần đọc ("khổ thơ", "bài thơ"…)
+     ten   – [vi, en] tên phần đọc ("khổ thơ", "đoạn văn", "các từ"…)
+     ma    – hậu tố câu Trâu Con: '' (khổ thơ), '-doan' (đoạn văn), '-tu' (các từ). Dùng cho g1 thơ, g5 đọc cả đoạn (bo-doc),
+             g17 Nghe – nói lại (chung/nghe-noi.js).
    ===================================================================== */
 Object.assign(PHRASES, {
   'dcd-nghe': 'Các bạn nghe cả khổ thơ trước nhé!',
   'dcd-ghi': 'Bây giờ các bạn ghi âm, đọc cả khổ thơ nhé!',
   'dcd-to': 'Bây giờ các bạn tự đọc to cả khổ thơ nhé!',
-  'dcd-nghe-lai': 'Các bạn nghe lại giọng mình nhé!'
+  'dcd-nghe-lai': 'Các bạn nghe lại giọng mình nhé!',
+  'dcd-nghe-doan': 'Các bạn nghe cả đoạn văn trước nhé!',
+  'dcd-ghi-doan': 'Bây giờ các bạn ghi âm, đọc cả đoạn văn nhé!',
+  'dcd-to-doan': 'Bây giờ các bạn tự đọc to cả đoạn văn nhé!',
+  'dcd-nghe-tu': 'Các bạn nghe tất cả các từ trước nhé!',
+  'dcd-ghi-tu': 'Bây giờ các bạn ghi âm, đọc tất cả các từ nhé!',
+  'dcd-to-tu': 'Bây giờ các bạn tự đọc to tất cả các từ nhé!'
 });
 Object.assign(PHRASES_EN, {
   'dcd-nghe': 'First, listen to the whole verse!',
   'dcd-ghi': 'Now record yourself reading the whole verse!',
   'dcd-to': 'Now read the whole verse aloud by yourself!',
-  'dcd-nghe-lai': 'Listen back to your own voice!'
+  'dcd-nghe-lai': 'Listen back to your own voice!',
+  'dcd-nghe-doan': 'First, listen to the whole passage!',
+  'dcd-ghi-doan': 'Now record yourself reading the whole passage!',
+  'dcd-to-doan': 'Now read the whole passage aloud by yourself!',
+  'dcd-nghe-tu': 'First, listen to all the words!',
+  'dcd-ghi-tu': 'Now record yourself reading all the words!',
+  'dcd-to-tu': 'Now read all the words aloud by yourself!'
 });
 
 const DocCaDoan = (() => {
@@ -42,7 +56,7 @@ const DocCaDoan = (() => {
   window.addEventListener('pagehide', don);
 
   function tao(cfg) {
-    const my = Runner.seq, ten = cfg.ten || ['khổ thơ', 'verse'];
+    const my = Runner.seq, ten = cfg.ten || ['khổ thơ', 'verse'], ma = cfg.ma || '';
     let daNghe = false, dangNghe = false;
     const nut = (cls, vi, en, fn) => h('button', { class: cls, type: 'button', onclick: e => { App.unlockAudio(); fn(e); } }, ui(vi, en));
     const sang = i => cfg.dong.forEach((d, k) => d.classList.toggle('dcd-sang', k === i));
@@ -73,7 +87,7 @@ const DocCaDoan = (() => {
         cfg.dong.forEach(d => d.classList.add('dcd-doc'));
         uiText(trangThai, 'Các bạn đọc to cả ' + ten[0] + ', đọc xong thì bấm nút nhé.', 'Read the whole ' + ten[1] + ' aloud, then tap the button.');
         hangSau.replaceChildren(nut('btn dcd-xong', 'Mình đọc xong ›', 'I have read it ›', () => { Sfx.ok(); cfg.xong(); }));
-        UI.guide(['s:dcd-to']);
+        UI.guide(['s:dcd-to' + ma]);
       }));
       hangSau.hidden = false;
     }
@@ -121,12 +135,12 @@ const DocCaDoan = (() => {
     }
     function buoc2() {
       if (my !== Runner.seq) return;
-      if (coGhiAm()) { ghiAm(); UI.guide(['s:dcd-ghi']); }
-      else { tuDocTo(); UI.guide(['s:dcd-to']); }
+      if (coGhiAm()) { ghiAm(); UI.guide(['s:dcd-ghi' + ma]); }
+      else { tuDocTo(); UI.guide(['s:dcd-to' + ma]); }
       try { hangSau.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
     }
     uiText(trangThai, 'Bước 1: nghe cả ' + ten[0] + '. Bước 2: các bạn đọc cả ' + ten[0] + '.', 'Step 1: listen to the whole ' + ten[1] + '. Step 2: read the whole ' + ten[1] + ' yourself.');
-    UI.guide(['s:dcd-nghe']);
+    UI.guide(['s:dcd-nghe' + ma]);
     return thanh;
   }
   return { tao, don, coGhiAm, choMicro };
