@@ -1,92 +1,100 @@
-Lô 16 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 16 câu không cắt được, chia đôi để đọc lại
-Lô 8 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  Hôm nay mình học: nghe và ghi nhớ nguyên âm.  |  Hôm nay mình học, nghe và ghi nhớ nguyên âm.
-1.00  Hôm nay mình học: nghe và ghi nhớ phụ âm.  |  Hôm nay mình học Nghe và ghi nhớ phụ âm
-1.00  Hôm nay mình học: nghe và ghi nhớ thêm phụ âm.  |  Hôm nay mình học, nghe và ghi nhớ thêm phụ âm
-1.00  Hôm nay mình học: nghe và nhận ra các dấu thanh.  |  Hôm nay mình học, nghe và nhận ra các dấu thanh
-1.00  Hôm nay mình học: nghe và ghi nhớ nguyên âm, phụ âm.  |  Hôm nay mình học, nghe và ghi nhớ nguyên âm phụ âm.
-1.00  nghe và nhận ra các dấu thanh.  |  Nghe và nhận ra các dấu thanh.
-1.00  Các bạn xem mình làm mẫu nhé!  |  Các bạn xem, mình làm mẫu nhé!
-1.00  Đến lượt các bạn! Các bạn nghe rồi chạm nhé!  |  Đến lượt các bạn, các bạn nghe rồi chạm nhé!
-Lô 8 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  Các bạn nghe lại thật kỹ nhé!  |  Các bạn nghe lại thật kỹ nhé!
-0.89  Các bạn nhìn kỹ dấu trên đầu chữ nhé!  |  Các bạn nhìn kỹ giấu trên đầu chữ nhé!
-1.00  Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé!  |  Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé!
-0.90  Chữ đờ có thêm một nét ngang các bạn nhé!  |  Chữ đ có thêm một nét ngang các bạn nhé!
-0.82  Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé!  |  Giấu sắc đi lên, giấu huyền đi xuống các bạn nhé!
-0.79  Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé!  |  Dũ hỏi như cái mốc câu, dũ ngã như làn sóng các bạn nhé!
-0.92  Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!  |  Giấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!
-1.00  Thanh ngang thì không có dấu các bạn nhé!  |  Thanh ngang thì không có dấu các bạn nhé!
-Lô 8 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-0.94  Khi học, miệng đọc to, tai nghe kỹ. Không ngủ dậy còn khóc, mè nheo; không vội vàng.  |  Khi học, miệng đọc to, tai nghe kỹ Không ngủ dậy còn khóc, mè nhéo, không vội vàng
-1.00  Hôm nay mình học: nghe và ghi nhớ phụ âm ghép.  |  Hôm nay mình học, nghe và ghi nhớ phụ âm ghép
-1.00  Hôm nay mình học: nghe và ghi nhớ thêm phụ âm ghép.  |  Hôm nay mình học, nghe và ghi nhớ thêm phụ âm ghép
-0.91  Hôm nay mình học: nghe và ghi nhớ phụ âm ghép.  |  Hôm nay mình học, nghe và ghi nhớ phụ âm gép
-1.00  nói câu “Đây là …”.  |  Nói câu Đây là
-1.00  Các bạn nhìn kỹ chữ cái đầu tiên nhé!  |  Các bạn nhìn kỹ chữ cái đầu tiên nhé!
-1.00  Các bạn nghe mẫu, rồi nói theo nhé!  |  Các bạn nghe mẫu rồi nói theo nhé!
-1.00  Đến lượt các bạn nói!  |  Đến lượt các bạn nói
-Lô 3 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  Hôm nay mình học: ghép tiếng có âm bờ, âm cờ.  |  Hôm nay mình học ghép tiếng có âm bờ, âm cờ
-1.00  đọc từ và câu có âm bờ, âm cờ.  |  Đọc từ và câu có âm bờ, âm cờ
-0.80  tô và viết bờ, cờ.  |  Tôn và viết Bờ Cờ
-0.91  Hôm nay mình học: ghép tiếng có âm dờ, âm đờ.  |  Hôm nay mình học ghép tiếng có âm giờ, âm đờ
-0.89  đọc từ và câu có âm dờ, âm đờ.  |  Đọc từ và câu có âm giờ, âm đờ
-0.86  phân biệt dờ và đờ khi viết.  |  Phân biệt giờ và đờ khi viết
-0.91  Hôm nay mình học: ghép tiếng có âm ca, âm hờ.  |  Hôm nay mình học Gép tiếng có âm ca, âm hờ
-1.00  đọc từ và câu có âm ca, âm hờ.  |  Đọc từ và câu có âm ca, âm hờ
-1.00  phân biệt cờ và ca khi viết.  |  phân biệt cờ và ca khi viết.
-0.91  Hôm nay mình học: ghép tiếng có âm lờ, âm mờ.  |  Hôm nay mình học ghếp tiếng có âm lờ, âm mờ
-1.00  đọc từ và câu có âm lờ, âm mờ.  |  Đọc từ và câu có âm lờ, âm mờ
-0.40  tô và viết lờ, mờ.  |  To và viết L, m
-0.91  Hôm nay mình học: ghép tiếng có âm nờ, âm rờ.  |  Hôm nay mình học Gép tiếng có âm nờ, âm rờ
-1.00  đọc từ và câu có âm nờ, âm rờ.  |  Đọc từ và câu có âm nờ, âm rờ
-1.00  phân biệt lờ và nờ khi viết.  |  phân biệt lờ và nờ khi viết
-0.91  Hôm nay mình học: ghép tiếng có âm sờ, âm tờ.  |  Hôm nay mình học gép tiếng có âm sờ, âm tờ
-1.00  đọc từ và câu có âm sờ, âm tờ.  |  Đọc từ và câu có âm sờ âm tờ
-1.00  tô và viết sờ, tờ.  |  Tô và viết Sờ Tờ
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 20 câu không cắt được, chia đôi để đọc lại
-Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 10 câu không cắt được, chia đôi để đọc lại
-0.00  vò  |  VÀ!
-0.00  vỏ  |  VÀ
-0.00  võ  |  Vâng?
-0.00  vọ  |  Vâng!
-0.00  ve  |  VÊ
-0.00  vé  |  Vũ
-0.00  vè  |  Vây!
-0.00  vẻ  |  VÊ!
-0.00  vẽ  |  Vậy?
-0.00  vẹ  |  Vậy
-0.00  vư  |  Vũ!
-0.00  vứ  |  Vũ!
-0.00  vừ  |  Vũ!
-0.00  vử  |  Vũ
-0.00  vữ  |  Vũ
-0.00  vự  |  Vũ
-0.00  vy  |  V
-0.00  vý  |  VЫ?
-0.00  vỳ  |  V
-0.00  vỷ  |  VЫ
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-0.00  vỹ  |  V?
-0.00  vỵ  |  V!
-0.00  xa  |  Sá
-0.00  xá  |  Sa
-0.00  xà  |  Sá
-0.00  xả  |  Sá
-0.00  xã  |  Sẵn
-0.00  xạ  |  xa
-0.00  xo  |  Sẵn
-0.00  xó  |  Sáu
-Lô 10 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 5 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 5 câu không cắt được, chia đôi để đọc lại
-0.00  xò  |  Sáu
-0.00  xỏ  |  Sáu
-0.00  xõ  |  Sao?
-0.00  xọ  |  SỒ
-0.00  xé  |  Say?
+Lô 20 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 20 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 10 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 10 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 5 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 5 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 2 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 2 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 3 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 3 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 2 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 2 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 5 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 5 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 2 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
