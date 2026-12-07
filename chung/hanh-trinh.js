@@ -124,7 +124,7 @@ var HTDuong = (function () {
     var o = HTT.banDo({ W: W, H: L.H, loai: D.loai, vung: L.vung, tt: L.tt, duong: L.duong, hep: L.hep });
     L.vung.forEach(function (v) { o += '<span class="ht-mien" style="top:' + v.nhanY + 'px"><span>' + e((D.mien[v.mien] || ['', ''])[en ? 1 : 0]) + '</span></span>'; });
     var p0 = L.pts[0], pz = L.pts[L.pts.length - 1];
-    o += '<span class="ht-bang ht-bang-dau" style="top:10px"><span aria-hidden="true">🚩</span> ' + t('Xuất phát', 'Start') + ': <b lang="vi">' + e(dau.ten) + '</b></span>';
+    o += '<span class="ht-bang ht-bang-dau" style="top:10px"><span aria-hidden="true">📍</span> ' + t('Xuất phát', 'Start') + ': <b lang="vi">' + e(dau.ten) + '</b></span>';
     D.ds.forEach(function (b, i) { o += bien(b, i, trangThai(i, moDen), L.pts[i]); });
     o += '<span class="ht-bang ht-bang-cuoi" style="top:' + (L.H - 54) + 'px"><span aria-hidden="true">🏁</span> ' + t('Đích', 'Finish') + ': <b lang="vi">' + e(cuoi.ten) + '</b></span>';
     bd.style.height = L.H + 'px';

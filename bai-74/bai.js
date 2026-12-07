@@ -1,6 +1,6 @@
 /* Bài 74 · Quà của bố — chỉ có dữ liệu; trò chơi ở chung/mau/bo-doc.js, tranh ở chung/tranh.js
    Sửa so với slide: slide không có chữ bài thơ Lên Tám, dùng bài thơ ở Bài 71; từ khởi động "bố" đổi thành "hải đăng" (có trong bài, dễ vẽ);
-   đáp án chọn ý do Trâu Con soạn theo bài; tranh không vẽ lá cờ (giữ nguyên câu chữ trong bài đọc). */
+   đáp án chọn ý do Trâu Con soạn theo bài; 07-12-2026 (CVCEC, bỏ lá cờ): bưu thiếp “có hình lá cờ đỏ sao vàng” → “có hình hòn đảo xanh giữa biển”. */
 const DOC = {
   y: 'Tình cảm gia đình và lòng biết ơn người chiến sĩ biển đảo.',
   khoi: [
@@ -17,7 +17,7 @@ const DOC = {
     { text: 'Bố em là bộ đội hải quân, công tác ở một hòn đảo xa. Mỗi ngày, bố cùng đồng đội quan sát biển trời và giữ gìn vùng biển của Tổ quốc.',
       hoi: [{ q: 'Bố của bạn nhỏ làm công việc gì?', dung: 'Bố là bộ đội hải quân.', sai: ['Bố là kĩ sư.', 'Bố là thầy giáo.'] },
             { q: 'Bố công tác ở đâu?', dung: 'Ở một hòn đảo xa.', sai: ['Ở trạm y tế xã.', 'Ở trường học.'] }] },
-    { text: 'Một hôm, em nhận được thư bố. Trong thư, bố kể về ngọn hải đăng, sóng biển và những ca gác đêm. Bố còn gửi tặng em một tấm bưu thiếp có hình lá cờ đỏ sao vàng.',
+    { text: 'Một hôm, em nhận được thư bố. Trong thư, bố kể về ngọn hải đăng, sóng biển và những ca gác đêm. Bố còn gửi tặng em một tấm bưu thiếp có hình hòn đảo xanh giữa biển.',
       hoi: [{ q: 'Bố kể những gì trong thư?', dung: 'Ngọn hải đăng, sóng biển, những ca gác đêm.', sai: ['Vườn nho và con cáo.', 'Trường học và bạn bè.'] },
             { q: 'Bố gửi tặng em món quà nào?', dung: 'Một tấm bưu thiếp.', sai: ['Một con búp bê.', 'Một hộp bút màu.'] }] },
     { text: 'Em nâng niu món quà và đọc thư nhiều lần. Em hiểu rằng món quà quý nhất là tình yêu của bố và lời nhắn: chăm ngoan, học tốt, biết giúp đỡ mẹ.',

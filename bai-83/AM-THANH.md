@@ -9,9 +9,9 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **948 đoạn**.
+Tổng cộng: **956 đoạn**.
 
-## Lời thoại (47)
+## Lời thoại (55)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -29,8 +29,16 @@ Tổng cộng: **948 đoạn**.
 | `loi-finish.mp3` | Hoan hô! Các bạn giỏi quá! | dùng chung |
 | `loi-listen.mp3` | Các bạn nghe nhé: | dùng chung |
 | `loi-all.mp3` | Các bạn tìm được hết rồi! | dùng chung |
-| `loi-tln-doc.mp3` | Mình đọc một câu, các bạn đọc câu tiếp theo nhé! | dùng chung |
-| `loi-tln-you.mp3` | Đến lượt các bạn! | dùng chung |
+| `loi-dcd-nghe.mp3` | Các bạn nghe cả khổ thơ trước nhé! | dùng chung |
+| `loi-dcd-ghi.mp3` | Bây giờ các bạn ghi âm, đọc cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-to.mp3` | Bây giờ các bạn tự đọc to cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-nghe-lai.mp3` | Các bạn nghe lại giọng mình nhé! | dùng chung |
+| `loi-dcd-nghe-doan.mp3` | Các bạn nghe cả đoạn văn trước nhé! | dùng chung |
+| `loi-dcd-ghi-doan.mp3` | Bây giờ các bạn ghi âm, đọc cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-to-doan.mp3` | Bây giờ các bạn tự đọc to cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-nghe-tu.mp3` | Các bạn nghe tất cả các từ trước nhé! | dùng chung |
+| `loi-dcd-ghi-tu.mp3` | Bây giờ các bạn ghi âm, đọc tất cả các từ nhé! | dùng chung |
+| `loi-dcd-to-tu.mp3` | Bây giờ các bạn tự đọc to tất cả các từ nhé! | dùng chung |
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
@@ -121,7 +129,7 @@ Tổng cộng: **948 đoạn**.
 | `tu-ddooif-nuis.mp3` | đồi núi | dùng chung |
 | `tu-con-thuyeenf.mp3` | con thuyền | dùng chung |
 | `tu-truwngs-gaf.mp3` | trứng gà | dùng chung |
-| `tu-las-cowf.mp3` | lá cờ | dùng chung |
+| `tu-cais-troongs.mp3` | cái trống | dùng chung |
 | `tu-gioox-toor.mp3` | giỗ tổ |  |
 | `tu-toor-tieen.mp3` | tổ tiên | dùng chung |
 | `tu-vua-hungf.mp3` | vua Hùng |  |
@@ -182,6 +190,7 @@ Tổng cộng: **948 đoạn**.
 | `tu-hoof-cas.mp3` | hồ cá | dùng chung |
 | `tu-cas-hoos.mp3` | cá hố | dùng chung |
 | `tu-his-his.mp3` | hí hí | dùng chung |
+| `tu-las-cowf.mp3` | lá cờ | dùng chung |
 | `tu-loj.mp3` | lọ | dùng chung |
 | `tu-mif-ys.mp3` | mì Ý | dùng chung |
 | `tu-mej-bees-bes.mp3` | mẹ bế bé | dùng chung |
@@ -875,7 +884,6 @@ Tổng cộng: **948 đoạn**.
 | `tu-gaaps-giaays.mp3` | gấp giấy | dùng chung |
 | `tu-coongr-truwowngf.mp3` | cổng trường | dùng chung |
 | `tu-saan-truwowngf.mp3` | sân trường | dùng chung |
-| `tu-cais-troongs.mp3` | cái trống | dùng chung |
 | `tu-banj-bef.mp3` | bạn bè | dùng chung |
 | `tu-ngooi-nhaf.mp3` | ngôi nhà | dùng chung |
 | `tu-caay-chooir.mp3` | cây chổi | dùng chung |
@@ -930,7 +938,7 @@ Tổng cộng: **948 đoạn**.
 | `cau-banj-bef.mp3` | Bạn bè. | dùng chung |
 | `cau-khoong-chaan-maf-luwowts-treen-soong-chowr-nguwowif-chowr-cas-xuooi-dongf-ra-khowi.mp3` | Không chân mà lướt trên sông, Chở người, chở cá xuôi dòng ra khơi |  |
 | `cau-tronf-tronf-vor-trawngs-mongr-manh-gaf-mej-aaps-ur-thanhf-baayf-gaf-con.mp3` | Tròn tròn, vỏ trắng mỏng manh, Gà mẹ ấp ủ thành bầy gà con |  |
-| `cau-gios-thooir-bay-phaaps-phowis-treen-cootj-cao-giuwax-saan-mooix-sangs-thuws-hai-ddeens-car-truwowngf-dduwngs-nghieem-chaof.mp3` | Gió thổi bay phấp phới, Trên cột cao giữa sân, Mỗi sáng thứ hai đến, Cả trường đứng nghiêm chào |  |
+| `cau-minhf-tronf-bungj-roongx-ai-ddanhs-thif-keeu-tungf-tungf-vang-xa-goij-em-ddeens-truwowngf.mp3` | Mình tròn, bụng rỗng, Ai đánh thì kêu, Tùng tùng vang xa, Gọi em đến trường |  |
 | `cau-ngayf-nhows-own-toor-tieen.mp3` | ngày nhớ ơn tổ tiên |  |
 | `cau-oong-baf-cha-oong-tuwf-xuwa.mp3` | ông bà, cha ông từ xưa | dùng chung |
 | `cau-nhuwngx-vij-vua-ddaauf-tieen-duwngj-nuwowcs.mp3` | những vị vua đầu tiên dựng nước |  |
