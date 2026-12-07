@@ -7,3 +7,13 @@
 .dcd-ghi-chu{margin:0; font-size:14px; font-weight:700; color:var(--ink-soft)}
 .dcd-sang{border-color:var(--straw)!important; background:var(--straw-soft)!important}
 .dcd-doc{border-color:var(--ok); background:var(--green)}
+/* Đọc thơ có micro (07-12-2026): tô xanh tiếng đúng, tô nhẹ tiếng sai/thiếu */
+.dcd-mic.dang-nghe{outline:3px solid var(--ttv-sai,#B5461A); outline-offset:2px}
+.dcd-tam{margin:0; min-height:1.4em; font-style:italic; color:var(--ink-soft)}
+.dcd-tam:empty{display:none}
+.dcd-nhan{display:inline-block; padding:2px 12px; border-radius:999px}
+.dcd-nhan.dung{color:var(--ttv-dung,#3B7A1F); background:var(--ttv-dung-nen,#E6F5DC)}
+.dcd-nhan.sai{color:var(--ttv-sai,#B5461A); background:var(--ttv-sai-nen,#FDE8DC)}
+.dcd-tieng{border-radius:6px; padding:0 1px; transition:background .15s}
+.dcd-tieng.dung{background:var(--ttv-dung-nen,#E6F5DC); color:var(--ttv-dung,#3B7A1F)}
+.dcd-tieng.sai,.dcd-tieng.thieu{background:var(--ttv-sai-nen,#FDE8DC); box-shadow:inset 0 -2px 0 var(--ttv-sai,#B5461A)}
