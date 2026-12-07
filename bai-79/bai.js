@@ -1,6 +1,6 @@
 /* Bài 79 · Em về ngôi trường em — chỉ có dữ liệu; trò chơi ở chung/mau/bo-doc.js, tranh ở chung/tranh.js
    Sửa so với slide: slide không có chữ bài thơ Lên Tám, dùng bài thơ ở Bài 71; từ khởi động "lá cờ" đổi thành "cái trống" (tranh không vẽ cờ,
-   giữ nguyên câu chữ trong bài đọc); đáp án chọn ý do Trâu Con soạn theo bài. */
+   giữ nguyên câu chữ trong bài đọc; 07-12-2026 CVCEC bỏ lá cờ: câu “Lá cờ đỏ bay trên nền trời xanh.” → “Ông mặt trời đỏ hồng mỉm cười trên nền trời xanh.”); đáp án chọn ý do Trâu Con soạn theo bài. */
 const DOC = {
   y: 'Niềm vui học tập và tình yêu mái trường.',
   khoi: [
@@ -14,7 +14,7 @@ const DOC = {
     ['hàng cây', 'nhiều cây trồng thành hàng'], ['chào đón', 'vui vẻ đón người đến'], ['gắn bó', 'có tình cảm sâu đậm'], ['tự hào', 'vui và quý trọng']],
   tuKho: ['rợp bóng', 'nhộn nhịp', 'vang lên', 'thân quen', 'chào đón', 'gắn bó'],
   doan: [
-    { text: 'Sáng đầu tuần, em bước qua cổng trường trong tiếng chim ríu rít. Lá cờ đỏ bay trên nền trời xanh. Sân trường rợp bóng cây và nhộn nhịp tiếng bạn bè chào nhau.',
+    { text: 'Sáng đầu tuần, em bước qua cổng trường trong tiếng chim ríu rít. Ông mặt trời đỏ hồng mỉm cười trên nền trời xanh. Sân trường rợp bóng cây và nhộn nhịp tiếng bạn bè chào nhau.',
       hoi: [{ q: 'Bạn nhỏ bước qua cổng trường lúc nào?', dung: 'Sáng đầu tuần.', sai: ['Buổi tối.', 'Chiều chủ nhật.'] },
             { q: 'Sân trường thế nào?', dung: 'Rợp bóng cây và nhộn nhịp.', sai: ['Vắng vẻ, không có ai.', 'Đầy nước mưa.'] }] },
     { text: 'Lớp học của em có cửa sổ nhìn ra vườn hoa. Trên bảng, cô đã viết lời chào. Tiếng trống vang lên, chúng em ngồi ngay ngắn và bắt đầu bài học mới.',

@@ -9,9 +9,9 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **590 đoạn**.
+Tổng cộng: **599 đoạn**.
 
-## Lời thoại (46)
+## Lời thoại (54)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -28,8 +28,16 @@ Tổng cộng: **590 đoạn**.
 | `loi-finish.mp3` | Hoan hô! Các bạn giỏi quá! | dùng chung |
 | `loi-listen.mp3` | Các bạn nghe nhé: | dùng chung |
 | `loi-all.mp3` | Các bạn tìm được hết rồi! | dùng chung |
-| `loi-tln-doc.mp3` | Mình đọc một câu, các bạn đọc câu tiếp theo nhé! | dùng chung |
-| `loi-tln-you.mp3` | Đến lượt các bạn! | dùng chung |
+| `loi-dcd-nghe.mp3` | Các bạn nghe cả khổ thơ trước nhé! | dùng chung |
+| `loi-dcd-ghi.mp3` | Bây giờ các bạn ghi âm, đọc cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-to.mp3` | Bây giờ các bạn tự đọc to cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-nghe-lai.mp3` | Các bạn nghe lại giọng mình nhé! | dùng chung |
+| `loi-dcd-nghe-doan.mp3` | Các bạn nghe cả đoạn văn trước nhé! | dùng chung |
+| `loi-dcd-ghi-doan.mp3` | Bây giờ các bạn ghi âm, đọc cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-to-doan.mp3` | Bây giờ các bạn tự đọc to cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-nghe-tu.mp3` | Các bạn nghe tất cả các từ trước nhé! | dùng chung |
+| `loi-dcd-ghi-tu.mp3` | Bây giờ các bạn ghi âm, đọc tất cả các từ nhé! | dùng chung |
+| `loi-dcd-to-tu.mp3` | Bây giờ các bạn tự đọc to tất cả các từ nhé! | dùng chung |
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
@@ -112,7 +120,7 @@ Tổng cộng: **590 đoạn**.
 | `ghep-th.mp3` | thờ | dùng chung |
 | `ghep-tr.mp3` | trờ | dùng chung |
 
-## Tiếng và từ (415)
+## Tiếng và từ (416)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -141,7 +149,7 @@ Tổng cộng: **590 đoạn**.
 | `tu-con-muwcj.mp3` | con mực | dùng chung |
 | `tu-baix-cats.mp3` | bãi cát | dùng chung |
 | `tu-quar-mits.mp3` | quả mít | dùng chung |
-| `tu-cootj-cowf.mp3` | cột cờ |  |
+| `tu-cootj-ddenf.mp3` | cột đèn |  |
 | `tu-vowts-cas.mp3` | vớt cá |  |
 | `tu-muwts-teets.mp3` | mứt Tết |  |
 | `tu-rius-rits.mp3` | ríu rít | dùng chung |
@@ -161,9 +169,10 @@ Tổng cộng: **590 đoạn**.
 | `tu-too.mp3` | tô | dùng chung |
 | `tu-boos.mp3` | bố | dùng chung |
 | `tu-treo.mp3` | treo | dùng chung |
-| `tu-cowf.mp3` | cờ | dùng chung |
+| `tu-ddenf.mp3` | đèn | dùng chung |
 | `tu-bi-boo.mp3` | bi bô | dùng chung |
 | `tu-boos-bees-bes.mp3` | bố bế bé | dùng chung |
+| `tu-cowf.mp3` | cờ | dùng chung |
 | `tu-ba-ba.mp3` | ba ba | dùng chung |
 | `tu-bees-bes.mp3` | bế bé | dùng chung |
 | `tu-baf-ba.mp3` | bà ba | dùng chung |
@@ -562,14 +571,14 @@ Tổng cộng: **590 đoạn**.
 |---|---|---|
 | `cau-nguwowif-lamf-ddoof-bawngf-goox.mp3` | người làm đồ bằng gỗ |  |
 | `cau-choox-cos-nhieeuf-cats-been-bowf.mp3` | chỗ có nhiều cát bên bờ |  |
-| `cau-cootj-cao-ddeer-treo-cowf.mp3` | cột cao để treo cờ |  |
+| `cau-cootj-cao-ddeer-treo-ddenf.mp3` | cột cao để treo đèn |  |
 | `cau-laays-cas-leen-khoir-nuwowcs.mp3` | lấy cá lên khỏi nước |  |
 | `cau-ddoof-ngotj-awn-vaof-ngayf-teets.mp3` | đồ ngọt ăn vào ngày Tết |  |
 | `cau-tieengs-chim-keeu-vui-lieen-tucj.mp3` | tiếng chim kêu vui, liên tục |  |
 | `cau-dden-vaf-sangs.mp3` | đen và sáng |  |
 | `cau-caau-nois-mong-ddieeuf-toots-cho-nguwowif-khacs.mp3` | câu nói mong điều tốt cho người khác | dùng chung |
 | `cau-ngayf-teets-car-nhaf-daayj-sowms.mp3` | Ngày Tết, cả nhà dậy sớm. |  |
-| `cau-boos-treo-cowf-leen-cootj-owr-saan.mp3` | Bố treo cờ lên cột ở sân. |  |
+| `cau-boos-treo-ddenf-leen-cootj-owr-saan.mp3` | Bố treo đèn lên cột ở sân. |  |
 | `cau-mej-bayf-muwts-teets-vaf-hoa-cucs.mp3` | Mẹ bày mứt Tết và hoa cúc. |  |
 | `cau-bes-taam-caamf-buts-muwcj-ghi-lowif-chucs-teets.mp3` | Bé Tâm cầm bút mực ghi lời chúc Tết. |  |
 | `cau-owr-sau-nhaf-chim-hots-rius-rits-treen-caay-mits.mp3` | Ở sau nhà, chim hót ríu rít trên cây mít. |  |
@@ -578,7 +587,7 @@ Tổng cộng: **590 đoạn**.
 | `cau-car-nhaf-daayj-sowms.mp3` | Cả nhà dậy sớm. |  |
 | `cau-car-nhaf-ngur-daayj-treex.mp3` | Cả nhà ngủ dậy trễ. |  |
 | `cau-car-nhaf-ddi-vowts-cas.mp3` | Cả nhà đi vớt cá. |  |
-| `cau-boos-treo-cowf-owr-ddaau.mp3` | Bố treo cờ ở đâu? |  |
+| `cau-boos-treo-ddenf-owr-ddaau.mp3` | Bố treo đèn ở đâu? |  |
 | `cau-leen-cootj-owr-saan.mp3` | Lên cột ở sân. |  |
 | `cau-leen-caay-mits.mp3` | Lên cây mít. |  |
 | `cau-owr-baix-cats.mp3` | Ở bãi cát. |  |
@@ -592,7 +601,7 @@ Tổng cộng: **590 đoạn**.
 | `cau-teen-con-cocs.mp3` | Tên con cóc. |  |
 | `cau-chim-hots-owr-ddaau.mp3` | Chim hót ở đâu? |  |
 | `cau-treen-caay-mits.mp3` | Trên cây mít. |  |
-| `cau-treen-cootj-cowf.mp3` | Trên cột cờ. |  |
+| `cau-treen-cootj-ddenf.mp3` | Trên cột đèn. |  |
 | `cau-treen-baix-cats.mp3` | Trên bãi cát. |  |
 | `cau-vif-sao-ai-naays-ddeeuf-vui.mp3` | Vì sao ai nấy đều vui? |  |
 | `cau-vif-teets-ddax-veef.mp3` | Vì Tết đã về. |  |
@@ -614,9 +623,9 @@ Tổng cộng: **590 đoạn**.
 | `cau-thowj-moocj-lamf-cais-banf.mp3` | Thợ mộc làm cái bàn. |  |
 | `cau-mej-lamf-muwts.mp3` | Mẹ làm mứt. |  |
 | `cau-bes-too-nets-chuwx.mp3` | Bé tô nét chữ. |  |
-| `cau-boos-treo-cowf.mp3` | Bố treo cờ. |  |
+| `cau-boos-treo-ddenf.mp3` | Bố treo đèn. |  |
 | `cau-con-cocs-ngooif-been-goocs-caay.mp3` | Con cóc ngồi bên gốc cây. |  |
-| `cau-las-cowf-bay-treen-cootj-cao.mp3` | Lá cờ bay trên cột cao. |  |
+| `cau-ddenf-treo-treen-cootj-cao.mp3` | Đèn treo trên cột cao. |  |
 | `cau-ngayf-teets-mej-lamf-muwts.mp3` | Ngày Tết, mẹ làm mứt. |  |
 | `cau-bes-too-nets-chuwx-bawngf-buts-muwcj.mp3` | Bé tô nét chữ bằng bút mực. |  |
 | `cau-ddooi-mawts-bes-dden-lays.mp3` | Đôi mắt bé đen láy. |  |

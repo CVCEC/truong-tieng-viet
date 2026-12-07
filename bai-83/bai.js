@@ -3,7 +3,7 @@
    “Dù ai đi ngược về xuôi…”, Lạc Long Quân – Âu Cơ, bánh chưng bánh giầy. Thơ mở đầu: Lên Tám (Tản Đà). */
 const DOC = {
   y: 'Uống nước nhớ nguồn, nhớ ơn tổ tiên.',
-  khoi: [{ tu: 'bánh chưng' }, { tu: 'đồi núi' }, { tu: 'con thuyền', do: 'Không chân mà lướt trên sông / Chở người, chở cá xuôi dòng ra khơi' }, { tu: 'trứng gà', do: 'Tròn tròn, vỏ trắng mỏng manh / Gà mẹ ấp ủ thành bầy gà con' }, { tu: 'lá cờ', do: 'Gió thổi bay phấp phới / Trên cột cao giữa sân / Mỗi sáng thứ hai đến / Cả trường đứng nghiêm chào' }],
+  khoi: [{ tu: 'bánh chưng' }, { tu: 'đồi núi' }, { tu: 'con thuyền', do: 'Không chân mà lướt trên sông / Chở người, chở cá xuôi dòng ra khơi' }, { tu: 'trứng gà', do: 'Tròn tròn, vỏ trắng mỏng manh / Gà mẹ ấp ủ thành bầy gà con' }, { tu: 'cái trống', do: 'Mình tròn, bụng rỗng / Ai đánh thì kêu / Tùng tùng vang xa / Gọi em đến trường' }],
   tuMoi: [['giỗ tổ', 'ngày nhớ ơn tổ tiên'], ['tổ tiên', 'ông bà, cha ông từ xưa'], ['vua Hùng', 'những vị vua đầu tiên dựng nước'], ['dựng nước', 'lập nên đất nước'],
     ['đền', 'nơi thờ cúng người có công'], ['đồng bào', 'người cùng một nước, cùng một nhà'], ['nguồn cội', 'nơi mình sinh ra từ xưa'], ['dâng hương', 'thắp hương để tỏ lòng nhớ ơn']],
   tuKho: ['giỗ tổ', 'tổ tiên', 'dựng nước', 'đồng bào', 'nguồn cội', 'dâng hương'],

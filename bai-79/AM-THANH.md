@@ -9,9 +9,9 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **940 đoạn**.
+Tổng cộng: **948 đoạn**.
 
-## Lời thoại (50)
+## Lời thoại (58)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -29,8 +29,16 @@ Tổng cộng: **940 đoạn**.
 | `loi-finish.mp3` | Hoan hô! Các bạn giỏi quá! | dùng chung |
 | `loi-listen.mp3` | Các bạn nghe nhé: | dùng chung |
 | `loi-all.mp3` | Các bạn tìm được hết rồi! | dùng chung |
-| `loi-tln-doc.mp3` | Mình đọc một câu, các bạn đọc câu tiếp theo nhé! | dùng chung |
-| `loi-tln-you.mp3` | Đến lượt các bạn! | dùng chung |
+| `loi-dcd-nghe.mp3` | Các bạn nghe cả khổ thơ trước nhé! | dùng chung |
+| `loi-dcd-ghi.mp3` | Bây giờ các bạn ghi âm, đọc cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-to.mp3` | Bây giờ các bạn tự đọc to cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-nghe-lai.mp3` | Các bạn nghe lại giọng mình nhé! | dùng chung |
+| `loi-dcd-nghe-doan.mp3` | Các bạn nghe cả đoạn văn trước nhé! | dùng chung |
+| `loi-dcd-ghi-doan.mp3` | Bây giờ các bạn ghi âm, đọc cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-to-doan.mp3` | Bây giờ các bạn tự đọc to cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-nghe-tu.mp3` | Các bạn nghe tất cả các từ trước nhé! | dùng chung |
+| `loi-dcd-ghi-tu.mp3` | Bây giờ các bạn ghi âm, đọc tất cả các từ nhé! | dùng chung |
+| `loi-dcd-to-tu.mp3` | Bây giờ các bạn tự đọc to tất cả các từ nhé! | dùng chung |
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
@@ -932,7 +940,7 @@ Tổng cộng: **940 đoạn**.
 | `cau-cos-tinhf-camr-saau-ddaamj.mp3` | có tình cảm sâu đậm |  |
 | `cau-vui-vaf-quys-trongj.mp3` | vui và quý trọng |  |
 | `cau-sangs-ddaauf-tuaanf-em-buwowcs-qua-coongr-truwowngf-trong-tieengs-chim-rius-rits.mp3` | Sáng đầu tuần, em bước qua cổng trường trong tiếng chim ríu rít. |  |
-| `cau-las-cowf-ddor-bay-treen-neenf-trowif-xanh.mp3` | Lá cờ đỏ bay trên nền trời xanh. |  |
+| `cau-oong-mawtj-trowif-ddor-hoongf-mimr-cuwowif-treen-neenf-trowif-xanh.mp3` | Ông mặt trời đỏ hồng mỉm cười trên nền trời xanh. |  |
 | `cau-saan-truwowngf-rowpj-bongs-caay-vaf-nhoonj-nhipj-tieengs-banj-bef-chaof-nhau.mp3` | Sân trường rợp bóng cây và nhộn nhịp tiếng bạn bè chào nhau. |  |
 | `cau-lowps-hocj-cuar-em-cos-cuwar-soor-nhinf-ra-vuwownf-hoa.mp3` | Lớp học của em có cửa sổ nhìn ra vườn hoa. |  |
 | `cau-treen-bangr-coo-ddax-vieets-lowif-chaof.mp3` | Trên bảng, cô đã viết lời chào. |  |
