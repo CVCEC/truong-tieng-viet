@@ -9,9 +9,9 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **196 đoạn**.
+Tổng cộng: **205 đoạn**.
 
-## Lời thoại (57)
+## Lời thoại (66)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -29,8 +29,17 @@ Tổng cộng: **196 đoạn**.
 | `loi-finish.mp3` | Hoan hô! Các bạn giỏi quá! | dùng chung |
 | `loi-listen.mp3` | Các bạn nghe nhé: | dùng chung |
 | `loi-all.mp3` | Các bạn tìm được hết rồi! | dùng chung |
-| `loi-tln-doc.mp3` | Mình đọc một câu, các bạn đọc câu tiếp theo nhé! | dùng chung |
-| `loi-tln-you.mp3` | Đến lượt các bạn! | dùng chung |
+| `loi-dcd-nghe.mp3` | Các bạn nghe cả khổ thơ trước nhé! | dùng chung |
+| `loi-dcd-ghi.mp3` | Bây giờ các bạn ghi âm, đọc cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-to.mp3` | Bây giờ các bạn tự đọc to cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-nghe-lai.mp3` | Các bạn nghe lại giọng mình nhé! | dùng chung |
+| `loi-dcd-mic.mp3` | Bây giờ các bạn bấm nút micro, đọc cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-nghe-doan.mp3` | Các bạn nghe cả đoạn văn trước nhé! | dùng chung |
+| `loi-dcd-ghi-doan.mp3` | Bây giờ các bạn ghi âm, đọc cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-to-doan.mp3` | Bây giờ các bạn tự đọc to cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-nghe-tu.mp3` | Các bạn nghe tất cả các từ trước nhé! | dùng chung |
+| `loi-dcd-ghi-tu.mp3` | Bây giờ các bạn ghi âm, đọc tất cả các từ nhé! | dùng chung |
+| `loi-dcd-to-tu.mp3` | Bây giờ các bạn tự đọc to tất cả các từ nhé! | dùng chung |
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
@@ -133,11 +142,11 @@ Tổng cộng: **196 đoạn**.
 | `tu-boos-bees-bes.mp3` | bố bế bé | dùng chung |
 | `tu-cas.mp3` | cá | dùng chung |
 | `tu-cas-cowf.mp3` | cá cờ | dùng chung |
-| `tu-cowf.mp3` | cờ | dùng chung |
+| `tu-cor.mp3` | cỏ | dùng chung |
+| `tu-bos-cor.mp3` | bó cỏ | dùng chung |
 | `tu-ba-ba.mp3` | ba ba | dùng chung |
 | `tu-bees-bes.mp3` | bế bé | dùng chung |
 | `tu-baf-ba.mp3` | bà ba | dùng chung |
-| `tu-bos-cor.mp3` | bó cỏ | dùng chung |
 | `tu-beer-cas.mp3` | bể cá | dùng chung |
 | `tu-ba.mp3` | ba | dùng chung |
 | `tu-bas.mp3` | bá |  |
@@ -175,11 +184,11 @@ Tổng cộng: **196 đoạn**.
 | `tu-co.mp3` | co |  |
 | `tu-cos.mp3` | có | dùng chung |
 | `tu-cof.mp3` | cò |  |
-| `tu-cor.mp3` | cỏ | dùng chung |
 | `tu-cox.mp3` | cõ |  |
 | `tu-coj.mp3` | cọ | dùng chung |
 | `tu-cow.mp3` | cơ | dùng chung |
 | `tu-cows.mp3` | cớ |  |
+| `tu-cowf.mp3` | cờ | dùng chung |
 | `tu-cowr.mp3` | cở |  |
 | `tu-cowx.mp3` | cỡ |  |
 | `tu-cowj.mp3` | cợ |  |
@@ -240,7 +249,7 @@ Tổng cộng: **196 đoạn**.
 | `cau-hocj-qua-loa-cho-xong.mp3` | Học qua loa cho xong. | dùng chung |
 | `cau-baf-ba-bees-bes-bi.mp3` | Bà Ba bế bé Bi. |  |
 | `cau-bof-bee-cos-ba-bos-cor.mp3` | Bò bê có ba bó cỏ. |  |
-| `cau-bes-cos-cowf-cos-car-bi.mp3` | Bé có cờ, có cả bi. |  |
+| `cau-bes-cos-cas-cos-car-bi.mp3` | Bé có cá, có cả bi. |  |
 
 ---
 
