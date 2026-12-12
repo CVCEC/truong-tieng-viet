@@ -35,7 +35,7 @@ const DOC = {
     { cau: 'Bà có áo ___.', dung: 'đỏ', sai: ['bộ', 'cá'] },
     { cau: 'Bé ăn ___.', dung: 'cá', sai: ['ghế', 'tre'] },
     { cau: 'Ba và bé đi ___.', dung: 'bộ', sai: ['đỏ', 'thỏ'] },
-    { cau: 'Gió thổi lá ___ xào xạc.', dung: 'tre', sai: ['khế', 'cờ'] },
+    { cau: 'Gió thổi lá ___ xào xạc.', dung: 'tre', sai: ['khế', 'cá'] },
     { cau: 'Bà để bó ___ ở trên bàn.', dung: 'hoa', sai: ['dê', 'ngô'] }
   ],
   to: ['bà', 'cá', 'nhà'],

@@ -2,7 +2,7 @@
    THƯ VIỆN TRANH DÙNG CHUNG cho các bài dạy âm và vần (Bài 3–70)
    TRANH['từ'] hoặc TRANH['Câu.'] = hình SVG (khung 100 × 100). Bài sau gặp lại từ cũ thì dùng lại tranh cũ.
    Mỗi tranh chỉ vẽ đúng sự vật; không có chữ trong tranh để các bạn phải tự đọc.
-   Không vẽ quốc kỳ hay biểu tượng chính trị nào (lá cờ là cờ đuôi nheo trang trí).
+   Không vẽ quốc kỳ, lá cờ hay biểu tượng chính trị nào (CVCEC bỏ hình và chữ về lá cờ ở mọi góc học, 07-12-2026).
    ===================================================================== */
 const TRANH = (() => {
   const G = '#DCCFBC';                                      // vạch đất
@@ -46,8 +46,6 @@ const TRANH = (() => {
     `<circle cx="50" cy="48" r="17" fill="${SKIN}"/><path d="M33 46 C30 28 70 28 67 46 C62 36 40 34 33 46 Z" fill="${HAIR}"/>${eyes(44, 56, 49, 2.4)}<path d="M45 57 q5 4 10 0" stroke-width="2.4"/>${cheeks(39, 61, 55)}`;
 
   /* --- Đồ vật, con vật --- */
-  const PENNANT = (fill = '#D9473A', stripe = '#F2C14E') => `<path d="M0 0 L46 14 L0 28 Z" fill="${fill}"/><path d="M0 9 L30 14 L0 19" stroke="${stripe}" stroke-width="3"/>`;
-  const FLAG = `${ground()}<ellipse cx="30" cy="92" rx="12" ry="3.5" fill="${G}" stroke="none"/><path d="M30 92 V12" stroke="#8C5A32" stroke-width="4"/><circle cx="30" cy="10" r="4" fill="#DDAA55"/>` + at(32, 16, 1.15, PENNANT());
   const BETTA = `<path d="M58 50 C70 22 98 24 94 50 C98 76 70 78 58 50 Z" fill="#D9473A"/><path d="M66 38 C76 40 84 44 90 50 M66 62 C76 60 84 56 90 50 M64 50 H92" stroke="#A8322A" stroke-width="1.8"/>` +
     `<path d="M30 40 C30 26 50 22 60 41 Z" fill="#5B8FC9"/><path d="M34 39 L42 28 M44 39 L50 28" stroke="#3F6FA6" stroke-width="1.6"/><path d="M32 60 C34 76 52 78 60 59 Z" fill="#5B8FC9"/><path d="M38 61 L42 72 M48 61 L50 72" stroke="#3F6FA6" stroke-width="1.6"/>` +
     `<ellipse cx="40" cy="50" rx="25" ry="13" fill="#E86A4F"/><path d="M44 42 q4 8 0 16 M52 42 q4 8 0 16" stroke="#C24E36" stroke-width="1.8"/>` +
@@ -91,14 +89,12 @@ const TRANH = (() => {
     'bố bế bé': SV(HOLD('bo')),
     'bế bé': SV(HOLD('bo')),
     'cá cờ': SV(BETTA),
-    'cờ': SV(FLAG),
     'ba ba': SV(TURTLE),
     'bà ba': SV(AO_BA_BA),
     'bó cỏ': SV(`${ground()}${at(50, 92, 1.15, GRASS())}`),
     'bể cá': SV(TANK),
     'Bà Ba bế bé Bi.': SV(HOLD('ba')),
     'Bò bê có ba bó cỏ.': SV(`${ground(94)}${at(30, 30, 0.7, COW())}${at(-2, 49, 0.5, COW('#D7B48E', '#B9895E'))}${at(8, 96, 0.3, GRASS())}${at(88, 96, 0.36, GRASS())}${at(97, 97, 0.3, GRASS())}`),
-    'Bé có cờ, có cả bi.': SV(`${ground(96)}${at(-6, 10, 0.9, KID())}<path d="M58 82 L66 24" stroke="#8C5A32" stroke-width="3.5"/>${at(66, 26, 0.66, PENNANT())}<path d="M54 84 C58 80 64 82 62 88 C58 90 54 88 54 84 Z" fill="${HAND}"/>${at(74, 90, 1, MARBLES)}`)
   };
   /* ---------- Bài 4–7 ---------- */
   const WATER = (y = 70) => `<path d="M0 ${y} H100 V100 H0 Z" fill="#A9D3E4" stroke="none"/><path d="M8 ${y + 8} q6 -4 12 0 M40 ${y + 14} q6 -4 12 0 M72 ${y + 7} q6 -4 12 0" stroke="#5B8FC9" stroke-width="2"/>`;
@@ -139,6 +135,8 @@ const TRANH = (() => {
   const CUSTARD = `<path d="M50 20 v-8" stroke="#6E8F3A" stroke-width="3"/><circle cx="50" cy="54" r="34" fill="#9BC46A"/>${[[38, 36], [54, 32], [68, 42], [30, 52], [46, 50], [62, 56], [74, 62], [36, 68], [52, 70], [64, 76], [24, 66]].map(([x, y]) => `<path d="M${x - 6} ${y} q6 -7 12 0 q-6 7 -12 0 Z" fill="#7DA44A" stroke="#5E8A38" stroke-width="1.6"/>`).join('')}`;
 
   Object.assign(T, {
+    /* Bài 3 (từ 12-12-2026 thay câu "Bé có cờ, có cả bi."; đặt ở đây vì cần JAR, FISH) */
+    'Bé có cá, có cả bi.': SV(`${ground(96)}${at(-14, 14, 0.86, KID())}${at(57, 46, 0.5, JAR('#DCEFF5', at(22, 42, 0.58, FISH('#F2903A', '#E86A4F'))))}${at(50, 90, 1, MARBLES)}`),
     /* Bài 4 · d, đ */
     'da dẻ': SV(BABBLE.replace(/<ellipse cx="42" cy="66"[^>]*\/>/, '<path d="M36 65 q6 5 12 0" stroke-width="2.6"/>').replace(/<path d="M66 18 H92[\s\S]*$/, '') + `<ellipse cx="28" cy="62" rx="7" ry="4.5" fill="#F28B86" stroke="none"/><ellipse cx="56" cy="62" rx="7" ry="4.5" fill="#F28B86" stroke="none"/><path d="M76 30 l3 -8 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 Z M64 18 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 Z" fill="#F2C14E" stroke="none"/>`),
     'dì Ba': SV(`${ground(96)}${ADULT('di')}<path d="M68 70 L82 44" stroke="#6FAE4F" stroke-width="10"/><circle cx="84" cy="40" r="6" fill="${HAND}"/>`),
@@ -175,7 +173,6 @@ const TRANH = (() => {
     'Bố bế bé đi bộ ở bờ hồ.': SV(`${LAKE}${at(46, 4, 0.45, TREE)}${BANK}${at(4, 30, 0.66, strip(SV(HOLD('bo'))).replace(ground(96), ''))}`),
 
     /* Bài 6 · l, m */
-    'lá cờ': SV(FLAG),
     'lọ': SV(JAR('#9FC7D8')),
     'mì Ý': SV(`<ellipse cx="50" cy="66" rx="44" ry="18" fill="#FFFCF6"/><ellipse cx="50" cy="62" rx="30" ry="11" stroke="#DCCFBC" stroke-width="2"/><path d="M26 60 C30 40 70 40 74 60 Z" fill="#F2D27A"/><path d="M30 56 q6 -8 12 0 q6 -8 12 0 q6 -8 12 0 M34 50 q6 -6 12 0 q6 -6 12 0" stroke="#D9A94A" stroke-width="2"/><circle cx="42" cy="48" r="5" fill="#D9473A"/><circle cx="58" cy="50" r="5" fill="#D9473A"/><circle cx="50" cy="42" r="2.5" fill="#6FAE4F" stroke="none"/><path d="M76 20 L60 52 M84 24 L64 54" stroke="#A39588" stroke-width="3"/>`),
     'mẹ bế bé': SV(HOLD('me')),
@@ -267,6 +264,8 @@ const TRANH = (() => {
   const re = (svg, from, to) => svg.split(from).join(to);
 
   Object.assign(T, {
+    /* Bài 6 (từ 12-12-2026 thay "lá cờ"; đặt ở đây vì cần LEAF) */
+    'lá': SV(`${ground(92)}${at(16, 66, 2, LEAF(0, 0, -14, '#7DB25A'))}`),
     /* Bài 8 · s, t */
     'lá sả': SV(`${ground(94)}${SA}`),
     'su su': SV(`${SUSU(40, 56, 1)}${SUSU(76, 66, 0.6)}`),

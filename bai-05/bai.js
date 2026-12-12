@@ -23,7 +23,7 @@ const AM = {
   cau: ['Cô Ba có kệ đã cũ kĩ.', 'Bé bị ho, bà bế bé, bà dỗ bé.', 'Bố bế bé đi bộ ở bờ hồ.'],
   luat: { ten: 'c hay k?', chon: ['c', 'k'], nhac: 'am-luat-ck', muc: [
     { w: 'kì đà', dung: 'k' }, { w: 'cá hố', dung: 'c' }, { w: 'kẻ ô', dung: 'k' },
-    { w: 'cờ', dung: 'c' }, { w: 'kệ', dung: 'k' }, { w: 'cá cờ', dung: 'c' }] }
+    { w: 'cỏ', dung: 'c' }, { w: 'kệ', dung: 'k' }, { w: 'cá cờ', dung: 'c' }] }
 };
 
 amSetup();
