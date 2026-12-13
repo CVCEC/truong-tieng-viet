@@ -35,7 +35,7 @@ const THEO_AM = new Set(['l', 'd', 't', 'v', 'dv']);
 const TU = new Set(['w', 'm']);
 
 // Tệp đọc sai chờ thu lại (giong-ai/can-thu-lai.json): thêm cột thứ 5 (ghi chú) chỉ ở dòng đó
-// (robot giong_ai.py chỉ đọc 4 cột đầu và không ghi đè tệp có sẵn – thu tay đè tệp, xem thu-tay.md)
+// (robot giong_vieneu.py chỉ đọc 4 cột đầu; tệp có sẵn mà sổ giong-ai/vieneu.tsv chưa ghi thì không ghi đè – thu tay đè tệp, xem thu-tay.md)
 const THU_LAI = JSON.parse(readFileSync(join(ROOT, 'giong-ai/can-thu-lai.json'), 'utf8')).tep;
 const dong = ['tep\tchu\tnhom\tcach'], co = new Set(), chuyen = new Map();
 const viTri = ten => ['chung', ...dirs].map(d => `${d}/audio/${ten}`).filter(p => existsSync(join(ROOT, p)));

@@ -55,7 +55,7 @@ Bình duyệt: Bài 1 dạy cùng lúc 29 chữ cái, dấu thanh và các nét 
 - Các trò cũ `g2`–`g6` (Chuyến tàu chữ cái, Tìm bạn cho chữ, Chữ trốn ở đâu?, Xây nhà cho tiếng, Đội dấu cho chữ) giữ nguyên ở mục **"Chơi thêm (tuỳ chọn)"** (`GAME_THEM`): vẫn lưu sao trên máy, không gọi `TTV.ghiKetQua`. Mã trò cũ không đổi nên sao đã lưu vẫn hiện.
 - Lượt nghe – chạm không để hai chữ đọc gần giống nhau cùng một lượt (i/y; s/x và d/r ở giọng miền Bắc).
 - Tên chữ cái cho giọng máy lấy theo âm từ `TTV.giong.tenChuCai`; tệp `chung/audio/chu-*.mp3` vẫn được ưu tiên.
-- **q đọc là "quờ"** (CVCEC quyết 03-12-2026; bỏ ngoại lệ "quy"). Tệp cũ `chung/audio/chu-q.mp3` đọc "quy" nên `tools/build.mjs` không đưa vào `audio/manifest.json` (danh sách `giong-ai/can-thu-lai.json`; tệp vẫn giữ, không xoá): trang đọc "quờ" bằng giọng máy qua bộ mẫu cho tới khi có bản thu mới. `AM-THANH.md` và `giong-ai/can-doc.tsv` ghi "cần thu lại". Robot `tools/giong_ai.py` không ghi đè tệp đã có, nên phải thu tay đè lên tệp (xem `giong-ai/thu-tay.md`), rồi bỏ dòng trong `can-thu-lai.json`.
+- **q đọc là "quờ"** (CVCEC quyết 03-12-2026; bỏ ngoại lệ "quy"). Tệp cũ `chung/audio/chu-q.mp3` đọc "quy" nên `tools/build.mjs` không đưa vào `audio/manifest.json` (danh sách `giong-ai/can-thu-lai.json`; tệp vẫn giữ, không xoá): trang đọc "quờ" bằng giọng máy qua bộ mẫu cho tới khi có bản thu mới. `AM-THANH.md` và `giong-ai/can-doc.tsv` ghi "cần thu lại". Từ 13-12-2026 robot VieNeu (`tools/giong_vieneu.py`) tạo lại tệp này với chữ "quờ"; người nghe thấy đúng thì bỏ dòng trong `can-thu-lai.json` (xem `giong-ai/thu-tay.md`).
 
 ## Đợt F (03-12-2026): trò chính, Bài 2 chia chặng, Nghe – nói lại, Em làm được
 
@@ -159,7 +159,7 @@ Mọi trang (mục lục và từng bài) nạp bộ mẫu chung của trường
 `https://mau.cvcec.org/v1/cvcec-chung.css` và `https://mau.cvcec.org/v1/cvcec-chung.js`. Bộ mẫu chèn thanh các góc học (khi mở riêng, không chèn khi nằm trong khung của vietclass.cvcec.org) và dòng bản quyền. Màu, phông lấy từ biến `--ttv-*`; biến cũ trong `chung/giao-dien.css` (`--ink`, `--card`…) chỉ trỏ sang biến chung. Màu chức năng của trò chơi (nhóm âm, đúng/sai, tranh) vẫn giữ trong trang. Chữ cho bé tập đọc dùng Andika (`--ttv-phong-tap-doc`, quy định trong `chung/tap-doc.css`, ghép sau cùng).
 
 ### Ngoại lệ tạm thời: giọng máy cho lời Trâu Con
-Quy tắc chung của trường (CLAUDE.md, quy tắc 7) không dùng giọng máy của thiết bị. Kho này **tạm thời** giữ giọng máy làm dự phòng vì Trâu Con đọc là phần chính của bài và chưa có tệp ghi âm nào: trang ưu tiên tệp ghi âm trong `audio/manifest.json`, chưa có tệp thì mới dùng giọng tiếng Việt của máy, đọc qua bộ mẫu chung `TTV.giong.doc` (`chung/dong-co.js` không gọi speechSynthesis trực tiếp, theo quy tắc 7 mới). Không gỡ phần dự phòng này cho đến khi đủ tệp theo AM-THANH.md của mọi bài.
+Quy tắc chung của trường (CLAUDE.md, quy tắc 7) không dùng giọng máy của thiết bị. Kho này **tạm thời** giữ giọng máy làm dự phòng vì Trâu Con đọc là phần chính của bài và chưa đủ tệp ghi âm (từ 13-12-2026 robot `giong-ai/` tạo dần giọng tạm VieNeu-TTS cho khoảng 12.000 câu: Hải Đăng cho lời Trâu Con `loi-`, Ngọc Huyền cho chữ, vần, từ, câu; câu thơ giữ giọng cô Hà): trang ưu tiên tệp ghi âm trong `audio/manifest.json`, chưa có tệp thì mới dùng giọng tiếng Việt của máy, đọc qua bộ mẫu chung `TTV.giong.doc` (`chung/dong-co.js` không gọi speechSynthesis trực tiếp, theo quy tắc 7 mới). Không gỡ phần dự phòng này cho đến khi đủ tệp theo AM-THANH.md của mọi bài.
 
 ---
 

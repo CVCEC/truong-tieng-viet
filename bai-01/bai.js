@@ -626,8 +626,8 @@ const loiChu = (chon, dung) => {
   return null; // khác hẳn: "Các bạn nghe lại thật kỹ nhé!"
 };
 // Tên chữ cái đưa cho giọng máy theo âm qua bộ mẫu (TTV.giong.tenChuCai); tệp ghi âm chung/audio/chu-*.mp3 vẫn được ưu tiên.
-// q đọc "quờ" (CVCEC quyết 03-12-2026). Tệp cũ chung/audio/chu-q.mp3 đọc "quy" nên không vào manifest cho tới khi thu lại
-// (giong-ai/can-thu-lai.json), trang để giọng máy đọc "quờ" qua bộ mẫu.
+// q đọc "quờ" (CVCEC quyết 03-12-2026). Từ 13-12-2026 chung/audio/chu-q.mp3 là giọng VieNeu-TTS đọc "quờ"
+// (đã bỏ khỏi giong-ai/can-thu-lai.json nên lại vào manifest).
 document.addEventListener('DOMContentLoaded', () => {
   const g = window.TTV && window.TTV.giong; if (!g || !g.tenChuCai) return;
   [...NGUYEN_AM, ...PHU_AM_1, ...PHU_AM_2].forEach(l => { const t = g.tenChuCai(l); if (t) CLIPS['l:' + l] = t; });

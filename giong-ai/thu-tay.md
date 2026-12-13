@@ -1,26 +1,19 @@
 # Câu cần thu tay – Tiếng Việt cơ bản
 
-Robot giọng đọc AI không tạo được các câu dưới đây (Google chặn nhầm "an toàn" với từ một tiếng đứng riêng), nên đã ghi vào `bo.txt` để robot thôi gọi.
-Thu bằng giọng người thật (rõ, chậm, đúng thanh), lưu MP3 đúng đường dẫn ở cột "Tệp". Có tệp rồi thì xoá dòng tương ứng trong `bo.txt`.
-
-| Tệp | Câu cần đọc | Ghi chú |
-|---|---|---|
-| `chung/audio/tu-sen.mp3` | sen | từ (hoa sen) |
-| `chung/audio/tu-too.mp3` | tô | từ (cái tô) |
-| `chung/audio/tu-toom.mp3` | tôm | từ (con tôm) |
+Trước đây (robot Gemini) ba câu "sen", "tô", "tôm" bị chặn nhầm nên ghi ở `bo.txt`; sau đó robot đã tạo được nhưng đọc sai ("sinh", "Đô"). Từ 13-12-2026 đã bỏ ba dòng này khỏi `bo.txt` để robot VieNeu đọc lại. Câu nào cần thu bằng giọng người thật thì lưu MP3 đúng đường dẫn và xoá dòng của tệp trong `vieneu.tsv` (hoặc ghi vào `bo.txt`).
 
 ## Tệp cần thu lại (tệp cũ đọc sai)
 
-Robot không ghi đè tệp đã có, nên các tệp dưới đây phải thu tay đè lên (hoặc xoá tệp cũ khi CVCEC đồng ý để robot tạo lại). Danh sách máy đọc: `can-thu-lai.json` – tệp có tên trong đó không vào `audio/manifest.json`, trang tạm đọc bằng giọng máy. Thu xong thì xoá dòng trong `can-thu-lai.json`.
+Từ 13-12-2026 robot VieNeu tạo lại các tệp dưới đây theo chữ đúng (cột "Đọc đúng"); nghe thấy đúng thì xoá dòng trong `can-thu-lai.json`, hoặc thu tay đè lên. Danh sách máy đọc: `can-thu-lai.json` – tệp có tên trong đó không vào `audio/manifest.json`, trang tạm đọc bằng giọng máy. Thu xong thì xoá dòng trong `can-thu-lai.json`.
 
 | Tệp | Đọc đúng | Tệp cũ đọc | Ghi chú |
 |---|---|---|---|
 | `chung/audio/chu-q.mp3` | quờ | quy | CVCEC quyết 03-12-2026: chữ q đọc là "quờ" (tên chữ cái theo âm, như bờ, cờ) |
 
-## Câu thơ chờ cô Hà thu (không dùng giọng AI)
+## Câu thơ chờ cô Hà thu (không dùng giọng máy, kể cả VieNeu)
 
 Câu thơ "Lên Sáu", "Lên Tám" trong bài dùng giọng cô Hà, cắt từ bản ghi của Bài học cuộc sống (cuocsong.cvcec.org; nguồn từng tệp ghi ở `tho-co-ha.tsv`).
-Các câu dưới đây chưa có trong bản ghi (khổ cô Hà chưa thu), nên đã ghi vào `bo.txt` để robot không đọc thay. Khi có bản ghi mới thì cắt tệp đúng tên và xoá dòng trong `bo.txt`.
+Các câu dưới đây chưa có trong bản ghi (khổ cô Hà chưa thu), nên đã ghi vào `bo.txt` để robot không đọc thay (mọi tệp `tho-` còn nằm trong `giu-co-ha.txt`, robot VieNeu không tạo, không ghi đè). Khi có bản ghi mới thì cắt tệp đúng tên và xoá dòng trong `bo.txt`.
 
 | Tệp | Câu thơ | Bài |
 |---|---|---|

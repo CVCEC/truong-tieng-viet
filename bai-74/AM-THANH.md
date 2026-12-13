@@ -11,7 +11,7 @@ Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ 
 
 Tổng cộng: **923 đoạn**.
 
-## Lời thoại (58)
+## Lời thoại (59)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -33,6 +33,7 @@ Tổng cộng: **923 đoạn**.
 | `loi-dcd-ghi.mp3` | Bây giờ các bạn ghi âm, đọc cả khổ thơ nhé! | dùng chung |
 | `loi-dcd-to.mp3` | Bây giờ các bạn tự đọc to cả khổ thơ nhé! | dùng chung |
 | `loi-dcd-nghe-lai.mp3` | Các bạn nghe lại giọng mình nhé! | dùng chung |
+| `loi-dcd-mic.mp3` | Bây giờ các bạn bấm nút micro, đọc cả khổ thơ nhé! | dùng chung |
 | `loi-dcd-nghe-doan.mp3` | Các bạn nghe cả đoạn văn trước nhé! | dùng chung |
 | `loi-dcd-ghi-doan.mp3` | Bây giờ các bạn ghi âm, đọc cả đoạn văn nhé! | dùng chung |
 | `loi-dcd-to-doan.mp3` | Bây giờ các bạn tự đọc to cả đoạn văn nhé! | dùng chung |
@@ -98,7 +99,7 @@ Tổng cộng: **923 đoạn**.
 | `chu-oo.mp3` | ô | dùng chung |
 | `chu-ow.mp3` | ơ | dùng chung |
 | `chu-p.mp3` | pờ | dùng chung |
-| `chu-q.mp3` | quờ | dùng chung · cần thu lại (tệp cũ đọc “quy”) |
+| `chu-q.mp3` | quờ | dùng chung |
 | `chu-r.mp3` | rờ | dùng chung |
 | `chu-s.mp3` | sờ | dùng chung |
 | `chu-t.mp3` | tờ | dùng chung |
@@ -124,7 +125,7 @@ Tổng cộng: **923 đoạn**.
 | `ghep-th.mp3` | thờ | dùng chung |
 | `ghep-tr.mp3` | trờ | dùng chung |
 
-## Tiếng và từ (745)
+## Tiếng và từ (744)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -164,7 +165,6 @@ Tổng cộng: **923 đoạn**.
 | `tu-thuw-boos-nhieeuf-laanf.mp3` | thư bố nhiều lần |  |
 | `tu-bi-boo.mp3` | bi bô | dùng chung |
 | `tu-boos-bees-bes.mp3` | bố bế bé | dùng chung |
-| `tu-cowf.mp3` | cờ | dùng chung |
 | `tu-ba-ba.mp3` | ba ba | dùng chung |
 | `tu-bees-bes.mp3` | bế bé | dùng chung |
 | `tu-baf-ba.mp3` | bà ba | dùng chung |
@@ -191,7 +191,7 @@ Tổng cộng: **923 đoạn**.
 | `tu-hoof-cas.mp3` | hồ cá | dùng chung |
 | `tu-cas-hoos.mp3` | cá hố | dùng chung |
 | `tu-his-his.mp3` | hí hí | dùng chung |
-| `tu-las-cowf.mp3` | lá cờ | dùng chung |
+| `tu-las.mp3` | lá | dùng chung |
 | `tu-loj.mp3` | lọ | dùng chung |
 | `tu-mif-ys.mp3` | mì Ý | dùng chung |
 | `tu-mej-bees-bes.mp3` | mẹ bế bé | dùng chung |
