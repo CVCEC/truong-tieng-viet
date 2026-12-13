@@ -1,800 +1,800 @@
-70/12033 Ngọc Huyền 0.44s -19dB | lả
-71/12033 Ngọc Huyền 0.48s -19dB | lã
-72/12033 Ngọc Huyền 0.46s -19dB | ma
-73/12033 Ngọc Huyền 0.39s -16dB | mà
-74/12033 Ngọc Huyền 0.48s -19dB | má
-75/12033 Ngọc Huyền 0.41s -18dB | mạ
-76/12033 Ngọc Huyền 0.44s -20dB | mả
-77/12033 Ngọc Huyền 0.46s -19dB | mã
-78/12033 Ngọc Huyền 0.68s -19dB | Nét ngang
-79/12033 Ngọc Huyền 0.84s -19dB | Nét sổ thẳng
-80/12033 Ngọc Huyền 0.90s -19dB | Nét xiên trái
-81/12033 Ngọc Huyền 0.89s -19dB | Nét xiên phải
-82/12033 Ngọc Huyền 0.93s -18dB | Nét móc xuôi
-83/12033 Ngọc Huyền 0.81s -19dB | Nét móc ngược
-84/12033 Ngọc Huyền 0.96s -18dB | Nét móc hai đầu
-85/12033 Ngọc Huyền 1.05s -19dB | Nét cong hở phải
-86/12033 Ngọc Huyền 1.05s -19dB | Nét cong hở trái
-87/12033 Ngọc Huyền 0.85s -18dB | Nét cong kín
-88/12033 Ngọc Huyền 0.86s -18dB | Nét khuyết trên
-89/12033 Ngọc Huyền 0.85s -19dB | Nét khuyết dưới
-90/12033 Hải Đăng 2.31s -18dB | Hôm nay mình học: nghe và ghi nhớ nguyên âm.
-91/12033 Hải Đăng 2.26s -19dB | Hôm nay mình học: nghe và ghi nhớ phụ âm.
-92/12033 Hải Đăng 2.44s -20dB | Hôm nay mình học: nghe và ghi nhớ thêm phụ âm.
-93/12033 Hải Đăng 2.63s -20dB | Hôm nay mình học: nghe và nhận ra các dấu thanh.
-94/12033 Ngọc Huyền 4.23s -18dB | Chữ quốc ngữ là chữ của người Việt mình. Dù sống ở đâu, chúng mình đều cần học.
-95/12033 Ngọc Huyền 1.44s -18dB | Vì sao các bạn học chữ Việt?
-96/12033 Ngọc Huyền 1.73s -18dB | Vì đó là chữ của người Việt mình.
-97/12033 Ngọc Huyền 1.29s -18dB | Vì không có gì để làm.
-98/12033 Hải Đăng 1.26s -18dB | Lên Sáu. Thơ Tản Đà.
-99/12033 Hải Đăng 2.64s -19dB | Xin chào các bạn! Các bạn có nghe thấy mình nói không?
-100/12033 Hải Đăng 2.04s -21dB | Các bạn chọn một trò chơi để bắt đầu nhé!
-101/12033 Hải Đăng 0.70s -20dB | Đúng rồi!
-102/12033 Hải Đăng 0.77s -20dB | Giỏi quá!
-103/12033 Hải Đăng 1.17s -19dB | Các bạn làm tốt lắm!
-104/12033 Hải Đăng 0.59s -20dB | Tuyệt vời!
-105/12033 Hải Đăng 0.71s -22dB | Chính xác!
-106/12033 Hải Đăng 0.86s -20dB | Thử lại nhé!
-107/12033 Hải Đăng 1.80s -19dB | Chưa đúng đâu, các bạn thử lại nhé!
-108/12033 Hải Đăng 1.98s -19dB | Không sao đâu, mình cùng thử lại nhé!
-109/12033 Hải Đăng 1.58s -18dB | Hoan hô! Các bạn giỏi quá!
-110/12033 Hải Đăng 0.92s -20dB | Các bạn nghe nhé:
-111/12033 Hải Đăng 1.23s -20dB | Các bạn tìm được hết rồi!
-112/12033 Hải Đăng 1.66s -19dB | Các bạn nghe cả khổ thơ trước nhé!
-113/12033 Hải Đăng 2.19s -18dB | Bây giờ các bạn ghi âm, đọc cả khổ thơ nhé!
-114/12033 Hải Đăng 2.35s -20dB | Bây giờ các bạn tự đọc to cả khổ thơ nhé!
-115/12033 Hải Đăng 1.45s -19dB | Các bạn nghe lại giọng mình nhé!
-116/12033 Hải Đăng 2.77s -18dB | Bây giờ các bạn bấm nút micro, đọc cả khổ thơ nhé!
-117/12033 Hải Đăng 1.66s -19dB | Các bạn nghe cả đoạn văn trước nhé!
-118/12033 Hải Đăng 2.29s -19dB | Bây giờ các bạn ghi âm, đọc cả đoạn văn nhé!
-119/12033 Hải Đăng 2.15s -18dB | Bây giờ các bạn tự đọc to cả đoạn văn nhé!
-120/12033 Hải Đăng 1.73s -21dB | Các bạn nghe tất cả các từ trước nhé!
-121/12033 Hải Đăng 2.36s -19dB | Bây giờ các bạn ghi âm, đọc tất cả các từ nhé!
-122/12033 Hải Đăng 2.22s -20dB | Bây giờ các bạn tự đọc to tất cả các từ nhé!
-123/12033 Hải Đăng 1.82s -20dB | Các bạn nghe mình giải thích đoạn thơ nhé!
-124/12033 Hải Đăng 1.53s -20dB | Các bạn chọn việc làm đúng nhé!
-125/12033 Hải Đăng 2.68s -19dB | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé!
-126/12033 Hải Đăng 2.92s -20dB | Hôm nay mình học: nghe và ghi nhớ nguyên âm, phụ âm.
-127/12033 Hải Đăng 1.78s -19dB | nghe và nhận ra các dấu thanh.
-128/12033 Hải Đăng 5.17s -20dB | Chào các bạn! Mình là Trâu Con. Hôm nay mình cùng các bạn học Bài 1: bảng chữ cái, nguyên 
-129/12033 Hải Đăng 5.15s -19dB | Các bạn ơi, mình cùng đọc bài thơ Lên Sáu của nhà thơ Tản Đà nhé. Các bạn chạm vào từng câ
-130/12033 Hải Đăng 1.32s -19dB | Lên Sáu. Thơ Tản Đà.
-131/12033 Hải Đăng 2.78s -19dB | Các bạn nghe câu thơ, rồi chạm vào bức tranh đúng nhé!
-132/12033 Hải Đăng 3.43s -19dB | Các bạn xếp các câu thơ theo đúng thứ tự nhé! Chạm vào câu thơ để nghe.
-133/12033 Hải Đăng 2.40s -18dB | Câu thơ này chưa đúng chỗ. Các bạn thử lại nhé!
-134/12033 Hải Đăng 5.73s -18dB | Có hai đoàn tàu đang chờ các bạn. Tàu vàng chở nguyên âm, tàu xanh chở phụ âm. Các bạn đưa
-135/12033 Hải Đăng 2.05s -18dB | là nguyên âm, lên tàu vàng các bạn nhé!
-136/12033 Hải Đăng 2.22s -21dB | là phụ âm, lên tàu xanh các bạn nhé!
-137/12033 Hải Đăng 3.40s -18dB | Tu tu! Đủ hai mươi chín chữ cái rồi. Tàu chạy thôi các bạn ơi!
-138/12033 Hải Đăng 4.60s -18dB | Mỗi chữ in hoa có một người bạn là chữ in thường. Các bạn chạm vào hai chữ là đôi bạn nhé!
-139/12033 Hải Đăng 2.95s -20dB | Các bạn lật hai thẻ, tìm hai chữ là đôi bạn nhé!
-140/12033 Hải Đăng 2.22s -20dB | Hai chữ này chưa phải đôi bạn. Thử lại nhé!
-141/12033 Hải Đăng 3.17s -18dB | Nguyên âm trốn ở đâu? Các bạn chạm vào các nguyên âm trong tiếng
-142/12033 Hải Đăng 3.11s -18dB | Phụ âm trốn ở đâu? Các bạn chạm vào các phụ âm trong tiếng
-143/12033 Hải Đăng 2.19s -19dB | là phụ âm. Các bạn tìm nguyên âm nhé!
-144/12033 Hải Đăng 2.02s -19dB | là nguyên âm. Các bạn tìm phụ âm nhé!
-145/12033 Hải Đăng 1.32s -20dB | Các bạn tìm được hết rồi!
-146/12033 Hải Đăng 5.40s -19dB | Mỗi tiếng giống như một ngôi nhà có ba phòng: âm đầu, âm chính và âm cuối. Các bạn đưa từn
-147/12033 Hải Đăng 1.37s -18dB | Mình cùng xây nhà cho tiếng
-148/12033 Hải Đăng 3.01s -18dB | Tiếng này mang thanh gì? Các bạn đặt dấu thanh lên mái nhà nhé!
-149/12033 Hải Đăng 1.94s -18dB | Phòng âm chính dành cho nguyên âm các bạn ạ.
-150/12033 Hải Đăng 1.94s -18dB | Tiếng này không có âm đầu đâu các bạn ạ.
-151/12033 Hải Đăng 1.82s -19dB | Tiếng này không có âm cuối đâu các bạn ạ.
-152/12033 Hải Đăng 2.06s -18dB | Chữ này ở phòng khác cơ. Thử lại nhé!
-153/12033 Hải Đăng 2.41s -19dB | Các bạn nhớ nhé: mỗi tiếng luôn phải có âm chính.
-154/12033 Hải Đăng 2.95s -19dB | Các bạn nghe mình đọc, rồi đặt dấu thanh lên chữ a nhé!
-155/12033 Hải Đăng 0.91s -19dB | Các bạn nghe nhé:
-156/12033 Hải Đăng 0.89s -19dB | Đây là tiếng
-157/12033 Hải Đăng 0.93s -19dB | Mình cần tiếng
-158/12033 Hải Đăng 2.13s -19dB | Dấu nặng thì đặt ở dưới chữ a các bạn nhé.
-159/12033 Hải Đăng 3.29s -19dB | Các bạn đặt ngón tay vào chấm xanh, rồi tô theo nét chấm đỏ nhé!
-160/12033 Hải Đăng 1.71s -19dB | Các bạn bắt đầu từ chấm xanh nhé!
-161/12033 Hải Đăng 1.88s -21dB | Các bạn tô sát theo nét chấm đỏ nhé!
-162/12033 Hải Đăng 1.41s -18dB | Các bạn xem mình làm mẫu nhé!
-163/12033 Hải Đăng 2.32s -19dB | Đến lượt các bạn! Các bạn nghe rồi chạm nhé!
-164/12033 Hải Đăng 1.59s -19dB | Các bạn nghe lại thật kỹ nhé!
-165/12033 Hải Đăng 1.68s -21dB | Các bạn nhìn kỹ dấu trên đầu chữ nhé!
-166/12033 Hải Đăng 2.40s -20dB | Hai chữ này trông giống nhau, các bạn nhìn kỹ nhé!
-167/12033 Hải Đăng 2.01s -18dB | Chữ đờ có thêm một nét ngang các bạn nhé!
-168/12033 Hải Đăng 2.42s -19dB | Dấu sắc đi lên, dấu huyền đi xuống các bạn nhé!
-169/12033 Hải Đăng 3.07s -18dB | Dấu hỏi như cái móc câu, dấu ngã như làn sóng các bạn nhé!
-170/12033 Hải Đăng 2.48s -19dB | Dấu nặng là một chấm nhỏ ở dưới chữ các bạn nhé!
-171/12033 Hải Đăng 1.81s -19dB | Thanh ngang thì không có dấu các bạn nhé!
-172/12033 Ngọc Huyền 0.46s -19dB | chó
-173/12033 Ngọc Huyền 0.80s -19dB | ghế
-174/12033 Ngọc Huyền 0.52s -19dB | gió
-175/12033 Ngọc Huyền 0.46s -19dB | giỏ
-176/12033 Ngọc Huyền 0.45s -18dB | khế
-177/12033 Ngọc Huyền 0.43s -18dB | ngô
-178/12033 Ngọc Huyền 0.40s -18dB | nghệ
-179/12033 Ngọc Huyền 0.43s -18dB | phở
-180/12033 Ngọc Huyền 0.37s -17dB | quả
-181/12033 Ngọc Huyền 0.43s -18dB | thỏ
-182/12033 Ngọc Huyền 0.48s -18dB | trống
-183/12033 Ngọc Huyền 0.40s -17dB | tre
-184/12033 Ngọc Huyền 0.45s -18dB | gỗ
-185/12033 Ngọc Huyền 0.42s -18dB | ghẹ
-186/12033 Ngọc Huyền 0.40s -18dB | ngủ
-187/12033 Ngọc Huyền 0.44s -18dB | nghé
-188/12033 Ngọc Huyền 0.46s -18dB | chữ
-189/12033 Ngọc Huyền 0.66s -20dB | chó nhỏ
-190/12033 Ngọc Huyền 0.62s -19dB | ghế gỗ
-191/12033 Ngọc Huyền 0.64s -19dB | giỏ quả
-192/12033 Ngọc Huyền 0.62s -19dB | nhà bà
-193/12033 Ngọc Huyền 0.55s -19dB | phở bò
-194/12033 Ngọc Huyền 0.60s -19dB | trống đỏ
-195/12033 Ngọc Huyền 0.60s -20dB | thỏ bé
-196/12033 Ngọc Huyền 0.58s -20dB | ngô to
-197/12033 Ngọc Huyền 0.61s -19dB | quả khế
-198/12033 Ngọc Huyền 0.43s -19dB | sách
-199/12033 Ngọc Huyền 0.37s -14dB | quốc
-200/12033 Ngọc Huyền 0.44s -18dB | ngữ
-201/12033 Ngọc Huyền 0.38s -14dB | nước
-202/12033 Ngọc Huyền 0.39s -19dB | ta
-203/12033 Ngọc Huyền 1.04s -18dB | con
-204/12033 Ngọc Huyền 0.45s -19dB | cái
-205/12033 Ngọc Huyền 0.46s -18dB | đều
-206/12033 Ngọc Huyền 0.42s -20dB | phải
-207/12033 Ngọc Huyền 0.34s -20dB | học
-208/12033 Ngọc Huyền 0.41s -18dB | miệng
-209/12033 Ngọc Huyền 0.39s -15dB | thì
-210/12033 Ngọc Huyền 0.36s -19dB | đọc
-211/12033 Ngọc Huyền 0.43s -19dB | tai
-212/12033 Ngọc Huyền 0.46s -18dB | nghe
-213/12033 Ngọc Huyền 0.47s -18dB | chớ
-214/12033 Ngọc Huyền 0.44s -18dB | nhè
-215/12033 Ngọc Huyền 0.41s -18dB | láu
-216/12033 Ngọc Huyền 0.45s -19dB | táu
-217/12033 Ngọc Huyền 0.43s -18dB | lên
-218/12033 Ngọc Huyền 0.47s -19dB | sáu
-219/12033 Ngọc Huyền 0.43s -19dB | đang
-220/12033 Ngọc Huyền 0.43s -18dB | vỡ
-221/12033 Ngọc Huyền 0.43s -18dB | lòng
-222/12033 Ngọc Huyền 0.42s -18dB | cho
-223/12033 Ngọc Huyền 1.04s -18dB | thông
-224/12033 Ngọc Huyền 0.40s -17dB | thầy
-225/12033 Ngọc Huyền 0.46s -19dB | khỏi
-226/12033 Ngọc Huyền 0.47s -19dB | mắng
-227/12033 Ngọc Huyền 1.04s -18dB | Đây là con chó.
-228/12033 Ngọc Huyền 0.94s -18dB | Đây là cái ghế.
-229/12033 Ngọc Huyền 0.98s -18dB | Đây là cái giỏ.
-230/12033 Ngọc Huyền 0.98s -18dB | Đây là quả khế.
-231/12033 Ngọc Huyền 1.01s -18dB | Đây là bắp ngô.
-232/12033 Ngọc Huyền 0.88s -18dB | Đây là ngôi nhà.
-233/12033 Ngọc Huyền 0.96s -18dB | Đây là bát phở.
-234/12033 Ngọc Huyền 0.97s -19dB | Đây là con thỏ.
-235/12033 Ngọc Huyền 1.00s -18dB | Đây là cái trống.
-236/12033 Ngọc Huyền 0.90s -18dB | Đây là củ nghệ.
-237/12033 Ngọc Huyền 0.99s -19dB | Con thỏ màu trắng.
-238/12033 Ngọc Huyền 0.94s -19dB | Cái trống màu đỏ.
-239/12033 Ngọc Huyền 0.99s -19dB | Bắp ngô màu vàng.
-240/12033 Ngọc Huyền 1.01s -19dB | Quả cam màu cam.
-241/12033 Ngọc Huyền 0.95s -18dB | Cây tre màu xanh.
-242/12033 Ngọc Huyền 0.60s -19dB | màu đỏ
-243/12033 Ngọc Huyền 0.64s -19dB | màu vàng
-244/12033 Ngọc Huyền 1.44s -18dB | màu trắng
-245/12033 Ngọc Huyền 1.40s -18dB | màu cam
-246/12033 Ngọc Huyền 0.68s -19dB | màu xanh
-247/12033 Ngọc Huyền 4.59s -18dB | Khi học, miệng đọc to, tai nghe kỹ. Không ngủ dậy còn khóc, mè nheo; không vội vàng.
-248/12033 Ngọc Huyền 1.59s -18dB | Trong giờ học, em làm gì?
-249/12033 Ngọc Huyền 1.51s -18dB | Em đọc to và lắng nghe cô.
-250/12033 Ngọc Huyền 1.31s -18dB | Em nói chuyện riêng với bạn.
-251/12033 Hải Đăng 2.48s -18dB | Hôm nay mình học: nghe và ghi nhớ phụ âm ghép.
-252/12033 Hải Đăng 2.77s -19dB | Hôm nay mình học: nghe và ghi nhớ thêm phụ âm ghép.
-253/12033 Hải Đăng 2.35s -19dB | Hôm nay mình học: nghe và ghi nhớ phụ âm ghép.
-254/12033 Hải Đăng 0.90s -20dB | nói câu “Đây là …”.
-255/12033 Hải Đăng 4.25s -18dB | Chào các bạn! Mình là Trâu Con. Hôm nay mình cùng các bạn học Bài 2: phụ âm ghép nhé!
-256/12033 Hải Đăng 1.25s -19dB | Miền Nam gọi là bắp.
-257/12033 Hải Đăng 1.18s -19dB | Miền Nam gọi là trái.
-258/12033 Hải Đăng 7.04s -19dB | Các bạn ơi, mình cùng ôn bài thơ Lên Sáu nhé! Mình đọc một câu, các bạn đọc câu tiếp theo.
-259/12033 Hải Đăng 0.96s -19dB | Đến lượt các bạn đọc!
-260/12033 Hải Đăng 3.91s -18dB | Bạn nào làm đúng lời thơ? Các bạn nghe câu thơ, rồi chạm vào bức tranh đúng nhé!
-261/12033 Hải Đăng 2.39s -20dB | Các bạn nghe mình đọc, rồi chạm vào nguyên âm đúng nhé!
-262/12033 Hải Đăng 4.61s -19dB | Phụ âm ghép được ghép từ hai hoặc ba chữ cái. Các bạn chạm vào từng thẻ để nghe mình đọc n
-263/12033 Hải Đăng 2.85s -20dB | Các bạn nghe hết nhóm này rồi. Mình sang nhóm tiếp theo nhé!
-264/12033 Hải Đăng 3.41s -18dB | Các bạn kéo chữ cái vào ô trống, theo thứ tự từ trái sang phải nhé!
-265/12033 Hải Đăng 1.08s -19dB | Các bạn ghép phụ âm
-266/12033 Hải Đăng 0.68s -20dB | trong tiếng
-267/12033 Hải Đăng 2.39s -19dB | Chữ này đứng ở ô khác cơ. Thử lại nhé!
-268/12033 Hải Đăng 1.57s -18dB | Phụ âm ghép này không có chữ
-269/12033 Hải Đăng 2.52s -18dB | Ngờ kép có ba chữ cái: nờ, gờ và hờ.
-270/12033 Hải Đăng 2.95s -18dB | Các bạn nghe tiếng, rồi chạm vào phụ âm ghép đứng đầu tiếng nhé!
-271/12033 Hải Đăng 5.90s -19dB | Phụ âm ghép có hai, ba chữ cái, nhưng chỉ ở chung một phòng: phòng âm đầu. Các bạn đưa từn
-272/12033 Hải Đăng 1.41s -19dB | Mình cùng xây nhà cho tiếng
-273/12033 Hải Đăng 3.09s -18dB | Tiếng này mang thanh gì? Các bạn đặt dấu thanh lên mái nhà nhé!
-274/12033 Hải Đăng 1.94s -18dB | Phòng âm chính dành cho nguyên âm các bạn ạ.
-275/12033 Hải Đăng 2.65s -19dB | Chữ này thuộc phụ âm ghép, ở phòng âm đầu các bạn ạ.
-276/12033 Hải Đăng 1.90s -18dB | Tiếng này không có âm cuối đâu các bạn ạ.
-277/12033 Hải Đăng 2.13s -18dB | Chữ này ở phòng khác cơ. Thử lại nhé!
-278/12033 Hải Đăng 1.79s -20dB | Thanh ngang thì không có dấu các bạn nhé.
-279/12033 Hải Đăng 4.13s -19dB | Gờ đơn hay gờ kép? Ngờ đơn hay ngờ kép? Các bạn nhìn chữ đứng sau nhé!
-280/12033 Hải Đăng 5.12s -18dB | Trước e, ê, i, mình viết gờ kép, ngờ kép. Trước các chữ khác, mình viết gờ đơn, ngờ đơn.
-281/12033 Hải Đăng 0.61s -19dB | gờ đơn
-282/12033 Hải Đăng 0.70s -20dB | ngờ đơn
-283/12033 Hải Đăng 1.98s -19dB | Nghé là con trâu nhỏ, giống mình đấy!
-284/12033 Hải Đăng 2.22s -19dB | Các bạn nối phụ âm ghép với tranh đúng nhé!
-285/12033 Hải Đăng 2.45s -22dB | Các bạn tự đọc chữ, rồi chạm vào tranh đúng nhé!
-286/12033 Hải Đăng 2.31s -19dB | Các bạn đọc cụm từ, rồi chạm vào tranh đúng nhé!
-287/12033 Hải Đăng 3.25s -18dB | Đây là gì? Các bạn nói to, rồi bấm nút để nghe mình nói nhé!
-288/12033 Hải Đăng 1.17s -18dB | Các bạn nói theo mình nhé!
-289/12033 Hải Đăng 2.64s -19dB | Các bạn nghe mình nói, rồi tô đúng màu cho bức tranh nhé!
-290/12033 Hải Đăng 4.27s -18dB | Phụ âm ghép đang trốn trong bài thơ! Các bạn chạm vào các tiếng có phụ âm ghép đứng đầu nh
-291/12033 Hải Đăng 2.95s -18dB | Chữ này đứng ở cuối tiếng. Mình tìm phụ âm ghép đứng đầu tiếng nhé!
-292/12033 Hải Đăng 2.43s -19dB | Tiếng này không có phụ âm ghép đứng đầu. Thử lại nhé!
-293/12033 Hải Đăng 1.80s -18dB | Các bạn nhìn kỹ chữ cái đầu tiên nhé!
-294/12033 Hải Đăng 1.80s -20dB | Các bạn nghe mẫu, rồi nói theo nhé!
-295/12033 Hải Đăng 1.18s -19dB | Đến lượt các bạn nói!
-296/12033 Ngọc Huyền 4.44s -18dB | Sáu tuổi là lúc bắt đầu học chữ. Học đến đâu hiểu đến đó, thầy cô sẽ vui lòng.
-297/12033 Ngọc Huyền 1.47s -19dB | Học thế nào để thầy cô vui?
-298/12033 Ngọc Huyền 1.36s -18dB | Học đến đâu hiểu đến đó.
-299/12033 Ngọc Huyền 1.15s -19dB | Học qua loa cho xong.
-300/12033 Ngọc Huyền 0.45s -18dB | bi
-301/12033 Ngọc Huyền 0.55s -19dB | bi bô
-302/12033 Ngọc Huyền 0.40s -13dB | bố
-303/12033 Ngọc Huyền 0.77s -19dB | bố bế bé
-304/12033 Ngọc Huyền 0.60s -19dB | cá cờ
-305/12033 Ngọc Huyền 0.43s -18dB | cờ
-306/12033 Ngọc Huyền 0.55s -20dB | ba ba
-307/12033 Ngọc Huyền 0.62s -19dB | bế bé
-308/12033 Ngọc Huyền 0.57s -20dB | bà ba
-309/12033 Ngọc Huyền 0.63s -19dB | bó cỏ
-310/12033 Ngọc Huyền 0.65s -19dB | bể cá
-311/12033 Ngọc Huyền 0.44s -19dB | ba
-312/12033 Ngọc Huyền 0.44s -19dB | bá
-313/12033 Ngọc Huyền 0.45s -20dB | bà
-314/12033 Ngọc Huyền 0.43s -19dB | bả
-315/12033 Ngọc Huyền 0.48s -19dB | bã
-316/12033 Ngọc Huyền 0.42s -19dB | bạ
-317/12033 Ngọc Huyền 0.44s -18dB | bê
-318/12033 Ngọc Huyền 0.47s -18dB | bế
-319/12033 Ngọc Huyền 0.44s -18dB | bề
-320/12033 Ngọc Huyền 0.43s -18dB | bể
-321/12033 Ngọc Huyền 0.41s -18dB | bễ
-322/12033 Ngọc Huyền 0.38s -16dB | bệ
-323/12033 Ngọc Huyền 0.44s -18dB | bí
-324/12033 Ngọc Huyền 0.37s -14dB | bì
-325/12033 Ngọc Huyền 0.38s -14dB | bỉ
-326/12033 Ngọc Huyền 0.42s -18dB | bĩ
-327/12033 Ngọc Huyền 0.40s -18dB | bị
-328/12033 Ngọc Huyền 0.43s -18dB | bô
-329/12033 Ngọc Huyền 0.40s -14dB | bồ
-330/12033 Ngọc Huyền 0.39s -15dB | bổ
-331/12033 Ngọc Huyền 0.43s -18dB | bỗ
-332/12033 Ngọc Huyền 0.37s -16dB | bộ
-333/12033 Ngọc Huyền 0.46s -18dB | bu
-334/12033 Ngọc Huyền 0.41s -18dB | bú
-335/12033 Ngọc Huyền 0.38s -15dB | bù
-336/12033 Ngọc Huyền 0.40s -14dB | bủ
-337/12033 Ngọc Huyền 0.43s -18dB | bũ
-338/12033 Ngọc Huyền 0.40s -18dB | bụ
-339/12033 Ngọc Huyền 0.43s -19dB | ca
-340/12033 Ngọc Huyền 0.42s -18dB | cà
-341/12033 Ngọc Huyền 0.39s -21dB | cả
-342/12033 Ngọc Huyền 0.43s -19dB | cã
-343/12033 Ngọc Huyền 0.36s -20dB | cạ
-344/12033 Ngọc Huyền 0.42s -18dB | co
-345/12033 Ngọc Huyền 0.46s -19dB | có
-346/12033 Ngọc Huyền 0.41s -18dB | cò
-347/12033 Ngọc Huyền 0.43s -18dB | cỏ
-348/12033 Ngọc Huyền 0.40s -18dB | cõ
-349/12033 Ngọc Huyền 0.39s -18dB | cọ
-350/12033 Ngọc Huyền 0.40s -18dB | cơ
-351/12033 Ngọc Huyền 0.64s -18dB | cớ
-352/12033 Ngọc Huyền 0.39s -14dB | cở
-353/12033 Ngọc Huyền 0.43s -18dB | cỡ
-354/12033 Ngọc Huyền 0.39s -16dB | cợ
-355/12033 Ngọc Huyền 0.39s -14dB | cô
-356/12033 Ngọc Huyền 0.36s -15dB | cố
-357/12033 Ngọc Huyền 0.39s -14dB | cồ
-358/12033 Ngọc Huyền 0.41s -18dB | cổ
-359/12033 Ngọc Huyền 0.42s -18dB | cỗ
-360/12033 Ngọc Huyền 0.37s -17dB | cộ
-361/12033 Ngọc Huyền 0.35s -15dB | cu
-362/12033 Ngọc Huyền 0.43s -18dB | cú
-363/12033 Ngọc Huyền 0.40s -18dB | cù
-364/12033 Ngọc Huyền 0.39s -14dB | củ
-365/12033 Ngọc Huyền 0.40s -14dB | cũ
-366/12033 Ngọc Huyền 0.38s -16dB | cụ
-367/12033 Ngọc Huyền 0.46s -18dB | bé
-368/12033 Ngọc Huyền 0.42s -18dB | bò
-369/12033 Ngọc Huyền 0.51s -19dB | bó
-370/12033 Ngọc Huyền 1.17s -19dB | Bà Ba bế bé Bi.
-371/12033 Ngọc Huyền 1.28s -18dB | Bò bê có ba bó cỏ.
-372/12033 Ngọc Huyền 1.49s -18dB | Bé có cá, có cả bi.
-373/12033 Hải Đăng 2.27s -18dB | Hôm nay mình học: ghép tiếng có âm bờ, âm cờ.
-374/12033 Hải Đăng 2.06s -18dB | đọc từ và câu có âm bờ, âm cờ.
-375/12033 Hải Đăng 1.20s -18dB | tô và viết bờ, cờ.
-376/12033 Hải Đăng 2.72s -19dB | Nghe mình đọc, các bạn chạm thật nhanh vào từ đúng nhé!
-377/12033 Hải Đăng 2.52s -19dB | Nghe mình đọc, rồi ghép các mảnh chữ thành từ nhé!
-378/12033 Hải Đăng 1.57s -18dB | Nghe rồi chạm vào chữ đúng nhé!
-379/12033 Hải Đăng 1.62s -18dB | Chữ in hoa này là chữ thường nào?
-380/12033 Hải Đăng 1.09s -20dB | Chữ nào còn thiếu?
-381/12033 Hải Đăng 2.24s -20dB | Tranh gì đây? Các bạn chọn từ đúng nhé!
-382/12033 Hải Đăng 1.56s -18dB | Nghe rồi chạm vào tranh đúng nhé!
-383/12033 Hải Đăng 1.18s -19dB | Đố các bạn đây là gì?
-384/12033 Hải Đăng 2.37s -19dB | Mình đọc một câu, các bạn đọc câu tiếp theo nhé!
-385/12033 Hải Đăng 1.35s -18dB | Lên Sáu. Thơ Tản Đà.
-386/12033 Hải Đăng 0.94s -20dB | Đến lượt các bạn!
-387/12033 Hải Đăng 1.72s -20dB | Các bạn xếp câu thơ cho đúng nhé!
-388/12033 Hải Đăng 1.36s -18dB | Nghe rồi chạm vào chữ đúng nhé!
-389/12033 Hải Đăng 1.59s -18dB | Nghe rồi chạm vào từ đúng nhé!
-390/12033 Hải Đăng 1.97s -18dB | Các bạn kéo chữ vào ô để ghép tiếng nhé!
-391/12033 Hải Đăng 0.88s -19dB | Thêm dấu thanh nhé!
-392/12033 Hải Đăng 1.52s -18dB | Nghe rồi chạm vào tiếng đúng nhé!
-393/12033 Hải Đăng 1.76s -18dB | Nghe rồi đặt dấu thanh nhé!
-394/12033 Hải Đăng 1.39s -20dB | Dấu nặng đặt dưới chữ nhé.
-395/12033 Hải Đăng 2.34s -19dB | Các bạn đọc từ, rồi chạm vào tranh đúng nhé!
-396/12033 Hải Đăng 1.34s -19dB | Các bạn hái quả có âm
-397/12033 Hải Đăng 1.12s -19dB | Các bạn hái quả có
-398/12033 Hải Đăng 1.42s -20dB | Các bạn nối từ với tranh nhé!
-399/12033 Hải Đăng 2.30s -21dB | Các bạn lật thẻ, tìm từ và tranh giống nhau nhé!
-400/12033 Hải Đăng 2.98s -20dB | Tranh gì đây? Các bạn mở ô, rồi chọn từ đúng nhé!
-401/12033 Hải Đăng 2.45s -18dB | Các bạn đọc câu, rồi chạm vào tranh đúng nhé!
-402/12033 Hải Đăng 1.71s -20dB | Các bạn xếp các tiếng thành câu nhé!
-403/12033 Hải Đăng 1.20s -18dB | Chọn chữ đúng để điền nhé!
-404/12033 Hải Đăng 1.73s -20dB | Các bạn tô theo nét chấm đỏ nhé!
-405/12033 Hải Đăng 1.29s -19dB | Bắt đầu từ chấm xanh nhé!
-406/12033 Hải Đăng 1.46s -20dB | Tô sát nét chấm đỏ nhé!
-407/12033 Hải Đăng 1.13s -19dB | Nét tiếp theo nhé!
-408/12033 Hải Đăng 2.80s -19dB | Chào các bạn! Hôm nay mình học âm bờ và âm cờ nhé!
-409/12033 Ngọc Huyền 3.75s -18dB | Con người quý hơn loài vật vì biết suy nghĩ, biết yêu thương và có chữ viết.
-410/12033 Ngọc Huyền 1.73s -18dB | Con người hơn loài vật ở điểm nào?
-411/12033 Ngọc Huyền 1.36s -18dB | Biết suy nghĩ và yêu thương.
-412/12033 Ngọc Huyền 0.83s -19dB | Chạy nhanh hơn.
-413/12033 Ngọc Huyền 0.47s -19dB | da
-414/12033 Ngọc Huyền 0.62s -19dB | da dẻ
-415/12033 Ngọc Huyền 0.41s -18dB | dì
-416/12033 Ngọc Huyền 0.60s -20dB | dì Ba
-417/12033 Ngọc Huyền 0.39s -14dB | đủ
-418/12033 Ngọc Huyền 0.42s -19dB | đỏ
-419/12033 Ngọc Huyền 0.62s -19dB | đo đỏ
-420/12033 Ngọc Huyền 0.44s -18dB | dê
-421/12033 Ngọc Huyền 0.64s -19dB | dỗ bé
-422/12033 Ngọc Huyền 0.56s -19dB | e dè
-423/12033 Ngọc Huyền 0.56s -19dB | đa đa
-424/12033 Ngọc Huyền 0.58s -19dB | bờ đê
-425/12033 Ngọc Huyền 0.54s -19dB | đi bộ
-426/12033 Ngọc Huyền 0.56s -20dB | dá
-427/12033 Ngọc Huyền 0.48s -19dB | dà
-428/12033 Ngọc Huyền 0.43s -19dB | dả
-429/12033 Ngọc Huyền 0.52s -20dB | dã
-430/12033 Ngọc Huyền 0.47s -20dB | dạ
-431/12033 Ngọc Huyền 0.43s -18dB | do
-432/12033 Ngọc Huyền 0.48s -19dB | dó
-433/12033 Ngọc Huyền 0.47s -19dB | dò
-434/12033 Ngọc Huyền 0.46s -19dB | dỏ
-435/12033 Ngọc Huyền 0.44s -20dB | dõ
-436/12033 Ngọc Huyền 0.43s -19dB | dọ
-437/12033 Ngọc Huyền 0.48s -18dB | de
-438/12033 Ngọc Huyền 0.47s -19dB | dé
-439/12033 Ngọc Huyền 0.49s -19dB | dè
-440/12033 Ngọc Huyền 0.43s -18dB | dẻ
-441/12033 Ngọc Huyền 0.48s -19dB | dẽ
-442/12033 Ngọc Huyền 0.44s -18dB | dẹ
-443/12033 Ngọc Huyền 0.43s -18dB | di
-444/12033 Ngọc Huyền 0.46s -18dB | dí
-445/12033 Ngọc Huyền 0.44s -18dB | dỉ
-446/12033 Ngọc Huyền 0.46s -18dB | dĩ
-447/12033 Ngọc Huyền 0.45s -18dB | dị
-448/12033 Ngọc Huyền 0.47s -18dB | du
-449/12033 Ngọc Huyền 0.43s -18dB | dú
-450/12033 Ngọc Huyền 0.41s -18dB | dù
-451/12033 Ngọc Huyền 0.42s -18dB | dủ
-452/12033 Ngọc Huyền 0.51s -19dB | dũ
-453/12033 Ngọc Huyền 0.38s -16dB | dụ
-454/12033 Ngọc Huyền 0.47s -19dB | đa
-455/12033 Ngọc Huyền 0.47s -19dB | đá
-456/12033 Ngọc Huyền 0.44s -19dB | đà
-457/12033 Ngọc Huyền 0.39s -18dB | đả
-458/12033 Ngọc Huyền 0.39s -19dB | đã
-459/12033 Ngọc Huyền 0.42s -19dB | đạ
-460/12033 Ngọc Huyền 0.46s -18dB | đô
-461/12033 Ngọc Huyền 0.44s -18dB | đố
-462/12033 Ngọc Huyền 0.45s -18dB | đồ
-463/12033 Ngọc Huyền 0.43s -18dB | đổ
-464/12033 Ngọc Huyền 0.45s -18dB | đỗ
-465/12033 Ngọc Huyền 0.44s -18dB | độ
-466/12033 Ngọc Huyền 0.41s -18dB | đê
-467/12033 Ngọc Huyền 0.48s -18dB | đế
-468/12033 Ngọc Huyền 0.44s -18dB | đề
-469/12033 Ngọc Huyền 0.72s -18dB | để
-470/12033 Ngọc Huyền 0.64s -18dB | đễ
-471/12033 Ngọc Huyền 0.40s -17dB | đệ
-472/12033 Ngọc Huyền 0.45s -18dB | đi
-473/12033 Ngọc Huyền 0.46s -18dB | đí
-474/12033 Ngọc Huyền 0.42s -18dB | đì
-475/12033 Ngọc Huyền 0.38s -15dB | đỉ
-476/12033 Ngọc Huyền 0.40s -18dB | đĩ
-477/12033 Ngọc Huyền 0.35s -15dB | đị
-478/12033 Ngọc Huyền 0.41s -18dB | đu
-479/12033 Ngọc Huyền 0.47s -18dB | đú
-480/12033 Ngọc Huyền 0.44s -18dB | đù
-481/12033 Ngọc Huyền 0.43s -18dB | đũ
-482/12033 Ngọc Huyền 0.42s -18dB | đụ
-483/12033 Ngọc Huyền 0.45s -19dB | đò
-484/12033 Ngọc Huyền 0.50s -19dB | dế
-485/12033 Ngọc Huyền 0.40s -18dB | ở
-486/12033 Ngọc Huyền 0.45s -18dB | bờ
-487/12033 Ngọc Huyền 0.48s -18dB | dỗ
-488/12033 Ngọc Huyền 0.47s -19dB | đo
-489/12033 Ngọc Huyền 0.39s -14dB | e
-490/12033 Ngọc Huyền 1.30s -18dB | Dì Ba bế bé đi đò.
-491/12033 Ngọc Huyền 1.51s -18dB | Bé đi đá dế ở bờ đê.
-492/12033 Ngọc Huyền 1.72s -18dB | Bà dỗ bé, dì Ba bế bé.
-493/12033 Ngọc Huyền 0.65s -20dB | dì ba
-494/12033 Hải Đăng 2.53s -21dB | Hôm nay mình học: ghép tiếng có âm dờ, âm đờ.
-495/12033 Hải Đăng 2.06s -18dB | đọc từ và câu có âm dờ, âm đờ.
-496/12033 Hải Đăng 1.62s -18dB | phân biệt dờ và đờ khi viết.
-497/12033 Hải Đăng 2.62s -18dB | Chào các bạn! Hôm nay mình học âm dờ và âm đờ nhé!
-498/12033 Ngọc Huyền 3.74s -18dB | Lúc còn bé, chúng mình chưa biết nhiều nên cần cha mẹ, thầy cô dạy bảo.
-499/12033 Ngọc Huyền 1.02s -18dB | Ai dạy bảo các bạn?
-500/12033 Ngọc Huyền 1.14s -18dB | Cha mẹ và thầy cô.
-501/12033 Ngọc Huyền 0.75s -19dB | Không ai cả.
-502/12033 Ngọc Huyền 0.41s -18dB | kĩ
-503/12033 Ngọc Huyền 0.59s -19dB | cũ kĩ
-504/12033 Ngọc Huyền 0.35s -17dB | kệ
-505/12033 Ngọc Huyền 0.39s -15dB | hồ
-506/12033 Ngọc Huyền 0.60s -19dB | bờ hồ
-507/12033 Ngọc Huyền 0.39s -15dB | hổ
-508/12033 Ngọc Huyền 0.58s -19dB | hổ dữ
-509/12033 Ngọc Huyền 0.55s -19dB | kì đà
-510/12033 Ngọc Huyền 0.59s -19dB | ê ke
-511/12033 Ngọc Huyền 0.55s -19dB | kì cọ
-512/12033 Ngọc Huyền 0.61s -19dB | hồ cá
-513/12033 Ngọc Huyền 0.56s -19dB | cá hố
-514/12033 Ngọc Huyền 0.55s -19dB | hí hí
-515/12033 Ngọc Huyền 0.43s -18dB | ke
-516/12033 Ngọc Huyền 0.43s -18dB | ké
-517/12033 Ngọc Huyền 0.42s -18dB | kè
-518/12033 Ngọc Huyền 0.43s -18dB | kẻ
-519/12033 Ngọc Huyền 0.42s -18dB | kẽ
-520/12033 Ngọc Huyền 0.39s -17dB | kẹ
-521/12033 Ngọc Huyền 0.41s -18dB | kê
-522/12033 Ngọc Huyền 0.42s -18dB | kế
-523/12033 Ngọc Huyền 0.40s -17dB | kề
-524/12033 Ngọc Huyền 0.39s -16dB | kể
-525/12033 Ngọc Huyền 0.43s -18dB | kễ
-526/12033 Ngọc Huyền 0.37s -14dB | ki
-527/12033 Ngọc Huyền 0.40s -18dB | kí
-528/12033 Ngọc Huyền 0.41s -18dB | kì
-529/12033 Ngọc Huyền 0.40s -18dB | kỉ
-530/12033 Ngọc Huyền 0.39s -14dB | kị
-531/12033 Ngọc Huyền 0.37s -15dB | ky
-532/12033 Ngọc Huyền 0.44s -18dB | ký
-533/12033 Ngọc Huyền 0.39s -14dB | kỳ
-534/12033 Ngọc Huyền 0.43s -18dB | kỷ
-535/12033 Ngọc Huyền 0.40s -18dB | kỹ
-536/12033 Ngọc Huyền 0.38s -16dB | kỵ
-537/12033 Ngọc Huyền 0.41s -19dB | ha
-538/12033 Ngọc Huyền 0.43s -20dB | há
-539/12033 Ngọc Huyền 0.42s -19dB | hà
-540/12033 Ngọc Huyền 0.43s -18dB | hả
-541/12033 Ngọc Huyền 0.42s -20dB | hã
-542/12033 Ngọc Huyền 0.38s -20dB | hạ
-543/12033 Ngọc Huyền 0.39s -16dB | hô
-544/12033 Ngọc Huyền 0.36s -16dB | hố
-545/12033 Ngọc Huyền 0.41s -18dB | hỗ
-546/12033 Ngọc Huyền 0.37s -15dB | hộ
-547/12033 Ngọc Huyền 0.96s -18dB | he
-548/12033 Ngọc Huyền 0.40s -18dB | hé
-549/12033 Ngọc Huyền 0.47s -19dB | hè
-550/12033 Ngọc Huyền 0.40s -18dB | hẻ
-551/12033 Ngọc Huyền 0.42s -18dB | hẽ
-552/12033 Ngọc Huyền 0.38s -17dB | hẹ
-553/12033 Ngọc Huyền 0.38s -14dB | hi
-554/12033 Ngọc Huyền 0.41s -18dB | hí
-555/12033 Ngọc Huyền 0.38s -13dB | hì
-556/12033 Ngọc Huyền 0.39s -15dB | hỉ
-557/12033 Ngọc Huyền 0.38s -14dB | hĩ
-558/12033 Ngọc Huyền 0.36s -16dB | hị
-559/12033 Ngọc Huyền 0.39s -14dB | hu
-560/12033 Ngọc Huyền 0.40s -13dB | hú
-561/12033 Ngọc Huyền 0.40s -14dB | hù
-562/12033 Ngọc Huyền 0.38s -14dB | hủ
-563/12033 Ngọc Huyền 0.38s -13dB | hũ
-564/12033 Ngọc Huyền 0.37s -15dB | hụ
-565/12033 Ngọc Huyền 0.54s -19dB | kẻ ô
-566/12033 Ngọc Huyền 0.44s -19dB | ho
-567/12033 Ngọc Huyền 0.48s -18dB | dữ
-568/12033 Ngọc Huyền 0.40s -15dB | ê
-569/12033 Ngọc Huyền 1.47s -18dB | Cô Ba có kệ đã cũ kĩ.
-570/12033 Ngọc Huyền 2.10s -18dB | Bé bị ho, bà bế bé, bà dỗ bé.
-571/12033 Ngọc Huyền 1.56s -18dB | Bố bế bé đi bộ ở bờ hồ.
-572/12033 Hải Đăng 2.35s -19dB | Hôm nay mình học: ghép tiếng có âm ca, âm hờ.
-573/12033 Hải Đăng 1.91s -18dB | đọc từ và câu có âm ca, âm hờ.
-574/12033 Hải Đăng 1.52s -19dB | phân biệt cờ và ca khi viết.
-575/12033 Hải Đăng 2.69s -20dB | Chào các bạn! Hôm nay mình học âm ca và âm hờ nhé!
-576/12033 Hải Đăng 3.68s -19dB | Các bạn nhớ nhé: đứng trước e, ê, i thì viết k, còn lại viết c.
-577/12033 Ngọc Huyền 3.83s -18dB | Được dạy bảo, chúng mình biết hiếu thảo, lễ phép. Lớn lên sẽ thành người tốt.
-578/12033 Ngọc Huyền 2.19s -18dB | Khi cha mẹ dạy điều hay, em làm gì?
-579/12033 Ngọc Huyền 1.40s -18dB | Em vâng lời và làm theo.
-580/12033 Ngọc Huyền 0.94s -18dB | Em bỏ ngoài tai.
-581/12033 Ngọc Huyền 0.41s -18dB | lọ
-582/12033 Ngọc Huyền 0.41s -18dB | mì
-583/12033 Ngọc Huyền 0.58s -19dB | mì Ý
-584/12033 Ngọc Huyền 0.45s -20dB | mẹ
-585/12033 Ngọc Huyền 0.76s -19dB | mẹ bế bé
-586/12033 Ngọc Huyền 0.40s -13dB | lê
-587/12033 Ngọc Huyền 0.43s -18dB | li
-588/12033 Ngọc Huyền 0.67s -19dB | le le
-589/12033 Ngọc Huyền 0.41s -18dB | me
-590/12033 Ngọc Huyền 0.42s -18dB | mơ
-591/12033 Ngọc Huyền 0.47s -18dB | lô
-592/12033 Ngọc Huyền 0.45s -18dB | lố
-593/12033 Ngọc Huyền 0.43s -18dB | lồ
-594/12033 Ngọc Huyền 0.39s -14dB | lổ
-595/12033 Ngọc Huyền 0.46s -18dB | lỗ
-596/12033 Ngọc Huyền 0.41s -18dB | lộ
-597/12033 Ngọc Huyền 0.49s -18dB | lơ
-598/12033 Ngọc Huyền 0.46s -18dB | lớ
-599/12033 Ngọc Huyền 0.43s -18dB | lờ
-600/12033 Ngọc Huyền 0.43s -18dB | lở
-601/12033 Ngọc Huyền 0.45s -18dB | lỡ
-602/12033 Ngọc Huyền 0.41s -18dB | lợ
-603/12033 Ngọc Huyền 0.47s -19dB | le
-604/12033 Ngọc Huyền 0.48s -19dB | lé
-605/12033 Ngọc Huyền 0.50s -19dB | lè
-606/12033 Ngọc Huyền 0.43s -18dB | lẻ
-607/12033 Ngọc Huyền 0.44s -18dB | lẽ
-608/12033 Ngọc Huyền 0.41s -18dB | lẹ
-609/12033 Ngọc Huyền 0.45s -18dB | lu
-610/12033 Ngọc Huyền 0.42s -18dB | lú
-611/12033 Ngọc Huyền 0.45s -18dB | lù
-612/12033 Ngọc Huyền 0.42s -18dB | lủ
-613/12033 Ngọc Huyền 0.46s -18dB | lũ
-614/12033 Ngọc Huyền 0.38s -15dB | lụ
-615/12033 Ngọc Huyền 0.44s -18dB | mê
-616/12033 Ngọc Huyền 0.46s -18dB | mế
-617/12033 Ngọc Huyền 0.48s -18dB | mề
-618/12033 Ngọc Huyền 0.42s -18dB | mể
-619/12033 Ngọc Huyền 0.46s -18dB | mễ
-620/12033 Ngọc Huyền 0.45s -18dB | mệ
-621/12033 Ngọc Huyền 0.49s -18dB | mớ
-622/12033 Ngọc Huyền 0.42s -18dB | mờ
-623/12033 Ngọc Huyền 0.42s -18dB | mở
-624/12033 Ngọc Huyền 0.45s -18dB | mỡ
-625/12033 Ngọc Huyền 0.41s -18dB | mợ
-626/12033 Ngọc Huyền 0.41s -18dB | mi
-627/12033 Ngọc Huyền 0.43s -18dB | mí
-628/12033 Ngọc Huyền 0.40s -18dB | mỉ
-629/12033 Ngọc Huyền 0.44s -18dB | mĩ
-630/12033 Ngọc Huyền 0.41s -18dB | mị
-631/12033 Ngọc Huyền 0.44s -18dB | mu
-632/12033 Ngọc Huyền 0.41s -18dB | mú
-633/12033 Ngọc Huyền 0.45s -18dB | mù
-634/12033 Ngọc Huyền 0.42s -18dB | mủ
-635/12033 Ngọc Huyền 0.38s -15dB | mụ
-636/12033 Ngọc Huyền 0.45s -18dB | ý
-637/12033 Ngọc Huyền 0.81s -19dB | Bé có lê.
-638/12033 Ngọc Huyền 0.83s -19dB | Mẹ bế bé.
-639/12033 Ngọc Huyền 1.83s -18dB | Bà có lọ cà, có cả lọ đỗ.
-640/12033 Ngọc Huyền 1.73s -18dB | Dì Ba ca: là lá la la.
-641/12033 Ngọc Huyền 0.55s -19dB | mì ý
-642/12033 Hải Đăng 2.46s -18dB | Hôm nay mình học: ghép tiếng có âm lờ, âm mờ.
-643/12033 Hải Đăng 2.08s -18dB | đọc từ và câu có âm lờ, âm mờ.
-644/12033 Hải Đăng 1.57s -18dB | tô và viết lờ, mờ.
-645/12033 Hải Đăng 2.65s -20dB | Chào các bạn! Hôm nay mình học âm lờ và âm mờ nhé!
-646/12033 Ngọc Huyền 3.24s -18dB | Cha mẹ sinh ra chúng mình, bồng bế và thương yêu chúng mình hết lòng.
-647/12033 Ngọc Huyền 1.59s -18dB | Ai sinh ra và thương yêu các bạn?
-648/12033 Ngọc Huyền 0.77s -19dB | Cha và mẹ.
-649/12033 Ngọc Huyền 0.59s -20dB | Con mèo.
-650/12033 Ngọc Huyền 0.41s -18dB | na
-651/12033 Ngọc Huyền 0.45s -18dB | nơ
-652/12033 Ngọc Huyền 0.58s -19dB | nơ đỏ
-653/12033 Ngọc Huyền 0.48s -19dB | rễ
-654/12033 Ngọc Huyền 0.67s -19dB | bộ rễ
-655/12033 Ngọc Huyền 0.49s -18dB | rô
-656/12033 Ngọc Huyền 0.55s -19dB | cá rô
-657/12033 Ngọc Huyền 0.54s -19dB | ca nô
-658/12033 Ngọc Huyền 0.56s -19dB | mũ nỉ
-659/12033 Ngọc Huyền 1.30s -18dB | nụ cà
-660/12033 Ngọc Huyền 0.62s -19dB | rổ cá
-661/12033 Ngọc Huyền 0.64s -19dB | rò rỉ
-662/12033 Ngọc Huyền 0.60s -19dB | nở rộ
-663/12033 Ngọc Huyền 0.49s -19dB | ná
-664/12033 Ngọc Huyền 0.44s -19dB | nà
-665/12033 Ngọc Huyền 0.43s -19dB | nả
-666/12033 Ngọc Huyền 0.41s -19dB | nã
-667/12033 Ngọc Huyền 0.42s -18dB | nạ
-668/12033 Ngọc Huyền 0.42s -18dB | nê
-669/12033 Ngọc Huyền 0.43s -18dB | nế
-670/12033 Ngọc Huyền 0.43s -18dB | nề
-671/12033 Ngọc Huyền 0.43s -18dB | nể
-672/12033 Ngọc Huyền 0.43s -18dB | nễ
-673/12033 Ngọc Huyền 0.41s -18dB | nệ
-674/12033 Ngọc Huyền 0.51s -18dB | nớ
-675/12033 Ngọc Huyền 0.47s -18dB | nờ
-676/12033 Ngọc Huyền 0.43s -18dB | nở
-677/12033 Ngọc Huyền 0.43s -18dB | nỡ
-678/12033 Ngọc Huyền 0.45s -18dB | nợ
-679/12033 Ngọc Huyền 0.39s -13dB | ni
-680/12033 Ngọc Huyền 0.43s -18dB | ní
-681/12033 Ngọc Huyền 0.43s -18dB | nì
-682/12033 Ngọc Huyền 0.39s -13dB | nỉ
-683/12033 Ngọc Huyền 0.45s -18dB | nĩ
-684/12033 Ngọc Huyền 0.40s -13dB | nị
-685/12033 Ngọc Huyền 0.43s -18dB | nu
-686/12033 Ngọc Huyền 0.46s -18dB | nú
-687/12033 Ngọc Huyền 0.42s -18dB | nù
-688/12033 Ngọc Huyền 0.46s -18dB | nủ
-689/12033 Ngọc Huyền 0.46s -18dB | nũ
-690/12033 Ngọc Huyền 0.44s -18dB | nụ
-691/12033 Ngọc Huyền 0.46s -19dB | ra
-692/12033 Ngọc Huyền 0.49s -19dB | rá
-693/12033 Ngọc Huyền 0.47s -19dB | rà
-694/12033 Ngọc Huyền 0.45s -20dB | rả
-695/12033 Ngọc Huyền 0.45s -20dB | rã
-696/12033 Ngọc Huyền 0.44s -20dB | rạ
-697/12033 Ngọc Huyền 0.41s -18dB | ro
-698/12033 Ngọc Huyền 0.49s -19dB | ró
-699/12033 Ngọc Huyền 0.50s -19dB | rò
-700/12033 Ngọc Huyền 0.47s -19dB | rỏ
-701/12033 Ngọc Huyền 0.52s -20dB | rõ
-702/12033 Ngọc Huyền 0.43s -20dB | rọ
-703/12033 Ngọc Huyền 0.50s -19dB | re
-704/12033 Ngọc Huyền 0.50s -19dB | ré
-705/12033 Ngọc Huyền 0.47s -19dB | rè
-706/12033 Ngọc Huyền 0.51s -19dB | rẻ
-707/12033 Ngọc Huyền 0.49s -19dB | rẽ
-708/12033 Ngọc Huyền 0.47s -19dB | rẹ
-709/12033 Ngọc Huyền 0.48s -19dB | ri
-710/12033 Ngọc Huyền 0.45s -18dB | rí
-711/12033 Ngọc Huyền 0.66s -19dB | rì
-712/12033 Ngọc Huyền 0.47s -18dB | rỉ
-713/12033 Ngọc Huyền 0.51s -19dB | rĩ
-714/12033 Ngọc Huyền 0.40s -17dB | rị
-715/12033 Ngọc Huyền 0.47s -18dB | rư
-716/12033 Ngọc Huyền 0.41s -18dB | rứ
-717/12033 Ngọc Huyền 0.45s -18dB | rừ
-718/12033 Ngọc Huyền 0.49s -19dB | rử
-719/12033 Ngọc Huyền 0.46s -18dB | rữ
-720/12033 Ngọc Huyền 0.49s -18dB | rự
-721/12033 Ngọc Huyền 0.46s -18dB | rổ
-722/12033 Ngọc Huyền 0.45s -18dB | nô
-723/12033 Ngọc Huyền 0.45s -18dB | rộ
-724/12033 Ngọc Huyền 0.77s -19dB | Bé có nơ.
-725/12033 Ngọc Huyền 0.97s -19dB | Bé ra bờ hồ.
-726/12033 Ngọc Huyền 1.16s -18dB | Bà có rổ cá rô.
-727/12033 Hải Đăng 2.53s -20dB | Hôm nay mình học: ghép tiếng có âm nờ, âm rờ.
-728/12033 Hải Đăng 2.13s -19dB | đọc từ và câu có âm nờ, âm rờ.
-729/12033 Hải Đăng 1.38s -18dB | phân biệt lờ và nờ khi viết.
-730/12033 Hải Đăng 2.59s -20dB | Chào các bạn! Hôm nay mình học âm nờ và âm rờ nhé!
-731/12033 Ngọc Huyền 3.36s -18dB | Áo ấm mẹ lo, cơm no cha làm ra. Ơn cha mẹ lớn lắm.
-732/12033 Ngọc Huyền 2.26s -18dB | Ăn cơm xong, em nói gì với cha mẹ?
-733/12033 Ngọc Huyền 1.22s -18dB | Con cảm ơn bố mẹ ạ.
-734/12033 Ngọc Huyền 1.72s -18dB | Em đi chơi luôn, không nói gì.
-735/12033 Ngọc Huyền 0.47s -19dB | sả
-736/12033 Ngọc Huyền 0.69s -20dB | lá sả
-737/12033 Ngọc Huyền 0.46s -18dB | su
-738/12033 Ngọc Huyền 0.66s -19dB | su su
-739/12033 Ngọc Huyền 0.51s -18dB | ô tô
-740/12033 Ngọc Huyền 0.41s -19dB | tò
-741/12033 Ngọc Huyền 0.56s -19dB | tò mò
-742/12033 Ngọc Huyền 0.62s -19dB | sơ mi
-743/12033 Ngọc Huyền 0.65s -19dB | ca sĩ
-744/12033 Ngọc Huyền 0.64s -19dB | lo sợ
-745/12033 Ngọc Huyền 0.60s -18dB | ti hí
-746/12033 Ngọc Huyền 0.59s -19dB | sư tử
-747/12033 Ngọc Huyền 0.53s -19dB | cử tạ
-748/12033 Ngọc Huyền 0.48s -20dB | sa
-749/12033 Ngọc Huyền 0.52s -20dB | sá
-750/12033 Ngọc Huyền 0.47s -19dB | sà
-751/12033 Ngọc Huyền 0.50s -20dB | sã
-752/12033 Ngọc Huyền 0.43s -20dB | sạ
-753/12033 Ngọc Huyền 0.50s -19dB | sô
-754/12033 Ngọc Huyền 0.51s -19dB | số
-755/12033 Ngọc Huyền 0.51s -19dB | sồ
-756/12033 Ngọc Huyền 0.48s -19dB | sổ
-757/12033 Ngọc Huyền 0.49s -19dB | sỗ
-758/12033 Ngọc Huyền 0.40s -19dB | sộ
-759/12033 Ngọc Huyền 0.52s -19dB | sê
-760/12033 Ngọc Huyền 0.47s -18dB | sế
-761/12033 Ngọc Huyền 0.48s -19dB | sề
-762/12033 Ngọc Huyền 0.46s -18dB | sể
-763/12033 Ngọc Huyền 0.51s -19dB | sễ
-764/12033 Ngọc Huyền 0.43s -19dB | sệ
-765/12033 Ngọc Huyền 0.50s -19dB | si
-766/12033 Ngọc Huyền 0.46s -18dB | sí
-767/12033 Ngọc Huyền 0.47s -18dB | sì
-768/12033 Ngọc Huyền 0.50s -19dB | sỉ
-769/12033 Ngọc Huyền 0.50s -19dB | sĩ
-770/12033 Ngọc Huyền 0.45s -19dB | sị
-771/12033 Ngọc Huyền 0.45s -18dB | sư
-772/12033 Ngọc Huyền 0.51s -19dB | sứ
-773/12033 Ngọc Huyền 0.48s -18dB | sừ
-774/12033 Ngọc Huyền 0.44s -18dB | sử
-775/12033 Ngọc Huyền 0.49s -19dB | sữ
-776/12033 Ngọc Huyền 0.44s -19dB | sự
-777/12033 Ngọc Huyền 0.43s -19dB | tá
-778/12033 Ngọc Huyền 0.40s -19dB | tà
-779/12033 Ngọc Huyền 0.39s -17dB | tả
-780/12033 Ngọc Huyền 0.37s -20dB | tã
-781/12033 Ngọc Huyền 0.35s -20dB | tạ
-782/12033 Ngọc Huyền 0.42s -18dB | tố
-783/12033 Ngọc Huyền 0.41s -18dB | tồ
-784/12033 Ngọc Huyền 0.37s -15dB | tổ
-785/12033 Ngọc Huyền 0.42s -18dB | tỗ
-786/12033 Ngọc Huyền 0.34s -16dB | tộ
-787/12033 Ngọc Huyền 0.38s -15dB | te
-788/12033 Ngọc Huyền 0.42s -18dB | té
-789/12033 Ngọc Huyền 0.42s -18dB | tè
-790/12033 Ngọc Huyền 0.41s -18dB | tẻ
-791/12033 Ngọc Huyền 0.42s -18dB | tẽ
-792/12033 Ngọc Huyền 0.32s -18dB | tẹ
-793/12033 Ngọc Huyền 0.38s -15dB | ti
-794/12033 Ngọc Huyền 0.39s -14dB | tí
-795/12033 Ngọc Huyền 0.42s -18dB | tì
-796/12033 Ngọc Huyền 0.41s -18dB | tỉ
-797/12033 Ngọc Huyền 0.39s -15dB | tĩ
-798/12033 Ngọc Huyền 0.35s -17dB | tị
-799/12033 Ngọc Huyền 0.41s -18dB | tu
-800/12033 Ngọc Huyền 0.45s -18dB | tú
-801/12033 Ngọc Huyền 0.40s -14dB | tù
-802/12033 Ngọc Huyền 0.39s -14dB | tủ
-803/12033 Ngọc Huyền 0.38s -17dB | tũ
-804/12033 Ngọc Huyền 0.36s -14dB | tụ
-805/12033 Ngọc Huyền 0.51s -19dB | y
-806/12033 Ngọc Huyền 1.00s -17dB | to
-807/12033 Ngọc Huyền 0.43s -18dB | mò
-808/12033 Ngọc Huyền 0.47s -18dB | sơ
-809/12033 Ngọc Huyền 0.44s -18dB | lo
-810/12033 Ngọc Huyền 0.49s -19dB | sợ
-811/12033 Ngọc Huyền 0.39s -16dB | tử
-812/12033 Ngọc Huyền 0.36s -16dB | cử
-813/12033 Ngọc Huyền 0.81s -19dB | Bé tô cá.
-814/12033 Ngọc Huyền 2.28s -18dB | Bố bé là ca sĩ, mẹ bé là y tá.
-815/12033 Ngọc Huyền 1.39s -18dB | Bà cố có lọ sứ cổ.
-816/12033 Ngọc Huyền 2.41s -18dB | Cô Na có tủ to, có cá rô, củ sả.
-817/12033 Hải Đăng 2.71s -20dB | Hôm nay mình học: ghép tiếng có âm sờ, âm tờ.
-818/12033 Hải Đăng 1.98s -18dB | đọc từ và câu có âm sờ, âm tờ.
-819/12033 Hải Đăng 1.34s -18dB | tô và viết sờ, tờ.
-820/12033 Hải Đăng 2.77s -19dB | Chào các bạn! Hôm nay mình học âm sờ và âm tờ nhé!
-821/12033 Ngọc Huyền 2.79s -18dB | Cha mẹ là “hai thân”, hai người thân nhất của mỗi chúng mình.
-822/12033 Ngọc Huyền 0.97s -19dB | “Hai thân” là ai?
-823/12033 Ngọc Huyền 0.71s -19dB | Hai người bạn.
-824/12033 Ngọc Huyền 0.59s -19dB | vi
-825/12033 Ngọc Huyền 0.58s -19dB | vi vu
-826/12033 Ngọc Huyền 0.64s -19dB | vở vẽ
-827/12033 Ngọc Huyền 0.46s -18dB | xì
-828/12033 Ngọc Huyền 0.68s -19dB | lì xì
-829/12033 Ngọc Huyền 0.59s -19dB | xe lu
-830/12033 Ngọc Huyền 0.69s -19dB | vỏ sò
-831/12033 Ngọc Huyền 0.64s -19dB | võ sĩ
-832/12033 Ngọc Huyền 0.52s -18dB | vù vù
-833/12033 Ngọc Huyền 0.61s -20dB | xe ca
-834/12033 Ngọc Huyền 0.67s -19dB | lò xo
-835/12033 Ngọc Huyền 0.70s -19dB | vé xe
-836/12033 Ngọc Huyền 0.49s -19dB | va
-837/12033 Ngọc Huyền 0.46s -19dB | vá
-838/12033 Ngọc Huyền 0.47s -19dB | và
-839/12033 Ngọc Huyền 0.44s -20dB | vả
-840/12033 Ngọc Huyền 0.45s -21dB | vã
-841/12033 Ngọc Huyền 0.38s -19dB | vạ
-842/12033 Ngọc Huyền 0.41s -18dB | vo
-843/12033 Ngọc Huyền 0.46s -19dB | vó
-844/12033 Ngọc Huyền 0.44s -18dB | vò
-845/12033 Ngọc Huyền 0.43s -18dB | vỏ
-846/12033 Ngọc Huyền 0.49s -19dB | võ
-847/12033 Ngọc Huyền 0.41s -18dB | vọ
-848/12033 Ngọc Huyền 0.47s -19dB | ve
-849/12033 Ngọc Huyền 0.49s -19dB | vé
-850/12033 Ngọc Huyền 0.48s -19dB | vè
-851/12033 Ngọc Huyền 0.45s -18dB | vẻ
-852/12033 Ngọc Huyền 0.46s -18dB | vẽ
-853/12033 Ngọc Huyền 0.45s -18dB | vẹ
-854/12033 Ngọc Huyền 0.39s -15dB | vư
-855/12033 Ngọc Huyền 0.47s -18dB | vứ
-856/12033 Ngọc Huyền 0.64s -18dB | vừ
-857/12033 Ngọc Huyền 0.39s -14dB | vử
-858/12033 Ngọc Huyền 0.45s -18dB | vữ
-859/12033 Ngọc Huyền 0.42s -18dB | vự
-860/12033 Ngọc Huyền 0.42s -18dB | vy
-861/12033 Ngọc Huyền 0.51s -19dB | vý
-862/12033 Ngọc Huyền 0.44s -18dB | vỳ
-863/12033 Ngọc Huyền 0.43s -18dB | vỷ
-864/12033 Ngọc Huyền 0.47s -18dB | vỹ
-865/12033 Ngọc Huyền 0.41s -18dB | vỵ
-866/12033 Ngọc Huyền 0.53s -20dB | xa
-867/12033 Ngọc Huyền 0.56s -20dB | xá
-868/12033 Ngọc Huyền 0.49s -19dB | xà
-869/12033 Ngọc Huyền 0.51s -20dB | xả
+991/12033 Ngọc Huyền 0.40s -16dB | khử
+992/12033 Ngọc Huyền 0.47s -18dB | khữ
+993/12033 Ngọc Huyền 0.41s -18dB | khự
+994/12033 Ngọc Huyền 0.42s -18dB | khi
+995/12033 Ngọc Huyền 0.47s -18dB | khí
+996/12033 Ngọc Huyền 0.43s -18dB | khì
+997/12033 Ngọc Huyền 0.43s -18dB | khĩ
+998/12033 Ngọc Huyền 0.41s -18dB | khị
+999/12033 Ngọc Huyền 0.87s -18dB | Khỉ có khế.
+1000/12033 Ngọc Huyền 1.27s -18dB | Mẹ kho cá cho bé.
+1001/12033 Ngọc Huyền 1.22s -18dB | Bé Vi đi khe khẽ.
+1002/12033 Ngọc Huyền 1.22s -18dB | Bà có rổ khế to.
+1003/12033 Hải Đăng 2.00s -19dB | Hôm nay mình học: ghép tiếng có âm khờ.
+1004/12033 Hải Đăng 1.44s -18dB | đọc từ và câu có âm khờ.
+1005/12033 Hải Đăng 1.59s -20dB | phân biệt chờ và khờ khi viết.
+1006/12033 Hải Đăng 2.32s -18dB | Chào các bạn! Hôm nay mình học âm khờ nhé!
+1007/12033 Ngọc Huyền 3.17s -18dB | Đi đâu, làm gì cũng nhớ đến cha mẹ, để cha mẹ không lo.
+1008/12033 Ngọc Huyền 2.33s -18dB | Trước khi sang nhà bạn chơi, em làm gì?
+1009/12033 Ngọc Huyền 1.08s -18dB | Em xin phép bố mẹ.
+1010/12033 Ngọc Huyền 1.11s -18dB | Em đi luôn không nói.
+1011/12033 Ngọc Huyền 0.71s -19dB | gió to
+1012/12033 Ngọc Huyền 0.51s -19dB | giờ
+1013/12033 Ngọc Huyền 0.44s -18dB | già
+1014/12033 Ngọc Huyền 0.61s -20dB | cụ già
+1015/12033 Ngọc Huyền 0.72s -19dB | giỏ cá
+1016/12033 Ngọc Huyền 0.67s -19dB | giá đỗ
+1017/12033 Ngọc Huyền 0.67s -19dB | giò chả
+1018/12033 Ngọc Huyền 0.62s -19dB | gia vị
+1019/12033 Ngọc Huyền 0.43s -18dB | gia
+1020/12033 Ngọc Huyền 0.49s -20dB | giá
+1021/12033 Ngọc Huyền 0.52s -20dB | giả
+1022/12033 Ngọc Huyền 0.46s -20dB | giã
+1023/12033 Ngọc Huyền 0.41s -20dB | giạ
+1024/12033 Ngọc Huyền 0.44s -18dB | gio
+1025/12033 Ngọc Huyền 0.46s -19dB | giò
+1026/12033 Ngọc Huyền 0.49s -19dB | giõ
+1027/12033 Ngọc Huyền 0.47s -19dB | giọ
+1028/12033 Ngọc Huyền 0.51s -19dB | giê
+1029/12033 Ngọc Huyền 0.49s -19dB | giế
+1030/12033 Ngọc Huyền 0.47s -18dB | giề
+1031/12033 Ngọc Huyền 0.45s -18dB | giể
+1032/12033 Ngọc Huyền 0.49s -19dB | giễ
+1033/12033 Ngọc Huyền 0.46s -18dB | giệ
+1034/12033 Ngọc Huyền 0.45s -18dB | giư
+1035/12033 Ngọc Huyền 0.51s -19dB | giứ
+1036/12033 Ngọc Huyền 0.47s -18dB | giừ
+1037/12033 Ngọc Huyền 0.42s -18dB | giử
+1038/12033 Ngọc Huyền 0.44s -18dB | giữ
+1039/12033 Ngọc Huyền 0.41s -18dB | giự
+1040/12033 Ngọc Huyền 0.43s -18dB | giu
+1041/12033 Ngọc Huyền 0.49s -18dB | giú
+1042/12033 Ngọc Huyền 0.40s -14dB | giù
+1043/12033 Ngọc Huyền 0.47s -18dB | giủ
+1044/12033 Ngọc Huyền 0.43s -18dB | giũ
+1045/12033 Ngọc Huyền 0.42s -18dB | giụ
+1046/12033 Ngọc Huyền 0.51s -19dB | giỗ
+1047/12033 Ngọc Huyền 0.44s -18dB | vị
+1048/12033 Ngọc Huyền 0.81s -19dB | Bà giữ giỏ.
+1049/12033 Ngọc Huyền 0.85s -19dB | Bé che gió.
+1050/12033 Ngọc Huyền 1.79s -18dB | Chú chó xù giữ giỏ cá cho bà.
+1051/12033 Ngọc Huyền 2.29s -18dB | Bố đi giỗ cụ về, có giò chả cho bé.
+1052/12033 Hải Đăng 2.03s -18dB | Hôm nay mình học: ghép tiếng có âm di.
+1053/12033 Hải Đăng 1.53s -20dB | đọc từ và câu có âm di.
+1054/12033 Hải Đăng 0.96s -19dB | tô và viết di.
+1055/12033 Hải Đăng 2.32s -20dB | Chào các bạn! Hôm nay mình học âm di nhé!
+1056/12033 Ngọc Huyền 3.18s -18dB | Có cha mẹ chăm lo, ở nhà hay đi đâu chúng mình cũng vui vẻ.
+1057/12033 Ngọc Huyền 1.60s -18dB | Nhờ ai mà các bạn được vui vẻ?
+1058/12033 Ngọc Huyền 1.18s -18dB | Nhờ cha mẹ chăm lo.
+1059/12033 Ngọc Huyền 1.02s -18dB | Nhờ đồ chơi thôi.
+1060/12033 Ngọc Huyền 0.64s -19dB | gà ri
+1061/12033 Ngọc Huyền 0.65s -19dB | đồ gỗ
+1062/12033 Ngọc Huyền 0.45s -19dB | gõ
+1063/12033 Ngọc Huyền 0.60s -19dB | gõ mõ
+1064/12033 Ngọc Huyền 0.58s -19dB | gà gô
+1065/12033 Ngọc Huyền 0.60s -20dB | gà đẻ
+1066/12033 Ngọc Huyền 0.61s -19dB | cá gỗ
+1067/12033 Ngọc Huyền 0.45s -19dB | ga
+1068/12033 Ngọc Huyền 0.47s -19dB | gá
+1069/12033 Ngọc Huyền 0.42s -20dB | gả
+1070/12033 Ngọc Huyền 0.49s -20dB | gã
+1071/12033 Ngọc Huyền 0.43s -20dB | gạ
+1072/12033 Ngọc Huyền 0.41s -18dB | go
+1073/12033 Ngọc Huyền 0.47s -19dB | gó
+1074/12033 Ngọc Huyền 0.49s -19dB | gò
+1075/12033 Ngọc Huyền 0.42s -18dB | gỏ
+1076/12033 Ngọc Huyền 0.43s -18dB | gọ
+1077/12033 Ngọc Huyền 0.49s -19dB | gô
+1078/12033 Ngọc Huyền 0.47s -18dB | gố
+1079/12033 Ngọc Huyền 0.47s -18dB | gồ
+1080/12033 Ngọc Huyền 0.44s -18dB | gổ
+1081/12033 Ngọc Huyền 0.41s -18dB | gộ
+1082/12033 Ngọc Huyền 0.39s -13dB | gư
+1083/12033 Ngọc Huyền 0.48s -18dB | gứ
+1084/12033 Ngọc Huyền 0.42s -18dB | gừ
+1085/12033 Ngọc Huyền 0.44s -18dB | gử
+1086/12033 Ngọc Huyền 0.46s -18dB | gữ
+1087/12033 Ngọc Huyền 0.45s -18dB | gự
+1088/12033 Ngọc Huyền 0.45s -18dB | gu
+1089/12033 Ngọc Huyền 0.43s -18dB | gú
+1090/12033 Ngọc Huyền 0.39s -12dB | gù
+1091/12033 Ngọc Huyền 0.43s -18dB | gủ
+1092/12033 Ngọc Huyền 0.46s -18dB | gũ
+1093/12033 Ngọc Huyền 0.39s -15dB | gụ
+1094/12033 Ngọc Huyền 0.44s -18dB | mõ
+1095/12033 Ngọc Huyền 0.44s -18dB | đẻ
+1096/12033 Ngọc Huyền 0.79s -19dB | Bé gõ mõ.
+1097/12033 Ngọc Huyền 1.45s -18dB | Gà gô đi bộ ở bờ đê.
+1098/12033 Ngọc Huyền 1.60s -18dB | Gà mẹ có ba chú gà ri.
+1099/12033 Hải Đăng 1.97s -18dB | Hôm nay mình học: ghép tiếng có âm gờ.
+1100/12033 Hải Đăng 1.65s -19dB | đọc từ và câu có âm gờ.
+1101/12033 Hải Đăng 1.44s -18dB | phân biệt gờ và di khi viết.
+1102/12033 Hải Đăng 2.21s -19dB | Chào các bạn! Hôm nay mình học âm gờ nhé!
+1103/12033 Ngọc Huyền 2.77s -18dB | Thấy mẹ thương mình, đừng làm nũng hay mè nheo đòi quà.
+1104/12033 Ngọc Huyền 1.95s -18dB | Mẹ chưa mua đồ chơi, em làm gì?
+1105/12033 Ngọc Huyền 1.47s -18dB | Em ngoan, không mè nheo.
+1106/12033 Ngọc Huyền 0.96s -19dB | Em khóc ăn vạ.
+1107/12033 Ngọc Huyền 0.55s -19dB | ghẹ đỏ
+1108/12033 Ngọc Huyền 0.42s -18dB | ghi
+1109/12033 Ngọc Huyền 0.56s -19dB | ghi chú
+1110/12033 Ngọc Huyền 0.64s -19dB | ghế đá
+1111/12033 Ngọc Huyền 0.62s -19dB | ghế da
+1112/12033 Ngọc Huyền 0.56s -19dB | gồ ghề
+1113/12033 Ngọc Huyền 0.46s -18dB | ghe
+1114/12033 Ngọc Huyền 0.48s -19dB | ghé
+1115/12033 Ngọc Huyền 0.47s -18dB | ghè
+1116/12033 Ngọc Huyền 0.38s -16dB | ghẻ
+1117/12033 Ngọc Huyền 0.45s -18dB | ghẽ
+1118/12033 Ngọc Huyền 0.44s -18dB | ghê
+1119/12033 Ngọc Huyền 0.43s -18dB | ghề
+1120/12033 Ngọc Huyền 0.41s -18dB | ghể
+1121/12033 Ngọc Huyền 0.43s -18dB | ghễ
+1122/12033 Ngọc Huyền 0.39s -17dB | ghệ
+1123/12033 Ngọc Huyền 0.45s -18dB | ghí
+1124/12033 Ngọc Huyền 0.41s -18dB | ghì
+1125/12033 Ngọc Huyền 0.43s -18dB | ghỉ
+1126/12033 Ngọc Huyền 0.40s -18dB | ghĩ
+1127/12033 Ngọc Huyền 0.42s -18dB | ghị
+1128/12033 Ngọc Huyền 0.95s -18dB | Bé có ghế gỗ.
+1129/12033 Ngọc Huyền 1.84s -18dB | Bố đi chợ về có ghế gỗ cho bé.
+1130/12033 Ngọc Huyền 1.17s -18dB | Ghẹ bò ra bờ đá.
+1131/12033 Hải Đăng 2.32s -20dB | Hôm nay mình học: ghép tiếng có âm gờ kép.
+1132/12033 Hải Đăng 1.74s -18dB | đọc từ và câu có âm gờ kép.
+1133/12033 Hải Đăng 1.74s -19dB | phân biệt gờ và gờ kép khi viết.
+1134/12033 Hải Đăng 2.43s -22dB | Chào các bạn! Hôm nay mình học âm gờ kép nhé!
+1135/12033 Hải Đăng 3.82s -18dB | Các bạn nhớ nhé: đứng trước e, ê, i thì viết gh, còn lại viết g.
+1136/12033 Ngọc Huyền 3.27s -18dB | Đi học phải ngoan. Nghịch phá làm cha mẹ buồn là không hiếu thảo.
+1137/12033 Ngọc Huyền 1.35s -18dB | Ở lớp, em làm gì?
+1138/12033 Ngọc Huyền 1.80s -18dB | Em nghe lời cô, hoà thuận với bạn.
+1139/12033 Ngọc Huyền 1.01s -19dB | Em trêu chọc bạn.
+1140/12033 Ngọc Huyền 0.64s -19dB | nhà gỗ
+1141/12033 Ngọc Huyền 0.47s -19dB | nho
+1142/12033 Ngọc Huyền 0.61s -19dB | nho đỏ
+1143/12033 Ngọc Huyền 0.40s -18dB | nhổ
+1144/12033 Ngọc Huyền 0.60s -18dB | nhổ cỏ
+1145/12033 Ngọc Huyền 0.71s -18dB | nha sĩ
+1146/12033 Ngọc Huyền 0.65s -19dB | nhà ga
+1147/12033 Ngọc Huyền 0.61s -19dB | nhà lá
+1148/12033 Ngọc Huyền 0.45s -19dB | nha
+1149/12033 Ngọc Huyền 0.47s -19dB | nhá
+1150/12033 Ngọc Huyền 0.38s -17dB | nhả
+1151/12033 Ngọc Huyền 0.45s -18dB | nhã
+1152/12033 Ngọc Huyền 0.43s -19dB | nhạ
+1153/12033 Ngọc Huyền 0.46s -18dB | nhơ
+1154/12033 Ngọc Huyền 0.44s -18dB | nhớ
+1155/12033 Ngọc Huyền 0.44s -18dB | nhờ
+1156/12033 Ngọc Huyền 0.43s -18dB | nhở
+1157/12033 Ngọc Huyền 0.48s -18dB | nhỡ
+1158/12033 Ngọc Huyền 0.42s -18dB | nhợ
+1159/12033 Ngọc Huyền 0.45s -18dB | nhê
+1160/12033 Ngọc Huyền 0.44s -18dB | nhế
+1161/12033 Ngọc Huyền 0.43s -18dB | nhề
+1162/12033 Ngọc Huyền 0.42s -18dB | nhể
+1163/12033 Ngọc Huyền 0.43s -18dB | nhễ
+1164/12033 Ngọc Huyền 0.43s -18dB | nhệ
+1165/12033 Ngọc Huyền 0.48s -18dB | như
+1166/12033 Ngọc Huyền 0.45s -18dB | nhứ
+1167/12033 Ngọc Huyền 0.41s -18dB | nhừ
+1168/12033 Ngọc Huyền 0.42s -18dB | nhử
+1169/12033 Ngọc Huyền 0.43s -18dB | nhữ
+1170/12033 Ngọc Huyền 0.40s -14dB | nhự
+1171/12033 Ngọc Huyền 0.43s -18dB | nhi
+1172/12033 Ngọc Huyền 0.40s -18dB | nhí
+1173/12033 Ngọc Huyền 0.45s -18dB | nhì
+1174/12033 Ngọc Huyền 0.46s -18dB | nhỉ
+1175/12033 Ngọc Huyền 0.43s -18dB | nhĩ
+1176/12033 Ngọc Huyền 0.42s -18dB | nhị
+1177/12033 Ngọc Huyền 0.41s -18dB | nhỏ
+1178/12033 Ngọc Huyền 2.29s -18dB | Bố mẹ ở nhà lá, nhà bố mẹ nho nhỏ.
+1179/12033 Ngọc Huyền 1.27s -18dB | Bố chở bé đi nhà ga.
+1180/12033 Ngọc Huyền 1.31s -18dB | Mẹ nhờ Nhi bê ghế nhỏ.
+1181/12033 Hải Đăng 2.15s -18dB | Hôm nay mình học: ghép tiếng có âm nhờ.
+1182/12033 Hải Đăng 1.49s -19dB | đọc từ và câu có âm nhờ.
+1183/12033 Hải Đăng 1.04s -18dB | tô và viết nhờ.
+1184/12033 Hải Đăng 2.24s -19dB | Chào các bạn! Hôm nay mình học âm nhờ nhé!
+1185/12033 Ngọc Huyền 2.28s -18dB | Mẹ luôn lo cho chúng mình ăn ngon và ăn sạch.
+1186/12033 Ngọc Huyền 1.53s -18dB | Trước khi ăn, em làm gì?
+1187/12033 Ngọc Huyền 1.24s -18dB | Em rửa tay sạch sẽ.
+1188/12033 Ngọc Huyền 1.72s -18dB | Em ăn luôn, tay bẩn cũng được.
+1189/12033 Ngọc Huyền 0.61s -19dB | ngủ mơ
+1190/12033 Ngọc Huyền 0.40s -18dB | ngả
+1191/12033 Ngọc Huyền 0.61s -19dB | ngả mũ
+1192/12033 Ngọc Huyền 0.63s -19dB | bí ngô
+1193/12033 Ngọc Huyền 0.43s -18dB | ngừ
+1194/12033 Ngọc Huyền 0.57s -19dB | cá ngừ
+1195/12033 Ngọc Huyền 0.60s -19dB | ngõ nhỏ
+1196/12033 Ngọc Huyền 0.61s -19dB | ru ngủ
+1197/12033 Ngọc Huyền 0.62s -19dB | bẻ ngô
+1198/12033 Ngọc Huyền 0.43s -18dB | nga
+1199/12033 Ngọc Huyền 0.44s -19dB | ngá
+1200/12033 Ngọc Huyền 0.44s -20dB | ngà
+1201/12033 Ngọc Huyền 0.46s -19dB | ngã
+1202/12033 Ngọc Huyền 0.46s -19dB | ngạ
+1203/12033 Ngọc Huyền 0.62s -19dB | ngo
+1204/12033 Ngọc Huyền 0.48s -19dB | ngó
+1205/12033 Ngọc Huyền 0.45s -19dB | ngò
+1206/12033 Ngọc Huyền 0.42s -18dB | ngỏ
+1207/12033 Ngọc Huyền 0.47s -19dB | ngõ
+1208/12033 Ngọc Huyền 0.42s -18dB | ngọ
+1209/12033 Ngọc Huyền 0.50s -19dB | ngơ
+1210/12033 Ngọc Huyền 0.49s -18dB | ngớ
+1211/12033 Ngọc Huyền 0.43s -18dB | ngờ
+1212/12033 Ngọc Huyền 0.49s -19dB | ngở
+1213/12033 Ngọc Huyền 0.45s -18dB | ngỡ
+1214/12033 Ngọc Huyền 0.41s -18dB | ngợ
+1215/12033 Ngọc Huyền 0.44s -18dB | ngố
+1216/12033 Ngọc Huyền 0.45s -18dB | ngồ
+1217/12033 Ngọc Huyền 0.41s -18dB | ngổ
+1218/12033 Ngọc Huyền 0.43s -18dB | ngỗ
+1219/12033 Ngọc Huyền 0.40s -14dB | ngộ
+1220/12033 Ngọc Huyền 0.42s -18dB | ngu
+1221/12033 Ngọc Huyền 0.46s -18dB | ngú
+1222/12033 Ngọc Huyền 0.45s -18dB | ngù
+1223/12033 Ngọc Huyền 0.42s -18dB | ngũ
+1224/12033 Ngọc Huyền 0.39s -14dB | ngụ
+1225/12033 Ngọc Huyền 0.43s -18dB | bẻ
+1226/12033 Ngọc Huyền 0.41s -18dB | ru
+1227/12033 Ngọc Huyền 0.58s -19dB | Bé ngủ.
+1228/12033 Ngọc Huyền 1.84s -18dB | Nhà bà ở ngã ba, có ngõ nhỏ.
+1229/12033 Ngọc Huyền 1.75s -18dB | Bà bẻ ngô cho bé và chị Nga.
+1230/12033 Hải Đăng 1.98s -18dB | Hôm nay mình học: ghép tiếng có âm ngờ.
+1231/12033 Hải Đăng 1.42s -19dB | đọc từ và câu có âm ngờ.
+1232/12033 Hải Đăng 1.08s -18dB | tô và viết ngờ.
+1233/12033 Hải Đăng 2.08s -21dB | Chào các bạn! Hôm nay mình học âm ngờ nhé!
+1234/12033 Ngọc Huyền 3.76s -18dB | Khi chúng mình ốm, mẹ thương lắm, mẹ tìm thuốc và chăm cho mình mau khỏi.
+1235/12033 Ngọc Huyền 2.22s -21dB | Khi mẹ chăm mình lúc ốm, em nói gì?
+1236/12033 Ngọc Huyền 1.08s -19dB | Con cảm ơn mẹ ạ.
+1237/12033 Ngọc Huyền 0.96s -19dB | Em không nói gì.
+1238/12033 Ngọc Huyền 0.54s -19dB | nghé ọ
+1239/12033 Ngọc Huyền 0.52s -18dB | củ nghệ
+1240/12033 Ngọc Huyền 0.39s -14dB | nghỉ
+1241/12033 Ngọc Huyền 0.59s -19dB | nghỉ hè
+1242/12033 Ngọc Huyền 0.62s -18dB | nghệ sĩ
+1243/12033 Ngọc Huyền 0.75s -19dB | bé nghe bà
+1244/12033 Ngọc Huyền 0.60s -19dB | đề nghị
+1245/12033 Ngọc Huyền 0.44s -18dB | nghè
+1246/12033 Ngọc Huyền 0.43s -18dB | nghẻ
+1247/12033 Ngọc Huyền 0.47s -19dB | nghẽ
+1248/12033 Ngọc Huyền 0.42s -18dB | nghẹ
+1249/12033 Ngọc Huyền 0.46s -18dB | nghê
+1250/12033 Ngọc Huyền 0.88s -20dB | nghế
+1251/12033 Ngọc Huyền 0.42s -18dB | nghề
+1252/12033 Ngọc Huyền 0.41s -18dB | nghể
+1253/12033 Ngọc Huyền 0.43s -18dB | nghễ
+1254/12033 Ngọc Huyền 0.44s -18dB | nghi
+1255/12033 Ngọc Huyền 0.44s -18dB | nghí
+1256/12033 Ngọc Huyền 0.48s -18dB | nghì
+1257/12033 Ngọc Huyền 0.44s -18dB | nghĩ
+1258/12033 Ngọc Huyền 0.37s -14dB | nghị
+1259/12033 Ngọc Huyền 0.44s -18dB | tư
+1260/12033 Ngọc Huyền 0.39s -16dB | tơ
+1261/12033 Ngọc Huyền 0.46s -18dB | lễ
+1262/12033 Ngọc Huyền 0.34s -18dB | ọ
+1263/12033 Ngọc Huyền 1.34s -18dB | Bố chú Tư là nghệ sĩ.
+1264/12033 Ngọc Huyền 1.56s -18dB | Nhà cô Hà có chú nghé tơ.
+1265/12033 Ngọc Huyền 2.86s -18dB | Nghỉ hè, bé về ở nhà bà, bà cho bé đi lễ.
+1266/12033 Hải Đăng 2.21s -19dB | Hôm nay mình học: ghép tiếng có âm ngờ kép.
+1267/12033 Hải Đăng 1.60s -18dB | đọc từ và câu có âm ngờ kép.
+1268/12033 Hải Đăng 1.72s -18dB | phân biệt ngờ và ngờ kép khi viết.
+1269/12033 Hải Đăng 2.37s -20dB | Chào các bạn! Hôm nay mình học âm ngờ kép nhé!
+1270/12033 Hải Đăng 3.87s -19dB | Các bạn nhớ nhé: đứng trước e, ê, i thì viết ngh, còn lại viết ng.
+1271/12033 Ngọc Huyền 3.71s -18dB | Nhớ tình mẹ, chúng mình ăn uống sạch sẽ, đúng giờ để không bị ốm.
+1272/12033 Ngọc Huyền 1.22s -18dB | Em nên ăn uống thế nào?
+1273/12033 Ngọc Huyền 1.23s -18dB | Sạch sẽ và đúng giờ.
+1274/12033 Ngọc Huyền 1.14s -18dB | Ăn quà vặt bừa bãi.
+1275/12033 Ngọc Huyền 0.46s -19dB | trà
+1276/12033 Ngọc Huyền 0.65s -20dB | trà đá
+1277/12033 Ngọc Huyền 0.49s -19dB | trẻ
+1278/12033 Ngọc Huyền 0.62s -18dB | nhà trẻ
+1279/12033 Ngọc Huyền 0.60s -19dB | cá trê
+1280/12033 Ngọc Huyền 0.55s -19dB | vũ trụ
+1281/12033 Ngọc Huyền 0.61s -19dB | trở về
+1282/12033 Ngọc Huyền 0.44s -19dB | tra
+1283/12033 Ngọc Huyền 0.48s -19dB | trá
+1284/12033 Ngọc Huyền 0.46s -19dB | trả
+1285/12033 Ngọc Huyền 0.44s -19dB | trã
+1286/12033 Ngọc Huyền 0.37s -21dB | trạ
+1287/12033 Ngọc Huyền 0.43s -18dB | tro
+1288/12033 Ngọc Huyền 0.51s -19dB | tró
+1289/12033 Ngọc Huyền 0.44s -19dB | trò
+1290/12033 Ngọc Huyền 0.46s -19dB | trỏ
+1291/12033 Ngọc Huyền 0.47s -19dB | trõ
+1292/12033 Ngọc Huyền 0.38s -17dB | trọ
+1293/12033 Ngọc Huyền 0.44s -18dB | tré
+1294/12033 Ngọc Huyền 0.44s -18dB | trè
+1295/12033 Ngọc Huyền 0.46s -19dB | trẽ
+1296/12033 Ngọc Huyền 0.43s -18dB | trẹ
+1297/12033 Ngọc Huyền 0.42s -18dB | tri
+1298/12033 Ngọc Huyền 0.48s -18dB | trí
+1299/12033 Ngọc Huyền 0.41s -18dB | trì
+1300/12033 Ngọc Huyền 0.42s -18dB | trỉ
+1301/12033 Ngọc Huyền 0.45s -18dB | trĩ
+1302/12033 Ngọc Huyền 0.42s -18dB | trị
+1303/12033 Ngọc Huyền 0.39s -16dB | tru
+1304/12033 Ngọc Huyền 0.43s -18dB | trú
+1305/12033 Ngọc Huyền 0.45s -18dB | trù
+1306/12033 Ngọc Huyền 0.38s -16dB | trủ
+1307/12033 Ngọc Huyền 0.41s -18dB | trũ
+1308/12033 Ngọc Huyền 0.39s -15dB | trụ
+1309/12033 Ngọc Huyền 0.42s -18dB | trê
+1310/12033 Ngọc Huyền 0.47s -18dB | mè
+1311/12033 Ngọc Huyền 0.43s -18dB | vũ
+1312/12033 Ngọc Huyền 0.46s -18dB | trở
+1313/12033 Ngọc Huyền 1.33s -18dB | Mẹ bế bé đi nhà trẻ.
+1314/12033 Ngọc Huyền 1.33s -19dB | Bà có trà đá cho bé.
+1315/12033 Ngọc Huyền 2.70s -18dB | Hồ cá nhà bà có cá trê, cá mè, cá rô.
+1316/12033 Hải Đăng 2.04s -19dB | Hôm nay mình học: ghép tiếng có âm trờ.
+1317/12033 Hải Đăng 1.41s -19dB | đọc từ và câu có âm trờ.
+1318/12033 Hải Đăng 1.49s -18dB | phân biệt chờ và trờ khi viết.
+1319/12033 Hải Đăng 2.20s -20dB | Chào các bạn! Hôm nay mình học âm trờ nhé!
+1320/12033 Hải Đăng 1.76s -20dB | Các bạn nghe kĩ: chờ hay trờ nhé?
+1321/12033 Ngọc Huyền 2.40s -18dB | Anh chị em ruột là cùng một cha một mẹ sinh ra.
+1322/12033 Ngọc Huyền 1.27s -19dB | Anh chị em ruột là ai?
+1323/12033 Ngọc Huyền 1.44s -18dB | Người cùng cha mẹ sinh ra.
+1324/12033 Ngọc Huyền 0.75s -19dB | Bạn cùng lớp.
+1325/12033 Ngọc Huyền 0.58s -20dB | chú thỏ
+1326/12033 Ngọc Huyền 0.40s -17dB | thả
+1327/12033 Ngọc Huyền 0.61s -20dB | thả cá
+1328/12033 Ngọc Huyền 0.42s -18dB | thư
+1329/12033 Ngọc Huyền 0.61s -19dB | lá thư
+1330/12033 Ngọc Huyền 0.42s -18dB | thu
+1331/12033 Ngọc Huyền 0.61s -19dB | cá thu
+1332/12033 Ngọc Huyền 0.63s -19dB | nhà thơ
+1333/12033 Ngọc Huyền 0.54s -19dB | thủ thỉ
+1334/12033 Ngọc Huyền 0.70s -19dB | sở thú
+1335/12033 Ngọc Huyền 0.43s -19dB | tha
+1336/12033 Ngọc Huyền 0.43s -20dB | thá
+1337/12033 Ngọc Huyền 0.45s -19dB | thà
+1338/12033 Ngọc Huyền 0.43s -21dB | thã
+1339/12033 Ngọc Huyền 0.35s -20dB | thạ
+1340/12033 Ngọc Huyền 0.40s -16dB | thô
+1341/12033 Ngọc Huyền 0.41s -18dB | thố
+1342/12033 Ngọc Huyền 0.39s -14dB | thồ
+1343/12033 Ngọc Huyền 0.39s -17dB | thổ
+1344/12033 Ngọc Huyền 0.44s -18dB | thỗ
+1345/12033 Ngọc Huyền 0.39s -17dB | thộ
+1346/12033 Ngọc Huyền 1.04s -18dB | the
+1347/12033 Ngọc Huyền 0.47s -18dB | thé
+1348/12033 Ngọc Huyền 0.41s -18dB | thè
+1349/12033 Ngọc Huyền 0.41s -18dB | thẻ
+1350/12033 Ngọc Huyền 0.41s -18dB | thẽ
+1351/12033 Ngọc Huyền 0.39s -16dB | thẹ
+1352/12033 Ngọc Huyền 0.41s -18dB | thi
+1353/12033 Ngọc Huyền 0.50s -19dB | thí
+1354/12033 Ngọc Huyền 0.38s -14dB | thỉ
+1355/12033 Ngọc Huyền 0.43s -18dB | thĩ
+1356/12033 Ngọc Huyền 0.36s -19dB | thị
+1357/12033 Ngọc Huyền 0.43s -18dB | thú
+1358/12033 Ngọc Huyền 0.39s -14dB | thù
+1359/12033 Ngọc Huyền 0.36s -16dB | thủ
+1360/12033 Ngọc Huyền 0.38s -16dB | thũ
+1361/12033 Ngọc Huyền 0.39s -14dB | thụ
+1362/12033 Ngọc Huyền 0.45s -18dB | sở
+1363/12033 Ngọc Huyền 0.41s -18dB | thơ
+1364/12033 Ngọc Huyền 1.14s -18dB | Bà cho bé cá thu.
+1365/12033 Ngọc Huyền 2.09s -18dB | Xe ô tô chở khỉ và thỏ về sở thú.
+1366/12033 Ngọc Huyền 2.30s -18dB | Bà ra thủ đô, bé có lá thư cho bà.
+1367/12033 Hải Đăng 2.01s -18dB | Hôm nay mình học: ghép tiếng có âm thờ.
+1368/12033 Hải Đăng 1.47s -20dB | đọc từ và câu có âm thờ.
+1369/12033 Hải Đăng 1.49s -18dB | phân biệt tờ và thờ khi viết.
+1370/12033 Hải Đăng 2.13s -20dB | Chào các bạn! Hôm nay mình học âm thờ nhé!
+1371/12033 Hải Đăng 1.64s -18dB | Các bạn nghe kĩ: tờ hay thờ nhé?
+1372/12033 Ngọc Huyền 3.58s -18dB | Anh em gắn bó như tay với chân, nên phải thương nhau, đừng ganh tị.
+1373/12033 Ngọc Huyền 2.07s -18dB | Em có món đồ chơi mới, em làm gì?
+1374/12033 Ngọc Huyền 1.45s -18dB | Em cho anh chị em chơi cùng.
+1375/12033 Ngọc Huyền 1.52s -18dB | Em giấu đi, không cho ai.
+1376/12033 Ngọc Huyền 0.45s -18dB | phố
+1377/12033 Ngọc Huyền 0.58s -19dB | phố cổ
+1378/12033 Ngọc Huyền 0.43s -21dB | phà
+1379/12033 Ngọc Huyền 0.56s -19dB | đi phà
+1380/12033 Ngọc Huyền 0.56s -19dB | phê
+1381/12033 Ngọc Huyền 0.60s -19dB | cà phê
+1382/12033 Ngọc Huyền 0.57s -19dB | phi cơ
+1383/12033 Ngọc Huyền 0.63s -19dB | pha trà
+1384/12033 Ngọc Huyền 0.60s -19dB | phụ nữ
+1385/12033 Ngọc Huyền 0.47s -19dB | pha
+1386/12033 Ngọc Huyền 0.39s -18dB | phá
+1387/12033 Ngọc Huyền 0.38s -19dB | phả
+1388/12033 Ngọc Huyền 0.45s -20dB | phã
+1389/12033 Ngọc Huyền 0.40s -20dB | phạ
+1390/12033 Ngọc Huyền 0.41s -18dB | phi
+1391/12033 Ngọc Huyền 0.52s -19dB | phí
+1392/12033 Ngọc Huyền 0.43s -18dB | phì
+1393/12033 Ngọc Huyền 0.40s -19dB | phỉ
+1394/12033 Ngọc Huyền 0.46s -18dB | phĩ
+1395/12033 Ngọc Huyền 0.43s -18dB | phị
+1396/12033 Ngọc Huyền 0.43s -18dB | phơ
+1397/12033 Ngọc Huyền 0.48s -18dB | phớ
+1398/12033 Ngọc Huyền 0.40s -17dB | phờ
+1399/12033 Ngọc Huyền 0.45s -18dB | phỡ
+1400/12033 Ngọc Huyền 0.40s -18dB | phợ
+1401/12033 Ngọc Huyền 0.45s -18dB | phế
+1402/12033 Ngọc Huyền 0.37s -15dB | phề
+1403/12033 Ngọc Huyền 0.37s -16dB | phể
+1404/12033 Ngọc Huyền 0.43s -18dB | phễ
+1405/12033 Ngọc Huyền 0.41s -18dB | phệ
+1406/12033 Ngọc Huyền 0.41s -18dB | phu
+1407/12033 Ngọc Huyền 0.45s -18dB | phú
+1408/12033 Ngọc Huyền 0.42s -18dB | phù
+1409/12033 Ngọc Huyền 0.41s -18dB | phủ
+1410/12033 Ngọc Huyền 0.42s -18dB | phũ
+1411/12033 Ngọc Huyền 0.41s -18dB | phụ
+1412/12033 Ngọc Huyền 0.46s -18dB | nữ
+1413/12033 Ngọc Huyền 1.82s -18dB | Hè về, mẹ cho bé ra phố.
+1414/12033 Ngọc Huyền 1.57s -18dB | Chú Tư đi cà phê ở phố cổ.
+1415/12033 Ngọc Huyền 1.46s -18dB | Bé bê tô phở bò cho bà.
+1416/12033 Hải Đăng 2.08s -20dB | Hôm nay mình học: ghép tiếng có âm phờ.
+1417/12033 Hải Đăng 1.60s -20dB | đọc từ và câu có âm phờ.
+1418/12033 Hải Đăng 1.04s -18dB | tô và viết phờ.
+1419/12033 Hải Đăng 2.23s -18dB | Chào các bạn! Hôm nay mình học âm phờ nhé!
+1420/12033 Ngọc Huyền 2.97s -18dB | Với anh chị, trước hết là thương yêu, sau là lễ phép.
+1421/12033 Ngọc Huyền 1.26s -18dB | Em nói với chị thế nào?
+1422/12033 Ngọc Huyền 1.69s -18dB | Em nói lễ phép, nhẹ nhàng.
+1423/12033 Ngọc Huyền 1.01s -18dB | Em nói trống không.
+1424/12033 Ngọc Huyền 0.41s -18dB | quà
+1425/12033 Ngọc Huyền 0.58s -19dB | quả lê
+1426/12033 Ngọc Huyền 0.42s -18dB | quê
+1427/12033 Ngọc Huyền 0.59s -19dB | quê nhà
+1428/12033 Ngọc Huyền 0.40s -19dB | quạ
+1429/12033 Ngọc Huyền 0.55s -19dB | tổ quạ
+1430/12033 Ngọc Huyền 0.59s -20dB | cá quả
+1431/12033 Ngọc Huyền 0.74s -19dB | đá quý
+1432/12033 Ngọc Huyền 0.42s -18dB | qua
+1433/12033 Ngọc Huyền 0.41s -18dB | quá
+1434/12033 Ngọc Huyền 0.43s -19dB | quã
+1435/12033 Ngọc Huyền 0.44s -18dB | quế
+1436/12033 Ngọc Huyền 0.41s -18dB | quề
+1437/12033 Ngọc Huyền 0.40s -18dB | quể
+1438/12033 Ngọc Huyền 0.42s -18dB | quễ
+1439/12033 Ngọc Huyền 0.41s -18dB | quệ
+1440/12033 Ngọc Huyền 0.43s -18dB | quy
+1441/12033 Ngọc Huyền 0.42s -18dB | quý
+1442/12033 Ngọc Huyền 0.40s -14dB | quỳ
+1443/12033 Ngọc Huyền 0.42s -18dB | quỷ
+1444/12033 Ngọc Huyền 0.42s -18dB | quỹ
+1445/12033 Ngọc Huyền 0.40s -18dB | quỵ
+1446/12033 Ngọc Huyền 1.88s -18dB | Chú Kha ở quê ra có quà cho bé.
+1447/12033 Ngọc Huyền 2.65s -18dB | Bé và mẹ qua nhà dì Hà, dì cho bé quả na.
+1448/12033 Ngọc Huyền 2.85s -18dB | Dì kể cho bé nghe về bà, bé chú ý nghe dì kể.
+1449/12033 Hải Đăng 2.27s -18dB | Hôm nay mình học: ghép tiếng có âm quờ.
+1450/12033 Hải Đăng 1.64s -19dB | đọc từ và câu có âm quờ.
+1451/12033 Hải Đăng 1.63s -18dB | phân biệt cờ và quờ khi viết.
+1452/12033 Hải Đăng 2.30s -19dB | Chào các bạn! Hôm nay mình học âm quờ nhé!
+1453/12033 Hải Đăng 2.67s -19dB | Các bạn nhớ nhé: âm quờ luôn viết q đi với u.
+1454/12033 Ngọc Huyền 2.94s -18dB | Bác, chú, cô, dì là họ hàng ruột thịt của chúng mình.
+1455/12033 Ngọc Huyền 1.55s -18dB | Bác, chú, cô, dì là ai?
+1456/12033 Ngọc Huyền 0.95s -18dB | Họ hàng ruột thịt.
+1457/12033 Ngọc Huyền 0.59s -19dB | vần ia
+1458/12033 Ngọc Huyền 0.44s -18dB | mía
+1459/12033 Ngọc Huyền 0.63s -18dB | bẻ mía
+1460/12033 Ngọc Huyền 0.39s -14dB | thìa
+1461/12033 Ngọc Huyền 0.40s -18dB | đĩa
+1462/12033 Ngọc Huyền 0.81s -18dB | lá tía tô
+1463/12033 Ngọc Huyền 0.57s -19dB | vỉa hè
+1464/12033 Ngọc Huyền 0.55s -19dB | bìa vở
+1465/12033 Ngọc Huyền 0.45s -18dB | bia
+1466/12033 Ngọc Huyền 0.44s -18dB | bía
+1467/12033 Ngọc Huyền 0.42s -18dB | bìa
+1468/12033 Ngọc Huyền 0.40s -18dB | bỉa
+1469/12033 Ngọc Huyền 0.44s -18dB | bĩa
+1470/12033 Ngọc Huyền 0.42s -18dB | bịa
+1471/12033 Ngọc Huyền 0.46s -18dB | chia
+1472/12033 Ngọc Huyền 0.45s -18dB | chía
+1473/12033 Ngọc Huyền 0.44s -18dB | chìa
+1474/12033 Ngọc Huyền 0.43s -18dB | chỉa
+1475/12033 Ngọc Huyền 0.51s -19dB | chĩa
+1476/12033 Ngọc Huyền 0.40s -18dB | chịa
+1477/12033 Ngọc Huyền 0.41s -18dB | mia
+1478/12033 Ngọc Huyền 0.44s -18dB | mìa
+1479/12033 Ngọc Huyền 0.45s -18dB | mỉa
+1480/12033 Ngọc Huyền 0.44s -18dB | mĩa
+1481/12033 Ngọc Huyền 0.41s -18dB | mịa
+1482/12033 Ngọc Huyền 0.42s -18dB | thia
+1483/12033 Ngọc Huyền 0.44s -18dB | thía
+1484/12033 Ngọc Huyền 0.42s -18dB | thỉa
+1485/12033 Ngọc Huyền 0.40s -15dB | thĩa
+1486/12033 Ngọc Huyền 0.36s -16dB | thịa
+1487/12033 Ngọc Huyền 0.45s -18dB | đia
+1488/12033 Ngọc Huyền 0.43s -18dB | đía
+1489/12033 Ngọc Huyền 0.44s -18dB | đìa
+1490/12033 Ngọc Huyền 0.44s -18dB | đỉa
+1491/12033 Ngọc Huyền 0.42s -18dB | địa
+1492/12033 Ngọc Huyền 0.40s -15dB | nghĩa
+1493/12033 Ngọc Huyền 0.41s -18dB | tía
+1494/12033 Ngọc Huyền 0.43s -18dB | vỉa
+1495/12033 Ngọc Huyền 2.04s -18dB | Nhà cô Nghĩa có lá mía và lá tía tô.
+1496/12033 Ngọc Huyền 2.06s -18dB | Bé chia thìa, chia đĩa cho cả nhà.
+1497/12033 Ngọc Huyền 2.53s -18dB | Thìa đĩa to cho bố mẹ, thìa đĩa nhỏ cho bé.
+1498/12033 Ngọc Huyền 0.57s -19dB | gia đình
+1499/12033 Hải Đăng 2.12s -18dB | Hôm nay mình học: ghép tiếng có vần ia.
+1500/12033 Hải Đăng 1.39s -19dB | đọc từ và câu có ia.
+1501/12033 Hải Đăng 0.94s -18dB | tô và viết ia.
+1502/12033 Hải Đăng 2.24s -20dB | Chào các bạn! Hôm nay mình học vần ia nhé!
+1503/12033 Ngọc Huyền 2.36s -18dB | Kính trọng người lớn tuổi, nhường nhịn các em nhỏ.
+1504/12033 Ngọc Huyền 2.25s -18dB | Có em bé muốn chơi cùng, em làm gì?
+1505/12033 Ngọc Huyền 0.97s -18dB | Em nhường em bé.
+1506/12033 Ngọc Huyền 1.19s -18dB | Em giành lấy đồ chơi.
+1507/12033 Ngọc Huyền 0.59s -19dB | vần ua
+1508/12033 Ngọc Huyền 0.60s -19dB | vần ưa
+1509/12033 Ngọc Huyền 0.43s -18dB | múa
+1510/12033 Ngọc Huyền 0.63s -19dB | bé múa
+1511/12033 Ngọc Huyền 0.39s -15dB | cua
+1512/12033 Ngọc Huyền 0.54s -19dB | cua bể
+1513/12033 Ngọc Huyền 0.50s -19dB | sữa
+1514/12033 Ngọc Huyền 0.66s -19dB | sữa chua
+1515/12033 Ngọc Huyền 0.48s -18dB | dưa
+1516/12033 Ngọc Huyền 0.59s -19dB | dưa lê
+1517/12033 Ngọc Huyền 0.65s -19dB | cà chua
+1518/12033 Ngọc Huyền 0.45s -18dB | chùa
+1519/12033 Ngọc Huyền 0.45s -18dB | đũa
+1520/12033 Ngọc Huyền 0.59s -19dB | cửa sổ
+1521/12033 Ngọc Huyền 0.64s -19dB | quả dưa
+1522/12033 Ngọc Huyền 0.60s -19dB | cưa gỗ
+1523/12033 Ngọc Huyền 0.42s -18dB | cúa
+1524/12033 Ngọc Huyền 0.44s -18dB | cùa
+1525/12033 Ngọc Huyền 0.39s -16dB | của
+1526/12033 Ngọc Huyền 0.45s -18dB | cũa
+1527/12033 Ngọc Huyền 0.39s -16dB | cụa
+1528/12033 Ngọc Huyền 0.39s -14dB | mua
+1529/12033 Ngọc Huyền 0.44s -18dB | mùa
+1530/12033 Ngọc Huyền 0.43s -18dB | mủa
+1531/12033 Ngọc Huyền 0.45s -18dB | mũa
+1532/12033 Ngọc Huyền 0.42s -18dB | mụa
+1533/12033 Ngọc Huyền 0.43s -18dB | chua
+1534/12033 Ngọc Huyền 0.51s -19dB | chúa
+1535/12033 Ngọc Huyền 0.40s -15dB | chủa
+1536/12033 Ngọc Huyền 0.45s -18dB | chũa
+1537/12033 Ngọc Huyền 0.39s -17dB | chụa
+1538/12033 Ngọc Huyền 0.43s -18dB | lua
+1539/12033 Ngọc Huyền 0.47s -18dB | lúa
+1540/12033 Ngọc Huyền 0.43s -18dB | lùa
+1541/12033 Ngọc Huyền 0.43s -18dB | lủa
+1542/12033 Ngọc Huyền 0.45s -18dB | lũa
+1543/12033 Ngọc Huyền 0.44s -18dB | lụa
+1544/12033 Ngọc Huyền 0.44s -18dB | mưa
+1545/12033 Ngọc Huyền 0.45s -18dB | mứa
+1546/12033 Ngọc Huyền 0.45s -18dB | mừa
+1547/12033 Ngọc Huyền 0.42s -18dB | mửa
+1548/12033 Ngọc Huyền 0.43s -18dB | mữa
+1549/12033 Ngọc Huyền 0.41s -18dB | mựa
+1550/12033 Ngọc Huyền 0.41s -18dB | cưa
+1551/12033 Ngọc Huyền 0.42s -18dB | cứa
+1552/12033 Ngọc Huyền 0.39s -15dB | cừa
+1553/12033 Ngọc Huyền 0.39s -16dB | cửa
+1554/12033 Ngọc Huyền 0.43s -18dB | cữa
+1555/12033 Ngọc Huyền 0.40s -18dB | cựa
+1556/12033 Ngọc Huyền 0.45s -18dB | đưa
+1557/12033 Ngọc Huyền 0.45s -18dB | đứa
+1558/12033 Ngọc Huyền 0.42s -18dB | đừa
+1559/12033 Ngọc Huyền 0.44s -18dB | đửa
+1560/12033 Ngọc Huyền 0.43s -18dB | đữa
+1561/12033 Ngọc Huyền 0.41s -18dB | đựa
+1562/12033 Ngọc Huyền 0.48s -18dB | lưa
+1563/12033 Ngọc Huyền 0.44s -18dB | lứa
+1564/12033 Ngọc Huyền 0.46s -18dB | lừa
+1565/12033 Ngọc Huyền 0.42s -18dB | lửa
+1566/12033 Ngọc Huyền 0.45s -18dB | lữa
+1567/12033 Ngọc Huyền 0.42s -18dB | lựa
+1568/12033 Ngọc Huyền 1.84s -18dB | Bé mở cửa sổ để đưa thư cho mẹ.
+1569/12033 Ngọc Huyền 2.23s -18dB | Bà cho quà, bé chia quà cho cả nhà.
+1570/12033 Ngọc Huyền 3.01s -18dB | Cua bể cho bố, cà chua cho mẹ, sữa chua cho chị.
+1571/12033 Hải Đăng 2.69s -18dB | Hôm nay mình học: ghép tiếng có vần ua, ưa.
+1572/12033 Hải Đăng 2.04s -19dB | đọc từ và câu có ua, ưa.
+1573/12033 Hải Đăng 1.44s -18dB | tô và viết ua, ưa.
+1574/12033 Hải Đăng 2.70s -19dB | Chào các bạn! Hôm nay mình học vần ua và vần ưa nhé!
+1575/12033 Ngọc Huyền 3.41s -18dB | Gặp người lớn thì khoanh tay chào. Nói năng biết dạ, biết thưa.
+1576/12033 Ngọc Huyền 1.92s -18dB | Gặp bác hàng xóm, em làm gì?
+1577/12033 Ngọc Huyền 1.14s -18dB | Em khoanh tay chào bác.
+1578/12033 Ngọc Huyền 1.17s -18dB | Em đi qua không chào.
+1579/12033 Ngọc Huyền 0.64s -19dB | vần an
+1580/12033 Ngọc Huyền 0.61s -19dB | vần ăn
+1581/12033 Ngọc Huyền 0.62s -19dB | vần ân
+1582/12033 Ngọc Huyền 0.43s -19dB | bạn
+1583/12033 Ngọc Huyền 1.41s -19dB | bạn thân
+1584/12033 Ngọc Huyền 0.42s -18dB | khăn
+1585/12033 Ngọc Huyền 0.64s -19dB | khăn rằn
+1586/12033 Ngọc Huyền 0.42s -18dB | mận
+1587/12033 Ngọc Huyền 0.54s -19dB | quả mận
+1588/12033 Ngọc Huyền 0.65s -19dB | bàn ghế
+1589/12033 Ngọc Huyền 0.71s -19dB | nhà sàn
+1590/12033 Ngọc Huyền 0.66s -19dB | đàn ngan
+1591/12033 Ngọc Huyền 0.64s -19dB | bé ăn
+1592/12033 Ngọc Huyền 0.51s -19dB | thợ lặn
+1593/12033 Ngọc Huyền 0.69s -19dB | củ sắn
+1594/12033 Ngọc Huyền 0.69s -19dB | bàn chân
+1595/12033 Ngọc Huyền 1.04s -18dB | cân
+1596/12033 Ngọc Huyền 0.56s -19dB | cẩn thận
+1597/12033 Ngọc Huyền 0.46s -19dB | ban
+1598/12033 Ngọc Huyền 0.45s -18dB | bán
+1599/12033 Ngọc Huyền 0.43s -18dB | bàn
+1600/12033 Ngọc Huyền 0.44s -19dB | bản
+1601/12033 Ngọc Huyền 0.45s -22dB | bãn
+1602/12033 Ngọc Huyền 0.45s -19dB | can
+1603/12033 Ngọc Huyền 0.43s -19dB | cán
+1604/12033 Ngọc Huyền 0.43s -21dB | càn
+1605/12033 Ngọc Huyền 0.41s -18dB | cản
+1606/12033 Ngọc Huyền 0.45s -19dB | cãn
+1607/12033 Ngọc Huyền 0.37s -18dB | cạn
+1608/12033 Ngọc Huyền 0.48s -19dB | đan
+1609/12033 Ngọc Huyền 0.48s -20dB | đán
+1610/12033 Ngọc Huyền 0.45s -19dB | đàn
+1611/12033 Ngọc Huyền 0.44s -19dB | đản
+1612/12033 Ngọc Huyền 0.45s -19dB | đãn
+1613/12033 Ngọc Huyền 0.41s -19dB | đạn
+1614/12033 Ngọc Huyền 0.53s -19dB | lan
+1615/12033 Ngọc Huyền 0.49s -19dB | lán
+1616/12033 Ngọc Huyền 0.43s -19dB | làn
+1617/12033 Ngọc Huyền 0.43s -18dB | lản
+1618/12033 Ngọc Huyền 0.43s -18dB | lãn
+1619/12033 Ngọc Huyền 0.42s -19dB | lạn
+1620/12033 Ngọc Huyền 0.48s -19dB | khắn
+1621/12033 Ngọc Huyền 0.47s -19dB | khằn
+1622/12033 Ngọc Huyền 0.43s -19dB | khẳn
+1623/12033 Ngọc Huyền 0.44s -19dB | khẵn
+1624/12033 Ngọc Huyền 0.42s -19dB | khặn
+1625/12033 Ngọc Huyền 0.45s -19dB | chăn
+1626/12033 Ngọc Huyền 0.46s -19dB | chắn
+1627/12033 Ngọc Huyền 0.47s -19dB | chằn
+1628/12033 Ngọc Huyền 0.43s -18dB | chẳn
+1629/12033 Ngọc Huyền 0.44s -18dB | chẵn
+1630/12033 Ngọc Huyền 0.36s -19dB | chặn
+1631/12033 Ngọc Huyền 1.04s -19dB | căn
+1632/12033 Ngọc Huyền 0.97s -19dB | cắn
+1633/12033 Ngọc Huyền 0.99s -18dB | cằn
+1634/12033 Ngọc Huyền 0.43s -21dB | cẳn
+1635/12033 Ngọc Huyền 0.95s -22dB | cẵn
+1636/12033 Ngọc Huyền 0.34s -20dB | cặn
+1637/12033 Ngọc Huyền 0.49s -19dB | lăn
+1638/12033 Ngọc Huyền 0.46s -19dB | lắn
+1639/12033 Ngọc Huyền 0.46s -19dB | lằn
+1640/12033 Ngọc Huyền 0.44s -18dB | lẳn
+1641/12033 Ngọc Huyền 0.44s -18dB | lẵn
+1642/12033 Ngọc Huyền 0.39s -18dB | lặn
+1643/12033 Ngọc Huyền 1.04s -18dB | cấn
+1644/12033 Ngọc Huyền 0.99s -18dB | cần
+1645/12033 Ngọc Huyền 1.02s -19dB | cẩn
+1646/12033 Ngọc Huyền 0.98s -18dB | cẫn
+1647/12033 Ngọc Huyền 0.36s -18dB | cận
+1648/12033 Ngọc Huyền 0.48s -18dB | dân
+1649/12033 Ngọc Huyền 0.51s -19dB | dấn
+1650/12033 Ngọc Huyền 0.45s -18dB | dần
+1651/12033 Ngọc Huyền 0.46s -18dB | dẩn
+1652/12033 Ngọc Huyền 0.47s -19dB | dẫn
+1653/12033 Ngọc Huyền 0.43s -19dB | dận
+1654/12033 Ngọc Huyền 0.44s -18dB | mân
+1655/12033 Ngọc Huyền 0.49s -19dB | mấn
+1656/12033 Ngọc Huyền 0.46s -18dB | mần
+1657/12033 Ngọc Huyền 0.47s -18dB | mẩn
+1658/12033 Ngọc Huyền 0.48s -18dB | mẫn
+1659/12033 Ngọc Huyền 0.37s -15dB | thân
+1660/12033 Ngọc Huyền 1.04s -18dB | thấn
+1661/12033 Ngọc Huyền 1.04s -18dB | thần
+1662/12033 Ngọc Huyền 1.04s -19dB | thẩn
+1663/12033 Ngọc Huyền 1.04s -19dB | thẫn
+1664/12033 Ngọc Huyền 1.04s -19dB | thận
+1665/12033 Ngọc Huyền 1.04s -17dB | vân
+1666/12033 Ngọc Huyền 0.40s -14dB | cứ
+1667/12033 Ngọc Huyền 0.44s -18dB | gần
+1668/12033 Ngọc Huyền 0.44s -18dB | chân
+1669/12033 Ngọc Huyền 0.46s -19dB | rằn
+1670/12033 Ngọc Huyền 0.51s -19dB | sàn
+1671/12033 Ngọc Huyền 0.46s -19dB | ngan
+1672/12033 Ngọc Huyền 0.41s -18dB | ăn
+1673/12033 Ngọc Huyền 0.37s -17dB | thợ
+1674/12033 Ngọc Huyền 0.49s -19dB | sắn
+1675/12033 Ngọc Huyền 1.73s -18dB | Bé Vân và bé Lan là bạn thân.
+1676/12033 Ngọc Huyền 1.86s -18dB | Đàn gà cứ tha thẩn gần chân mẹ.
+1677/12033 Ngọc Huyền 2.60s -18dB | Có mẹ che chở, cả đàn chả sợ lũ quạ dữ.
+1678/12033 Hải Đăng 2.92s -20dB | Hôm nay mình học: ghép tiếng có vần an, ăn, ân.
+1679/12033 Hải Đăng 1.93s -19dB | đọc từ và câu có an, ăn, ân.
+1680/12033 Hải Đăng 1.70s -18dB | tô và viết an, ăn, ân.
+1681/12033 Hải Đăng 3.34s -19dB | Chào các bạn! Hôm nay mình học các vần an, ăn, ân nhé!
+1682/12033 Ngọc Huyền 2.30s -18dB | Họ nội là họ bên cha: ông, cha, bác, chú.
+1683/12033 Ngọc Huyền 1.34s -18dB | Bác và chú thuộc họ nào?
+1684/12033 Ngọc Huyền 1.35s -18dB | Họ nội, bên cha.
+1685/12033 Ngọc Huyền 1.10s -18dB | Họ ngoại, bên mẹ.
+1686/12033 Ngọc Huyền 0.59s -19dB | vần on
+1687/12033 Ngọc Huyền 0.67s -19dB | vần ôn
+1688/12033 Ngọc Huyền 0.65s -19dB | vần ơn
+1689/12033 Ngọc Huyền 0.62s -19dB | nón lá
+1690/12033 Ngọc Huyền 0.45s -18dB | môn
+1691/12033 Ngọc Huyền 0.61s -18dB | thủ môn
+1692/12033 Ngọc Huyền 0.49s -19dB | sơn
+1693/12033 Ngọc Huyền 0.65s -19dB | sơn ca
+1694/12033 Ngọc Huyền 0.62s -19dB | vỏ lon
+1695/12033 Ngọc Huyền 1.44s -19dB | ngọn cỏ
+1696/12033 Ngọc Huyền 0.65s -19dB | con dê
+1697/12033 Ngọc Huyền 0.65s -19dB | con chồn
+1698/12033 Ngọc Huyền 0.83s -19dB | mẹ hôn bé
+1699/12033 Ngọc Huyền 1.39s -18dB | bốn quả
+1700/12033 Ngọc Huyền 1.44s -18dB | lợn con
+1701/12033 Ngọc Huyền 0.56s -19dB | thợ sơn
+1702/12033 Ngọc Huyền 0.57s -19dB | cơn mưa
+1703/12033 Ngọc Huyền 0.95s -18dB | cón
+1704/12033 Ngọc Huyền 0.47s -19dB | còn
+1705/12033 Ngọc Huyền 0.47s -19dB | cỏn
+1706/12033 Ngọc Huyền 1.04s -19dB | cõn
+1707/12033 Ngọc Huyền 0.39s -19dB | cọn
+1708/12033 Ngọc Huyền 0.44s -19dB | đon
+1709/12033 Ngọc Huyền 0.46s -18dB | đón
+1710/12033 Ngọc Huyền 0.43s -18dB | đòn
+1711/12033 Ngọc Huyền 0.41s -18dB | đỏn
+1712/12033 Ngọc Huyền 0.46s -19dB | đõn
+1713/12033 Ngọc Huyền 0.44s -19dB | đọn
+1714/12033 Ngọc Huyền 0.43s -18dB | non
+1715/12033 Ngọc Huyền 0.50s -19dB | nòn
+1716/12033 Ngọc Huyền 0.48s -19dB | nỏn
+1717/12033 Ngọc Huyền 0.49s -19dB | nõn
+1718/12033 Ngọc Huyền 0.43s -19dB | nọn
+1719/12033 Ngọc Huyền 0.49s -19dB | lon
+1720/12033 Ngọc Huyền 0.49s -19dB | lón
+1721/12033 Ngọc Huyền 0.47s -19dB | lòn
+1722/12033 Ngọc Huyền 0.42s -18dB | lỏn
+1723/12033 Ngọc Huyền 0.48s -19dB | lõn
+1724/12033 Ngọc Huyền 0.48s -19dB | lọn
+1725/12033 Ngọc Huyền 0.42s -18dB | bôn
+1726/12033 Ngọc Huyền 0.46s -18dB | bốn
+1727/12033 Ngọc Huyền 0.45s -18dB | bồn
+1728/12033 Ngọc Huyền 0.41s -18dB | bổn
+1729/12033 Ngọc Huyền 0.45s -18dB | bỗn
+1730/12033 Ngọc Huyền 0.39s -15dB | bộn
+1731/12033 Ngọc Huyền 0.44s -18dB | chôn
+1732/12033 Ngọc Huyền 0.47s -18dB | chốn
+1733/12033 Ngọc Huyền 0.44s -18dB | chồn
+1734/12033 Ngọc Huyền 0.42s -18dB | chổn
+1735/12033 Ngọc Huyền 0.45s -18dB | chỗn
+1736/12033 Ngọc Huyền 0.41s -18dB | chộn
+1737/12033 Ngọc Huyền 0.48s -18dB | mốn
+1738/12033 Ngọc Huyền 0.46s -18dB | mồn
+1739/12033 Ngọc Huyền 0.47s -18dB | mổn
+1740/12033 Ngọc Huyền 0.45s -18dB | mỗn
+1741/12033 Ngọc Huyền 0.40s -15dB | mộn
+1742/12033 Ngọc Huyền 0.41s -18dB | hôn
+1743/12033 Ngọc Huyền 0.98s -18dB | hốn
+1744/12033 Ngọc Huyền 0.42s -18dB | hồn
+1745/12033 Ngọc Huyền 0.42s -18dB | hổn
+1746/12033 Ngọc Huyền 0.43s -18dB | hỗn
+1747/12033 Ngọc Huyền 0.35s -18dB | hộn
+1748/12033 Ngọc Huyền 0.56s -19dB | sớn
+1749/12033 Ngọc Huyền 0.51s -19dB | sờn
+1750/12033 Ngọc Huyền 0.49s -19dB | sởn
+1751/12033 Ngọc Huyền 0.54s -19dB | sỡn
+1752/12033 Ngọc Huyền 0.46s -19dB | sợn
+1753/12033 Ngọc Huyền 0.46s -18dB | lơn
+1754/12033 Ngọc Huyền 0.49s -18dB | lớn
+1755/12033 Ngọc Huyền 0.51s -19dB | lờn
+1756/12033 Ngọc Huyền 0.39s -15dB | lởn
+1757/12033 Ngọc Huyền 0.46s -18dB | lỡn
+1758/12033 Ngọc Huyền 0.44s -18dB | lợn
+1759/12033 Ngọc Huyền 0.96s -18dB | hơn
+1760/12033 Ngọc Huyền 0.95s -18dB | hớn
+1761/12033 Ngọc Huyền 1.04s -17dB | hờn
+1762/12033 Ngọc Huyền 1.03s -18dB | hởn
+1763/12033 Ngọc Huyền 1.04s -17dB | hỡn
+1764/12033 Ngọc Huyền 1.00s -20dB | hợn
+1765/12033 Ngọc Huyền 0.45s -18dB | trơn
+1766/12033 Ngọc Huyền 0.48s -18dB | trớn
+1767/12033 Ngọc Huyền 0.43s -18dB | trờn
+1768/12033 Ngọc Huyền 0.47s -18dB | trởn
+1769/12033 Ngọc Huyền 0.44s -18dB | trỡn
+1770/12033 Ngọc Huyền 0.40s -18dB | trợn
+1771/12033 Ngọc Huyền 0.49s -19dB | tròn
+1772/12033 Ngọc Huyền 0.42s -18dB | ngọn
+1773/12033 Ngọc Huyền 1.01s -18dB | cơn
+1774/12033 Ngọc Huyền 1.90s -18dB | Mẹ cho dì Ba nón lá và khăn rằn.
+1775/12033 Ngọc Huyền 1.99s -18dB | Nhà bà có bốn chú lợn con to tròn.
+1776/12033 Ngọc Huyền 1.69s -19dB | Chú Sơn đi đón bà ở nhà ga.
+1777/12033 Hải Đăng 2.77s -18dB | Hôm nay mình học: ghép tiếng có vần on, ôn, ơn.
+1778/12033 Hải Đăng 1.73s -18dB | đọc từ và câu có on, ôn, ơn.
+1779/12033 Hải Đăng 1.60s -18dB | tô và viết on, ôn, ơn.
+1780/12033 Hải Đăng 2.80s -20dB | Chào các bạn! Hôm nay mình học các vần on, ôn, ơn nhé!
+1781/12033 Ngọc Huyền 2.57s -18dB | Cậu và dì là anh chị em của mẹ, thuộc họ ngoại.
+1782/12033 Ngọc Huyền 1.33s -18dB | Cậu và dì thuộc họ nào?
+1783/12033 Ngọc Huyền 0.61s -19dB | vần en
+1784/12033 Ngọc Huyền 0.59s -19dB | vần ên
+1785/12033 Ngọc Huyền 0.58s -19dB | vần in
+1786/12033 Ngọc Huyền 0.60s -19dB | vần un
+1787/12033 Ngọc Huyền 0.65s -19dB | lá sen
+1788/12033 Ngọc Huyền 0.51s -19dB | sên
+1789/12033 Ngọc Huyền 0.61s -19dB | con sên
+1790/12033 Ngọc Huyền 1.04s -18dB | pin
