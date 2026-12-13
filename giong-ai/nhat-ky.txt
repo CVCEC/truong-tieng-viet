@@ -1,674 +1,3 @@
-7218/12033 Ngọc Huyền 0.72s -18dB | nhiều hòn đảo
-7219/12033 Ngọc Huyền 0.57s -19dB | hội an
-7220/12033 Ngọc Huyền 0.62s -20dB | sa pa
-7221/12033 Ngọc Huyền 0.53s -19dB | đà lạt
-7222/12033 Ngọc Huyền 0.66s -19dB | rừng thông
-7223/12033 Ngọc Huyền 1.89s -18dB | đi chơi, đi tham quan nơi xa
-7224/12033 Ngọc Huyền 1.30s -18dB | phần biển ăn vào đất liền
-7225/12033 Ngọc Huyền 1.21s -18dB | đất nổi lên giữa biển
-7226/12033 Ngọc Huyền 1.83s -18dB | khu phố có nhà cửa xây từ xưa
-7227/12033 Ngọc Huyền 1.65s -18dB | đèn có khung bọc vải hoặc giấy
-7228/12033 Ngọc Huyền 2.03s -18dB | ruộng làm trên sườn núi, như bậc thềm
-7229/12033 Ngọc Huyền 1.48s -18dB | hơi nước trắng mờ bay là là
-7230/12033 Ngọc Huyền 0.93s -18dB | đi xem cho biết
-7231/12033 Ngọc Huyền 1.68s -18dB | Việt Nam có nhiều nơi du lịch đẹp.
-7232/12033 Ngọc Huyền 2.08s -18dB | Vịnh Hạ Long có hàng nghìn hòn đảo lớn nhỏ.
-7233/12033 Ngọc Huyền 2.19s -18dB | Du khách ngồi thuyền đi tham quan giữa biển xanh.
-7234/12033 Ngọc Huyền 2.29s -18dB | Phố cổ Hội An có những ngôi nhà mái ngói xưa.
-7235/12033 Ngọc Huyền 2.94s -18dB | Buổi tối, phố treo đầy đèn lồng nhiều màu, đẹp lung linh.
-7236/12033 Ngọc Huyền 2.88s -18dB | Sa Pa ở trên núi cao, có ruộng bậc thang và sương mù.
-7237/12033 Ngọc Huyền 1.77s -18dB | Đà Lạt có rừng thông và nhiều hoa.
-7238/12033 Ngọc Huyền 2.44s -18dB | Đi đâu, em cũng không xả rác để giữ cảnh đẹp.
-7239/12033 Ngọc Huyền 1.18s -18dB | Vịnh Hạ Long có gì?
-7240/12033 Ngọc Huyền 1.35s -18dB | Hàng nghìn hòn đảo lớn nhỏ.
-7241/12033 Ngọc Huyền 0.81s -18dB | Nhiều tuyết trắng.
-7242/12033 Ngọc Huyền 1.01s -18dB | Một sa mạc lớn.
-7243/12033 Ngọc Huyền 1.55s -18dB | Du khách đi tham quan bằng gì?
-7244/12033 Ngọc Huyền 1.44s -18dB | Bằng thuyền.
-7245/12033 Ngọc Huyền 0.76s -19dB | Bằng máy bay.
-7246/12033 Ngọc Huyền 0.78s -19dB | Bằng xe đạp.
-7247/12033 Ngọc Huyền 1.60s -18dB | Phố cổ Hội An có nhà thế nào?
-7248/12033 Ngọc Huyền 1.04s -18dB | Nhà mái ngói xưa.
-7249/12033 Ngọc Huyền 0.86s -18dB | Nhà chọc trời.
-7250/12033 Ngọc Huyền 0.76s -19dB | Nhà bằng băng.
-7251/12033 Ngọc Huyền 1.72s -18dB | Buổi tối, phố cổ treo gì?
-7252/12033 Ngọc Huyền 1.02s -18dB | Đèn lồng nhiều màu.
-7253/12033 Ngọc Huyền 0.60s -19dB | Bóng bay.
-7254/12033 Ngọc Huyền 0.68s -19dB | Lá cây.
-7255/12033 Ngọc Huyền 1.15s -19dB | Sa Pa có gì đẹp?
-7256/12033 Ngọc Huyền 1.43s -18dB | Ruộng bậc thang và sương mù.
-7257/12033 Ngọc Huyền 0.85s -19dB | Bãi cát dài.
-7258/12033 Ngọc Huyền 0.75s -19dB | Phố đèn lồng.
-7259/12033 Ngọc Huyền 1.66s -18dB | Đi du lịch, em nhớ điều gì?
-7260/12033 Ngọc Huyền 1.76s -20dB | Không xả rác, giữ cảnh đẹp.
-7261/12033 Ngọc Huyền 1.00s -19dB | Bẻ hoa mang về.
-7262/12033 Ngọc Huyền 0.84s -18dB | Viết lên tường.
-7263/12033 Ngọc Huyền 1.69s -18dB | Nơi nào có rừng thông và nhiều hoa?
-7264/12033 Ngọc Huyền 0.56s -19dB | Đà Lạt.
-7265/12033 Ngọc Huyền 0.77s -19dB | Vịnh Hạ Long.
-7266/12033 Ngọc Huyền 0.94s -18dB | Phố cổ Hội An.
-7267/12033 Ngọc Huyền 1.92s -18dB | Vì sao em không xả rác khi đi chơi?
-7268/12033 Ngọc Huyền 1.55s -18dB | Để giữ cảnh đẹp cho mọi người.
-7269/12033 Ngọc Huyền 0.98s -18dB | Vì không có túi.
-7270/12033 Ngọc Huyền 0.70s -19dB | Vì rác nặng.
-7271/12033 Ngọc Huyền 1.32s -18dB | Bài đọc kể về điều gì?
-7272/12033 Ngọc Huyền 1.66s -18dB | Những nơi du lịch đẹp ở Việt Nam.
-7273/12033 Ngọc Huyền 0.77s -19dB | Cách nấu ăn.
-7274/12033 Ngọc Huyền 0.99s -18dB | Một ngày ở trường.
-7275/12033 Ngọc Huyền 1.71s -18dB | Vịnh Hạ Long có hàng nghìn hòn đảo.
-7276/12033 Ngọc Huyền 1.50s -18dB | Phố cổ Hội An có đèn lồng.
-7277/12033 Ngọc Huyền 1.36s -18dB | Sa Pa có ruộng bậc thang.
-7278/12033 Ngọc Huyền 1.20s -18dB | Đà Lạt có rừng thông.
-7279/12033 Ngọc Huyền 1.29s -19dB | Hạ Long có nhiều hòn đảo.
-7280/12033 Ngọc Huyền 1.15s -19dB | Hội An có đèn lồng.
-7281/12033 Ngọc Huyền 1.63s -18dB | Du khách ngồi thuyền đi tham quan.
-7282/12033 Ngọc Huyền 1.95s -18dB | Buổi tối, phố cổ treo đầy đèn lồng.
-7283/12033 Ngọc Huyền 1.79s -18dB | Đi đâu, em cũng không xả rác.
-7284/12033 Hải Đăng 3.03s -19dB | Chào các bạn! Hôm nay mình đọc bài “Địa điểm du lịch” nhé!
-7285/12033 Ngọc Huyền 2.49s -18dB | Để con được đi học, cha mẹ vất vả biết bao.
-7286/12033 Ngọc Huyền 2.03s -18dB | Biết cha mẹ vất vả, em làm gì?
-7287/12033 Ngọc Huyền 1.56s -18dB | Em chăm học cho cha mẹ vui.
-7288/12033 Ngọc Huyền 0.81s -18dB | Em trốn học.
-7289/12033 Ngọc Huyền 0.71s -19dB | cái va li
-7290/12033 Ngọc Huyền 0.67s -19dB | bàn chải
-7291/12033 Ngọc Huyền 0.59s -20dB | va li
-7292/12033 Ngọc Huyền 0.58s -19dB | kính râm
-7293/12033 Ngọc Huyền 0.82s -19dB | kem chống nắng
-7294/12033 Ngọc Huyền 0.55s -19dB | khăn mặt
-7295/12033 Ngọc Huyền 0.60s -20dB | chu đáo
-7296/12033 Ngọc Huyền 0.53s -19dB | bình nước
-7297/12033 Ngọc Huyền 0.42s -18dB | chải
-7298/12033 Ngọc Huyền 0.43s -18dB | đáo
-7299/12033 Ngọc Huyền 0.62s -19dB | dùng để
-7300/12033 Ngọc Huyền 0.63s -19dB | che nắng
-7301/12033 Ngọc Huyền 0.52s -19dB | lau mặt
-7302/12033 Ngọc Huyền 0.56s -19dB | đựng nước
-7303/12033 Ngọc Huyền 4.66s -18dB | Hình hộp, có bánh xe, Kéo đi theo mọi người, Đựng quần áo, đồ dùng, Mỗi lần đi du lịch
-7304/12033 Ngọc Huyền 3.22s -18dB | Lông mềm, cán dài, Sáng tối chăm chải, Răng trắng tinh khôi
-7305/12033 Ngọc Huyền 2.19s -18dB | hộp lớn có bánh xe để đựng đồ đi xa
-7306/12033 Ngọc Huyền 1.57s -19dB | sắp xếp trước cho sẵn sàng
-7307/12033 Ngọc Huyền 1.08s -18dB | kính che nắng cho mắt
-7308/12033 Ngọc Huyền 1.69s -18dB | kem bôi da để không bị cháy nắng
-7309/12033 Ngọc Huyền 1.16s -18dB | đồ dùng để đánh răng
-7310/12033 Ngọc Huyền 1.11s -19dB | khăn nhỏ để lau mặt
-7311/12033 Ngọc Huyền 1.36s -18dB | cẩn thận, không thiếu gì
-7312/12033 Ngọc Huyền 0.98s -18dB | đồ đựng nước uống
-7313/12033 Ngọc Huyền 1.21s -18dB | Mai cả nhà đi biển.
-7314/12033 Ngọc Huyền 2.66s -18dB | Tối nay, mẹ bảo em tự chuẩn bị va li của mình.
-7315/12033 Ngọc Huyền 1.85s -18dB | Em lấy giấy ghi ra những đồ cần mang.
-7316/12033 Ngọc Huyền 2.23s -19dB | Em xếp quần áo, đồ bơi và khăn mặt.
-7317/12033 Ngọc Huyền 3.29s -18dB | Em mang bàn chải đánh răng, kính râm, mũ và kem chống nắng.
-7318/12033 Ngọc Huyền 1.10s -18dB | Em không quên bình nước.
-7319/12033 Ngọc Huyền 2.15s -18dB | Em kiểm tra lại từng món rồi mới đóng va li.
-7320/12033 Ngọc Huyền 1.66s -18dB | Mẹ khen em chuẩn bị chu đáo.
-7321/12033 Ngọc Huyền 1.77s -18dB | Em không làm vội để khỏi quên đồ.
-7322/12033 Ngọc Huyền 1.11s -18dB | Mai cả nhà đi đâu?
-7323/12033 Ngọc Huyền 0.56s -19dB | Đi biển.
-7324/12033 Ngọc Huyền 1.54s -18dB | Em làm gì trước khi soạn đồ?
-7325/12033 Ngọc Huyền 1.32s -18dB | Ghi ra những đồ cần mang.
-7326/12033 Ngọc Huyền 1.04s -19dB | Xem phim hoạt hình.
-7327/12033 Ngọc Huyền 1.59s -18dB | Để đánh răng, em mang gì?
-7328/12033 Ngọc Huyền 0.63s -19dB | Bàn chải.
-7329/12033 Ngọc Huyền 0.60s -18dB | Kính râm.
-7330/12033 Ngọc Huyền 0.57s -19dB | Cái mũ.
-7331/12033 Ngọc Huyền 2.01s -19dB | Để không bị cháy nắng, em mang gì?
-7332/12033 Ngọc Huyền 0.82s -19dB | Kem chống nắng.
-7333/12033 Ngọc Huyền 0.88s -19dB | Đôi tất len.
-7334/12033 Ngọc Huyền 0.77s -19dB | Áo khoác dày.
-7335/12033 Ngọc Huyền 1.92s -18dB | Trước khi đóng va li, em làm gì?
-7336/12033 Ngọc Huyền 1.17s -18dB | Kiểm tra lại từng món.
-7337/12033 Ngọc Huyền 1.19s -19dB | Bỏ thêm đồ chơi to.
-7338/12033 Ngọc Huyền 1.00s -18dB | Không kiểm tra gì.
-7339/12033 Ngọc Huyền 1.13s -18dB | Mẹ khen em thế nào?
-7340/12033 Ngọc Huyền 0.94s -19dB | Chuẩn bị chu đáo.
-7341/12033 Ngọc Huyền 0.86s -18dB | Làm thật nhanh.
-7342/12033 Ngọc Huyền 1.01s -18dB | Mang nhiều đồ chơi.
-7343/12033 Ngọc Huyền 1.90s -18dB | Vì sao em ghi ra giấy những đồ cần mang?
-7344/12033 Ngọc Huyền 0.91s -18dB | Để không quên đồ.
-7345/12033 Ngọc Huyền 0.76s -18dB | Để tập vẽ.
-7346/12033 Ngọc Huyền 0.90s -18dB | Để gửi cho bạn.
-7347/12033 Ngọc Huyền 1.74s -18dB | Đi biển, em cần mang thứ gì?
-7348/12033 Ngọc Huyền 1.41s -18dB | Đồ bơi và kem chống nắng.
-7349/12033 Ngọc Huyền 1.19s -18dB | Áo len và găng tay.
-7350/12033 Ngọc Huyền 0.82s -18dB | Ván trượt tuyết.
-7351/12033 Ngọc Huyền 1.40s -18dB | Bài đọc khuyên em điều gì?
-7352/12033 Ngọc Huyền 1.77s -18dB | Tự chuẩn bị đồ, không làm vội.
-7353/12033 Ngọc Huyền 0.93s -18dB | Để mẹ làm hết.
-7354/12033 Ngọc Huyền 1.25s -18dB | Làm thật vội cho xong.
-7355/12033 Ngọc Huyền 1.71s -18dB | Mẹ bảo em tự chuẩn bị va li.
-7356/12033 Ngọc Huyền 1.51s -18dB | Em ghi ra những đồ cần mang.
-7357/12033 Ngọc Huyền 2.11s -18dB | Em xếp quần áo, đồ bơi, khăn mặt.
-7358/12033 Ngọc Huyền 1.76s -18dB | Em kiểm tra lại rồi đóng va li.
-7359/12033 Ngọc Huyền 1.39s -18dB | Bàn chải dùng để đánh răng.
-7360/12033 Ngọc Huyền 1.37s -18dB | Kính râm dùng để che nắng.
-7361/12033 Ngọc Huyền 1.22s -18dB | Khăn mặt dùng để lau mặt.
-7362/12033 Ngọc Huyền 1.25s -18dB | Bình nước dùng để đựng nước.
-7363/12033 Ngọc Huyền 2.10s -18dB | Mẹ bảo em tự chuẩn bị va li của mình.
-7364/12033 Ngọc Huyền 1.37s -18dB | Em mang bàn chải đánh răng.
-7365/12033 Ngọc Huyền 1.13s -18dB | Em mang kem chống nắng.
-7366/12033 Hải Đăng 2.54s -21dB | Chào các bạn! Hôm nay mình đọc bài “Đồ dùng du lịch” nhé!
-7367/12033 Ngọc Huyền 2.83s -18dB | Cha mẹ có công nuôi dưỡng, thầy cô có công dạy dỗ.
-7368/12033 Ngọc Huyền 1.52s -18dB | Ai có công dạy dỗ các bạn?
-7369/12033 Ngọc Huyền 0.58s -19dB | Thầy cô.
-7370/12033 Ngọc Huyền 0.71s -19dB | Cái tivi.
-7371/12033 Ngọc Huyền 0.80s -19dB | đèn ông sao
-7372/12033 Ngọc Huyền 0.63s -19dB | bánh nướng
-7373/12033 Ngọc Huyền 0.59s -19dB | Trung thu
-7374/12033 Ngọc Huyền 0.67s -19dB | rước đèn
-7375/12033 Ngọc Huyền 0.59s -19dB | múa lân
-7376/12033 Ngọc Huyền 0.59s -19dB | phá cỗ
-7377/12033 Ngọc Huyền 0.70s -19dB | đoàn viên
-7378/12033 Ngọc Huyền 0.57s -19dB | chú Cuội
-7379/12033 Ngọc Huyền 0.52s -19dB | giêng
-7380/12033 Ngọc Huyền 0.41s -18dB | lân
-7381/12033 Ngọc Huyền 0.43s -18dB | rồng
-7382/12033 Ngọc Huyền 0.45s -18dB | dẻo
-7383/12033 Ngọc Huyền 0.40s -18dB | rước
-7384/12033 Ngọc Huyền 0.80s -19dB | chuyện chú cuội
-7385/12033 Ngọc Huyền 0.60s -19dB | đội lân
-7386/12033 Ngọc Huyền 0.87s -19dB | theo tiếng trống
-7387/12033 Ngọc Huyền 4.10s -18dB | Năm cánh xinh xinh, Có nến lung linh, Đêm rằm tháng tám, Em rước quanh sân
-7388/12033 Ngọc Huyền 4.10s -18dB | Vỏ vàng thơm phức, Nhân ngọt bên trong, Tròn như mặt trăng, Có trong mâm cỗ
-7389/12033 Ngọc Huyền 1.31s -18dB | Tết rằm tháng tám Âm lịch
-7390/12033 Ngọc Huyền 1.83s -18dB | ngày mười lăm Âm lịch, trăng tròn
-7391/12033 Ngọc Huyền 1.12s -18dB | cầm đèn đi thành hàng
-7392/12033 Ngọc Huyền 1.38s -18dB | đèn hình ngôi sao năm cánh
-7393/12033 Ngọc Huyền 1.44s -18dB | múa con lân theo tiếng trống
-7394/12033 Ngọc Huyền 1.45s -18dB | cùng nhau ăn mâm cỗ Trung thu
-7395/12033 Ngọc Huyền 0.97s -18dB | cả nhà sum họp
-7396/12033 Ngọc Huyền 1.91s -18dB | nhân vật ngồi gốc cây đa trên cung trăng
-7397/12033 Ngọc Huyền 1.98s -18dB | Rằm tháng tám Âm lịch là Tết Trung thu.
-7398/12033 Ngọc Huyền 2.27s -18dB | Đêm ấy, trăng tròn và sáng nhất năm.
-7399/12033 Ngọc Huyền 2.58s -18dB | Đây là Tết đoàn viên, cả nhà quây quần bên nhau.
-7400/12033 Ngọc Huyền 2.14s -18dB | Các bạn nhỏ cầm đèn ông sao đi rước đèn.
-7401/12033 Ngọc Huyền 1.94s -18dB | Đội múa lân nhảy theo tiếng trống tùng tùng.
-7402/12033 Ngọc Huyền 1.10s -19dB | Cả xóm vui như hội.
-7403/12033 Ngọc Huyền 2.75s -18dB | Mẹ bày mâm cỗ có bánh nướng, bánh dẻo và hoa quả.
-7404/12033 Ngọc Huyền 1.59s -18dB | Cả nhà ngắm trăng rồi phá cỗ.
-7405/12033 Ngọc Huyền 1.94s -18dB | Bà kể chuyện chú Cuội ngồi gốc cây đa.
-7406/12033 Ngọc Huyền 1.19s -18dB | Tết Trung thu vào ngày nào?
-7407/12033 Ngọc Huyền 1.33s -18dB | Rằm tháng tám Âm lịch.
-7408/12033 Ngọc Huyền 0.95s -18dB | Mùng năm tháng năm.
-7409/12033 Ngọc Huyền 1.52s -18dB | Đêm Trung thu, trăng thế nào?
-7410/12033 Ngọc Huyền 1.19s -19dB | Tròn và sáng nhất năm.
-7411/12033 Ngọc Huyền 0.77s -19dB | Khuyết và mờ.
-7412/12033 Ngọc Huyền 0.78s -19dB | Không có trăng.
-7413/12033 Ngọc Huyền 1.34s -18dB | Các bạn nhỏ cầm đèn gì?
-7414/12033 Ngọc Huyền 0.79s -19dB | Đèn ông sao.
-7415/12033 Ngọc Huyền 0.73s -19dB | Đèn pin.
-7416/12033 Ngọc Huyền 0.81s -18dB | Đèn giao thông.
-7417/12033 Ngọc Huyền 1.59s -18dB | Đội múa lân nhảy theo tiếng gì?
-7418/12033 Ngọc Huyền 0.63s -18dB | Tiếng trống.
-7419/12033 Ngọc Huyền 0.83s -18dB | Tiếng còi xe.
-7420/12033 Ngọc Huyền 0.56s -19dB | Tiếng mưa.
-7421/12033 Ngọc Huyền 1.40s -18dB | Mâm cỗ Trung thu có gì?
-7422/12033 Ngọc Huyền 1.66s -18dB | Bánh nướng, bánh dẻo, hoa quả.
-7423/12033 Ngọc Huyền 1.28s -18dB | Bánh chưng, dưa hành.
-7424/12033 Ngọc Huyền 0.79s -19dB | Bánh sinh nhật.
-7425/12033 Ngọc Huyền 0.97s -19dB | Bà kể chuyện ai?
-7426/12033 Ngọc Huyền 0.75s -19dB | Cậu bé Jack.
-7427/12033 Ngọc Huyền 2.04s -18dB | Vì sao Trung thu gọi là Tết đoàn viên?
-7428/12033 Ngọc Huyền 1.49s -18dB | Vì cả nhà quây quần bên nhau.
-7429/12033 Ngọc Huyền 0.84s -18dB | Vì được nghỉ học.
-7430/12033 Ngọc Huyền 0.97s -19dB | Vì có nhiều đèn.
-7431/12033 Ngọc Huyền 1.22s -18dB | Ai thích Tết Trung thu nhất?
-7432/12033 Ngọc Huyền 0.59s -19dB | Cái ghế.
-7433/12033 Ngọc Huyền 1.69s -18dB | Đêm Trung thu, cả nhà làm gì?
-7434/12033 Ngọc Huyền 1.31s -18dB | Ngắm trăng và phá cỗ.
-7435/12033 Ngọc Huyền 0.86s -19dB | Gói bánh chưng.
-7436/12033 Ngọc Huyền 0.81s -18dB | Đi tắm biển.
-7437/12033 Ngọc Huyền 1.49s -19dB | Trăng rằm lên tròn và sáng.
-7438/12033 Ngọc Huyền 1.33s -18dB | Các bạn nhỏ đi rước đèn.
-7439/12033 Ngọc Huyền 0.97s -19dB | Cả nhà ngắm trăng.
-7440/12033 Ngọc Huyền 0.97s -18dB | Cả nhà phá cỗ.
-7441/12033 Ngọc Huyền 1.14s -18dB | Em rước đèn ông sao.
-7442/12033 Ngọc Huyền 1.00s -18dB | Mẹ bày mâm cỗ.
-7443/12033 Ngọc Huyền 1.19s -18dB | Bà kể chuyện chú Cuội.
-7444/12033 Ngọc Huyền 1.47s -18dB | Đội lân múa theo tiếng trống.
-7445/12033 Ngọc Huyền 1.58s -18dB | Các bạn nhỏ cầm đèn ông sao.
-7446/12033 Ngọc Huyền 1.62s -18dB | Đội múa lân nhảy theo tiếng trống.
-7447/12033 Ngọc Huyền 1.85s -18dB | Mâm cỗ có bánh nướng, bánh dẻo.
-7448/12033 Hải Đăng 2.46s -21dB | Chào các bạn! Hôm nay mình đọc bài “Tết Trung thu” nhé!
-7449/12033 Ngọc Huyền 3.47s -18dB | Học điều gì trước? Trước nhất là học cách cư xử đúng với mọi người.
-7450/12033 Ngọc Huyền 1.35s -18dB | “Tiên học lễ” nghĩa là gì?
-7451/12033 Ngọc Huyền 0.96s -18dB | Học lễ phép trước.
-7452/12033 Ngọc Huyền 0.80s -19dB | Học chơi trước.
-7453/12033 Ngọc Huyền 0.59s -19dB | con nhện
-7454/12033 Ngọc Huyền 1.43s -18dB | màu cam
-7455/12033 Ngọc Huyền 0.69s -19dB | Halloween
-7456/12033 Ngọc Huyền 0.65s -20dB | hóa trang
-7457/12033 Ngọc Huyền 0.35s -19dB | khắc
-7458/12033 Ngọc Huyền 0.58s -19dB | thân thiện
-7459/12033 Ngọc Huyền 0.60s -19dB | thật thà
-7460/12033 Ngọc Huyền 0.42s -18dB | dọa
-7461/12033 Ngọc Huyền 0.61s -18dB | lời hứa
-7462/12033 Ngọc Huyền 0.45s -19dB | đao
-7463/12033 Ngọc Huyền 0.45s -19dB | trang
-7464/12033 Ngọc Huyền 0.77s -19dB | quả bí ngô
-7465/12033 Ngọc Huyền 0.83s -19dB | thành con mèo
-7466/12033 Ngọc Huyền 0.64s -19dB | bạn lan
-7467/12033 Ngọc Huyền 0.76s -19dB | kẹo cho em
-7468/12033 Ngọc Huyền 0.82s -18dB | bánh bí ngô
-7469/12033 Ngọc Huyền 3.60s -18dB | Thân thì nhỏ, chân thì dài, Chẳng phải tằm cũng miệt mài nhả tơ
-7470/12033 Ngọc Huyền 3.29s -18dB | Màu của quả bí ngô, Màu của quả cam chín, Là màu gì đây?
-7471/12033 Ngọc Huyền 2.12s -18dB | lễ hội ngày 31 tháng 10 ở phương Tây
-7472/12033 Ngọc Huyền 1.98s -18dB | mặc đồ, vẽ mặt thành nhân vật khác
-7473/12033 Ngọc Huyền 1.51s -18dB | quả to, vỏ màu cam
-7474/12033 Ngọc Huyền 1.21s -18dB | dùng dao cắt thành hình
-7475/12033 Ngọc Huyền 1.40s -18dB | gần gũi, dễ mến
-7476/12033 Ngọc Huyền 0.84s -18dB | không nói dối
-7477/12033 Ngọc Huyền 1.25s -18dB | làm cho người khác sợ
-7478/12033 Ngọc Huyền 1.17s -18dB | điều mình nói sẽ làm
-7479/12033 Ngọc Huyền 3.16s -18dB | Halloween là lễ hội ngày 31 tháng 10 của các nước phương Tây.
-7480/12033 Ngọc Huyền 2.43s -18dB | Ở Việt Nam, nhiều bạn nhỏ cũng biết lễ hội này.
-7481/12033 Ngọc Huyền 2.15s -18dB | Màu cam và màu đen là màu của Halloween.
-7482/12033 Ngọc Huyền 1.72s -18dB | Mọi người khắc quả bí ngô thành đèn.
-7483/12033 Ngọc Huyền 2.98s -18dB | Các bạn nhỏ hóa trang thành con dơi, con mèo hay chú hề.
-7484/12033 Ngọc Huyền 1.90s -18dB | Các bạn đi xin kẹo và cười vui vẻ.
-7485/12033 Ngọc Huyền 1.47s -18dB | Em chơi Halloween thân thiện.
-7486/12033 Ngọc Huyền 2.41s -18dB | Em không dọa làm bạn sợ, không trêu chọc ai.
-7487/12033 Ngọc Huyền 3.09s -18dB | Em thật thà, giữ lời hứa và làm bánh bí ngô tặng ông bà.
-7488/12033 Ngọc Huyền 1.31s -18dB | Halloween là ngày nào?
-7489/12033 Ngọc Huyền 1.31s -18dB | Ngày 31 tháng 10.
-7490/12033 Ngọc Huyền 0.93s -18dB | Ngày 1 tháng 1.
-7491/12033 Ngọc Huyền 1.65s -18dB | Màu của Halloween là màu gì?
-7492/12033 Ngọc Huyền 1.18s -18dB | Màu cam và màu đen.
-7493/12033 Ngọc Huyền 1.20s -18dB | Màu hồng và màu trắng.
-7494/12033 Ngọc Huyền 0.89s -19dB | Màu xanh lá.
-7495/12033 Ngọc Huyền 1.33s -18dB | Mọi người làm đèn bằng gì?
-7496/12033 Ngọc Huyền 1.05s -18dB | Bằng quả bí ngô.
-7497/12033 Ngọc Huyền 1.07s -18dB | Bằng quả dưa hấu.
-7498/12033 Ngọc Huyền 0.97s -19dB | Bằng lá chuối.
-7499/12033 Ngọc Huyền 1.48s -18dB | Các bạn nhỏ hóa trang thành gì?
-7500/12033 Ngọc Huyền 1.72s -18dB | Con dơi, con mèo, chú hề.
-7501/12033 Ngọc Huyền 0.61s -19dB | Cái bàn.
-7502/12033 Ngọc Huyền 0.60s -19dB | Cái cây.
-7503/12033 Ngọc Huyền 1.76s -18dB | Chơi Halloween thân thiện là thế nào?
-7504/12033 Ngọc Huyền 1.16s -19dB | Không dọa làm bạn sợ.
-7505/12033 Ngọc Huyền 1.04s -19dB | Dọa bạn thật sợ.
-7506/12033 Ngọc Huyền 0.95s -18dB | Lấy kẹo của bạn.
-7507/12033 Ngọc Huyền 1.28s -18dB | Em làm gì tặng ông bà?
-7508/12033 Ngọc Huyền 1.02s -18dB | Làm bánh bí ngô.
-7509/12033 Ngọc Huyền 1.20s -18dB | Làm mặt nạ đáng sợ.
-7510/12033 Ngọc Huyền 0.79s -19dB | Không làm gì.
-7511/12033 Ngọc Huyền 1.59s -18dB | Halloween là lễ hội của nơi nào?
-7512/12033 Ngọc Huyền 0.96s -18dB | Các nước phương Tây.
-7513/12033 Ngọc Huyền 0.95s -18dB | Chỉ ở Việt Nam.
-7514/12033 Ngọc Huyền 0.73s -18dB | Ở dưới biển.
-7515/12033 Ngọc Huyền 1.96s -18dB | Câu chuyện cậu bé Jack dạy em điều gì?
-7516/12033 Ngọc Huyền 1.37s -19dB | Thật thà và giữ lời hứa.
-7517/12033 Ngọc Huyền 0.75s -18dB | Lừa người khác.
-7518/12033 Ngọc Huyền 1.31s -18dB | Ham chơi, lười học.
-7519/12033 Ngọc Huyền 1.53s -18dB | Theo em, việc nào nên làm?
-7520/12033 Ngọc Huyền 0.97s -19dB | Chia kẹo cho bạn.
-7521/12033 Ngọc Huyền 0.94s -19dB | Dọa em bé khóc.
-7522/12033 Ngọc Huyền 1.00s -19dB | Giành kẹo của bạn.
-7523/12033 Ngọc Huyền 1.60s -18dB | Mọi người khắc bí ngô thành đèn.
-7524/12033 Ngọc Huyền 1.20s -19dB | Các bạn nhỏ hóa trang.
-7525/12033 Ngọc Huyền 1.10s -19dB | Các bạn đi xin kẹo.
-7526/12033 Ngọc Huyền 1.63s -18dB | Em làm bánh bí ngô tặng ông bà.
-7527/12033 Ngọc Huyền 1.15s -18dB | Bố khắc quả bí ngô.
-7528/12033 Ngọc Huyền 1.41s -18dB | Em hóa trang thành con mèo.
-7529/12033 Ngọc Huyền 1.46s -18dB | Bạn Lan chia kẹo cho em.
-7530/12033 Ngọc Huyền 1.18s -18dB | Em làm bánh bí ngô.
-7531/12033 Ngọc Huyền 1.90s -18dB | Halloween là ngày 31 tháng mười.
-7532/12033 Ngọc Huyền 1.89s -18dB | Các bạn nhỏ hóa trang thành con dơi.
-7533/12033 Ngọc Huyền 1.39s -18dB | Em không dọa làm bạn sợ.
-7534/12033 Ngọc Huyền 1.49s -18dB | Em thật thà và giữ lời hứa.
-7535/12033 Hải Đăng 2.54s -18dB | Chào các bạn! Hôm nay mình đọc bài “Lễ Halloween” nhé!
-7536/12033 Ngọc Huyền 2.65s -18dB | Học làm người, bài đầu tiên là hiếu thảo với cha mẹ.
-7537/12033 Ngọc Huyền 2.08s -18dB | Bài học đầu tiên của đạo làm người là gì?
-7538/12033 Ngọc Huyền 1.14s -18dB | Hiếu thảo với cha mẹ.
-7539/12033 Ngọc Huyền 0.98s -18dB | Đòi quà thật nhiều.
-7540/12033 Ngọc Huyền 0.69s -19dB | Giáng sinh
-7541/12033 Ngọc Huyền 1.84s -18dB | ông già Noel
-7542/12033 Ngọc Huyền 0.70s -19dB | trang trí
-7543/12033 Ngọc Huyền 1.47s -18dB | lấp lánh
-7544/12033 Ngọc Huyền 0.73s -19dB | sẻ chia
-7545/12033 Ngọc Huyền 1.22s -18dB | ấm áp
-7546/12033 Ngọc Huyền 0.55s -19dB | điều ước
-7547/12033 Ngọc Huyền 0.55s -21dB | Giáng
-7548/12033 Ngọc Huyền 0.53s -19dB | Sinh
-7549/12033 Ngọc Huyền 0.43s -18dB | Trung
-7550/12033 Ngọc Huyền 0.32s -14dB | ước
-7551/12033 Ngọc Huyền 0.43s -18dB | treo
-7552/12033 Ngọc Huyền 0.87s -19dB | đèn lấp lánh
-7553/12033 Ngọc Huyền 1.04s -18dB | gắn
-7554/12033 Ngọc Huyền 0.42s -18dB | nặn
-7555/12033 Ngọc Huyền 0.79s -19dB | quà tặng bà
-7556/12033 Ngọc Huyền 1.18s -18dB | Em gói quà tặng bạn.
-7557/12033 Ngọc Huyền 2.58s -18dB | lễ ngày 25 tháng 12, còn gọi là Noel
-7558/12033 Ngọc Huyền 2.56s -18dB | ông râu trắng, áo đỏ, mang quà cho trẻ em
-7559/12033 Ngọc Huyền 1.15s -18dB | hình người nặn bằng tuyết
-7560/12033 Ngọc Huyền 1.43s -18dB | sáng nhấp nháy, đẹp mắt
-7561/12033 Ngọc Huyền 2.11s -18dB | chia cho người khác cùng dùng, cùng vui
-7562/12033 Ngọc Huyền 1.14s -18dB | ấm, dễ chịu
-7563/12033 Ngọc Huyền 0.99s -18dB | điều mình mong có
-7564/12033 Ngọc Huyền 2.42s -18dB | Ngày 25 tháng 12 là lễ Giáng sinh.
-7565/12033 Ngọc Huyền 2.56s -18dB | Ở nhiều nước, mùa này trời lạnh và có tuyết rơi.
-7566/12033 Ngọc Huyền 1.64s -18dB | Các bạn nhỏ ra sân nặn người tuyết.
-7567/12033 Ngọc Huyền 1.57s -18dB | Cả nhà cùng trang trí cây thông.
-7568/12033 Ngọc Huyền 1.28s -18dB | Bố treo đèn lấp lánh.
-7569/12033 Ngọc Huyền 1.73s -18dB | Em gắn ngôi sao vàng lên ngọn cây.
-7570/12033 Ngọc Huyền 1.13s -18dB | Phòng khách thật ấm áp.
-7571/12033 Ngọc Huyền 2.82s -18dB | Đêm Giáng sinh, em viết điều ước gửi ông già Noel.
-7572/12033 Ngọc Huyền 1.81s -18dB | Em gói quà tặng ông bà và các bạn.
-7573/12033 Ngọc Huyền 2.14s -18dB | Giáng sinh là mùa sẻ chia và yêu thương.
-7574/12033 Ngọc Huyền 1.37s -18dB | Lễ Giáng sinh là ngày nào?
-7575/12033 Ngọc Huyền 1.40s -18dB | Ngày 25 tháng 12.
-7576/12033 Ngọc Huyền 1.50s -18dB | Các bạn nhỏ ra sân làm gì?
-7577/12033 Ngọc Huyền 0.79s -19dB | Nặn người tuyết.
-7578/12033 Ngọc Huyền 0.59s -19dB | Tắm biển.
-7579/12033 Ngọc Huyền 0.62s -19dB | Thả diều.
-7580/12033 Ngọc Huyền 1.29s -18dB | Cả nhà trang trí cây gì?
-7581/12033 Ngọc Huyền 0.60s -19dB | Cây thông.
-7582/12033 Ngọc Huyền 0.61s -18dB | Cây chuối.
-7583/12033 Ngọc Huyền 0.57s -19dB | Cây cau.
-7584/12033 Ngọc Huyền 1.34s -18dB | Em gắn gì lên ngọn cây?
-7585/12033 Ngọc Huyền 0.81s -19dB | Ngôi sao vàng.
-7586/12033 Ngọc Huyền 0.82s -19dB | Quả bóng đá.
-7587/12033 Ngọc Huyền 0.59s -20dB | Chiếc giày.
-7588/12033 Ngọc Huyền 1.58s -18dB | Em viết gì gửi ông già Noel?
-7589/12033 Ngọc Huyền 0.51s -19dB | Điều ước.
-7590/12033 Ngọc Huyền 0.72s -19dB | Bài toán.
-7591/12033 Ngọc Huyền 0.60s -19dB | Thực đơn.
-7592/12033 Ngọc Huyền 1.17s -18dB | Em gói quà tặng ai?
-7593/12033 Ngọc Huyền 1.02s -18dB | Ông bà và các bạn.
-7594/12033 Ngọc Huyền 0.77s -19dB | Chỉ tặng mình.
-7595/12033 Ngọc Huyền 0.85s -18dB | Không tặng ai.
-7596/12033 Ngọc Huyền 1.56s -18dB | Ông già Noel mặc áo màu gì?
-7597/12033 Ngọc Huyền 0.59s -20dB | Màu đỏ.
-7598/12033 Ngọc Huyền 1.44s -18dB | Màu tím.
-7599/12033 Ngọc Huyền 1.85s -18dB | Vì sao Giáng sinh là mùa sẻ chia?
-7600/12033 Ngọc Huyền 2.02s -18dB | Vì mọi người tặng quà, giúp đỡ nhau.
-7601/12033 Ngọc Huyền 0.76s -19dB | Vì trời lạnh.
-7602/12033 Ngọc Huyền 0.98s -18dB | Vì có nhiều tuyết.
-7603/12033 Ngọc Huyền 1.48s -18dB | Em có thể sẻ chia thế nào?
-7604/12033 Ngọc Huyền 1.71s -18dB | Tặng đồ chơi cũ cho bạn khó khăn.
-7605/12033 Ngọc Huyền 1.17s -18dB | Giữ hết quà cho mình.
-7606/12033 Ngọc Huyền 0.79s -19dB | Đòi thêm quà.
-7607/12033 Ngọc Huyền 1.27s -18dB | Các bạn nhỏ nặn người tuyết.
-7608/12033 Ngọc Huyền 1.39s -18dB | Cả nhà trang trí cây thông.
-7609/12033 Ngọc Huyền 1.55s -18dB | Em gắn ngôi sao lên ngọn cây.
-7610/12033 Ngọc Huyền 1.34s -18dB | Em gói quà tặng ông bà.
-7611/12033 Ngọc Huyền 0.96s -19dB | Em gắn ngôi sao.
-7612/12033 Ngọc Huyền 1.07s -18dB | Các bạn nặn người tuyết.
-7613/12033 Ngọc Huyền 1.22s -18dB | Em gói quà tặng bà.
-7614/12033 Ngọc Huyền 1.85s -18dB | Em viết điều ước gửi ông già Noel.
-7615/12033 Hải Đăng 2.78s -19dB | Chào các bạn! Hôm nay mình đọc bài “Lễ Giáng sinh” nhé!
-7616/12033 Ngọc Huyền 3.79s -18dB | Chữ hiếu là biết ơn cha mẹ. Ơn cha mẹ cao như núi, rộng như biển.
-7617/12033 Ngọc Huyền 1.43s -18dB | Ơn cha mẹ được ví với gì?
-7618/12033 Ngọc Huyền 1.31s -18dB | Núi cao, biển rộng.
-7619/12033 Ngọc Huyền 0.76s -19dB | Cái cốc nhỏ.
-7620/12033 Ngọc Huyền 0.58s -20dB | pháo hoa
-7621/12033 Ngọc Huyền 0.57s -19dB | Dương lịch
-7622/12033 Ngọc Huyền 0.69s -19dB | giao thừa
-7623/12033 Ngọc Huyền 0.59s -19dB | đếm ngược
-7624/12033 Ngọc Huyền 0.60s -19dB | điều hứa
-7625/12033 Ngọc Huyền 0.84s -19dB | quý thời gian
-7626/12033 Ngọc Huyền 0.64s -19dB | năm mới
-7627/12033 Ngọc Huyền 0.47s -19dB | Dương
-7628/12033 Ngọc Huyền 0.98s -19dB | Âm
-7629/12033 Ngọc Huyền 0.48s -18dB | Mới
-7630/12033 Ngọc Huyền 0.40s -14dB | ngược
-7631/12033 Ngọc Huyền 0.57s -19dB | xuôi
-7632/12033 Ngọc Huyền 0.52s -19dB | gian
-7633/12033 Ngọc Huyền 0.59s -19dB | chúc mừng
-7634/12033 Ngọc Huyền 0.71s -19dB | chúc ông bà
-7635/12033 Ngọc Huyền 0.68s -19dB | mạnh khỏe
-7636/12033 Ngọc Huyền 0.76s -19dB | chúc bố mẹ
-7637/12033 Ngọc Huyền 0.72s -19dB | chúc các bạn
-7638/12033 Ngọc Huyền 0.61s -19dB | học giỏi
-7639/12033 Ngọc Huyền 1.53s -18dB | Em viết thiệp chúc mừng năm mới.
-7640/12033 Ngọc Huyền 4.14s -18dB | Bay lên trời cao, Nở bung bừng sáng, Đỏ, vàng, xanh, tím, Đón chào năm mới
-7641/12033 Ngọc Huyền 2.84s -18dB | lịch tính theo mặt trời, năm mới bắt đầu ngày 1 tháng 1
-7642/12033 Ngọc Huyền 1.89s -18dB | lúc năm cũ hết, năm mới đến
-7643/12033 Ngọc Huyền 1.55s -18dB | đếm từ số lớn về số nhỏ
-7644/12033 Ngọc Huyền 1.76s -18dB | pháo bắn lên trời thành hình hoa sáng
-7645/12033 Ngọc Huyền 1.12s -18dB | tờ giấy ghi ngày tháng
-7646/12033 Ngọc Huyền 1.64s -18dB | câu nói mong điều tốt cho người khác
-7647/12033 Ngọc Huyền 1.19s -18dB | việc mình hứa sẽ làm
-7648/12033 Ngọc Huyền 1.19s -18dB | không để phí thời giờ
-7649/12033 Ngọc Huyền 1.72s -18dB | Ngày 1 tháng 1 là Tết Dương lịch.
-7650/12033 Ngọc Huyền 3.53s -18dB | Đêm giao thừa, mọi người cùng đếm ngược: mười, chín, tám… một!
-7651/12033 Ngọc Huyền 1.74s -18dB | Pháo hoa bay lên sáng rực bầu trời.
-7652/12033 Ngọc Huyền 2.10s -18dB | Sáng hôm sau, bố treo cuốn lịch mới.
-7653/12033 Ngọc Huyền 1.36s -18dB | Em bóc tờ lịch đầu tiên.
-7654/12033 Ngọc Huyền 2.84s -18dB | Em gửi lời chúc tới ông bà, bố mẹ: “Chúc mừng năm mới!
-7655/12033 Ngọc Huyền 1.17s -18dB | Chúc cả nhà mạnh khỏe!”
-7656/12033 Ngọc Huyền 2.04s -18dB | Năm mới, em viết điều hứa vào sổ.
-7657/12033 Ngọc Huyền 3.51s -18dB | Em hứa quý thời gian, dậy sớm, tự gấp chăn và chăm học tiếng Việt.
-7658/12033 Ngọc Huyền 1.26s -18dB | Tết Dương lịch là ngày nào?
-7659/12033 Ngọc Huyền 1.87s -18dB | Đêm giao thừa, mọi người làm gì?
-7660/12033 Ngọc Huyền 0.74s -18dB | Cùng đếm ngược.
-7661/12033 Ngọc Huyền 0.78s -19dB | Bố treo gì?
-7662/12033 Ngọc Huyền 0.86s -18dB | Cuốn lịch mới.
-7663/12033 Ngọc Huyền 1.34s -18dB | Em chúc ông bà điều gì?
-7664/12033 Ngọc Huyền 0.81s -18dB | Chúc ngủ ngon.
-7665/12033 Ngọc Huyền 1.07s -19dB | Chúc đi đường bình an.
-7666/12033 Ngọc Huyền 1.28s -18dB | Em viết điều hứa vào đâu?
-7667/12033 Ngọc Huyền 0.68s -19dB | Vào sổ.
-7668/12033 Ngọc Huyền 0.64s -19dB | Lên tường.
-7669/12033 Ngọc Huyền 0.63s -19dB | Lên bàn.
-7670/12033 Ngọc Huyền 2.11s -18dB | Dậy sớm, tự gấp chăn, chăm học.
-7671/12033 Ngọc Huyền 0.81s -18dB | Ngủ thật muộn.
-7672/12033 Ngọc Huyền 1.15s -18dB | Chơi điện thoại cả ngày.
-7673/12033 Ngọc Huyền 1.18s -19dB | Giao thừa là lúc nào?
-7674/12033 Ngọc Huyền 0.82s -18dB | Lúc ăn trưa.
-7675/12033 Ngọc Huyền 0.96s -18dB | Lúc đi học về.
-7676/12033 Ngọc Huyền 1.31s -18dB | “Quý thời gian” nghĩa là gì?
-7677/12033 Ngọc Huyền 0.95s -18dB | Mua nhiều đồng hồ.
-7678/12033 Ngọc Huyền 0.84s -18dB | Ngủ thật nhiều.
-7679/12033 Ngọc Huyền 1.83s -18dB | Tết Dương lịch khác Tết Nguyên đán thế nào?
-7680/12033 Ngọc Huyền 1.66s -18dB | Tết Dương lịch là ngày 1 tháng 1.
-7681/12033 Ngọc Huyền 1.40s -18dB | Tết Dương lịch có bánh chưng.
-7682/12033 Ngọc Huyền 1.07s -19dB | Hai Tết là một ngày.
-7683/12033 Ngọc Huyền 1.18s -18dB | Mọi người cùng đếm ngược.
-7684/12033 Ngọc Huyền 1.34s -19dB | Pháo hoa bay lên sáng rực.
-7685/12033 Ngọc Huyền 1.30s -18dB | Bố treo cuốn lịch mới.
-7686/12033 Ngọc Huyền 1.35s -18dB | Em viết điều hứa vào sổ.
-7687/12033 Ngọc Huyền 1.14s -18dB | Chúc ông bà mạnh khỏe!
-7688/12033 Ngọc Huyền 1.08s -19dB | Chúc bố mẹ vui vẻ!
-7689/12033 Ngọc Huyền 1.08s -19dB | Chúc các bạn học giỏi!
-7690/12033 Ngọc Huyền 1.20s -18dB | Em hứa quý thời gian.
-7691/12033 Hải Đăng 2.48s -19dB | Chào các bạn! Hôm nay mình đọc bài “Tết Dương lịch” nhé!
-7692/12033 Ngọc Huyền 2.60s -18dB | Ơn cha mẹ lớn lắm, làm sao đền đáp cho đủ?
-7693/12033 Ngọc Huyền 1.67s -18dB | Em đền đáp cha mẹ bằng cách nào?
-7694/12033 Ngọc Huyền 1.15s -18dB | Ngoan ngoãn, chăm học.
-7695/12033 Ngọc Huyền 0.96s -19dB | Không cần đền đáp.
-7696/12033 Ngọc Huyền 0.55s -19dB | con giáp
-7697/12033 Ngọc Huyền 0.43s -18dB | Tý
-7698/12033 Ngọc Huyền 0.48s -19dB | Sửu
-7699/12033 Ngọc Huyền 0.49s -19dB | Mão
-7700/12033 Ngọc Huyền 0.55s -19dB | thứ tự
-7701/12033 Ngọc Huyền 0.59s -19dB | cuộc thi
-7702/12033 Ngọc Huyền 0.72s -18dB | nhanh trí
-7703/12033 Ngọc Huyền 0.69s -19dB | vượt sông
-7704/12033 Ngọc Huyền 0.62s -19dB | con trâu
-7705/12033 Ngọc Huyền 0.44s -18dB | lười
-7706/12033 Ngọc Huyền 0.45s -18dB | nhanh
-7707/12033 Ngọc Huyền 0.78s -18dB | năm tý
-7708/12033 Ngọc Huyền 0.85s -18dB | năm con chuột
-7709/12033 Ngọc Huyền 0.66s -18dB | năm sửu
-7710/12033 Ngọc Huyền 0.86s -18dB | năm con trâu
-7711/12033 Ngọc Huyền 0.63s -19dB | năm mão
-7712/12033 Ngọc Huyền 0.85s -19dB | năm con mèo
-7713/12033 Ngọc Huyền 0.62s -19dB | năm hợi
-7714/12033 Ngọc Huyền 0.72s -19dB | năm con lợn
-7715/12033 Ngọc Huyền 1.34s -18dB | con vật đứng cho một năm
-7716/12033 Ngọc Huyền 0.88s -18dB | năm con chuột
-7717/12033 Ngọc Huyền 0.79s -18dB | năm con trâu
-7718/12033 Ngọc Huyền 0.80s -19dB | năm con mèo
-7719/12033 Ngọc Huyền 1.92s -18dB | cái trước, cái sau theo hàng lối
-7720/12033 Ngọc Huyền 1.10s -18dB | nhiều người cùng đua tài
-7721/12033 Ngọc Huyền 1.18s -18dB | nghĩ ra cách rất nhanh
-7722/12033 Ngọc Huyền 1.14s -18dB | siêng năng, cần cù
-7723/12033 Ngọc Huyền 1.54s -18dB | Người Việt có mười hai con giáp.
-7724/12033 Ngọc Huyền 1.45s -18dB | Mỗi năm mang tên một con vật.
-7725/12033 Ngọc Huyền 4.67s -18dB | Theo thứ tự có: chuột, trâu, hổ, mèo, rồng, rắn, ngựa, dê, khỉ, gà, chó, lợn.
-7726/12033 Ngọc Huyền 2.47s -18dB | Chuyện kể: ngày xưa có một cuộc thi vượt sông.
-7727/12033 Ngọc Huyền 1.80s -18dB | Con nào qua sông trước sẽ đứng trước.
-7728/12033 Ngọc Huyền 1.42s -18dB | Trâu chăm chỉ bơi rất khỏe.
-7729/12033 Ngọc Huyền 1.58s -18dB | Chuột nhanh trí ngồi trên lưng trâu.
-7730/12033 Ngọc Huyền 2.56s -18dB | Gần tới bờ, chuột nhảy lên trước nên đứng thứ nhất.
-7731/12033 Ngọc Huyền 0.92s -18dB | Trâu về thứ hai.
-7732/12033 Ngọc Huyền 3.61s -18dB | Vì thế, năm Tý là năm con chuột, năm Sửu là năm con trâu.
-7733/12033 Ngọc Huyền 2.16s -18dB | Ở Việt Nam, năm Mão là năm con mèo.
-7734/12033 Ngọc Huyền 1.15s -18dB | Em sinh năm con gì?
-7735/12033 Ngọc Huyền 1.03s -19dB | Có bao nhiêu con giáp?
-7736/12033 Ngọc Huyền 0.96s -18dB | Mười hai con giáp.
-7737/12033 Ngọc Huyền 0.83s -18dB | Mười con giáp.
-7738/12033 Ngọc Huyền 0.91s -18dB | Hai mươi con giáp.
-7739/12033 Ngọc Huyền 1.55s -18dB | Con giáp đứng đầu là con gì?
-7740/12033 Ngọc Huyền 0.61s -19dB | Con chuột.
-7741/12033 Ngọc Huyền 0.63s -19dB | Con trâu.
-7742/12033 Ngọc Huyền 0.56s -19dB | Con lợn.
-7743/12033 Ngọc Huyền 1.16s -18dB | Các con vật thi gì?
-7744/12033 Ngọc Huyền 0.74s -18dB | Thi vượt sông.
-7745/12033 Ngọc Huyền 0.51s -19dB | Thi hát.
-7746/12033 Ngọc Huyền 0.76s -18dB | Thi leo cây.
-7747/12033 Ngọc Huyền 1.43s -18dB | Chuột qua sông bằng cách nào?
-7748/12033 Ngọc Huyền 0.95s -18dB | Ngồi trên lưng trâu.
-7749/12033 Ngọc Huyền 0.54s -19dB | Tự bơi.
-7750/12033 Ngọc Huyền 0.61s -19dB | Đi thuyền.
-7751/12033 Ngọc Huyền 0.96s -18dB | Trâu đứng thứ mấy?
-7752/12033 Ngọc Huyền 0.53s -19dB | Thứ hai.
-7753/12033 Ngọc Huyền 0.50s -19dB | Thứ nhất.
-7754/12033 Ngọc Huyền 0.57s -19dB | Thứ mười.
-7755/12033 Ngọc Huyền 2.26s -18dB | Ở Việt Nam, năm Mão là năm con gì?
-7756/12033 Ngọc Huyền 0.60s -20dB | Con thỏ.
-7757/12033 Ngọc Huyền 1.45s -18dB | Con giáp cuối cùng là con gì?
-7758/12033 Ngọc Huyền 0.62s -19dB | Con rồng.
-7759/12033 Ngọc Huyền 1.27s -18dB | Vì sao chuột đứng thứ nhất?
-7760/12033 Ngọc Huyền 1.61s -18dB | Vì chuột nhanh trí nhảy lên trước.
-7761/12033 Ngọc Huyền 1.19s -18dB | Vì chuột bơi giỏi nhất.
-7762/12033 Ngọc Huyền 0.93s -18dB | Vì chuột to nhất.
-7763/12033 Ngọc Huyền 1.29s -18dB | Trâu là con vật thế nào?
-7764/12033 Ngọc Huyền 1.25s -18dB | Chăm chỉ, khỏe mạnh.
-7765/12033 Ngọc Huyền 0.57s -19dB | Hay khóc.
-7766/12033 Ngọc Huyền 0.35s -17dB | Chuột
-7767/12033 Ngọc Huyền 0.44s -18dB | Trâu
-7768/12033 Ngọc Huyền 0.41s -18dB | Hổ
-7769/12033 Ngọc Huyền 0.45s -18dB | Mèo
-7770/12033 Ngọc Huyền 0.46s -18dB | Rồng
-7771/12033 Ngọc Huyền 1.47s -18dB | Năm Tý là năm con chuột.
-7772/12033 Ngọc Huyền 1.49s -18dB | Năm Sửu là năm con trâu.
-7773/12033 Ngọc Huyền 1.38s -18dB | Năm Mão là năm con mèo.
-7774/12033 Ngọc Huyền 1.35s -18dB | Năm Hợi là năm con lợn.
-7775/12033 Hải Đăng 2.61s -21dB | Chào các bạn! Hôm nay mình đọc bài “Mười hai con giáp” nhé!
-7776/12033 Ngọc Huyền 3.66s -18dB | Báo hiếu cha mẹ không dễ. Mỗi ngày làm một việc tốt cho cha mẹ vui.
-7777/12033 Ngọc Huyền 2.00s -18dB | Hôm nay em làm việc tốt gì cho cha mẹ?
-7778/12033 Ngọc Huyền 1.42s -18dB | Em dọn đồ chơi gọn gàng.
-7779/12033 Ngọc Huyền 1.13s -18dB | Em bày bừa khắp nhà.
-7780/12033 Ngọc Huyền 0.59s -19dB | tháng Chạp
-7781/12033 Ngọc Huyền 0.92s -18dB | ông Công ông Táo
-7782/12033 Ngọc Huyền 0.65s -19dB | bàn thờ
-7783/12033 Ngọc Huyền 0.61s -18dB | gói bánh
-7784/12033 Ngọc Huyền 0.55s -20dB | hoa đào
-7785/12033 Ngọc Huyền 0.58s -20dB | hoa mai
-7786/12033 Ngọc Huyền 0.65s -19dB | đón tết
-7787/12033 Ngọc Huyền 0.39s -20dB | Chạp
-7788/12033 Ngọc Huyền 0.51s -19dB | Giêng
-7789/12033 Ngọc Huyền 0.41s -18dB | giặt
-7790/12033 Ngọc Huyền 0.73s -19dB | rèm cửa
-7791/12033 Ngọc Huyền 1.45s -18dB | tháng cuối cùng của năm Âm lịch
-7792/12033 Ngọc Huyền 1.78s -18dB | các vị thần bếp trong chuyện xưa
-7793/12033 Ngọc Huyền 2.24s -18dB | loài cá thả về sông ngày 23 tháng Chạp
-7794/12033 Ngọc Huyền 1.72s -18dB | lau chùi, xếp gọn nhà cửa
-7795/12033 Ngọc Huyền 1.59s -18dB | nơi thờ cúng ông bà tổ tiên
-7796/12033 Ngọc Huyền 1.87s -18dB | dùng lá bọc gạo, đậu thành bánh
-7797/12033 Ngọc Huyền 1.65s -18dB | hoa màu hồng nở dịp Tết ở miền Bắc
-7798/12033 Ngọc Huyền 1.88s -18dB | hoa màu vàng nở dịp Tết ở miền Nam
-7799/12033 Ngọc Huyền 3.04s -18dB | Ngày 23 tháng Chạp, nhà em cúng tiễn ông Công ông Táo.
-7800/12033 Ngọc Huyền 1.47s -18dB | Bố mang cá chép ra hồ thả.
-7801/12033 Ngọc Huyền 2.37s -18dB | Từ hôm đó, cả nhà bắt đầu chuẩn bị đón Tết.
-7802/12033 Ngọc Huyền 1.77s -18dB | Cả nhà dọn dẹp nhà cửa sạch sẽ.
-7803/12033 Ngọc Huyền 2.01s -18dB | Bố lau bàn thờ, mẹ giặt rèm cửa.
-7804/12033 Ngọc Huyền 2.11s -18dB | Em lau bàn ghế và xếp sách vở gọn gàng.
-7805/12033 Ngọc Huyền 2.76s -18dB | Gần Tết, bà và mẹ gói bánh chưng, làm mứt dừa.
-7806/12033 Ngọc Huyền 1.52s -18dB | Bố mua cành hoa đào hồng thắm.
-7807/12033 Ngọc Huyền 2.16s -18dB | Ở miền Nam, nhà nhà chưng hoa mai vàng.
-7808/12033 Ngọc Huyền 2.30s -18dB | Ngày 23 tháng Chạp, nhà em làm gì?
-7809/12033 Ngọc Huyền 1.32s -18dB | Cúng tiễn ông Công ông Táo.
-7810/12033 Ngọc Huyền 1.01s -18dB | Rước đèn Trung thu.
-7811/12033 Ngọc Huyền 1.28s -18dB | Bố mang gì ra hồ thả?
-7812/12033 Ngọc Huyền 0.63s -19dB | Cá chép.
-7813/12033 Ngọc Huyền 1.26s -18dB | Con vịt.
-7814/12033 Ngọc Huyền 0.78s -19dB | Bố làm gì?
-7815/12033 Ngọc Huyền 0.82s -18dB | Lau bàn thờ.
-7816/12033 Ngọc Huyền 0.88s -19dB | Giặt rèm cửa.
-7817/12033 Ngọc Huyền 0.88s -18dB | Xếp sách vở.
-7818/12033 Ngọc Huyền 0.99s -18dB | Em giúp việc gì?
-7819/12033 Ngọc Huyền 1.54s -18dB | Lau bàn ghế, xếp sách vở.
-7820/12033 Ngọc Huyền 0.96s -18dB | Ngồi xem ti vi.
-7821/12033 Ngọc Huyền 0.62s -18dB | Ngủ trưa.
-7822/12033 Ngọc Huyền 1.15s -18dB | Bà và mẹ làm gì?
-7823/12033 Ngọc Huyền 1.70s -18dB | Gói bánh chưng, làm mứt dừa.
-7824/12033 Ngọc Huyền 1.02s -18dB | Làm bánh trung thu.
-7825/12033 Ngọc Huyền 1.91s -18dB | Ở miền Nam, nhà nhà chưng hoa gì?
-7826/12033 Ngọc Huyền 0.76s -19dB | Hoa mai vàng.
-7827/12033 Ngọc Huyền 0.63s -19dB | Hoa sen.
-7828/12033 Ngọc Huyền 1.75s -18dB | Vì sao cả nhà dọn dẹp trước Tết?
-7829/12033 Ngọc Huyền 2.03s -18dB | Để đón năm mới sạch sẽ, tươi vui.
-7830/12033 Ngọc Huyền 0.96s -18dB | Vì có khách lạ.
-7831/12033 Ngọc Huyền 1.05s -18dB | Vì nhà bị mưa dột.
-7832/12033 Ngọc Huyền 1.13s -18dB | Hoa đào có màu gì?
-7833/12033 Ngọc Huyền 0.59s -19dB | Màu hồng.
-7834/12033 Ngọc Huyền 0.65s -19dB | Màu vàng.
-7835/12033 Ngọc Huyền 0.69s -18dB | Màu xanh.
-7836/12033 Ngọc Huyền 1.91s -18dB | Em có thể giúp gì khi chuẩn bị Tết?
-7837/12033 Ngọc Huyền 1.89s -18dB | Lau bàn ghế, xếp đồ gọn gàng.
-7838/12033 Ngọc Huyền 1.35s -18dB | Bày đồ chơi ra khắp nhà.
-7839/12033 Ngọc Huyền 2.34s -18dB | Ngày 23 tháng Chạp, bố thả cá chép.
-7840/12033 Ngọc Huyền 1.42s -18dB | Cả nhà dọn dẹp nhà cửa.
-7841/12033 Ngọc Huyền 1.40s -18dB | Bà và mẹ gói bánh chưng.
-7842/12033 Ngọc Huyền 0.95s -18dB | Bố mua cành đào.
-7843/12033 Ngọc Huyền 0.95s -18dB | Bố lau bàn thờ.
-7844/12033 Ngọc Huyền 1.10s -18dB | Mẹ giặt rèm cửa.
-7845/12033 Ngọc Huyền 0.99s -18dB | Em xếp sách vở.
-7846/12033 Ngọc Huyền 2.86s -18dB | Ngày 23 tháng Chạp, nhà em tiễn ông Công ông Táo.
-7847/12033 Hải Đăng 2.79s -20dB | Chào các bạn! Hôm nay mình đọc bài “Chuẩn bị đón Tết” nhé!
-7848/12033 Ngọc Huyền 2.44s -18dB | Chúng mình còn nhỏ, hãy làm theo lời thầy cô dạy.
-7849/12033 Ngọc Huyền 1.99s -18dB | Cô dặn làm bài tập, em làm gì?
-7850/12033 Ngọc Huyền 1.13s -18dB | Em làm bài đầy đủ.
-7851/12033 Ngọc Huyền 0.78s -19dB | Em quên luôn.
-7852/12033 Ngọc Huyền 0.66s -19dB | Nguyên đán
-7853/12033 Ngọc Huyền 0.56s -19dB | mùng một
-7854/12033 Ngọc Huyền 0.55s -19dB | chúc Tết
-7855/12033 Ngọc Huyền 0.66s -19dB | mừng tuổi
-7856/12033 Ngọc Huyền 0.58s -19dB | xông đất
-7857/12033 Ngọc Huyền 0.58s -20dB | hái lộc
-7858/12033 Ngọc Huyền 0.39s -14dB | tiêu
-7859/12033 Ngọc Huyền 0.41s -18dB | tuổi
-7860/12033 Ngọc Huyền 0.59s -19dB | cháu chúc
-7861/12033 Ngọc Huyền 0.68s -19dB | sống lâu
-7862/12033 Ngọc Huyền 0.57s -19dB | con chúc
-7863/12033 Ngọc Huyền 0.61s -19dB | bố mẹ
-7864/12033 Ngọc Huyền 0.56s -19dB | em chúc
-7865/12033 Ngọc Huyền 1.28s -18dB | Tết đầu năm theo lịch Âm
-7866/12033 Ngọc Huyền 1.49s -18dB | ngày đầu tiên của tháng Âm lịch
-7867/12033 Ngọc Huyền 1.25s -18dB | nói lời chúc năm mới
-7868/12033 Ngọc Huyền 1.57s -18dB | phong bao đỏ có tiền mừng tuổi
-7869/12033 Ngọc Huyền 1.17s -18dB | chúc thêm một tuổi mới
-7870/12033 Ngọc Huyền 1.54s -18dB | người đầu tiên đến nhà năm mới
-7871/12033 Ngọc Huyền 1.38s -18dB | cả nhà quây quần bên nhau
-7872/12033 Ngọc Huyền 1.61s -18dB | hái cành non đầu năm lấy may
-7873/12033 Ngọc Huyền 2.13s -18dB | Tết Nguyên đán là Tết lớn nhất của người Việt.
-7874/12033 Ngọc Huyền 1.83s -18dB | Ai đi xa cũng mong về nhà sum họp.
-7875/12033 Ngọc Huyền 2.07s -18dB | Sáng mùng một, em mặc áo mới thật đẹp.
-7876/12033 Ngọc Huyền 2.96s -18dB | Bác hàng xóm đến xông đất, chúc cả nhà năm mới vui vẻ.
-7877/12033 Ngọc Huyền 3.52s -18dB | Em khoanh tay chúc Tết ông bà: “Cháu chúc ông bà sống lâu, mạnh khỏe!”
-7878/12033 Ngọc Huyền 2.56s -18dB | Ông bà cười hiền, mừng tuổi em một phong lì xì đỏ.
-7879/12033 Ngọc Huyền 3.62s -18dB | Người xưa nói: “Mùng một Tết cha, mùng hai Tết mẹ, mùng ba Tết thầy”.
-7880/12033 Ngọc Huyền 1.87s -18dB | Cả nhà đi thăm họ hàng, thầy cô.
-7881/12033 Ngọc Huyền 1.81s -18dB | Đi chùa, em hái lộc đầu năm.
-7882/12033 Ngọc Huyền 1.44s -18dB | Tết Nguyên đán là Tết thế nào?
-7883/12033 Ngọc Huyền 1.30s -18dB | Tết lớn nhất của người Việt.
-7884/12033 Ngọc Huyền 0.94s -18dB | Tết của thiếu nhi.
-7885/12033 Ngọc Huyền 0.95s -18dB | Tết của phương Tây.
-7886/12033 Ngọc Huyền 1.52s -18dB | Sáng mùng một, em mặc gì?
-7887/12033 Ngọc Huyền 0.58s -19dB | Áo mới.
-7888/12033 Ngọc Huyền 0.54s -19dB | Áo mưa.
 7889/12033 Ngọc Huyền 0.80s -19dB | Đồ bơi.
 7890/12033 Ngọc Huyền 1.25s -18dB | Em chúc ông bà thế nào?
 7891/12033 Ngọc Huyền 1.22s -18dB | Sống lâu, mạnh khỏe.
@@ -798,3 +127,674 @@
 8015/12033 Ngọc Huyền 0.78s -19dB | tranh Đông Hồ
 8016/12033 Ngọc Huyền 0.63s -19dB | nghệ nhân
 8017/12033 Ngọc Huyền 0.59s -19dB | giữ gìn
+8018/12033 Ngọc Huyền 0.62s -19dB | thả diều
+8019/12033 Ngọc Huyền 0.34s -19dB | tộc
+8020/12033 Ngọc Huyền 0.45s -19dB | quan
+8021/12033 Ngọc Huyền 0.45s -18dB | đơn
+8022/12033 Ngọc Huyền 0.40s -18dB | tan
+8023/12033 Ngọc Huyền 0.41s -18dB | Hồ
+8024/12033 Ngọc Huyền 0.39s -19dB | Hà
+8025/12033 Ngọc Huyền 0.55s -19dB | Sơn
+8026/12033 Ngọc Huyền 0.81s -18dB | diều trên đê
+8027/12033 Ngọc Huyền 0.55s -19dB | cả đội
+8028/12033 Ngọc Huyền 0.62s -19dB | sợi dây
+8029/12033 Ngọc Huyền 0.61s -18dB | điều khiển
+8030/12033 Ngọc Huyền 3.97s -18dB | Hai đội hai đầu, Cùng nắm sợi dây, Hò dô thật khỏe, Đội nào kéo được?
+8031/12033 Ngọc Huyền 3.40s -18dB | Không biết đi, chẳng biết bơi, Nhờ người giật dây mới chơi trên hồ
+8032/12033 Ngọc Huyền 1.70s -18dB | của nhân dân, truyền từ xưa
+8033/12033 Ngọc Huyền 2.07s -18dB | trò chơi rải sỏi vào các ô vẽ trên đất
+8034/12033 Ngọc Huyền 1.54s -18dB | hai đội thi kéo một sợi dây
+8035/12033 Ngọc Huyền 1.06s -18dB | những người cùng một đội
+8036/12033 Ngọc Huyền 2.02s -18dB | nghệ thuật cho con rối diễn trên mặt nước
+8037/12033 Ngọc Huyền 1.74s -18dB | tranh dân gian in trên giấy dó
+8038/12033 Ngọc Huyền 1.13s -18dB | người làm nghề rất giỏi
+8039/12033 Ngọc Huyền 1.18s -18dB | bảo vệ cho còn mãi
+8040/12033 Ngọc Huyền 1.89s -18dB | Ông bà ta có nhiều trò chơi dân gian.
+8041/12033 Ngọc Huyền 2.99s -18dB | Các bạn nhỏ chơi nhảy dây, ô ăn quan, rồng rắn lên mây.
+8042/12033 Ngọc Huyền 2.01s -18dB | Ngày hè, các bạn thả diều trên đê.
+8043/12033 Ngọc Huyền 1.45s -18dB | Trò kéo co cần cả đội.
+8044/12033 Ngọc Huyền 2.07s -18dB | Mọi người nắm chặt sợi dây và cùng kéo.
+8045/12033 Ngọc Huyền 2.37s -18dB | Đội nào đoàn kết, kéo đều tay sẽ thắng.
+8046/12033 Ngọc Huyền 1.74s -18dB | Kéo co dạy em tinh thần đồng đội.
+8047/12033 Ngọc Huyền 2.26s -18dB | Múa rối nước là nghệ thuật độc đáo của Việt Nam.
+8048/12033 Ngọc Huyền 3.41s -18dB | Nghệ nhân đứng sau tấm mành, điều khiển con rối múa trên mặt nước.
+8049/12033 Ngọc Huyền 1.80s -18dB | Tranh Đông Hồ có màu sắc tươi vui.
+8050/12033 Ngọc Huyền 1.73s -18dB | Em cùng giữ gìn những nét đẹp ấy.
+8051/12033 Ngọc Huyền 1.56s -18dB | Kể tên một trò chơi dân gian.
+8052/12033 Ngọc Huyền 0.78s -18dB | Ô ăn quan.
+8053/12033 Ngọc Huyền 0.93s -19dB | Trò chơi điện tử.
+8054/12033 Ngọc Huyền 1.88s -18dB | Ngày hè, các bạn thả gì trên đê?
+8055/12033 Ngọc Huyền 0.62s -20dB | Thả cá.
+8056/12033 Ngọc Huyền 0.73s -19dB | Thả bóng bay.
+8057/12033 Ngọc Huyền 1.38s -18dB | Đội nào sẽ thắng kéo co?
+8058/12033 Ngọc Huyền 1.73s -18dB | Đội đoàn kết, kéo đều tay.
+8059/12033 Ngọc Huyền 0.93s -18dB | Đội có ít người.
+8060/12033 Ngọc Huyền 0.82s -18dB | Đội đứng yên.
+8061/12033 Ngọc Huyền 1.35s -18dB | Kéo co dạy em điều gì?
+8062/12033 Ngọc Huyền 0.97s -18dB | Tinh thần đồng đội.
+8063/12033 Ngọc Huyền 0.78s -18dB | Chơi một mình.
+8064/12033 Ngọc Huyền 1.11s -18dB | Con rối múa ở đâu?
+8065/12033 Ngọc Huyền 0.76s -18dB | Trên mặt nước.
+8066/12033 Ngọc Huyền 0.61s -19dB | Trên cây.
+8067/12033 Ngọc Huyền 0.60s -19dB | Trên mây.
+8068/12033 Ngọc Huyền 1.23s -18dB | Ai điều khiển con rối?
+8069/12033 Ngọc Huyền 0.60s -19dB | Nghệ nhân.
+8070/12033 Ngọc Huyền 0.63s -19dB | Khán giả.
+8071/12033 Ngọc Huyền 1.70s -18dB | Vì sao gọi là trò chơi dân gian?
+8072/12033 Ngọc Huyền 1.51s -18dB | Vì ông bà truyền lại từ xưa.
+8073/12033 Ngọc Huyền 1.07s -18dB | Vì mới có hôm qua.
+8074/12033 Ngọc Huyền 1.11s -18dB | Vì chơi trên điện thoại.
+8075/12033 Ngọc Huyền 1.49s -18dB | Nghệ thuật nào là của Việt Nam?
+8076/12033 Ngọc Huyền 0.75s -19dB | Múa rối nước.
+8077/12033 Ngọc Huyền 0.74s -19dB | Khắc bí ngô.
+8078/12033 Ngọc Huyền 2.11s -18dB | Em làm gì để giữ gìn trò chơi dân gian?
+8079/12033 Ngọc Huyền 1.76s -18dB | Rủ bạn cùng chơi và dạy em nhỏ.
+8080/12033 Ngọc Huyền 0.69s -18dB | Quên hết đi.
+8081/12033 Ngọc Huyền 1.01s -18dB | Chỉ chơi điện tử.
+8082/12033 Ngọc Huyền 1.62s -18dB | Hai đội đứng hai đầu sợi dây.
+8083/12033 Ngọc Huyền 1.49s -18dB | Mọi người nắm chặt sợi dây.
+8084/12033 Ngọc Huyền 1.41s -18dB | Cả đội cùng kéo đều tay.
+8085/12033 Ngọc Huyền 1.17s -18dB | Đội đoàn kết đã thắng.
+8086/12033 Ngọc Huyền 1.35s -18dB | Các bạn chơi ô ăn quan.
+8087/12033 Ngọc Huyền 1.18s -18dB | Em thả diều trên đê.
+8088/12033 Ngọc Huyền 1.17s -18dB | Cả đội kéo sợi dây.
+8089/12033 Ngọc Huyền 1.43s -18dB | Nghệ nhân điều khiển con rối.
+8090/12033 Ngọc Huyền 1.47s -18dB | Các bạn nhỏ chơi ô ăn quan.
+8091/12033 Hải Đăng 2.97s -20dB | Chào các bạn! Hôm nay mình đọc bài “Văn hóa dân gian” nhé!
+8092/12033 Ngọc Huyền 3.17s -18dB | Mỗi ngày vui chơi, chúng mình vẫn nghĩ cách làm cho cha mẹ vui.
+8093/12033 Ngọc Huyền 1.43s -18dB | Chơi xong, em làm gì?
+8094/12033 Ngọc Huyền 1.37s -18dB | Em cất đồ chơi gọn gàng.
+8095/12033 Ngọc Huyền 1.13s -18dB | Em để bừa ra sàn.
+8096/12033 Ngọc Huyền 1.27s -19dB | ẩm thực
+8097/12033 Ngọc Huyền 0.60s -19dB | nước dùng
+8098/12033 Ngọc Huyền 0.50s -19dB | giòn
+8099/12033 Ngọc Huyền 0.56s -19dB | thơm lừng
+8100/12033 Ngọc Huyền 0.66s -18dB | nước mắm
+8101/12033 Ngọc Huyền 0.66s -19dB | rau thơm
+8102/12033 Ngọc Huyền 0.67s -20dB | đặc sản
+8103/12033 Ngọc Huyền 0.55s -19dB | vừa đủ
+8104/12033 Ngọc Huyền 0.45s -19dB | sản
+8105/12033 Ngọc Huyền 0.45s -18dB | lừng
+8106/12033 Ngọc Huyền 0.39s -20dB | ngát
+8107/12033 Ngọc Huyền 0.39s -19dB | tho
+8108/12033 Ngọc Huyền 0.33s -15dB | ướt
+8109/12033 Ngọc Huyền 0.44s -18dB | mắm
+8110/12033 Ngọc Huyền 0.50s -19dB | xong
+8111/12033 Ngọc Huyền 0.73s -19dB | giòn tan
+8112/12033 Ngọc Huyền 0.66s -19dB | vàng giòn
+8113/12033 Ngọc Huyền 0.56s -19dB | chua ngọt
+8114/12033 Ngọc Huyền 1.40s -18dB | các món ăn, đồ uống
+8115/12033 Ngọc Huyền 1.88s -18dB | nước ninh xương để chan phở, bún
+8116/12033 Ngọc Huyền 0.98s -19dB | cắn kêu rôm rốp
+8117/12033 Ngọc Huyền 1.01s -18dB | mùi thơm bay xa
+8118/12033 Ngọc Huyền 1.88s -18dB | nước chấm làm từ cá, có vị mặn
+8119/12033 Ngọc Huyền 1.86s -18dB | các loại rau có mùi thơm ăn kèm
+8120/12033 Ngọc Huyền 1.34s -18dB | món ngon riêng của một nơi
+8121/12033 Ngọc Huyền 2.14s -18dB | không thiếu, không thừa
+8122/12033 Ngọc Huyền 1.95s -18dB | Ẩm thực Việt Nam có rất nhiều món ngon.
+8123/12033 Ngọc Huyền 1.30s -18dB | Phở là đặc sản nổi tiếng.
+8124/12033 Ngọc Huyền 3.00s -18dB | Bát phở có bánh phở mềm, thịt bò và nước dùng thơm lừng.
+8125/12033 Ngọc Huyền 3.09s -18dB | Bánh mì Việt Nam vỏ giòn, nhân có thịt, rau và dưa.
+8126/12033 Ngọc Huyền 3.27s -18dB | Bún chả có thịt nướng, ăn với nước mắm chua ngọt và rau thơm.
+8127/12033 Ngọc Huyền 1.98s -18dB | Nem rán vàng giòn, ai cũng thích.
+8128/12033 Ngọc Huyền 2.15s -18dB | Trước khi ăn, em mời ông bà, bố mẹ.
+8129/12033 Ngọc Huyền 1.73s -18dB | Em ăn vừa đủ, không bỏ thừa.
+8130/12033 Ngọc Huyền 1.93s -18dB | Ăn xong, em cảm ơn người đã nấu.
+8131/12033 Ngọc Huyền 1.61s -18dB | Món nào là đặc sản nổi tiếng?
+8132/12033 Ngọc Huyền 0.41s -18dB | Phở.
+8133/12033 Ngọc Huyền 0.87s -19dB | Bánh pizza.
+8134/12033 Ngọc Huyền 0.62s -19dB | Kem que.
+8135/12033 Ngọc Huyền 0.94s -18dB | Bát phở có gì?
+8136/12033 Ngọc Huyền 1.59s -18dB | Bánh phở, thịt bò, nước dùng.
+8137/12033 Ngọc Huyền 0.79s -18dB | Cơm và trứng.
+8138/12033 Ngọc Huyền 1.03s -18dB | Bánh mì và sữa.
+8139/12033 Ngọc Huyền 1.70s -18dB | Bánh mì Việt Nam có vỏ thế nào?
+8140/12033 Ngọc Huyền 0.63s -19dB | Vỏ giòn.
+8141/12033 Ngọc Huyền 0.85s -18dB | Vỏ mềm nhũn.
+8142/12033 Ngọc Huyền 0.96s -19dB | Vỏ cứng như đá.
+8143/12033 Ngọc Huyền 1.15s -18dB | Bún chả ăn với gì?
+8144/12033 Ngọc Huyền 1.63s -18dB | Nước mắm chua ngọt và rau thơm.
+8145/12033 Ngọc Huyền 0.69s -19dB | Sữa chua.
+8146/12033 Ngọc Huyền 0.61s -19dB | Mứt dâu.
+8147/12033 Ngọc Huyền 2.06s -18dB | Mời ông bà, bố mẹ.
+8148/12033 Ngọc Huyền 0.93s -18dB | Ăn ngay một mình.
+8149/12033 Ngọc Huyền 0.61s -19dB | Đi chơi.
+8150/12033 Ngọc Huyền 1.53s -18dB | Ăn xong, em làm gì?
+8151/12033 Ngọc Huyền 1.08s -18dB | Cảm ơn người đã nấu.
+8152/12033 Ngọc Huyền 0.77s -19dB | Bỏ đi luôn.
+8153/12033 Ngọc Huyền 0.78s -19dB | Chê món ăn.
+8154/12033 Ngọc Huyền 1.29s -18dB | “Ăn vừa đủ” nghĩa là gì?
+8155/12033 Ngọc Huyền 1.80s -18dB | Không ăn quá no, không bỏ thừa.
+8156/12033 Ngọc Huyền 0.82s -18dB | Ăn thật nhiều.
+8157/12033 Ngọc Huyền 0.72s -19dB | Không ăn gì.
+8158/12033 Ngọc Huyền 1.15s -18dB | Món nào có thịt nướng?
+8159/12033 Ngọc Huyền 0.63s -19dB | Bún chả.
+8160/12033 Ngọc Huyền 0.46s -18dB | Chè.
+8161/12033 Ngọc Huyền 1.45s -18dB | Vì sao em cảm ơn người nấu?
+8162/12033 Ngọc Huyền 1.34s -18dB | Vì người nấu đã vất vả.
+8163/12033 Ngọc Huyền 1.19s -18dB | Vì món ăn quá mặn.
+8164/12033 Ngọc Huyền 0.92s -18dB | Vì em no rồi.
+8165/12033 Ngọc Huyền 2.24s -18dB | Em mời ông bà, bố mẹ.
+8166/12033 Ngọc Huyền 0.98s -18dB | Cả nhà cùng ăn.
+8167/12033 Ngọc Huyền 1.65s -18dB | Ăn xong, em cảm ơn mẹ.
+8168/12033 Ngọc Huyền 0.92s -18dB | Phở bò thơm lừng.
+8169/12033 Ngọc Huyền 1.13s -18dB | Bánh mì giòn tan.
+8170/12033 Ngọc Huyền 1.11s -18dB | Nem rán vàng giòn.
+8171/12033 Ngọc Huyền 0.99s -18dB | Nước mắm chua ngọt.
+8172/12033 Ngọc Huyền 1.23s -18dB | Nước dùng phở thơm lừng.
+8173/12033 Ngọc Huyền 1.43s -18dB | Bánh mì Việt Nam vỏ giòn.
+8174/12033 Ngọc Huyền 1.67s -18dB | Bún chả ăn với nước mắm chua ngọt.
+8175/12033 Hải Đăng 3.20s -19dB | Chào các bạn! Hôm nay mình đọc bài “Ẩm thực Việt Nam” nhé!
+8176/12033 Ngọc Huyền 2.95s -18dB | Cha lo thì con thương cha. Mẹ buồn thì con đừng quấy.
+8177/12033 Ngọc Huyền 1.62s -18dB | Thấy mẹ mệt, em làm gì?
+8178/12033 Ngọc Huyền 1.59s -18dB | Em chơi nhẹ nhàng, không quấy.
+8179/12033 Ngọc Huyền 1.07s -18dB | Em làm ồn đòi mẹ.
+8180/12033 Ngọc Huyền 0.59s -20dB | thể thao
+8181/12033 Ngọc Huyền 0.57s -19dB | cá nhân
+8182/12033 Ngọc Huyền 0.59s -19dB | cầu lông
+8183/12033 Ngọc Huyền 0.62s -19dB | đá cầu
+8184/12033 Ngọc Huyền 0.47s -19dB | cơ bắp
+8185/12033 Ngọc Huyền 1.44s -18dB | đề kháng
+8186/12033 Ngọc Huyền 0.55s -19dB | khởi động
+8187/12033 Ngọc Huyền 0.42s -18dB | thao
+8188/12033 Ngọc Huyền 0.34s -18dB | chất
+8189/12033 Ngọc Huyền 0.44s -18dB | khởi
+8190/12033 Ngọc Huyền 1.04s -19dB | vận
+8191/12033 Ngọc Huyền 0.35s -15dB | lúc
+8192/12033 Ngọc Huyền 0.62s -19dB | bóng đá
+8193/12033 Ngọc Huyền 0.57s -19dB | ông em
+8194/12033 Ngọc Huyền 0.61s -19dB | cờ tướng
+8195/12033 Ngọc Huyền 0.67s -19dB | bóng rổ
+8196/12033 Ngọc Huyền 1.95s -18dB | các môn tập luyện, thi đấu cho khỏe
+8197/12033 Ngọc Huyền 1.00s -18dB | một người tự chơi
+8198/12033 Ngọc Huyền 1.07s -18dB | nhiều người cùng một đội
+8199/12033 Ngọc Huyền 1.84s -18dB | môn đánh quả cầu có lông qua lưới
+8200/12033 Ngọc Huyền 1.40s -18dB | môn dùng chân tâng quả cầu
+8201/12033 Ngọc Huyền 1.56s -18dB | phần thịt chắc giúp ta cử động
+8202/12033 Ngọc Huyền 0.99s -19dB | sức chống lại bệnh
+8203/12033 Ngọc Huyền 1.16s -18dB | tập nhẹ trước khi chơi
+8204/12033 Ngọc Huyền 1.54s -18dB | Thể thao giúp chúng ta khỏe mạnh.
+8205/12033 Ngọc Huyền 2.45s -18dB | Có môn chơi cá nhân như bơi, chạy, cầu lông.
+8206/12033 Ngọc Huyền 2.75s -18dB | Có môn chơi đồng đội như bóng đá, bóng rổ, kéo co.
+8207/12033 Ngọc Huyền 2.40s -18dB | Người Việt thích đá cầu, cầu lông và cờ tướng.
+8208/12033 Ngọc Huyền 3.58s -18dB | Chơi thể thao làm cơ bắp săn chắc, tim khỏe, ăn ngon và ngủ ngon.
+8209/12033 Ngọc Huyền 2.21s -18dB | Cơ thể tăng sức đề kháng, ít ốm.
+8210/12033 Ngọc Huyền 2.10s -18dB | Trước khi chơi, em khởi động tay chân.
+8211/12033 Ngọc Huyền 1.78s -18dB | Em chơi đúng luật và không xô đẩy bạn.
+8212/12033 Ngọc Huyền 3.05s -18dB | Thắng không kiêu, thua không buồn, em bắt tay bạn vui vẻ.
+8213/12033 Ngọc Huyền 1.42s -18dB | Thể thao giúp chúng ta thế nào?
+8214/12033 Ngọc Huyền 0.58s -20dB | Khỏe mạnh.
+8215/12033 Ngọc Huyền 0.56s -19dB | Buồn ngủ.
+8216/12033 Ngọc Huyền 1.00s -18dB | Mệt mỏi cả ngày.
+8217/12033 Ngọc Huyền 1.15s -18dB | Môn nào chơi đồng đội?
+8218/12033 Ngọc Huyền 0.64s -19dB | Bóng đá.
+8219/12033 Ngọc Huyền 0.43s -18dB | Bơi.
+8220/12033 Ngọc Huyền 0.41s -19dB | Chạy.
+8221/12033 Ngọc Huyền 1.63s -18dB | Chơi thể thao làm cơ bắp thế nào?
+8222/12033 Ngọc Huyền 0.61s -19dB | Săn chắc.
+8223/12033 Ngọc Huyền 0.67s -19dB | Mềm nhũn.
+8224/12033 Ngọc Huyền 0.54s -19dB | Yếu đi.
+8225/12033 Ngọc Huyền 1.51s -18dB | Có sức đề kháng tốt thì sao?
+8226/12033 Ngọc Huyền 0.65s -18dB | Ít ốm.
+8227/12033 Ngọc Huyền 0.65s -19dB | Hay ốm.
+8228/12033 Ngọc Huyền 0.72s -19dB | Không ăn được.
+8229/12033 Ngọc Huyền 1.59s -18dB | Trước khi chơi, em làm gì?
+8230/12033 Ngọc Huyền 1.02s -18dB | Khởi động tay chân.
+8231/12033 Ngọc Huyền 0.80s -19dB | Ăn thật no.
+8232/12033 Ngọc Huyền 0.72s -18dB | Ngủ một giấc.
+8233/12033 Ngọc Huyền 1.40s -18dB | Khi thua, em làm gì?
+8234/12033 Ngọc Huyền 1.23s -18dB | Bắt tay bạn vui vẻ.
+8235/12033 Ngọc Huyền 0.99s -19dB | Khóc và bỏ về.
+8236/12033 Ngọc Huyền 0.55s -19dB | Trách bạn.
+8237/12033 Ngọc Huyền 1.27s -18dB | Môn nào là môn cá nhân?
+8238/12033 Ngọc Huyền 0.62s -19dB | Bóng rổ.
+8239/12033 Ngọc Huyền 0.59s -20dB | Kéo co.
+8240/12033 Ngọc Huyền 1.80s -18dB | Vì sao phải khởi động trước khi chơi?
+8241/12033 Ngọc Huyền 1.51s -18dB | Để không bị đau, chấn thương.
+8242/12033 Ngọc Huyền 0.80s -18dB | Để mệt hơn.
+8243/12033 Ngọc Huyền 0.76s -19dB | Để đến muộn.
+8244/12033 Ngọc Huyền 2.23s -18dB | “Thắng không kiêu, thua không buồn” nghĩa là gì?
+8245/12033 Ngọc Huyền 1.66s -18dB | Luôn vui vẻ, tôn trọng bạn.
+8246/12033 Ngọc Huyền 1.24s -19dB | Phải thắng bằng mọi giá.
+8247/12033 Ngọc Huyền 0.98s -18dB | Thua thì bỏ chơi.
+8248/12033 Ngọc Huyền 1.15s -18dB | Em khởi động tay chân.
+8249/12033 Ngọc Huyền 0.91s -19dB | Em chơi đúng luật.
+8250/12033 Ngọc Huyền 0.88s -18dB | Trận đấu kết thúc.
+8251/12033 Ngọc Huyền 1.31s -18dB | Em bắt tay bạn vui vẻ.
+8252/12033 Ngọc Huyền 0.89s -19dB | Em chơi cầu lông.
+8253/12033 Ngọc Huyền 1.16s -18dB | Anh em chơi bóng đá.
+8254/12033 Ngọc Huyền 1.14s -18dB | Ông em chơi cờ tướng.
+8255/12033 Ngọc Huyền 1.13s -18dB | Chị em chơi bóng rổ.
+8256/12033 Ngọc Huyền 1.56s -18dB | Bóng đá là môn chơi đồng đội.
+8257/12033 Ngọc Huyền 1.20s -18dB | Người Việt thích đá cầu.
+8258/12033 Ngọc Huyền 3.38s -18dB | Cái gì một cặp song sinh. Long lanh, sáng tỏ để nhìn xung quanh?
+8259/12033 Ngọc Huyền 3.41s -18dB | Cái gì chúm chím đáng yêu. Thốt lời chào hỏi, nói điều hay?
+8260/12033 Ngọc Huyền 0.56s -19dB | cái miệng
+8261/12033 Ngọc Huyền 3.49s -18dB | Lắng nghe tiếng mẹ, tiếng cô. Âm thanh, tiếng động nhỏ, to quanh mình
+8262/12033 Ngọc Huyền 3.34s -18dB | Lúc trẻ mình đen mượt mà. Về già mình trắng, ấy là tôi đây?
+8263/12033 Ngọc Huyền 0.59s -20dB | mái tóc
+8264/12033 Ngọc Huyền 3.68s -18dB | Cái gì tài giỏi lắm thay. Quét nhà giúp mẹ, viết bài, vẽ tranh?
+8265/12033 Hải Đăng 2.39s -19dB | Chào các bạn! Hôm nay mình đọc bài “Thể thao” nhé!
+8266/12033 Ngọc Huyền 3.35s -18dB | Nghĩ đến cha mẹ, giữ gìn quần áo, đi chơi đừng đi quá xa.
+8267/12033 Ngọc Huyền 1.95s -18dB | Đi chơi với bạn, em làm gì?
+8268/12033 Ngọc Huyền 1.76s -18dB | Em chơi gần nhà, về đúng giờ.
+8269/12033 Ngọc Huyền 1.23s -18dB | Em đi thật xa không báo.
+8270/12033 Ngọc Huyền 0.66s -19dB | vệ sinh
+8271/12033 Ngọc Huyền 0.65s -19dB | dùng chung
+8272/12033 Ngọc Huyền 0.61s -19dB | vi trùng
+8273/12033 Ngọc Huyền 0.52s -18dB | ngăn nắp
+8274/12033 Ngọc Huyền 0.77s -19dB | kem đánh răng
+8275/12033 Ngọc Huyền 0.43s -18dB | trùng
+8276/12033 Ngọc Huyền 0.44s -18dB | khuẩn
+8277/12033 Ngọc Huyền 0.40s -18dB | mạng
+8278/12033 Ngọc Huyền 0.36s -17dB | nắp
+8279/12033 Ngọc Huyền 0.57s -20dB | chải tóc
+8280/12033 Ngọc Huyền 0.95s -18dB | Tuýp kem đánh răng.
+8281/12033 Ngọc Huyền 3.24s -18dB | Vuông vuông, mềm mại, Sáng nào cũng gặp, Lau sạch mặt em
+8282/12033 Ngọc Huyền 0.95s -18dB | của riêng một người
+8283/12033 Ngọc Huyền 1.03s -18dB | giữ cho sạch sẽ
+8284/12033 Ngọc Huyền 1.32s -18dB | nhiều người cùng dùng một đồ
+8285/12033 Ngọc Huyền 1.30s -18dB | sinh vật rất nhỏ gây bệnh
+8286/12033 Ngọc Huyền 1.74s -18dB | xếp đặt gọn gàng, đúng chỗ
+8287/12033 Ngọc Huyền 1.10s -18dB | đồ dùng để chải tóc
+8288/12033 Ngọc Huyền 1.87s -18dB | để ra chỗ nắng, gió cho khô
+8289/12033 Ngọc Huyền 1.77s -18dB | kem bôi lên bàn chải để đánh răng
+8290/12033 Ngọc Huyền 4.33s -18dB | Mỗi người có đồ dùng cá nhân riêng: bàn chải, khăn mặt, lược, cốc và dép.
+8291/12033 Ngọc Huyền 3.66s -18dB | Sáng nào em cũng dùng bàn chải và kem đánh răng để vệ sinh răng miệng.
+8292/12033 Ngọc Huyền 2.91s -18dB | Em không dùng chung bàn chải, khăn mặt hay lược với người khác.
+8293/12033 Ngọc Huyền 2.02s -18dB | Dùng chung dễ lây vi trùng và bị ốm.
+8294/12033 Ngọc Huyền 3.03s -18dB | Dùng xong, em rửa sạch bàn chải, phơi khăn cho khô.
+8295/12033 Ngọc Huyền 1.79s -18dB | Em cất đồ đúng chỗ, ngăn nắp.
+8296/12033 Ngọc Huyền 1.76s -18dB | Mẹ khen em biết giữ gìn đồ dùng.
+8297/12033 Ngọc Huyền 1.29s -18dB | Kể tên đồ dùng cá nhân.
+8298/12033 Ngọc Huyền 1.64s -18dB | Bàn chải, khăn mặt, lược.
+8299/12033 Ngọc Huyền 1.20s -18dB | Bàn ăn, tủ lạnh.
+8300/12033 Ngọc Huyền 1.07s -18dB | Ti vi, quạt trần.
+8301/12033 Ngọc Huyền 1.26s -18dB | Em dùng gì để đánh răng?
+8302/12033 Ngọc Huyền 1.43s -18dB | Bàn chải và kem đánh răng.
+8303/12033 Ngọc Huyền 0.82s -18dB | Lược và khăn.
+8304/12033 Ngọc Huyền 0.79s -19dB | Cốc và dép.
+8305/12033 Ngọc Huyền 1.59s -18dB | Vì sao không dùng chung bàn chải?
+8306/12033 Ngọc Huyền 1.15s -18dB | Vì dễ lây vi trùng.
+8307/12033 Ngọc Huyền 0.90s -18dB | Vì bàn chải đắt.
+8308/12033 Ngọc Huyền 0.95s -19dB | Vì bàn chải nặng.
+8309/12033 Ngọc Huyền 1.32s -18dB | Em không dùng chung đồ gì?
+8310/12033 Ngọc Huyền 0.49s -19dB | Khăn mặt.
+8311/12033 Ngọc Huyền 1.04s -18dB | Bàn học ở lớp.
+8312/12033 Ngọc Huyền 0.71s -19dB | Sân chơi.
+8313/12033 Ngọc Huyền 1.73s -18dB | Dùng khăn xong, em làm gì?
+8314/12033 Ngọc Huyền 0.96s -18dB | Phơi khăn cho khô.
+8315/12033 Ngọc Huyền 0.71s -19dB | Vứt xuống đất.
+8316/12033 Ngọc Huyền 0.73s -18dB | Để trong cặp.
+8317/12033 Ngọc Huyền 1.09s -18dB | Em cất đồ thế nào?
+8318/12033 Ngọc Huyền 1.18s -18dB | Đúng chỗ, ngăn nắp.
+8319/12033 Ngọc Huyền 0.99s -18dB | Bừa bộn khắp nơi.
+8320/12033 Ngọc Huyền 0.97s -19dB | Để dưới gầm giường.
+8321/12033 Ngọc Huyền 1.23s -18dB | Đồ dùng cá nhân là gì?
+8322/12033 Ngọc Huyền 1.38s -18dB | Đồ dùng riêng của mỗi người.
+8323/12033 Ngọc Huyền 1.11s -18dB | Đồ dùng của cả lớp.
+8324/12033 Ngọc Huyền 1.17s -18dB | Đồ chơi ở công viên.
+8325/12033 Ngọc Huyền 2.13s -21dB | Sau khi dùng, em làm gì với bàn chải?
+8326/12033 Ngọc Huyền 1.55s -18dB | Rửa sạch và cất đúng chỗ.
+8327/12033 Ngọc Huyền 0.77s -19dB | Cho bạn mượn.
+8328/12033 Ngọc Huyền 0.84s -18dB | Để lên giường.
+8329/12033 Ngọc Huyền 2.01s -18dB | Giữ sạch, cất gọn đồ dùng của mình.
+8330/12033 Ngọc Huyền 1.10s -19dB | Dùng chung đồ với bạn.
+8331/12033 Ngọc Huyền 0.94s -18dB | Mua thật nhiều đồ.
+8332/12033 Ngọc Huyền 0.75s -18dB | Em thức dậy.
+8333/12033 Ngọc Huyền 1.43s -18dB | Em đánh răng bằng bàn chải.
+8334/12033 Ngọc Huyền 1.29s -18dB | Em rửa mặt bằng khăn mặt.
+8335/12033 Ngọc Huyền 1.11s -18dB | Em chải tóc bằng lược.
+8336/12033 Ngọc Huyền 1.26s -18dB | Chiếc lược dùng để chải tóc.
+8337/12033 Ngọc Huyền 1.26s -18dB | Cái cốc dùng để uống nước.
+8338/12033 Ngọc Huyền 1.75s -18dB | Mỗi người có đồ dùng cá nhân riêng.
+8339/12033 Ngọc Huyền 1.51s -18dB | Em dùng bàn chải để đánh răng.
+8340/12033 Ngọc Huyền 1.39s -18dB | Dùng chung dễ lây vi trùng.
+8341/12033 Ngọc Huyền 1.21s -18dB | Em phơi khăn cho khô.
+8342/12033 Hải Đăng 2.62s -19dB | Chào các bạn! Hôm nay mình đọc bài “Đồ dùng cá nhân” nhé!
+8343/12033 Ngọc Huyền 3.94s -18dB | Thân thể là cha mẹ cho, phải giữ gìn: đừng trèo cao, đừng phơi nắng lâu.
+8344/12033 Ngọc Huyền 1.66s -18dB | Trời nắng to, em làm gì?
+8345/12033 Ngọc Huyền 1.88s -18dB | Em đội mũ, chơi trong bóng râm.
+8346/12033 Ngọc Huyền 1.34s -18dB | Em chạy ngoài nắng cả buổi.
+8347/12033 Ngọc Huyền 0.65s -18dB | mua sắm
+8348/12033 Ngọc Huyền 0.67s -19dB | danh sách
+8349/12033 Ngọc Huyền 0.69s -19dB | giá tiền
+8350/12033 Ngọc Huyền 0.60s -20dB | người bán
+8351/12033 Ngọc Huyền 0.64s -19dB | trả tiền
+8352/12033 Ngọc Huyền 0.88s -18dB | tiền thừa
+8353/12033 Ngọc Huyền 1.41s -18dB | cần thiết
+8354/12033 Ngọc Huyền 0.54s -19dB | tiết kiệm
+8355/12033 Ngọc Huyền 0.39s -15dB | thừa
+8356/12033 Ngọc Huyền 0.39s -14dB | mục
+8357/12033 Ngọc Huyền 0.51s -19dB | cô ơi
+8358/12033 Ngọc Huyền 0.54s -19dB | cam này
+8359/12033 Ngọc Huyền 0.82s -19dB | bao nhiêu tiền
+8360/12033 Ngọc Huyền 0.60s -19dB | bác ơi
+8361/12033 Ngọc Huyền 0.61s -19dB | rau này
+8362/12033 Ngọc Huyền 0.55s -19dB | chú ơi
+8363/12033 Ngọc Huyền 0.57s -19dB | cá này
+8364/12033 Ngọc Huyền 1.22s -18dB | Bà xách giỏ đi chợ.
+8365/12033 Ngọc Huyền 1.10s -19dB | đi mua đồ cần dùng
+8366/12033 Ngọc Huyền 1.55s -18dB | các thứ ghi lần lượt trên giấy
+8367/12033 Ngọc Huyền 1.39s -18dB | số tiền phải trả để mua
+8368/12033 Ngọc Huyền 0.79s -19dB | người bán hàng
+8369/12033 Ngọc Huyền 1.16s -18dB | đưa tiền cho người bán
+8370/12033 Ngọc Huyền 1.12s -18dB | tiền người bán trả lại
+8371/12033 Ngọc Huyền 1.63s -18dB | phải có, không thể thiếu
+8372/12033 Ngọc Huyền 1.47s -18dB | dùng vừa đủ, không phí
+8373/12033 Ngọc Huyền 2.25s -18dB | Chủ nhật, em cùng mẹ đi chợ mua sắm.
+8374/12033 Ngọc Huyền 3.62s -18dB | Ở nhà, em giúp mẹ viết danh sách: rau, cá, cam và trứng.
+8375/12033 Ngọc Huyền 2.30s -19dB | Có danh sách, mẹ con không quên món nào.
+8376/12033 Ngọc Huyền 4.04s -18dB | Đến hàng hoa quả, em hỏi lễ phép: “Cô ơi, cam này bao nhiêu tiền một cân ạ?”
+8377/12033 Ngọc Huyền 2.15s -18dB | Người bán nói giá tiền rồi cân cam cho mẹ.
+8378/12033 Ngọc Huyền 1.99s -18dB | Mẹ trả tiền, cô đưa lại tiền thừa.
+8379/12033 Ngọc Huyền 2.07s -18dB | Em thấy đồ chơi đẹp nhưng không đòi mua.
+8380/12033 Ngọc Huyền 1.91s -18dB | Em chỉ mua đồ cần thiết để tiết kiệm.
+8381/12033 Ngọc Huyền 2.02s -18dB | Mua xong, em cảm ơn cô bán hàng.
+8382/12033 Ngọc Huyền 1.65s -18dB | Chủ nhật, em đi đâu cùng mẹ?
+8383/12033 Ngọc Huyền 1.38s -18dB | Vì sao phải viết danh sách?
+8384/12033 Ngọc Huyền 1.11s -18dB | Để không quên món nào.
+8385/12033 Ngọc Huyền 0.93s -18dB | Để gấp máy bay.
+8386/12033 Ngọc Huyền 1.11s -18dB | Em hỏi giá thế nào?
+8387/12033 Ngọc Huyền 2.23s -18dB | “Cô ơi, cam này bao nhiêu tiền một cân ạ?”
+8388/12033 Ngọc Huyền 0.62s -19dB | “Bao nhiêu?”
+8389/12033 Ngọc Huyền 0.79s -19dB | “Cam đắt thế!”
+8390/12033 Ngọc Huyền 2.05s -18dB | Mẹ trả tiền, cô bán hàng làm gì?
+8391/12033 Ngọc Huyền 1.02s -18dB | Đưa lại tiền thừa.
+8392/12033 Ngọc Huyền 0.83s -18dB | Lấy thêm tiền.
+8393/12033 Ngọc Huyền 1.78s -18dB | Thấy đồ chơi đẹp, em làm gì?
+8394/12033 Ngọc Huyền 0.81s -18dB | Không đòi mua.
+8395/12033 Ngọc Huyền 0.82s -19dB | Khóc đòi mua.
+8396/12033 Ngọc Huyền 0.61s -19dB | Lấy luôn.
+8397/12033 Ngọc Huyền 1.41s -18dB | Mua xong, em nói gì?
+8398/12033 Ngọc Huyền 1.07s -19dB | Cảm ơn cô bán hàng.
+8399/12033 Ngọc Huyền 0.95s -19dB | Chê cô bán đắt.
+8400/12033 Ngọc Huyền 1.67s -18dB | Vì sao em chỉ mua đồ cần thiết?
+8401/12033 Ngọc Huyền 0.79s -18dB | Để tiết kiệm.
+8402/12033 Ngọc Huyền 0.99s -18dB | Vì đồ chơi xấu.
+8403/12033 Ngọc Huyền 0.96s -18dB | Vì chợ đóng cửa.
+8404/12033 Ngọc Huyền 2.01s -18dB | Khi hỏi giá, em cần nói thế nào?
+8405/12033 Ngọc Huyền 1.17s -18dB | Lễ phép, có “ạ”.
+8406/12033 Ngọc Huyền 0.84s -18dB | Nói trống không.
+8407/12033 Ngọc Huyền 0.77s -19dB | Hét thật to.
+8408/12033 Ngọc Huyền 2.21s -18dB | Lấy đồ mà không trả tiền là việc làm thế nào?
+8409/12033 Ngọc Huyền 1.22s -19dB | Sai, không được làm.
+8410/12033 Ngọc Huyền 0.99s -18dB | Đúng, nên làm.
+8411/12033 Ngọc Huyền 0.82s -19dB | Không sao cả.
+8412/12033 Ngọc Huyền 1.35s -18dB | Em giúp mẹ viết danh sách.
+8413/12033 Ngọc Huyền 1.12s -18dB | Em cùng mẹ đi chợ.
+8414/12033 Ngọc Huyền 0.98s -18dB | Em hỏi giá cam.
+8415/12033 Ngọc Huyền 1.76s -18dB | Mẹ trả tiền, em cảm ơn cô.
+8416/12033 Ngọc Huyền 1.79s -18dB | Cô ơi, cam này bao nhiêu tiền ạ?
+8417/12033 Ngọc Huyền 1.85s -18dB | Bác ơi, rau này bao nhiêu tiền ạ?
+8418/12033 Ngọc Huyền 1.89s -18dB | Chú ơi, cá này bao nhiêu tiền ạ?
+8419/12033 Hải Đăng 2.40s -21dB | Chào các bạn! Hôm nay mình đọc bài “Mua sắm” nhé!
+8420/12033 Ngọc Huyền 2.77s -18dB | Cha mẹ nhờ việc gì, con vui vẻ “dạ” và làm ngay.
+8421/12033 Ngọc Huyền 1.78s -18dB | Mẹ nhờ lấy đồ, em làm gì?
+8422/12033 Ngọc Huyền 1.14s -18dB | Em “dạ” và lấy ngay.
+8423/12033 Ngọc Huyền 1.10s -19dB | Em làm như không nghe.
+8424/12033 Ngọc Huyền 1.54s -18dB | bánh trôi
+8425/12033 Ngọc Huyền 0.63s -19dB | bánh chay
+8426/12033 Ngọc Huyền 1.23s -18dB | Hàn thực
+8427/12033 Ngọc Huyền 1.33s -18dB | bột nếp
+8428/12033 Ngọc Huyền 0.73s -19dB | vê tròn
+8429/12033 Ngọc Huyền 0.63s -19dB | nhớ nguồn
+8430/12033 Ngọc Huyền 0.44s -19dB | Hàn
+8431/12033 Ngọc Huyền 0.44s -18dB | Đoan
+8432/12033 Ngọc Huyền 0.58s -19dB | vê
+8433/12033 Ngọc Huyền 0.37s -16dB | vứt
+8434/12033 Ngọc Huyền 0.37s -18dB | vót
+8435/12033 Ngọc Huyền 0.72s -18dB | tròn xinh
+8436/12033 Ngọc Huyền 0.61s -19dB | tròn dẹt
+8437/12033 Ngọc Huyền 0.83s -18dB | nhân đậu xanh
+8438/12033 Ngọc Huyền 0.57s -19dB | bùi bùi
+8439/12033 Ngọc Huyền 0.60s -19dB | nước đường
+8440/12033 Ngọc Huyền 1.40s -18dB | ngọt thơm
+8441/12033 Ngọc Huyền 4.38s -18dB | Viên tròn, vỏ trắng, Nhân ngọt đường phèn, Luộc nổi lên trên, Rắc thêm hạt vừng
+8442/12033 Ngọc Huyền 4.20s -18dB | Tròn dẹt, vỏ trắng, Nhân đậu xanh bùi, Ăn cùng nước đường, Thơm mùi hạt vừng
+8443/12033 Ngọc Huyền 1.37s -18dB | Tết mùng ba tháng ba Âm lịch
+8444/12033 Ngọc Huyền 1.45s -18dB | bánh viên tròn, nhân đường
+8445/12033 Ngọc Huyền 1.73s -18dB | bánh tròn dẹt, nhân đậu xanh
+8446/12033 Ngọc Huyền 1.15s -18dB | bột xay từ gạo nếp
+8447/12033 Ngọc Huyền 1.58s -18dB | lăn trong lòng bàn tay cho tròn
+8448/12033 Ngọc Huyền 1.24s -18dB | dùng muôi lấy ra khỏi nước
+8449/12033 Ngọc Huyền 2.15s -18dB | nhớ nơi mình sinh ra, nhớ ơn người trước
+8450/12033 Ngọc Huyền 2.24s -18dB | Mùng ba tháng ba Âm lịch là Tết Hàn thực.
+8451/12033 Ngọc Huyền 2.68s -18dB | Các gia đình làm bánh trôi, bánh chay cúng tổ tiên.
+8452/12033 Ngọc Huyền 1.47s -18dB | Người đi xa cũng về sum họp.
+8453/12033 Ngọc Huyền 1.36s -18dB | Đó là uống nước nhớ nguồn.
+8454/12033 Ngọc Huyền 3.33s -18dB | Bánh trôi làm từ bột nếp, viên tròn, vỏ trắng, nhân đường.
+8455/12033 Ngọc Huyền 3.08s -18dB | Bánh chay tròn dẹt, nhân đậu xanh, ăn cùng nước đường.
+8456/12033 Ngọc Huyền 1.65s -18dB | Khi ăn, rắc thêm hạt vừng.
+8457/12033 Ngọc Huyền 1.35s -18dB | Bà dạy em làm bánh trôi.
+8458/12033 Ngọc Huyền 4.02s -18dB | Em chia bột thành từng phần nhỏ, ấn dẹt, đặt viên đường vào giữa rồi vê tròn.
+8459/12033 Ngọc Huyền 3.04s -18dB | Bà thả bánh vào nồi nước sôi, bánh nổi lên thì vớt ra.
+8460/12033 Ngọc Huyền 1.22s -18dB | Tết Hàn thực là ngày nào?
+8461/12033 Ngọc Huyền 1.24s -18dB | Mùng ba tháng ba Âm lịch.
+8462/12033 Ngọc Huyền 1.68s -18dB | Ngày này các gia đình làm bánh gì?
+8463/12033 Ngọc Huyền 1.37s -18dB | Bánh trôi, bánh chay.
+8464/12033 Ngọc Huyền 1.26s -18dB | Bánh chưng, bánh giầy.
+8465/12033 Ngọc Huyền 1.38s -18dB | Bánh nướng, bánh dẻo.
+8466/12033 Ngọc Huyền 1.32s -18dB | Nhân bánh trôi làm từ gì?
+8467/12033 Ngọc Huyền 0.60s -19dB | Từ đường.
+8468/12033 Ngọc Huyền 0.55s -19dB | Từ thịt.
+8469/12033 Ngọc Huyền 0.58s -19dB | Từ rau.
+8470/12033 Ngọc Huyền 1.23s -18dB | Bánh chay có hình gì?
+8471/12033 Ngọc Huyền 0.61s -19dB | Tròn dẹt.
+8472/12033 Ngọc Huyền 1.94s -18dB | Đặt viên đường xong, em làm gì?
+8473/12033 Ngọc Huyền 0.68s -19dB | Vê tròn.
+8474/12033 Ngọc Huyền 0.56s -19dB | Ăn luôn.
+8475/12033 Ngọc Huyền 0.70s -19dB | Rắc muối.
+8476/12033 Ngọc Huyền 1.33s -18dB | Khi nào thì vớt bánh ra?
+8477/12033 Ngọc Huyền 0.98s -19dB | Khi bánh nổi lên.
+8478/12033 Ngọc Huyền 0.91s -18dB | Khi vừa thả vào.
+8479/12033 Ngọc Huyền 0.75s -18dB | Khi nồi nguội.
+8480/12033 Ngọc Huyền 1.56s -18dB | Vì sao làm bánh cúng tổ tiên?
+8481/12033 Ngọc Huyền 2.18s -18dB | Để nhớ ơn tổ tiên, uống nước nhớ nguồn.
+8482/12033 Ngọc Huyền 0.98s -18dB | Để bán lấy tiền.
+8483/12033 Ngọc Huyền 1.03s -18dB | Để chơi trò chơi.
+8484/12033 Ngọc Huyền 1.34s -18dB | Bánh nào có nhân đậu xanh?
+8485/12033 Ngọc Huyền 1.47s -18dB | Bánh chay.
+8486/12033 Ngọc Huyền 1.65s -18dB | Bánh trôi.
+8487/12033 Ngọc Huyền 1.53s -19dB | Bánh mì.
+8488/12033 Ngọc Huyền 2.14s -18dB | Bánh trôi, bánh chay được làm từ gì?
+8489/12033 Ngọc Huyền 0.58s -19dB | Bột nếp.
+8490/12033 Ngọc Huyền 0.60s -19dB | Bột mì.
+8491/12033 Ngọc Huyền 0.65s -19dB | Bột sắn.
+8492/12033 Ngọc Huyền 1.35s -18dB | Chia bột thành từng phần nhỏ.
+8493/12033 Ngọc Huyền 1.88s -18dB | Ấn dẹt, đặt viên đường vào giữa.
+8494/12033 Ngọc Huyền 1.09s -18dB | Vê tròn viên bánh.
+8495/12033 Ngọc Huyền 1.89s -18dB | Thả vào nồi, bánh nổi thì vớt ra.
+8496/12033 Ngọc Huyền 1.05s -18dB | Bánh trôi tròn xinh.
+8497/12033 Ngọc Huyền 0.99s -19dB | Bánh chay tròn dẹt.
+8498/12033 Ngọc Huyền 1.24s -18dB | Nhân đậu xanh bùi bùi.
+8499/12033 Ngọc Huyền 1.03s -18dB | Nước đường ngọt thơm.
+8500/12033 Ngọc Huyền 1.28s -18dB | Bánh trôi làm từ bột nếp.
+8501/12033 Ngọc Huyền 1.19s -19dB | Bánh chay nhân đậu xanh.
+8502/12033 Ngọc Huyền 1.92s -18dB | Em đặt viên đường vào giữa rồi vê tròn.
+8503/12033 Ngọc Huyền 1.35s -18dB | Bánh nổi lên thì vớt ra.
+8504/12033 Hải Đăng 2.69s -19dB | Chào các bạn! Hôm nay mình đọc bài “Tết Hàn thực” nhé!
+8505/12033 Ngọc Huyền 3.13s -18dB | Đạo hiếu rộng như biển. Con mong lớn lên hiếu thảo trọn vẹn.
+8506/12033 Ngọc Huyền 2.18s -18dB | Lớn lên, em muốn làm gì cho cha mẹ?
+8507/12033 Ngọc Huyền 0.96s -18dB | Chăm sóc cha mẹ.
+8508/12033 Ngọc Huyền 0.94s -18dB | Bỏ mặc cha mẹ.
+8509/12033 Ngọc Huyền 0.63s -19dB | ăn chay
+8510/12033 Ngọc Huyền 0.61s -19dB | đậu phụ
+8511/12033 Ngọc Huyền 0.59s -19dB | ngày rằm
+8512/12033 Ngọc Huyền 0.53s -19dB | thanh đạm
+8513/12033 Ngọc Huyền 0.61s -19dB | muôn loài
+8514/12033 Ngọc Huyền 0.62s -19dB | chất xơ
+8515/12033 Ngọc Huyền 0.63s -18dB | nhà chùa
+8516/12033 Ngọc Huyền 0.57s -19dB | tươi ngon
+8517/12033 Ngọc Huyền 0.73s -19dB | rau xanh
+8518/12033 Ngọc Huyền 0.45s -19dB | chay
+8519/12033 Ngọc Huyền 0.49s -19dB | xơ
+8520/12033 Ngọc Huyền 0.60s -19dB | mềm mịn
+8521/12033 Ngọc Huyền 0.60s -19dB | canh nấm
+8522/12033 Ngọc Huyền 1.44s -18dB | ngọt thanh
+8523/12033 Ngọc Huyền 1.69s -20dB | ăn món không có thịt, cá
+8524/12033 Ngọc Huyền 2.37s -18dB | món làm từ hạt đậu nành, màu trắng, mềm
+8525/12033 Ngọc Huyền 1.10s -18dB | ngày mười lăm Âm lịch
+8526/12033 Ngọc Huyền 1.47s -18dB | nhẹ nhàng, ít dầu mỡ
+8527/12033 Ngọc Huyền 1.10s -19dB | tất cả các loài vật
+8528/12033 Ngọc Huyền 1.68s -18dB | chất có trong rau giúp bụng khỏe
+8529/12033 Ngọc Huyền 1.23s -18dB | nơi các sư thầy tu học
+8530/12033 Ngọc Huyền 1.29s -18dB | mới, ngon
+8531/12033 Ngọc Huyền 2.20s -18dB | Ăn chay là ăn món không có thịt, cá.
+8532/12033 Ngọc Huyền 3.01s -18dB | Mâm cơm chay có rau, đậu phụ, nấm và trái cây.
+8533/12033 Ngọc Huyền 1.67s -18dB | Món chay thanh đạm mà vẫn ngon.
+8534/12033 Ngọc Huyền 2.29s -18dB | Ngày rằm và mùng một, bà em thường ăn chay.
+8535/12033 Ngọc Huyền 2.36s -18dB | Bà nói ăn chay là để giữ lòng thương muôn loài.
+8536/12033 Ngọc Huyền 2.00s -18dB | Nhà chùa cũng nấu cơm chay mời mọi người.
+8537/12033 Ngọc Huyền 2.62s -18dB | Rau và quả có nhiều chất xơ, tốt cho sức khỏe.
+8538/12033 Ngọc Huyền 2.27s -18dB | Hôm nay, em giúp mẹ rửa rau, nhặt nấm.
+8539/12033 Ngọc Huyền 2.77s -18dB | Mẹ nấu canh nấm và đậu phụ sốt cà chua thật tươi ngon.
+8540/12033 Ngọc Huyền 1.23s -19dB | Ăn chay là ăn thế nào?
+8541/12033 Ngọc Huyền 0.92s -18dB | Ăn thật nhiều thịt.
+8542/12033 Ngọc Huyền 0.92s -18dB | Không ăn gì cả.
+8543/12033 Ngọc Huyền 1.22s -18dB | Mâm cơm chay có gì?
+8544/12033 Ngọc Huyền 1.79s -18dB | Rau, đậu phụ, nấm, trái cây.
+8545/12033 Ngọc Huyền 1.01s -19dB | Gà rán, xúc xích.
+8546/12033 Ngọc Huyền 1.02s -19dB | Cá kho, thịt nướng.
+8547/12033 Ngọc Huyền 1.47s -18dB | Bà em ăn chay vào ngày nào?
+8548/12033 Ngọc Huyền 1.10s -18dB | Ngày rằm và mùng một.
+8549/12033 Ngọc Huyền 0.70s -19dB | Ngày sinh nhật.
+8550/12033 Ngọc Huyền 0.93s -19dB | Ngày Halloween.
+8551/12033 Ngọc Huyền 1.52s -18dB | Bà nói ăn chay để làm gì?
+8552/12033 Ngọc Huyền 1.38s -18dB | Để giữ lòng thương muôn loài.
+8553/12033 Ngọc Huyền 0.99s -18dB | Để được nhiều quà.
+8554/12033 Ngọc Huyền 0.77s -18dB | Để đi chơi.
+8555/12033 Ngọc Huyền 1.63s -18dB | Rau và quả có nhiều chất gì?
+8556/12033 Ngọc Huyền 0.63s -19dB | Chất xơ.
+8557/12033 Ngọc Huyền 0.63s -19dB | Chất béo.
+8558/12033 Ngọc Huyền 0.48s -18dB | Đường.
+8559/12033 Ngọc Huyền 1.20s -18dB | Em giúp mẹ việc gì?
+8560/12033 Ngọc Huyền 1.28s -18dB | Rửa rau, nhặt nấm.
+8561/12033 Ngọc Huyền 0.63s -19dB | Rán thịt.
+8562/12033 Ngọc Huyền 0.61s -19dB | Mổ cá.
+8563/12033 Ngọc Huyền 1.10s -18dB | Món nào là món chay?
+8564/12033 Ngọc Huyền 1.22s -18dB | Đậu phụ sốt cà chua.
+8565/12033 Ngọc Huyền 0.88s -19dB | Thịt kho trứng.
+8566/12033 Ngọc Huyền 0.67s -20dB | Cá rán.
+8567/12033 Ngọc Huyền 1.33s -18dB | Vì sao nên ăn nhiều rau?
+8568/12033 Ngọc Huyền 1.41s -18dB | Vì rau tốt cho sức khỏe.
+8569/12033 Ngọc Huyền 0.92s -18dB | Vì rau đắt tiền.
+8570/12033 Ngọc Huyền 1.11s -18dB | Vì rau ngọt như kẹo.
+8571/12033 Ngọc Huyền 1.19s -18dB | “Thanh đạm” nghĩa là gì?
+8572/12033 Ngọc Huyền 0.63s -19dB | Rất cay.
+8573/12033 Ngọc Huyền 0.87s -19dB | Rất nhiều thịt.
+8574/12033 Ngọc Huyền 1.52s -18dB | Em rửa rau, nhặt nấm.
+8575/12033 Ngọc Huyền 1.02s -18dB | Mẹ nấu canh nấm.
+8576/12033 Ngọc Huyền 1.62s -18dB | Mẹ làm đậu phụ sốt cà chua.
+8577/12033 Ngọc Huyền 1.19s -19dB | Cả nhà ăn cơm chay.
+8578/12033 Ngọc Huyền 0.93s -18dB | Đậu phụ mềm mịn.
+8579/12033 Ngọc Huyền 0.97s -18dB | Canh nấm ngọt thanh.
+8580/12033 Ngọc Huyền 1.00s -18dB | Rau cải xanh mướt.
+8581/12033 Ngọc Huyền 1.12s -18dB | Quả chuối vàng ươm.
+8582/12033 Ngọc Huyền 2.12s -18dB | Mâm cơm chay có rau, đậu phụ và nấm.
+8583/12033 Ngọc Huyền 2.20s -18dB | Ngày rằm và mùng một, bà em ăn chay.
+8584/12033 Ngọc Huyền 1.59s -18dB | Rau và quả có nhiều chất xơ.
+8585/12033 Hải Đăng 2.36s -20dB | Chào các bạn! Hôm nay mình đọc bài “Ăn chay” nhé!
+8586/12033 Ngọc Huyền 2.44s -18dB | Thương cha mẹ thì phải thương cả anh chị em trong nhà.
+8587/12033 Ngọc Huyền 1.75s -19dB | Em đối xử với anh chị em thế nào?
+8588/12033 Ngọc Huyền 1.36s -18dB | Thương yêu, nhường nhịn.
+8589/12033 Ngọc Huyền 1.29s -18dB | Tranh giành, cãi nhau.
+8590/12033 Ngọc Huyền 0.60s -20dB | bao la
+8591/12033 Ngọc Huyền 0.62s -19dB | bao dung
+8592/12033 Ngọc Huyền 0.66s -19dB | dinh dưỡng
+8593/12033 Ngọc Huyền 0.51s -19dB | cổ tích
+8594/12033 Ngọc Huyền 0.59s -19dB | thì thầm
+8595/12033 Ngọc Huyền 0.64s -19dB | ngọt ngào
+8596/12033 Ngọc Huyền 0.40s -18dB | Năm
+8597/12033 Ngọc Huyền 0.51s -19dB | Sáu
+8598/12033 Ngọc Huyền 0.50s -19dB | dưỡng
+8599/12033 Ngọc Huyền 0.51s -19dB | xưa
+8600/12033 Ngọc Huyền 0.47s -18dB | dung
+8601/12033 Ngọc Huyền 0.44s -18dB | nhiêu
+8602/12033 Ngọc Huyền 0.44s -18dB | nhiều
+8603/12033 Ngọc Huyền 0.73s -19dB | chuyện cổ tích
+8604/12033 Ngọc Huyền 0.76s -19dB | tranh tặng mẹ
+8605/12033 Ngọc Huyền 0.87s -19dB | dép gọn gàng
+8606/12033 Ngọc Huyền 0.75s -19dB | nước cho mẹ
+8607/12033 Ngọc Huyền 1.05s -19dB | rộng lớn vô cùng
+8608/12033 Ngọc Huyền 1.06s -18dB | rộng lòng tha thứ
+8609/12033 Ngọc Huyền 1.13s -19dB | chất bổ nuôi cơ thể
+8610/12033 Ngọc Huyền 1.17s -18dB | chuyện kể từ ngày xưa
+8611/12033 Ngọc Huyền 1.35s -18dB | nói rất nhỏ, nhẹ
+8612/12033 Ngọc Huyền 1.20s -18dB | dịu dàng, đáng yêu
+8613/12033 Ngọc Huyền 2.21s -18dB | Ngày của Mẹ là Chủ nhật thứ hai của tháng Năm.
+8614/12033 Ngọc Huyền 2.88s -18dB | Đây là ngày tôn vinh sự vất vả và tình yêu bao la của Mẹ.
+8615/12033 Ngọc Huyền 2.83s -18dB | Các bé gửi tới Mẹ lời cảm ơn và cái ôm ấm áp.
+8616/12033 Ngọc Huyền 2.13s -18dB | Mẹ nấu cho bé những bữa ăn đủ dinh dưỡng.
+8617/12033 Ngọc Huyền 2.00s -18dB | Khi bé ốm, Mẹ thức đêm lo lắng.
+8618/12033 Ngọc Huyền 3.16s -18dB | Mỗi tối, Mẹ kể chuyện cổ tích đưa bé vào giấc mơ đẹp.
+8619/12033 Ngọc Huyền 2.43s -18dB | Bé mắc lỗi, Mẹ bao dung chỉ dạy nhẹ nhàng.
+8620/12033 Ngọc Huyền 2.62s -18dB | Ngày của Mẹ, bé vẽ tặng Mẹ bức tranh gia đình.
+8621/12033 Ngọc Huyền 2.61s -18dB | Bé cất đồ chơi, xếp dép, lấy nước cho Mẹ.
+8622/12033 Ngọc Huyền 3.96s -17dB | Rồi bé ôm Mẹ thật chặt và thì thầm lời ngọt ngào: “Con yêu Mẹ nhiều lắm!”
+8623/12033 Ngọc Huyền 1.29s -18dB | Ngày của Mẹ là ngày nào?
+8624/12033 Ngọc Huyền 1.50s -18dB | Chủ nhật thứ hai của tháng Năm.
+8625/12033 Ngọc Huyền 1.52s -18dB | Các bé gửi tới Mẹ điều gì?
+8626/12033 Ngọc Huyền 1.53s -18dB | Lời cảm ơn và cái ôm ấm áp.
+8627/12033 Ngọc Huyền 0.83s -19dB | Lời chê bai.
+8628/12033 Ngọc Huyền 0.79s -19dB | Không gửi gì.
+8629/12033 Ngọc Huyền 1.59s -18dB | Khi bé ốm, Mẹ làm gì?
+8630/12033 Ngọc Huyền 0.95s -19dB | Thức đêm lo lắng.
+8631/12033 Ngọc Huyền 0.82s -19dB | Đi chơi xa.
+8632/12033 Ngọc Huyền 1.58s -18dB | Mỗi tối, Mẹ làm gì?
+8633/12033 Ngọc Huyền 0.94s -18dB | Kể chuyện cổ tích.
+8634/12033 Ngọc Huyền 0.63s -19dB | Quét nhà.
+8635/12033 Ngọc Huyền 1.39s -18dB | Bé vẽ tặng Mẹ tranh gì?
+8636/12033 Ngọc Huyền 0.78s -19dB | Tranh gia đình.
+8637/12033 Ngọc Huyền 0.80s -19dB | Tranh con hổ.
+8638/12033 Ngọc Huyền 0.77s -19dB | Tranh ô tô.
+8639/12033 Ngọc Huyền 1.60s -18dB | Bé thì thầm với Mẹ điều gì?
+8640/12033 Ngọc Huyền 1.17s -18dB | “Con yêu Mẹ nhiều lắm!”
+8641/12033 Ngọc Huyền 0.86s -19dB | “Con đói quá!”
+8642/12033 Ngọc Huyền 0.98s -19dB | “Con muốn đi chơi!”
+8643/12033 Ngọc Huyền 1.71s -18dB | Mẹ yêu bé bao nhiêu ngày trong năm?
+8644/12033 Ngọc Huyền 1.47s -18dB | Cả 365 ngày.
+8645/12033 Ngọc Huyền 0.76s -19dB | Chỉ một ngày.
+8646/12033 Ngọc Huyền 0.73s -19dB | Chỉ ngày Tết.
+8647/12033 Ngọc Huyền 1.18s -18dB | “Bao dung” nghĩa là gì?
+8648/12033 Ngọc Huyền 0.85s -18dB | Hay giận dỗi.
+8649/12033 Ngọc Huyền 0.77s -19dB | Không quan tâm.
+8650/12033 Ngọc Huyền 1.95s -18dB | Ngoài Ngày của Mẹ, bé nên làm gì?
+8651/12033 Ngọc Huyền 1.56s -18dB | Ngày nào cũng ngoan để Mẹ vui.
+8652/12033 Ngọc Huyền 0.99s -19dB | Chỉ ngoan một ngày.
+8653/12033 Ngọc Huyền 1.01s -18dB | Đòi Mẹ mua quà.
+8654/12033 Ngọc Huyền 1.47s -18dB | Bé vẽ tặng Mẹ bức tranh.
+8655/12033 Ngọc Huyền 1.31s -18dB | Bé cất đồ chơi gọn gàng.
+8656/12033 Ngọc Huyền 1.11s -18dB | Bé lấy nước cho Mẹ.
+8657/12033 Ngọc Huyền 1.64s -18dB | Bé ôm Mẹ và nói “Con yêu Mẹ”.
+8658/12033 Ngọc Huyền 1.16s -18dB | Mẹ kể chuyện cổ tích.
+8659/12033 Ngọc Huyền 1.29s -18dB | Bé vẽ tranh tặng Mẹ.
+8660/12033 Ngọc Huyền 1.33s -18dB | Bé xếp dép gọn gàng.
+8661/12033 Ngọc Huyền 1.76s -18dB | Mẹ nấu những bữa ăn đủ dinh dưỡng.
+8662/12033 Ngọc Huyền 1.82s -18dB | Mỗi tối, Mẹ kể chuyện cổ tích.
+8663/12033 Hải Đăng 2.63s -18dB | Chào các bạn! Hôm nay mình đọc bài “Ngày của Mẹ” nhé!
+8664/12033 Ngọc Huyền 3.28s -18dB | Anh chị em cùng chung dòng máu. Ai đau thì người kia cũng đau.
+8665/12033 Ngọc Huyền 1.88s -18dB | Em của em bị ngã, em làm gì?
+8666/12033 Ngọc Huyền 1.53s -18dB | Em đỡ em dậy, hỏi han.
+8667/12033 Ngọc Huyền 1.72s -18dB | Em đứng cười.
+8668/12033 Ngọc Huyền 0.57s -19dB | nghề nghiệp
+8669/12033 Ngọc Huyền 0.67s -19dB | nông dân
+8670/12033 Ngọc Huyền 0.80s -18dB | lính cứu hỏa
+8671/12033 Ngọc Huyền 0.57s -19dB | lao động
+8672/12033 Ngọc Huyền 0.48s -18dB | mơ ước
+8673/12033 Ngọc Huyền 0.45s -18dB | thương
+8674/12033 Ngọc Huyền 0.45s -18dB | chữa
+8675/12033 Ngọc Huyền 1.49s -18dB | công việc người lớn làm hằng ngày
+8676/12033 Ngọc Huyền 1.40s -18dB | người khám bệnh, chữa bệnh
+8677/12033 Ngọc Huyền 0.99s -18dB | người nấu ăn giỏi
+8678/12033 Ngọc Huyền 1.45s -18dB | người trồng lúa, trồng rau
+8679/12033 Ngọc Huyền 0.76s -19dB | người xây nhà
+8680/12033 Ngọc Huyền 1.53s -18dB | người dập lửa, cứu người
+8681/12033 Ngọc Huyền 0.57s -19dB | làm việc
+8682/12033 Ngọc Huyền 1.39s -18dB | điều mình mong sau này có
+8683/12033 Ngọc Huyền 1.09s -18dB | Có rất nhiều nghề nghiệp.
+8684/12033 Ngọc Huyền 2.29s -18dB | Bác sĩ khám bệnh, chữa bệnh cho mọi người.
+8685/12033 Ngọc Huyền 1.72s -18dB | Cô giáo dạy học sinh đọc, viết.
+8686/12033 Ngọc Huyền 1.61s -18dB | Nông dân trồng lúa, trồng rau.
+8687/12033 Ngọc Huyền 1.51s -18dB | Thợ xây xây nhà cao cửa rộng.
+8688/12033 Ngọc Huyền 1.62s -18dB | Đầu bếp nấu những món ăn ngon.
