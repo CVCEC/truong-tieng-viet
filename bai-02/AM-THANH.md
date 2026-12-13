@@ -9,9 +9,9 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **218 đoạn**.
+Tổng cộng: **227 đoạn**.
 
-## Lời thoại (75)
+## Lời thoại (84)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -31,8 +31,17 @@ Tổng cộng: **218 đoạn**.
 | `loi-finish.mp3` | Hoan hô! Các bạn giỏi quá! | dùng chung |
 | `loi-listen.mp3` | Các bạn nghe nhé: | dùng chung |
 | `loi-all.mp3` | Các bạn tìm được hết rồi! | dùng chung |
-| `loi-tln-doc.mp3` | Mình đọc một câu, các bạn đọc câu tiếp theo nhé! | dùng chung |
-| `loi-tln-you.mp3` | Đến lượt các bạn! | dùng chung |
+| `loi-dcd-nghe.mp3` | Các bạn nghe cả khổ thơ trước nhé! | dùng chung |
+| `loi-dcd-ghi.mp3` | Bây giờ các bạn ghi âm, đọc cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-to.mp3` | Bây giờ các bạn tự đọc to cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-nghe-lai.mp3` | Các bạn nghe lại giọng mình nhé! | dùng chung |
+| `loi-dcd-mic.mp3` | Bây giờ các bạn bấm nút micro, đọc cả khổ thơ nhé! | dùng chung |
+| `loi-dcd-nghe-doan.mp3` | Các bạn nghe cả đoạn văn trước nhé! | dùng chung |
+| `loi-dcd-ghi-doan.mp3` | Bây giờ các bạn ghi âm, đọc cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-to-doan.mp3` | Bây giờ các bạn tự đọc to cả đoạn văn nhé! | dùng chung |
+| `loi-dcd-nghe-tu.mp3` | Các bạn nghe tất cả các từ trước nhé! | dùng chung |
+| `loi-dcd-ghi-tu.mp3` | Bây giờ các bạn ghi âm, đọc tất cả các từ nhé! | dùng chung |
+| `loi-dcd-to-tu.mp3` | Bây giờ các bạn tự đọc to tất cả các từ nhé! | dùng chung |
 | `loi-tln-y.mp3` | Các bạn nghe mình giải thích đoạn thơ nhé! | dùng chung |
 | `loi-tln-lam.mp3` | Các bạn chọn việc làm đúng nhé! | dùng chung |
 | `loi-tln-sau.mp3` | Muốn học sâu hơn, các bạn vào góc Bài học cuộc sống nhé! | dùng chung |
@@ -115,7 +124,7 @@ Tổng cộng: **218 đoạn**.
 | `chu-oo.mp3` | ô | dùng chung |
 | `chu-ow.mp3` | ơ | dùng chung |
 | `chu-p.mp3` | pờ | dùng chung |
-| `chu-q.mp3` | quờ | dùng chung · cần thu lại (tệp cũ đọc “quy”) |
+| `chu-q.mp3` | quờ | dùng chung |
 | `chu-r.mp3` | rờ | dùng chung |
 | `chu-s.mp3` | sờ | dùng chung |
 | `chu-t.mp3` | tờ | dùng chung |
