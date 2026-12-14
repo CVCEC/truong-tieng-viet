@@ -127,3 +127,10 @@
 .ht-sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
 .ht-nay.mep .ht-xe-o{right:auto; left:96px; top:-24px}
 .ht-nay.mep.trai .ht-xe-o{left:auto; right:96px}
+/* Banner ảnh Trâu Con (CVCEC duyệt 14-12-2026): #htBanner có data-ttv-banner ("xe-buyt" / "van-hoa" theo ?phan, đặt trong
+   tools/build.mjs); bộ mẫu chèn img.ttv-banner-anh và lớp ttv-co-banner. Ảnh ở trên, thẻ tên góc đè nhẹ mép dưới ảnh;
+   tranh 2D và Trâu Con nhỏ cũ ẩn đi (vẫn hiện nếu ảnh không tải được: bộ mẫu gỡ lớp ttv-co-banner). */
+.ht-banner.ttv-co-banner{height:auto; background:var(--ttv-kem-rom)}
+.ht-banner.ttv-co-banner .ht-banner-svg, .ht-banner.ttv-co-banner .ht-banner-trau{display:none !important}
+.ht-banner.ttv-co-banner + .ht-tieu-de{margin:-40px auto 6px; max-width:min(760px, calc(100% - 28px)); box-sizing:border-box}
+@media (max-width:699px){.ht-banner.ttv-co-banner{border-radius:20px}.ht-banner.ttv-co-banner + .ht-tieu-de{margin:-20px 10px 6px; max-width:none; padding:10px 14px; border-radius:18px}}
