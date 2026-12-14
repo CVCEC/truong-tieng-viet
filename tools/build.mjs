@@ -250,7 +250,7 @@ ${CSS_HT}
 <div class="app">
   <main>
     <section class="screen" aria-labelledby="homeTitle">
-      <!-- Banner: tranh 2D (SVG phẳng, chung/hanh-trinh-tranh.js HTT.banner) + Trâu Con ảnh chính thức đặt lên (CVCEC 04-12-2026) -->
+      <!-- Banner: ảnh Trâu Con của bộ mẫu (data-ttv-banner đặt theo ?phan, CVCEC 14-12-2026); dự phòng: tranh 2D (HTT.banner) + Trâu Con ảnh chính thức (CVCEC 04-12-2026) -->
       <div class="ht-banner" id="htBanner"><img class="ht-banner-trau" id="trauGoc" alt="Trâu Con" data-en-alt="Trâu Con, the little buffalo" width="292" height="353"></div>
       <div class="ht-tieu-de">
         <p class="eyebrow" lang="vi">Trường Tiếng Việt Của Em</p>
@@ -306,6 +306,10 @@ var soTay = document.getElementById('soTay'); soTay.href = 'https://vietclass.cv
 dichTrang();
 var DU = HT_DU_LIEU[phan];
 document.getElementById('htBanner').insertAdjacentHTML('afterbegin', HTT.banner(DU.loai));
+// Banner ảnh Trâu Con của bộ mẫu (CVCEC duyệt 14-12-2026): ảnh theo phần đang mở. Bộ mẫu (defer) tự chèn ảnh khi khởi động;
+// ảnh lỗi thì bộ mẫu gỡ ảnh, tranh 2D ở trên vẫn hiện.
+document.getElementById('htBanner').setAttribute('data-ttv-banner', phan === 'van-hoa' ? 'van-hoa' : 'xe-buyt');
+if (window.TTV && TTV.veBannerAnh) TTV.veBannerAnh();
 DU.dangNhap = 'https://vietclass.cvcec.org/dang-nhap/?ve=%2F'; DU.dangKy = 'https://vietclass.cvcec.org/dang-nhap/?che-do=ky&ve=%2F';
 HTDuong.bat(DU, document.getElementById('hanhTrinh'));
 document.addEventListener('ttv-ngon-ngu', function () { dichTrang(); HTDuong.ve(); });
