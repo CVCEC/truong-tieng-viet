@@ -139,6 +139,7 @@ const tuCuOf = so => { const m = new Map(); TU_BAI.filter(x => x.so < so).forEac
 if (!only.length) rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 cpSync(join(ROOT, 'chung/img'), join(OUT, 'chung/img'), { recursive: true });
+cpSync(join(ROOT, 'chung/video/tap-viet'), join(OUT, 'chung/video/tap-viet'), { recursive: true });
 if (sharedAudio.length) cpSync(join(ROOT, 'chung/audio'), join(OUT, 'chung/audio'), { recursive: true });
 
 for (const { dir, meta } of lessons) {
