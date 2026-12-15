@@ -48,7 +48,7 @@ const NET_CHU = {
 };
 /* Tên file video "Xem cô viết" của từng chữ */
 const VIDEO_CHU = { 'ă': 'a-breve', 'â': 'a-circumflex', 'đ': 'd-bar', 'ê': 'e-circumflex', 'ô': 'o-circumflex', 'ơ': 'o-horn', 'ư': 'u-horn' };
-const VIDEO_GOC = 'https://bucket.bambootech.fi/tap-viet/v4/';
+const VIDEO_GOC = '/chung/video/tap-viet/';   // video "Xem cô viết" lưu trong kho (15-12-2026, trước ở máy chủ Bamboo Tech)
 const VIDEO_CO = new Set(['a', 'ă', 'â', 'b', 'c', 'd', 'đ', 'e', 'ê', 'g', 'h', 'i', 'k', 'l', 'm', 'n', 'o', 'ô', 'ơ', 'p', 'r', 's', 't', 'u', 'ư', 'v', 'x', 'y', 'ch', 'gh', 'gi', 'kh', 'ng', 'ngh', 'ph', 'qu', 'th', 'tr']);
 
 /* Ghép nét cho cả vần, tiếng, từ: nối các chữ liền nhau (chữ sau bắt đầu ở chỗ nét lướt của chữ trước dừng),
