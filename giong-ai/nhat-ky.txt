@@ -1,2 +1,26 @@
-Tiếng Việt cơ bản (Bài 1–145): 12730 câu · cần tạo 0 · bỏ qua (bo.txt) 697 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
-Không còn câu nào cần tạo.
+Tiếng Việt cơ bản (Bài 1–145): 12730 câu · cần tạo 4037 · bỏ qua (bo.txt) 697 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
+Nạp VieNeu 3.8.7: 5.1 giây; backend=onnx
+  pnnbao-ump/VieNeu-TTS-v3-Turbo: bản đang có trên Hugging Face b5daee790bf7f94da74232259b4d8388dd2b80a7 · ghim b5daee790bf7f94da74232259b4d8388dd2b80a7
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano: bản đang có trên Hugging Face 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68 · ghim 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX: bản đang có trên Hugging Face ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae · ghim ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae
+1/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | a
+2/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | á
+3/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | ớ
+4/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | bờ
+5/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | cờ
+6/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | dờ
+7/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | đờ
+8/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | e
+9/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | ê
+10/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | gờ
+11/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | hờ
+12/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | i
+13/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | ca
+14/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | lờ
+15/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | mờ
+16/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | nờ
+17/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | o
+18/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | ô
+19/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | ơ
+20/4037 LỖI AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode' | pờ
+Lần này: Hải Đăng 0, Ngọc Huyền 0.
