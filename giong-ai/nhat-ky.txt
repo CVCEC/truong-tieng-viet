@@ -1,71 +1,3 @@
-3158/4024 Ngọc Huyền 1.09s -24dB | khuyên
-3159/4024 Ngọc Huyền 1.10s -25dB | khuyến
-3160/4024 Ngọc Huyền 1.08s -24dB | khuyền
-3161/4024 Ngọc Huyền 0.99s -21dB | khuyển
-3162/4024 Ngọc Huyền 1.08s -24dB | khuyễn
-3163/4024 Ngọc Huyền 0.99s -24dB | khuyện
-3164/4024 Ngọc Huyền 1.05s -24dB (lần 2) | chuyên
-3165/4024 Ngọc Huyền 1.14s -25dB | chuyến
-3166/4024 Ngọc Huyền 1.12s -25dB | chuyền
-3167/4024 Ngọc Huyền 1.07s -24dB | chuyển
-3168/4024 Ngọc Huyền 1.10s -25dB | chuyễn
-3169/4024 Ngọc Huyền 1.00s -24dB | chuyện
-3170/4024 Ngọc Huyền 1.08s -24dB | luyên
-3171/4024 Ngọc Huyền 1.17s -25dB | luyến
-3172/4024 Ngọc Huyền 1.08s -24dB | luyền
-3173/4024 Ngọc Huyền 1.07s -24dB | luyển
-3174/4024 Ngọc Huyền 1.06s -24dB | luyễn
-3175/4024 Ngọc Huyền 1.02s -24dB (lần 2) | luyện
-3176/4024 Ngọc Huyền 0.96s -22dB | tuyệt
-3177/4024 Ngọc Huyền 0.94s -22dB | khuyết
-3178/4024 Ngọc Huyền 0.93s -22dB | khuyệt
-3179/4024 Ngọc Huyền 0.91s -21dB (lần 2) | huyết
-3180/4024 Ngọc Huyền 1.02s -24dB | huyệt
-3181/4024 Ngọc Huyền 0.99s -22dB (lần 2) | duyết
-3182/4024 Ngọc Huyền 1.02s -24dB | duyệt
-3183/4024 Ngọc Huyền 1.08s -24dB (lần 3) | trông
-3184/4024 Ngọc Huyền 1.06s -24dB | giống
-3185/4024 Ngọc Huyền 1.08s -24dB (lần 2) | trôi
-3186/4024 Ngọc Huyền 0.85s -22dB (lần 3) | tích
-3187/4024 Ngọc Huyền 0.98s -20dB | người
-3188/4024 Ngọc Huyền 0.97s -24dB | truyện
-3189/4024 Ngọc Huyền 1.11s -25dB (lần 2) | tranh
-3190/4024 Ngọc Huyền 1.31s -18dB | vần uyt
-3191/4024 Ngọc Huyền 1.15s -25dB | khuấy
-3192/4024 Ngọc Huyền 1.14s -25dB | khoáng
-3193/4024 Ngọc Huyền 0.95s -20dB | buýt
-3194/4024 Ngọc Huyền 1.04s -24dB | khuây
-3195/4024 Ngọc Huyền 1.11s -25dB (lần 2) | khuầy
-3196/4024 Ngọc Huyền 0.99s -24dB | khuẩy
-3197/4024 Ngọc Huyền 1.04s -24dB | khuẫy
-3198/4024 Ngọc Huyền 1.01s -24dB | khuậy
-3199/4024 Ngọc Huyền 1.13s -24dB (lần 2) | nguây
-3200/4024 Ngọc Huyền 1.11s -24dB | nguấy
-3201/4024 Ngọc Huyền 1.14s -25dB | nguầy
-3202/4024 Ngọc Huyền 1.06s -24dB | nguẩy
-3203/4024 Ngọc Huyền 1.07s -24dB | nguẫy
-3204/4024 Ngọc Huyền 1.06s -24dB | nguậy
-3205/4024 Ngọc Huyền 0.98s -20dB | tuây
-3206/4024 Ngọc Huyền 1.05s -25dB | tuấy
-3207/4024 Ngọc Huyền 1.05s -24dB (lần 4) | tuầy
-3208/4024 Ngọc Huyền 1.07s -24dB | tuẩy
-3209/4024 Ngọc Huyền 1.06s -25dB | tuẫy
-3210/4024 Ngọc Huyền 0.93s -24dB | tuậy
-3211/4024 Ngọc Huyền 0.95s -20dB | huây
-3212/4024 Ngọc Huyền 1.03s -24dB | huấy
-3213/4024 Ngọc Huyền 1.03s -24dB | huầy
-3214/4024 Ngọc Huyền 0.99s -21dB | huẩy
-3215/4024 Ngọc Huyền 1.05s -24dB | huẫy
-3216/4024 Ngọc Huyền 1.02s -24dB | huậy
-3217/4024 Ngọc Huyền 1.06s -25dB (lần 4) | khoang
-3218/4024 Ngọc Huyền 1.06s -26dB | khoàng
-3219/4024 Ngọc Huyền 1.06s -25dB | khoảng
-3220/4024 Ngọc Huyền 1.15s -25dB | khoãng
-3221/4024 Ngọc Huyền 1.02s -25dB | khoạng
-3222/4024 Ngọc Huyền 1.07s -25dB (lần 3) | hoang
-3223/4024 Ngọc Huyền 1.99s -23dB | hoáng
-3224/4024 Ngọc Huyền 2.02s -23dB | hoàng
-3225/4024 Ngọc Huyền 1.09s -25dB | hoảng
 3226/4024 Ngọc Huyền 1.05s -24dB | hoãng
 3227/4024 Ngọc Huyền 0.99s -25dB (lần 2) | hoạng
 3228/4024 Ngọc Huyền 1.08s -24dB | loang
@@ -798,3 +730,71 @@
 3955/4024 Ngọc Huyền 1.02s -24dB (lần 2) | tôi
 3956/4024 Ngọc Huyền 1.07s -25dB ⚠ thanh chưa chắc – cần người nghe | trao
 3957/4024 Ngọc Huyền 1.08s -24dB | rêu
+3958/4024 Ngọc Huyền 1.05s -25dB | trâu
+3959/4024 Ngọc Huyền 1.01s -24dB | cau
+3960/4024 Ngọc Huyền 1.04s -24dB (lần 2) | kêu
+3961/4024 Ngọc Huyền 1.23s -25dB | gấc
+3962/4024 Ngọc Huyền 0.98s -22dB | nhắc
+3963/4024 Ngọc Huyền 0.93s -21dB | mứt
+3964/4024 Ngọc Huyền 0.97s -20dB | mít
+3965/4024 Ngọc Huyền 0.96s -21dB | mắt
+3966/4024 Ngọc Huyền 0.95s -22dB | cột
+3967/4024 Ngọc Huyền 1.03s -24dB | hót
+3968/4024 Ngọc Huyền 0.97s -20dB | vớt
+3969/4024 Ngọc Huyền 0.96s -27dB | tháp
+3970/4024 Ngọc Huyền 1.09s -24dB | chanh
+3971/4024 Ngọc Huyền 2.07s -23dB (lần 3) | kênh
+3972/4024 Ngọc Huyền 0.95s -22dB | lịch
+3973/4024 Ngọc Huyền 0.91s -22dB | ếch
+3974/4024 Ngọc Huyền 1.11s -24dB | làng
+3975/4024 Ngọc Huyền 1.07s -24dB | lăng
+3976/4024 Ngọc Huyền 0.94s -23dB | thiếc
+3977/4024 Ngọc Huyền 1.09s -25dB | diều
+3978/4024 Ngọc Huyền 1.00s -24dB | viết
+3979/4024 Ngọc Huyền 1.02s -24dB | yêu
+3980/4024 Ngọc Huyền 1.14s -25dB | rừng
+3981/4024 Ngọc Huyền 1.11s -25dB (lần 4) | sung
+3982/4024 Ngọc Huyền 1.13s -25dB | sông
+3983/4024 Ngọc Huyền 1.17s -25dB | suối
+3984/4024 Ngọc Huyền 1.14s -25dB | sưởi
+3985/4024 Ngọc Huyền 1.06s -25dB | suốt
+3986/4024 Ngọc Huyền 0.93s -21dB (lần 2) | tước
+3987/4024 Ngọc Huyền 1.02s -24dB | thuở
+3988/4024 Ngọc Huyền 0.98s -21dB | hươu
+3989/4024 Ngọc Huyền 1.04s -24dB | bưởi
+3990/4024 Ngọc Huyền 0.94s -22dB | nước
+3991/4024 Ngọc Huyền 0.99s -23dB | chuột
+3992/4024 Ngọc Huyền 0.99s -22dB | cuốc
+3993/4024 Ngọc Huyền 1.11s -25dB | chuối
+3994/4024 Ngọc Huyền 2.03s -23dB | ướp
+3995/4024 Ngọc Huyền 1.06s -24dB | gương
+3996/4024 Ngọc Huyền 1.17s -24dB (lần 2) | loe
+3997/4024 Ngọc Huyền 1.01s -24dB | Huy
+3998/4024 Ngọc Huyền 1.05s -24dB (lần 2) | mương
+3999/4024 Ngọc Huyền 1.19s -26dB | xoè
+4000/4024 Ngọc Huyền 2.07s -25dB | cắm
+4001/4024 Ngọc Huyền 1.07s -24dB | Hoài
+4002/4024 Ngọc Huyền 1.00s -24dB | Huy
+4003/4024 Ngọc Huyền 1.01s -24dB | hoa
+4004/4024 Ngọc Huyền 1.07s -24dB (lần 2) | vườn
+4005/4024 Ngọc Huyền 1.01s -24dB (lần 2) | trường
+4006/4024 Ngọc Huyền 1.19s -25dB (lần 2) | bướm
+4007/4024 Ngọc Huyền 0.96s -21dB | quýt
+4008/4024 Ngọc Huyền 1.11s -24dB | nam
+4009/4024 Ngọc Huyền 0.94s -24dB | bóc
+4010/4024 Ngọc Huyền 1.06s -24dB | thuyền
+4011/4024 Ngọc Huyền 0.94s -21dB | tuyết
+4012/4024 Ngọc Huyền 1.12s -25dB (lần 3) | xuân
+4013/4024 Ngọc Huyền 0.96s -24dB | khoác
+4014/4024 Ngọc Huyền 0.90s -23dB | hoạch
+4015/4024 Ngọc Huyền 1.07s -25dB | khoang
+4016/4024 Ngọc Huyền 1.14s -25dB | quay
+4017/4024 Ngọc Huyền 1.06s -24dB | ngoẻo
+4018/4024 Ngọc Huyền 1.11s -25dB (lần 2) | ngao
+4019/4024 Ngọc Huyền 1.12s -25dB | xoong
+4020/4024 Ngọc Huyền 1.11s -25dB | xoay
+4021/4024 Ngọc Huyền 1.05s -26dB | soóc
+4022/4024 Ngọc Huyền 1.09s -24dB | ngoao
+4023/4024 Ngọc Huyền 1.12s -24dB | nhoẻn
+4024/4024 Ngọc Huyền 0.99s -23dB | yểng
+Lần này: Hải Đăng 40, Ngọc Huyền 3984.
