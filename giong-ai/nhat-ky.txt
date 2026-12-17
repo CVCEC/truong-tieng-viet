@@ -1,644 +1,3 @@
-488/3979 Ngọc Huyền 1.11s -21dB (lần 2) | vi
-489/3979 Ngọc Huyền 1.14s -22dB | xì
-490/3979 Ngọc Huyền 1.08s -22dB | va
-491/3979 Ngọc Huyền 1.11s -25dB | vá
-492/3979 Ngọc Huyền 1.05s -23dB | và
-493/3979 Ngọc Huyền 1.08s -23dB | vả
-494/3979 Ngọc Huyền 1.06s -24dB | vã
-495/3979 Ngọc Huyền 1.02s -23dB | vạ
-496/3979 Ngọc Huyền 1.06s -22dB | vo
-497/3979 Ngọc Huyền 1.40s -24dB | vó
-498/3979 Ngọc Huyền 1.14s -23dB (lần 3) | vò
-499/3979 Ngọc Huyền 1.07s -23dB | vỏ
-500/3979 Ngọc Huyền 1.04s -23dB | võ
-501/3979 Ngọc Huyền 1.00s -21dB (lần 2) | vọ
-502/3979 Ngọc Huyền 1.09s -22dB | ve
-503/3979 Ngọc Huyền 1.10s -25dB | vé
-504/3979 Ngọc Huyền 1.06s -25dB (lần 2) | vè
-505/3979 Ngọc Huyền 1.07s -24dB | vẻ
-506/3979 Ngọc Huyền 1.09s -22dB | vẽ
-507/3979 Ngọc Huyền 1.07s -23dB (lần 3) | vẹ
-508/3979 Ngọc Huyền 1.10s -22dB | vư
-509/3979 Ngọc Huyền 1.07s -25dB | vứ
-510/3979 Ngọc Huyền 1.03s -24dB | vừ
-511/3979 Ngọc Huyền 0.99s -19dB (lần 2) | vử
-512/3979 Ngọc Huyền 1.06s -22dB | vữ
-513/3979 Ngọc Huyền 1.04s -23dB | vự
-514/3979 Ngọc Huyền 1.05s -26dB | vy
-515/3979 Ngọc Huyền 1.14s -25dB | vý
-516/3979 Ngọc Huyền 1.07s -24dB | vỳ
-517/3979 Ngọc Huyền 1.06s -24dB | vỷ
-518/3979 Ngọc Huyền 1.11s -22dB | vỹ
-519/3979 Ngọc Huyền 1.07s -21dB (lần 2) | vỵ
-520/3979 Ngọc Huyền 1.12s -23dB (lần 3) | xa
-521/3979 Ngọc Huyền 1.28s -25dB (lần 4) | xá
-522/3979 Ngọc Huyền 1.19s -24dB | xà
-523/3979 Ngọc Huyền 1.15s -24dB | xả
-524/3979 Ngọc Huyền 1.18s -23dB | xã
-525/3979 Ngọc Huyền 1.10s -23dB (lần 4) | xạ
-526/3979 Ngọc Huyền 1.09s -25dB | xo
-527/3979 Ngọc Huyền 1.19s -24dB | xó
-528/3979 Ngọc Huyền 1.14s -24dB | xò
-529/3979 Ngọc Huyền 1.09s -26dB | xỏ
-530/3979 Ngọc Huyền 1.20s -23dB | xõ
-531/3979 Ngọc Huyền 1.13s -23dB (lần 2) | xọ
-532/3979 Ngọc Huyền 1.17s -23dB | xé
-533/3979 Ngọc Huyền 1.13s -22dB | xè
-534/3979 Ngọc Huyền 1.13s -23dB | xẻ
-535/3979 Ngọc Huyền 1.26s -23dB | xẽ
-536/3979 Ngọc Huyền 1.15s -23dB | xẹ
-537/3979 Ngọc Huyền 1.10s -26dB | xư
-538/3979 Ngọc Huyền 1.15s -24dB | xứ
-539/3979 Ngọc Huyền 1.13s -23dB | xừ
-540/3979 Ngọc Huyền 1.10s -22dB | xử
-541/3979 Ngọc Huyền 1.16s -23dB (lần 2) | xữ
-542/3979 Ngọc Huyền 1.12s -23dB | xự
-543/3979 Ngọc Huyền 1.15s -23dB | xi
-544/3979 Ngọc Huyền 1.16s -27dB | xí
-545/3979 Ngọc Huyền 1.18s -22dB | xỉ
-546/3979 Ngọc Huyền 1.15s -24dB | xĩ
-547/3979 Ngọc Huyền 1.13s -24dB | xị
-548/3979 Ngọc Huyền 1.14s -23dB (lần 2) | về
-549/3979 Ngọc Huyền 1.01s -22dB | vu
-550/3979 Ngọc Huyền 1.09s -23dB | lì
-551/3979 Ngọc Huyền 1.19s -25dB | sò
-552/3979 Ngọc Huyền 1.04s -23dB (lần 2) | vù
-553/3979 Ngọc Huyền 1.06s -22dB | lò
-554/3979 Ngọc Huyền 1.13s -24dB | chè
-555/3979 Ngọc Huyền 1.09s -23dB | cha
-556/3979 Ngọc Huyền 1.03s -22dB | chợ
-557/3979 Ngọc Huyền 1.16s -24dB (lần 2) | chá
-558/3979 Ngọc Huyền 1.04s -22dB | chà
-559/3979 Ngọc Huyền 1.11s -23dB | chả
-560/3979 Ngọc Huyền 1.07s -23dB | chã
-561/3979 Ngọc Huyền 1.04s -23dB (lần 3) | chạ
-562/3979 Ngọc Huyền 1.11s -22dB | chò
-563/3979 Ngọc Huyền 1.05s -23dB | chỏ
-564/3979 Ngọc Huyền 1.06s -23dB | chõ
-565/3979 Ngọc Huyền 1.00s -21dB (lần 4) | chọ
-566/3979 Ngọc Huyền 1.03s -26dB | che
-567/3979 Ngọc Huyền 1.15s -23dB (lần 3) | ché
-568/3979 Ngọc Huyền 1.16s -24dB | chẻ
-569/3979 Ngọc Huyền 1.10s -24dB | chẽ
-570/3979 Ngọc Huyền 1.03s -22dB | chẹ
-571/3979 Ngọc Huyền 1.01s -22dB (lần 2) | chư
-572/3979 Ngọc Huyền 1.06s -21dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | chứ
-573/3979 Ngọc Huyền 0.97s -20dB | chừ
-574/3979 Ngọc Huyền 1.00s -18dB | chử
-575/3979 Ngọc Huyền 0.99s -22dB (lần 2) | chự
-576/3979 Ngọc Huyền 0.99s -18dB | chi
-577/3979 Ngọc Huyền 1.09s -22dB | chí
-578/3979 Ngọc Huyền 1.10s -21dB (lần 2) | chì
-579/3979 Ngọc Huyền 1.09s -22dB | chỉ
-580/3979 Ngọc Huyền 1.08s -23dB | chĩ
-581/3979 Ngọc Huyền 1.03s -22dB | chị
-582/3979 Ngọc Huyền 1.02s -23dB | chú
-583/3979 Ngọc Huyền 1.03s -22dB | chở
-584/3979 Ngọc Huyền 1.12s -22dB | xù
-585/3979 Ngọc Huyền 1.05s -24dB (lần 2) | kho
-586/3979 Ngọc Huyền 1.05s -21dB | khỉ
-587/3979 Ngọc Huyền 1.05s -24dB | khô
-588/3979 Ngọc Huyền 1.09s -24dB | kha
-589/3979 Ngọc Huyền 1.15s -23dB | khá
-590/3979 Ngọc Huyền 1.06s -23dB | khà
-591/3979 Ngọc Huyền 1.03s -23dB | khả
-592/3979 Ngọc Huyền 1.09s -22dB | khã
-593/3979 Ngọc Huyền 1.00s -26dB (lần 3) | khạ
-594/3979 Ngọc Huyền 1.18s -24dB | khó
-595/3979 Ngọc Huyền 1.16s -22dB (lần 4) | khò
-596/3979 Ngọc Huyền 1.07s -23dB | khỏ
-597/3979 Ngọc Huyền 1.14s -23dB | khõ
-598/3979 Ngọc Huyền 0.98s -22dB (lần 2) | khọ
-599/3979 Ngọc Huyền 0.98s -21dB (lần 2) | khe
-600/3979 Ngọc Huyền 1.12s -24dB | khé
-601/3979 Ngọc Huyền 1.12s -22dB | khè
-602/3979 Ngọc Huyền 1.03s -25dB | khẻ
-603/3979 Ngọc Huyền 1.07s -24dB | khẽ
-604/3979 Ngọc Huyền 1.01s -23dB (lần 2) | khẹ
-605/3979 Ngọc Huyền 1.03s -27dB | khư
-606/3979 Ngọc Huyền 1.12s -25dB | khứ
-607/3979 Ngọc Huyền 1.08s -21dB | khừ
-608/3979 Ngọc Huyền 1.00s -23dB | khử
-609/3979 Ngọc Huyền 1.03s -22dB | khữ
-610/3979 Ngọc Huyền 0.99s -22dB | khự
-611/3979 Ngọc Huyền 1.00s -21dB | khi
-612/3979 Ngọc Huyền 1.03s -23dB | khí
-613/3979 Ngọc Huyền 1.09s -25dB | khì
-614/3979 Ngọc Huyền 1.09s -23dB | khĩ
-615/3979 Ngọc Huyền 1.01s -23dB | khị
-616/3979 Ngọc Huyền 1.15s -24dB | giờ
-617/3979 Ngọc Huyền 1.16s -22dB | già
-618/3979 Ngọc Huyền 1.07s -23dB | gia
-619/3979 Ngọc Huyền 1.20s -23dB | giá
-620/3979 Ngọc Huyền 1.11s -23dB | giả
-621/3979 Ngọc Huyền 1.07s -25dB | giã
-622/3979 Ngọc Huyền 1.06s -25dB | giạ
-623/3979 Ngọc Huyền 1.06s -23dB | gio
-624/3979 Ngọc Huyền 1.08s -24dB | giò
-625/3979 Ngọc Huyền 1.19s -23dB | giõ
-626/3979 Ngọc Huyền 1.04s -24dB (lần 3) | giọ
-627/3979 Ngọc Huyền 1.15s -22dB | giê
-628/3979 Ngọc Huyền 1.11s -23dB | giế
-629/3979 Ngọc Huyền 1.12s -22dB | giề
-630/3979 Ngọc Huyền 1.06s -23dB | giể
-631/3979 Ngọc Huyền 1.11s -23dB (lần 2) | giễ
-632/3979 Ngọc Huyền 1.11s -22dB | giệ
-633/3979 Ngọc Huyền 1.10s -20dB | giư
-634/3979 Ngọc Huyền 1.12s -23dB | giứ
-635/3979 Ngọc Huyền 1.10s -23dB | giừ
-636/3979 Ngọc Huyền 1.11s -23dB | giử
-637/3979 Ngọc Huyền 1.09s -24dB | giữ
-638/3979 Ngọc Huyền 1.10s -23dB | giự
-639/3979 Ngọc Huyền 1.13s -24dB | giu
-640/3979 Ngọc Huyền 1.16s -22dB | giú
-641/3979 Ngọc Huyền 1.08s -23dB | giù
-642/3979 Ngọc Huyền 1.05s -22dB | giủ
-643/3979 Ngọc Huyền 1.08s -24dB | giũ
-644/3979 Ngọc Huyền 0.97s -21dB | giụ
-645/3979 Ngọc Huyền 1.14s -22dB | giỗ
-646/3979 Ngọc Huyền 0.99s -21dB | vị
-647/3979 Ngọc Huyền 1.12s -23dB | gõ
-648/3979 Ngọc Huyền 1.19s -23dB | ga
-649/3979 Ngọc Huyền 1.14s -22dB | gá
-650/3979 Ngọc Huyền 1.07s -25dB (lần 3) | gả
-651/3979 Ngọc Huyền 1.18s -24dB | gã
-652/3979 Ngọc Huyền 1.07s -25dB | gạ
-653/3979 Ngọc Huyền 1.84s -23dB | go
-654/3979 Ngọc Huyền 1.10s -24dB | gó
-655/3979 Ngọc Huyền 1.16s -22dB | gò
-656/3979 Ngọc Huyền 1.15s -22dB | gỏ
-657/3979 Ngọc Huyền 1.06s -24dB | gọ
-658/3979 Ngọc Huyền 1.03s -20dB | gô
-659/3979 Ngọc Huyền 1.10s -24dB | gố
-660/3979 Ngọc Huyền 1.13s -21dB | gồ
-661/3979 Ngọc Huyền 0.99s -18dB (lần 2) | gổ
-662/3979 Ngọc Huyền 1.02s -25dB (lần 3) | gộ
-663/3979 Ngọc Huyền 1.03s -23dB | gư
-664/3979 Ngọc Huyền 1.09s -23dB | gứ
-665/3979 Ngọc Huyền 0.99s -19dB | gừ
-666/3979 Ngọc Huyền 1.01s -23dB | gử
-667/3979 Ngọc Huyền 1.11s -23dB | gữ
-668/3979 Ngọc Huyền 0.98s -22dB | gự
-669/3979 Ngọc Huyền 1.12s -23dB | gu
-670/3979 Ngọc Huyền 1.06s -21dB | gú
-671/3979 Ngọc Huyền 1.08s -24dB (lần 3) | gù
-672/3979 Ngọc Huyền 1.02s -22dB | gủ
-673/3979 Ngọc Huyền 1.07s -24dB | gũ
-674/3979 Ngọc Huyền 0.95s -17dB (lần 2) | gụ
-675/3979 Ngọc Huyền 1.16s -23dB | mõ
-676/3979 Ngọc Huyền 1.08s -22dB | đẻ
-677/3979 Ngọc Huyền 1.03s -27dB (lần 2) | ghi
-678/3979 Ngọc Huyền 1.14s -25dB | ghe
-679/3979 Ngọc Huyền 1.15s -23dB | ghé
-680/3979 Ngọc Huyền 1.13s -24dB (lần 2) | ghè
-681/3979 Ngọc Huyền 0.96s -22dB | ghẻ
-682/3979 Ngọc Huyền 1.14s -24dB | ghẽ
-683/3979 Ngọc Huyền 1.06s -26dB | ghê
-684/3979 Ngọc Huyền 1.01s -24dB | ghề
-685/3979 Ngọc Huyền 1.03s -23dB | ghể
-686/3979 Ngọc Huyền 1.06s -23dB | ghễ
-687/3979 Ngọc Huyền 1.04s -24dB | ghệ
-688/3979 Ngọc Huyền 1.06s -23dB | ghí
-689/3979 Ngọc Huyền 1.09s -22dB | ghì
-690/3979 Ngọc Huyền 0.99s -23dB | ghỉ
-691/3979 Ngọc Huyền 1.02s -25dB | ghĩ
-692/3979 Ngọc Huyền 0.97s -20dB | ghị
-693/3979 Ngọc Huyền 1.09s -25dB | nho
-694/3979 Ngọc Huyền 1.06s -23dB | nhổ
-695/3979 Ngọc Huyền 0.99s -23dB | nha
-696/3979 Ngọc Huyền 1.11s -23dB | nhá
-697/3979 Ngọc Huyền 1.13s -24dB | nhả
-698/3979 Ngọc Huyền 1.08s -23dB | nhã
-699/3979 Ngọc Huyền 1.04s -26dB | nhạ
-700/3979 Ngọc Huyền 1.05s -22dB | nhơ
-701/3979 Ngọc Huyền 1.06s -23dB | nhớ
-702/3979 Ngọc Huyền 1.06s -22dB | nhờ
-703/3979 Ngọc Huyền 1.07s -23dB | nhở
-704/3979 Ngọc Huyền 1.13s -22dB | nhỡ
-705/3979 Ngọc Huyền 1.09s -24dB | nhợ
-706/3979 Ngọc Huyền 1.09s -24dB (lần 2) | nhê
-707/3979 Ngọc Huyền 1.07s -22dB (lần 4) | nhế
-708/3979 Ngọc Huyền 1.08s -24dB | nhề
-709/3979 Ngọc Huyền 1.03s -24dB | nhể
-710/3979 Ngọc Huyền 1.06s -23dB | nhễ
-711/3979 Ngọc Huyền 0.98s -19dB | nhệ
-712/3979 Ngọc Huyền 1.09s -22dB | như
-713/3979 Ngọc Huyền 0.99s -19dB | nhứ
-714/3979 Ngọc Huyền 0.97s -20dB | nhừ
-715/3979 Ngọc Huyền 1.00s -21dB | nhử
-716/3979 Ngọc Huyền 1.16s -25dB | nhữ
-717/3979 Ngọc Huyền 0.97s -20dB | nhự
-718/3979 Ngọc Huyền 1.06s -23dB (lần 2) | nhi
-719/3979 Ngọc Huyền 1.12s -21dB | nhí
-720/3979 Ngọc Huyền 1.01s -23dB | nhì
-721/3979 Ngọc Huyền 1.05s -25dB | nhỉ
-722/3979 Ngọc Huyền 1.06s -23dB | nhĩ
-723/3979 Ngọc Huyền 1.00s -20dB | nhị
-724/3979 Ngọc Huyền 1.02s -22dB | nhỏ
-725/3979 Ngọc Huyền 1.01s -22dB | ngả
-726/3979 Ngọc Huyền 1.04s -24dB | ngừ
-727/3979 Ngọc Huyền 1.06s -22dB | nga
-728/3979 Ngọc Huyền 1.20s -24dB | ngá
-729/3979 Ngọc Huyền 1.12s -24dB | ngà
-730/3979 Ngọc Huyền 1.17s -23dB | ngã
-731/3979 Ngọc Huyền 0.99s -21dB | ngạ
-732/3979 Ngọc Huyền 0.99s -20dB | ngo
-733/3979 Ngọc Huyền 1.08s -23dB (lần 3) | ngó
-734/3979 Ngọc Huyền 1.08s -23dB (lần 2) | ngò
-735/3979 Ngọc Huyền 1.06s -23dB | ngỏ
-736/3979 Ngọc Huyền 1.12s -24dB | ngõ
-737/3979 Ngọc Huyền 1.01s -24dB | ngọ
-738/3979 Ngọc Huyền 1.08s -23dB | ngơ
-739/3979 Ngọc Huyền 1.13s -24dB | ngớ
-740/3979 Ngọc Huyền 1.01s -24dB | ngờ
-741/3979 Ngọc Huyền 1.03s -24dB | ngở
-742/3979 Ngọc Huyền 1.11s -22dB | ngỡ
-743/3979 Ngọc Huyền 1.00s -20dB | ngợ
-744/3979 Ngọc Huyền 1.09s -22dB | ngố
-745/3979 Ngọc Huyền 1.05s -23dB | ngồ
-746/3979 Ngọc Huyền 1.05s -22dB | ngổ
-747/3979 Ngọc Huyền 1.05s -22dB | ngỗ
-748/3979 Ngọc Huyền 0.97s -21dB | ngộ
-749/3979 Ngọc Huyền 1.03s -23dB | ngu
-750/3979 Ngọc Huyền 1.14s -22dB | ngú
-751/3979 Ngọc Huyền 1.07s -21dB | ngù
-752/3979 Ngọc Huyền 1.10s -24dB | ngũ
-753/3979 Ngọc Huyền 1.05s -23dB | ngụ
-754/3979 Ngọc Huyền 1.10s -24dB | bẻ
-755/3979 Ngọc Huyền 1.10s -26dB | ru
-756/3979 Ngọc Huyền 1.06s -23dB | nghỉ
-757/3979 Ngọc Huyền 1.04s -23dB | nghè
-758/3979 Ngọc Huyền 1.12s -25dB | nghẻ
-759/3979 Ngọc Huyền 1.12s -24dB | nghẽ
-760/3979 Ngọc Huyền 1.04s -22dB | nghẹ
-761/3979 Ngọc Huyền 1.08s -21dB (lần 2) | nghê
-762/3979 Ngọc Huyền 1.11s -22dB (lần 3) | nghế
-763/3979 Ngọc Huyền 1.07s -22dB | nghề
-764/3979 Ngọc Huyền 1.01s -23dB | nghể
-765/3979 Ngọc Huyền 1.09s -23dB | nghễ
-766/3979 Ngọc Huyền 1.12s -21dB | nghi
-767/3979 Ngọc Huyền 1.10s -20dB | nghí
-768/3979 Ngọc Huyền 1.02s -23dB | nghì
-769/3979 Ngọc Huyền 1.09s -23dB | nghĩ
-770/3979 Ngọc Huyền 1.00s -21dB | nghị
-771/3979 Ngọc Huyền 1.00s -18dB | tư
-772/3979 Ngọc Huyền 1.02s -21dB | tơ
-773/3979 Ngọc Huyền 1.10s -23dB | lễ
-774/3979 Ngọc Huyền 0.95s -21dB (lần 2) | ọ
-775/3979 Ngọc Huyền 1.05s -23dB | trà
-776/3979 Ngọc Huyền 1.06s -22dB | trẻ
-777/3979 Ngọc Huyền 1.05s -24dB | tra
-778/3979 Ngọc Huyền 1.04s -24dB (lần 3) | trá
-779/3979 Ngọc Huyền 1.04s -22dB | trả
-780/3979 Ngọc Huyền 1.05s -24dB | trã
-781/3979 Ngọc Huyền 1.05s -25dB | trạ
-782/3979 Ngọc Huyền 1.04s -23dB (lần 4) | tro
-783/3979 Ngọc Huyền 1.08s -23dB | tró
-784/3979 Ngọc Huyền 1.15s -23dB | trò
-785/3979 Ngọc Huyền 1.05s -23dB | trỏ
-786/3979 Ngọc Huyền 1.06s -23dB | trõ
-787/3979 Ngọc Huyền 1.07s -23dB | trọ
-788/3979 Ngọc Huyền 1.11s -22dB | tré
-789/3979 Ngọc Huyền 1.06s -23dB | trè
-790/3979 Ngọc Huyền 1.05s -24dB | trẽ
-791/3979 Ngọc Huyền 1.07s -21dB | trẹ
-792/3979 Ngọc Huyền 1.04s -26dB | tri
-793/3979 Ngọc Huyền 1.12s -24dB | trí
-794/3979 Ngọc Huyền 1.06s -25dB | trì
-795/3979 Ngọc Huyền 1.10s -26dB | trỉ
-796/3979 Ngọc Huyền 1.09s -22dB | trĩ
-797/3979 Ngọc Huyền 1.02s -22dB | trị
-798/3979 Ngọc Huyền 1.03s -21dB | tru
-799/3979 Ngọc Huyền 1.09s -24dB | trú
-800/3979 Ngọc Huyền 1.09s -25dB | trù
-801/3979 Ngọc Huyền 0.96s -21dB | trủ
-802/3979 Ngọc Huyền 1.08s -23dB | trũ
-803/3979 Ngọc Huyền 0.97s -19dB | trụ
-804/3979 Ngọc Huyền 1.08s -21dB | trê
-805/3979 Ngọc Huyền 1.11s -23dB | mè
-806/3979 Ngọc Huyền 1.09s -22dB | vũ
-807/3979 Ngọc Huyền 1.02s -23dB | trở
-808/3979 Ngọc Huyền 1.03s -24dB | thả
-809/3979 Ngọc Huyền 1.04s -27dB | thư
-810/3979 Ngọc Huyền 0.96s -20dB | thu
-811/3979 Ngọc Huyền 1.07s -22dB | tha
-812/3979 Ngọc Huyền 1.10s -24dB (lần 2) | thá
-813/3979 Ngọc Huyền 1.03s -23dB | thà
-814/3979 Ngọc Huyền 1.01s -24dB | thã
-815/3979 Ngọc Huyền 0.96s -26dB ⚠ thanh chưa chắc – cần người nghe | thạ
-816/3979 Ngọc Huyền 1.23s -23dB | thô
-817/3979 Ngọc Huyền 1.08s -23dB | thố
-818/3979 Ngọc Huyền 0.98s -18dB | thồ
-819/3979 Ngọc Huyền 1.01s -22dB | thổ
-820/3979 Ngọc Huyền 1.02s -24dB | thỗ
-821/3979 Ngọc Huyền 0.96s -21dB | thộ
-822/3979 Ngọc Huyền 0.94s -21dB | the
-823/3979 Ngọc Huyền 1.00s -23dB | thé
-824/3979 Ngọc Huyền 1.05s -24dB | thè
-825/3979 Ngọc Huyền 1.09s -26dB | thẻ
-826/3979 Ngọc Huyền 1.06s -24dB | thẽ
-827/3979 Ngọc Huyền 0.99s -22dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | thẹ
-828/3979 Ngọc Huyền 1.01s -28dB | thi
-829/3979 Ngọc Huyền 1.10s -21dB (lần 2) | thí
-830/3979 Ngọc Huyền 1.03s -24dB | thỉ
-831/3979 Ngọc Huyền 1.02s -23dB | thĩ
-832/3979 Ngọc Huyền 0.90s -24dB | thị
-833/3979 Ngọc Huyền 1.08s -28dB | thú
-834/3979 Ngọc Huyền 1.11s -24dB | thù
-835/3979 Ngọc Huyền 0.97s -22dB | thủ
-836/3979 Ngọc Huyền 1.05s -23dB | thũ
-837/3979 Ngọc Huyền 0.97s -21dB | thụ
-838/3979 Ngọc Huyền 1.11s -23dB | sở
-839/3979 Ngọc Huyền 1.03s -28dB (lần 3) | thơ
-840/3979 Ngọc Huyền 1.06s -23dB (lần 2) | phố
-841/3979 Ngọc Huyền 1.04s -23dB | phà
-842/3979 Ngọc Huyền 1.10s -25dB (lần 2) | phê
-843/3979 Ngọc Huyền 1.01s -24dB | pha
-844/3979 Ngọc Huyền 1.08s -23dB (lần 2) | phá
-845/3979 Ngọc Huyền 1.01s -24dB | phả
-846/3979 Ngọc Huyền 1.07s -24dB | phã
-847/3979 Ngọc Huyền 1.03s -24dB ⚠ thanh chưa chắc – cần người nghe | phạ
-848/3979 Ngọc Huyền 1.04s -25dB | phi
-849/3979 Ngọc Huyền 1.11s -22dB (lần 2) | phí
-850/3979 Ngọc Huyền 1.01s -23dB | phì
-851/3979 Ngọc Huyền 1.09s -23dB | phỉ
-852/3979 Ngọc Huyền 1.08s -22dB (lần 2) | phĩ
-853/3979 Ngọc Huyền 1.00s -22dB | phị
-854/3979 Ngọc Huyền 1.04s -21dB | phơ
-855/3979 Ngọc Huyền 1.04s -24dB | phớ
-856/3979 Ngọc Huyền 1.01s -23dB | phờ
-857/3979 Ngọc Huyền 1.12s -23dB | phỡ
-858/3979 Ngọc Huyền 1.03s -23dB (lần 2) | phợ
-859/3979 Ngọc Huyền 1.05s -23dB (lần 3) | phế
-860/3979 Ngọc Huyền 0.99s -21dB | phề
-861/3979 Ngọc Huyền 1.02s -23dB | phể
-862/3979 Ngọc Huyền 1.04s -24dB | phễ
-863/3979 Ngọc Huyền 1.04s -23dB | phệ
-864/3979 Ngọc Huyền 1.09s -22dB | phu
-865/3979 Ngọc Huyền 1.05s -22dB | phú
-866/3979 Ngọc Huyền 1.08s -23dB | phù
-867/3979 Ngọc Huyền 1.02s -23dB | phủ
-868/3979 Ngọc Huyền 0.99s -21dB (lần 2) | phũ
-869/3979 Ngọc Huyền 0.95s -22dB | phụ
-870/3979 Ngọc Huyền 1.09s -23dB | nữ
-871/3979 Ngọc Huyền 1.06s -23dB | quà
-872/3979 Ngọc Huyền 1.01s -24dB | quê
-873/3979 Ngọc Huyền 0.96s -23dB (lần 2) | quạ
-874/3979 Ngọc Huyền 1.10s -24dB | qua
-875/3979 Ngọc Huyền 1.06s -23dB | quá
-876/3979 Ngọc Huyền 1.06s -23dB | quã
-877/3979 Ngọc Huyền 1.05s -23dB | quế
-878/3979 Ngọc Huyền 1.03s -23dB | quề
-879/3979 Ngọc Huyền 0.99s -21dB | quể
-880/3979 Ngọc Huyền 1.05s -23dB | quễ
-881/3979 Ngọc Huyền 1.04s -23dB | quệ
-882/3979 Ngọc Huyền 0.97s -17dB (lần 3) | quy
-883/3979 Ngọc Huyền 1.02s -25dB | quý
-884/3979 Ngọc Huyền 1.00s -23dB | quỳ
-885/3979 Ngọc Huyền 1.02s -21dB | quỷ
-886/3979 Ngọc Huyền 1.04s -28dB | quỹ
-887/3979 Ngọc Huyền 0.99s -19dB | quỵ
-888/3979 Ngọc Huyền 1.09s -24dB | mía
-889/3979 Ngọc Huyền 1.07s -23dB | thìa
-890/3979 Ngọc Huyền 1.07s -23dB | đĩa
-891/3979 Ngọc Huyền 1.01s -21dB (lần 2) | bia
-892/3979 Ngọc Huyền 1.08s -22dB | bía
-893/3979 Ngọc Huyền 1.00s -24dB | bìa
-894/3979 Ngọc Huyền 0.98s -21dB | bỉa
-895/3979 Ngọc Huyền 1.07s -24dB | bĩa
-896/3979 Ngọc Huyền 1.00s -22dB (lần 2) | bịa
-897/3979 Ngọc Huyền 1.08s -23dB | chia
-898/3979 Ngọc Huyền 1.08s -22dB (lần 2) | chía
-899/3979 Ngọc Huyền 1.09s -23dB | chìa
-900/3979 Ngọc Huyền 1.04s -21dB | chỉa
-901/3979 Ngọc Huyền 1.08s -24dB | chĩa
-902/3979 Ngọc Huyền 1.01s -22dB (lần 2) | chịa
-903/3979 Ngọc Huyền 1.12s -24dB | mia
-904/3979 Ngọc Huyền 1.05s -22dB | mìa
-905/3979 Ngọc Huyền 1.08s -23dB | mỉa
-906/3979 Ngọc Huyền 1.08s -23dB | mĩa
-907/3979 Ngọc Huyền 1.02s -21dB | mịa
-908/3979 Ngọc Huyền 0.97s -21dB (lần 2) | thia
-909/3979 Ngọc Huyền 1.12s -22dB | thía
-910/3979 Ngọc Huyền 1.02s -22dB | thỉa
-911/3979 Ngọc Huyền 1.05s -22dB | thĩa
-912/3979 Ngọc Huyền 0.99s -21dB (lần 2) | thịa
-913/3979 Ngọc Huyền 1.04s -23dB | đia
-914/3979 Ngọc Huyền 1.04s -24dB | đía
-915/3979 Ngọc Huyền 1.05s -23dB | đìa
-916/3979 Ngọc Huyền 0.99s -22dB | đỉa
-917/3979 Ngọc Huyền 1.00s -20dB | địa
-918/3979 Ngọc Huyền 1.03s -24dB | nghĩa
-919/3979 Ngọc Huyền 1.06s -26dB | tía
-920/3979 Ngọc Huyền 1.01s -22dB | vỉa
-921/3979 Ngọc Huyền 1.13s -24dB | múa
-922/3979 Ngọc Huyền 1.05s -23dB | cua
-923/3979 Ngọc Huyền 1.16s -25dB (lần 2) | sữa
-924/3979 Ngọc Huyền 1.11s -23dB | dưa
-925/3979 Ngọc Huyền 1.04s -26dB | chùa
-926/3979 Ngọc Huyền 1.07s -23dB | đũa
-927/3979 Ngọc Huyền 1.04s -24dB | cúa
-928/3979 Ngọc Huyền 1.05s -22dB (lần 2) | cùa
-929/3979 Ngọc Huyền 1.04s -23dB | của
-930/3979 Ngọc Huyền 1.06s -22dB | cũa
-931/3979 Ngọc Huyền 0.97s -20dB | cụa
-932/3979 Ngọc Huyền 1.07s -24dB | mua
-933/3979 Ngọc Huyền 1.08s -23dB | mùa
-934/3979 Ngọc Huyền 1.05s -21dB | mủa
-935/3979 Ngọc Huyền 1.04s -22dB | mũa
-936/3979 Ngọc Huyền 1.01s -23dB | mụa
-937/3979 Ngọc Huyền 1.02s -22dB (lần 2) | chua
-938/3979 Ngọc Huyền 1.07s -24dB | chúa
-939/3979 Ngọc Huyền 1.06s -23dB | chủa
-940/3979 Ngọc Huyền 1.11s -23dB | chũa
-941/3979 Ngọc Huyền 1.03s -22dB | chụa
-942/3979 Ngọc Huyền 1.04s -25dB | lua
-943/3979 Ngọc Huyền 1.09s -24dB (lần 2) | lúa
-944/3979 Ngọc Huyền 1.02s -24dB | lùa
-945/3979 Ngọc Huyền 1.02s -22dB | lủa
-946/3979 Ngọc Huyền 1.12s -23dB | lũa
-947/3979 Ngọc Huyền 1.03s -22dB | lụa
-948/3979 Ngọc Huyền 1.06s -24dB | mưa
-949/3979 Ngọc Huyền 1.15s -24dB | mứa
-950/3979 Ngọc Huyền 1.03s -23dB | mừa
-951/3979 Ngọc Huyền 1.07s -21dB | mửa
-952/3979 Ngọc Huyền 1.12s -23dB | mữa
-953/3979 Ngọc Huyền 1.03s -22dB | mựa
-954/3979 Ngọc Huyền 1.00s -18dB | cưa
-955/3979 Ngọc Huyền 1.01s -22dB | cứa
-956/3979 Ngọc Huyền 1.04s -23dB | cừa
-957/3979 Ngọc Huyền 1.01s -22dB | cửa
-958/3979 Ngọc Huyền 1.04s -22dB | cữa
-959/3979 Ngọc Huyền 0.94s -20dB | cựa
-960/3979 Ngọc Huyền 1.03s -22dB | đưa
-961/3979 Ngọc Huyền 1.09s -22dB (lần 2) | đứa
-962/3979 Ngọc Huyền 1.07s -23dB | đừa
-963/3979 Ngọc Huyền 1.02s -22dB | đửa
-964/3979 Ngọc Huyền 1.09s -24dB | đữa
-965/3979 Ngọc Huyền 0.99s -23dB | đựa
-966/3979 Ngọc Huyền 1.14s -26dB | lưa
-967/3979 Ngọc Huyền 1.21s -25dB | lứa
-968/3979 Ngọc Huyền 1.06s -22dB | lừa
-969/3979 Ngọc Huyền 1.06s -23dB | lửa
-970/3979 Ngọc Huyền 1.08s -24dB | lữa
-971/3979 Ngọc Huyền 1.03s -23dB | lựa
-972/3979 Ngọc Huyền 1.03s -23dB | bạn
-973/3979 Ngọc Huyền 1.10s -25dB | khăn
-974/3979 Ngọc Huyền 1.05s -27dB (lần 2) | mận
-975/3979 Ngọc Huyền 1.96s -24dB ⚠ đọc lặp tiếng (lần 3) | cân
-976/3979 Ngọc Huyền 1.62s -21dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | ban
-977/3979 Ngọc Huyền 1.11s -24dB | bán
-978/3979 Ngọc Huyền 1.08s -23dB | bàn
-979/3979 Ngọc Huyền 1.10s -23dB | bản
-980/3979 Ngọc Huyền 1.11s -24dB | bãn
-981/3979 Ngọc Huyền 1.47s -22dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | can
-982/3979 Ngọc Huyền 1.11s -24dB | cán
-983/3979 Ngọc Huyền 1.04s -24dB | càn
-984/3979 Ngọc Huyền 1.05s -23dB | cản
-985/3979 Ngọc Huyền 1.05s -24dB | cãn
-986/3979 Ngọc Huyền 1.03s -26dB (lần 2) | cạn
-987/3979 Ngọc Huyền 1.06s -24dB (lần 2) | đan
-988/3979 Ngọc Huyền 1.09s -22dB (lần 2) | đán
-989/3979 Ngọc Huyền 1.06s -24dB | đàn
-990/3979 Ngọc Huyền 1.13s -24dB | đản
-991/3979 Ngọc Huyền 1.13s -24dB | đãn
-992/3979 Ngọc Huyền 1.05s -24dB | đạn
-993/3979 Ngọc Huyền 1.08s -23dB (lần 2) | lan
-994/3979 Ngọc Huyền 1.09s -22dB | lán
-995/3979 Ngọc Huyền 1.06s -26dB | làn
-996/3979 Ngọc Huyền 1.09s -24dB | lản
-997/3979 Ngọc Huyền 1.15s -24dB | lãn
-998/3979 Ngọc Huyền 0.99s -25dB | lạn
-999/3979 Ngọc Huyền 1.12s -23dB | khắn
-1000/3979 Ngọc Huyền 1.04s -24dB | khằn
-1001/3979 Ngọc Huyền 1.06s -23dB | khẳn
-1002/3979 Ngọc Huyền 1.09s -26dB | khẵn
-1003/3979 Ngọc Huyền 1.03s -25dB | khặn
-1004/3979 Ngọc Huyền 1.04s -22dB | chăn
-1005/3979 Ngọc Huyền 1.15s -24dB | chắn
-1006/3979 Ngọc Huyền 1.12s -22dB | chằn
-1007/3979 Ngọc Huyền 1.05s -23dB | chẳn
-1008/3979 Ngọc Huyền 1.09s -25dB | chẵn
-1009/3979 Ngọc Huyền 1.02s -23dB | chặn
-1010/3979 Ngọc Huyền 0.99s -23dB (lần 4) | căn
-1011/3979 Ngọc Huyền 1.94s -24dB ⚠ đọc lặp tiếng (lần 4) | cắn
-1012/3979 Ngọc Huyền 0.98s -22dB (lần 2) | cằn
-1013/3979 Ngọc Huyền 1.00s -22dB | cẳn
-1014/3979 Ngọc Huyền 1.04s -25dB | cẵn
-1015/3979 Ngọc Huyền 0.97s -24dB | cặn
-1016/3979 Ngọc Huyền 1.12s -24dB | lăn
-1017/3979 Ngọc Huyền 1.47s -23dB | lắn
-1018/3979 Ngọc Huyền 1.09s -24dB | lằn
-1019/3979 Ngọc Huyền 1.06s -24dB | lẳn
-1020/3979 Ngọc Huyền 1.08s -24dB | lẵn
-1021/3979 Ngọc Huyền 1.06s -23dB | lặn
-1022/3979 Ngọc Huyền 2.07s -21dB ⚠ đọc lặp tiếng | cấn
-1023/3979 Ngọc Huyền 1.94s -24dB ⚠ đọc lặp tiếng (lần 2) | cần
-1024/3979 Ngọc Huyền 2.07s -22dB ⚠ đọc lặp tiếng (lần 4) | cẩn
-1025/3979 Ngọc Huyền 1.92s -23dB ⚠ đọc lặp tiếng (lần 2) | cẫn
-1026/3979 Ngọc Huyền 0.94s -24dB (lần 2) | cận
-1027/3979 Ngọc Huyền 1.07s -24dB | dân
-1028/3979 Ngọc Huyền 1.15s -23dB | dấn
-1029/3979 Ngọc Huyền 1.07s -24dB | dần
-1030/3979 Ngọc Huyền 1.11s -23dB | dẩn
-1031/3979 Ngọc Huyền 1.11s -23dB | dẫn
-1032/3979 Ngọc Huyền 1.12s -23dB (lần 2) | dận
-1033/3979 Ngọc Huyền 1.10s -24dB | mân
-1034/3979 Ngọc Huyền 1.13s -21dB | mấn
-1035/3979 Ngọc Huyền 1.05s -24dB | mần
-1036/3979 Ngọc Huyền 1.09s -22dB | mẩn
-1037/3979 Ngọc Huyền 1.10s -24dB | mẫn
-1038/3979 Ngọc Huyền 0.98s -19dB ⚠ thanh chưa chắc – cần người nghe | thân
-1039/3979 Ngọc Huyền 2.06s -21dB ⚠ đọc lặp tiếng (lần 3) | thấn
-1040/3979 Ngọc Huyền 2.07s -22dB ⚠ đọc lặp tiếng | thần
-1041/3979 Ngọc Huyền 2.07s -19dB ⚠ đọc lặp tiếng (lần 3) | thẩn
-1042/3979 Ngọc Huyền 1.98s -22dB ⚠ đọc lặp tiếng (lần 3) | thẫn
-1043/3979 Ngọc Huyền 0.97s -25dB (lần 4) | thận
-1044/3979 Ngọc Huyền 1.06s -22dB (lần 4) | vân
-1045/3979 Ngọc Huyền 0.98s -20dB (lần 2) | cứ
-1046/3979 Ngọc Huyền 1.14s -22dB | gần
-1047/3979 Ngọc Huyền 1.18s -22dB (lần 3) | chân
-1048/3979 Ngọc Huyền 1.13s -22dB | rằn
-1049/3979 Ngọc Huyền 1.19s -23dB | sàn
-1050/3979 Ngọc Huyền 1.03s -21dB (lần 3) | ngan
-1051/3979 Ngọc Huyền 0.98s -22dB | ăn
-1052/3979 Ngọc Huyền 0.95s -21dB | thợ
-1053/3979 Ngọc Huyền 1.17s -23dB | sắn
-1054/3979 Ngọc Huyền 1.10s -23dB | môn
-1055/3979 Ngọc Huyền 1.13s -22dB ⚠ thanh chưa chắc – cần người nghe | sơn
-1056/3979 Ngọc Huyền 2.07s -22dB ⚠ đọc lặp tiếng | cón
-1057/3979 Ngọc Huyền 1.06s -24dB | còn
-1058/3979 Ngọc Huyền 1.00s -22dB | cỏn
-1059/3979 Ngọc Huyền 2.07s -22dB ⚠ đọc lặp tiếng | cõn
-1060/3979 Ngọc Huyền 1.00s -22dB | cọn
-1061/3979 Ngọc Huyền 1.11s -23dB | đon
-1062/3979 Ngọc Huyền 1.12s -24dB (lần 3) | đón
-1063/3979 Ngọc Huyền 1.05s -24dB | đòn
-1064/3979 Ngọc Huyền 1.08s -22dB | đỏn
-1065/3979 Ngọc Huyền 1.08s -23dB | đõn
-1066/3979 Ngọc Huyền 1.14s -23dB | đọn
-1067/3979 Ngọc Huyền 1.25s -23dB (lần 2) | non
-1068/3979 Ngọc Huyền 1.08s -22dB | nòn
-1069/3979 Ngọc Huyền 1.03s -23dB | nỏn
-1070/3979 Ngọc Huyền 1.12s -22dB | nõn
-1071/3979 Ngọc Huyền 1.03s -24dB | nọn
-1072/3979 Ngọc Huyền 1.11s -24dB | lon
-1073/3979 Ngọc Huyền 1.16s -25dB | lón
-1074/3979 Ngọc Huyền 1.01s -23dB | lòn
-1075/3979 Ngọc Huyền 1.14s -24dB | lỏn
-1076/3979 Ngọc Huyền 1.10s -23dB | lõn
-1077/3979 Ngọc Huyền 1.03s -24dB | lọn
-1078/3979 Ngọc Huyền 1.03s -24dB (lần 2) | bôn
-1079/3979 Ngọc Huyền 1.14s -25dB | bốn
-1080/3979 Ngọc Huyền 1.06s -24dB | bồn
-1081/3979 Ngọc Huyền 1.12s -23dB (lần 2) | bổn
-1082/3979 Ngọc Huyền 1.09s -23dB | bỗn
-1083/3979 Ngọc Huyền 1.00s -20dB | bộn
-1084/3979 Ngọc Huyền 1.06s -22dB (lần 3) | chôn
-1085/3979 Ngọc Huyền 1.07s -24dB (lần 2) | chốn
-1086/3979 Ngọc Huyền 1.04s -24dB | chồn
-1087/3979 Ngọc Huyền 1.05s -23dB | chổn
-1088/3979 Ngọc Huyền 1.12s -25dB | chỗn
-1089/3979 Ngọc Huyền 1.03s -23dB (lần 2) | chộn
-1090/3979 Ngọc Huyền 1.06s -21dB (lần 4) | mốn
-1091/3979 Ngọc Huyền 1.16s -22dB | mồn
-1092/3979 Ngọc Huyền 1.04s -23dB | mổn
-1093/3979 Ngọc Huyền 1.06s -21dB | mỗn
-1094/3979 Ngọc Huyền 1.01s -22dB | mộn
-1095/3979 Ngọc Huyền 1.04s -25dB | hôn
-1096/3979 Ngọc Huyền 0.99s -22dB | hốn
-1097/3979 Ngọc Huyền 1.05s -23dB (lần 2) | hồn
-1098/3979 Ngọc Huyền 1.02s -23dB | hổn
-1099/3979 Ngọc Huyền 1.06s -23dB | hỗn
-1100/3979 Ngọc Huyền 0.93s -19dB | hộn
-1101/3979 Ngọc Huyền 1.21s -22dB | sớn
-1102/3979 Ngọc Huyền 1.14s -25dB | sờn
-1103/3979 Ngọc Huyền 1.07s -23dB | sởn
-1104/3979 Ngọc Huyền 1.13s -23dB | sỡn
-1105/3979 Ngọc Huyền 1.11s -23dB | sợn
-1106/3979 Ngọc Huyền 1.06s -22dB | lơn
-1107/3979 Ngọc Huyền 1.15s -21dB | lớn
-1108/3979 Ngọc Huyền 1.13s -23dB | lờn
-1109/3979 Ngọc Huyền 1.16s -26dB | lởn
-1110/3979 Ngọc Huyền 1.15s -25dB | lỡn
-1111/3979 Ngọc Huyền 1.04s -22dB | lợn
-1112/3979 Ngọc Huyền 1.07s -25dB ⚠ thanh chưa chắc – cần người nghe | hơn
-1113/3979 Ngọc Huyền 2.07s -22dB ⚠ đọc lặp tiếng (lần 2) | hớn
-1114/3979 Ngọc Huyền 2.06s -21dB ⚠ đọc lặp tiếng (lần 2) | hờn
-1115/3979 Ngọc Huyền 1.06s -23dB | hởn
-1116/3979 Ngọc Huyền 1.06s -23dB (lần 2) | hỡn
-1117/3979 Ngọc Huyền 2.07s -22dB ⚠ đọc lặp tiếng (lần 2) | hợn
-1118/3979 Ngọc Huyền 1.05s -21dB (lần 2) | trơn
-1119/3979 Ngọc Huyền 1.04s -22dB | trớn
-1120/3979 Ngọc Huyền 1.11s -25dB | trờn
-1121/3979 Ngọc Huyền 1.07s -23dB | trởn
-1122/3979 Ngọc Huyền 1.07s -22dB | trỡn
-1123/3979 Ngọc Huyền 1.01s -23dB (lần 3) | trợn
-1124/3979 Ngọc Huyền 1.09s -23dB | tròn
-1125/3979 Ngọc Huyền 1.03s -23dB | ngọn
-1126/3979 Ngọc Huyền 1.87s -23dB ⚠ đọc lặp tiếng (lần 4) | cơn
-1127/3979 Ngọc Huyền 1.26s -24dB | sên
-1128/3979 Ngọc Huyền 1.37s -24dB (lần 4) | pin
 1129/3979 Ngọc Huyền 1.05s -22dB (lần 2) | cún
 1130/3979 Ngọc Huyền 1.23s -25dB | sén
 1131/3979 Ngọc Huyền 1.25s -23dB | sèn
@@ -798,3 +157,644 @@
 1285/3979 Ngọc Huyền 2.07s -21dB ⚠ đọc lặp tiếng | cấm
 1286/3979 Ngọc Huyền 1.92s -22dB ⚠ đọc lặp tiếng (lần 2) | cầm
 1287/3979 Ngọc Huyền 1.94s -22dB ⚠ đọc lặp tiếng (lần 3) | cẩm
+1288/3979 Ngọc Huyền 2.07s -23dB ⚠ đọc lặp tiếng (lần 4) | cẫm
+1289/3979 Ngọc Huyền 0.95s -26dB (lần 4) | cậm
+1290/3979 Ngọc Huyền 1.15s -24dB | mâm
+1291/3979 Ngọc Huyền 1.17s -22dB (lần 2) | mấm
+1292/3979 Ngọc Huyền 1.09s -21dB | mầm
+1293/3979 Ngọc Huyền 1.11s -24dB | mẩm
+1294/3979 Ngọc Huyền 1.07s -21dB | mẫm
+1295/3979 Ngọc Huyền 1.04s -22dB | mậm
+1296/3979 Ngọc Huyền 1.07s -23dB (lần 4) | đâm
+1297/3979 Ngọc Huyền 1.05s -22dB (lần 2) | đấm
+1298/3979 Ngọc Huyền 1.04s -25dB | đầm
+1299/3979 Ngọc Huyền 1.04s -23dB (lần 2) | đẩm
+1300/3979 Ngọc Huyền 1.05s -22dB | đẫm
+1301/3979 Ngọc Huyền 1.01s -24dB | đậm
+1302/3979 Ngọc Huyền 1.04s -24dB (lần 2) | rùa
+1303/3979 Ngọc Huyền 1.00s -25dB | chậm
+1304/3979 Ngọc Huyền 1.04s -24dB (lần 3) | chê
+1305/3979 Ngọc Huyền 1.11s -22dB | thế
+1306/3979 Ngọc Huyền 1.53s -25dB | hẳn
+1307/3979 Ngọc Huyền 0.99s -24dB | trạm
+1308/3979 Ngọc Huyền 1.00s -24dB | tế
+1309/3979 Ngọc Huyền 1.08s -24dB | ơn
+1310/3979 Ngọc Huyền 2.07s -22dB ⚠ đọc lặp tiếng (lần 2) | tấm
+1311/3979 Ngọc Huyền 1.18s -22dB | đóm
+1312/3979 Ngọc Huyền 1.06s -23dB (lần 3) | cơm
+1313/3979 Ngọc Huyền 1.09s -23dB | cốm
+1314/3979 Ngọc Huyền 1.08s -22dB | đom
+1315/3979 Ngọc Huyền 1.09s -23dB | đòm
+1316/3979 Ngọc Huyền 1.11s -23dB | đỏm
+1317/3979 Ngọc Huyền 1.13s -24dB | đõm
+1318/3979 Ngọc Huyền 0.96s -21dB | đọm
+1319/3979 Ngọc Huyền 1.07s -22dB | com
+1320/3979 Ngọc Huyền 1.07s -24dB | cóm
+1321/3979 Ngọc Huyền 2.05s -21dB ⚠ đọc lặp tiếng (lần 3) | còm
+1322/3979 Ngọc Huyền 2.07s -24dB ⚠ đọc lặp tiếng (lần 2) | cỏm
+1323/3979 Ngọc Huyền 2.07s -20dB ⚠ đọc lặp tiếng (lần 3) | cõm
+1324/3979 Ngọc Huyền 1.01s -23dB | cọm
+1325/3979 Ngọc Huyền 1.12s -22dB | lom
+1326/3979 Ngọc Huyền 1.15s -24dB (lần 2) | lóm
+1327/3979 Ngọc Huyền 1.12s -23dB | lòm
+1328/3979 Ngọc Huyền 1.07s -24dB | lỏm
+1329/3979 Ngọc Huyền 1.14s -23dB | lõm
+1330/3979 Ngọc Huyền 1.02s -23dB | lọm
+1331/3979 Ngọc Huyền 1.28s -23dB | khom
+1332/3979 Ngọc Huyền 1.13s -24dB | khóm
+1333/3979 Ngọc Huyền 1.09s -22dB | khòm
+1334/3979 Ngọc Huyền 1.02s -24dB | khỏm
+1335/3979 Ngọc Huyền 1.09s -24dB | khõm
+1336/3979 Ngọc Huyền 1.04s -24dB | khọm
+1337/3979 Ngọc Huyền 1.07s -23dB (lần 3) | tốm
+1338/3979 Ngọc Huyền 1.10s -23dB (lần 2) | tồm
+1339/3979 Ngọc Huyền 1.04s -23dB | tổm
+1340/3979 Ngọc Huyền 1.04s -22dB (lần 3) | tỗm
+1341/3979 Ngọc Huyền 0.97s -22dB | tộm
+1342/3979 Ngọc Huyền 1.09s -22dB (lần 2) | đôm
+1343/3979 Ngọc Huyền 1.15s -25dB | đốm
+1344/3979 Ngọc Huyền 1.09s -22dB | đồm
+1345/3979 Ngọc Huyền 1.06s -23dB | đổm
+1346/3979 Ngọc Huyền 1.08s -24dB | đỗm
+1347/3979 Ngọc Huyền 0.96s -22dB | độm
+1348/3979 Ngọc Huyền 1.00s -24dB (lần 2) | côm
+1349/3979 Ngọc Huyền 1.06s -24dB | cồm
+1350/3979 Ngọc Huyền 1.06s -23dB (lần 2) | cổm
+1351/3979 Ngọc Huyền 1.06s -25dB | cỗm
+1352/3979 Ngọc Huyền 0.97s -22dB | cộm
+1353/3979 Ngọc Huyền 1.03s -24dB | hôm
+1354/3979 Ngọc Huyền 1.06s -23dB (lần 3) | hốm
+1355/3979 Ngọc Huyền 1.03s -21dB (lần 4) | hồm
+1356/3979 Ngọc Huyền 1.06s -24dB | hổm
+1357/3979 Ngọc Huyền 1.04s -26dB (lần 2) | hỗm
+1358/3979 Ngọc Huyền 0.97s -23dB | hộm
+1359/3979 Ngọc Huyền 1.06s -23dB | cớm
+1360/3979 Ngọc Huyền 1.06s -23dB (lần 3) | cờm
+1361/3979 Ngọc Huyền 1.09s -24dB | cởm
+1362/3979 Ngọc Huyền 1.04s -24dB | cỡm
+1363/3979 Ngọc Huyền 0.95s -21dB ⚠ thanh chưa chắc – cần người nghe | cợm
+1364/3979 Ngọc Huyền 1.18s -24dB | rơm
+1365/3979 Ngọc Huyền 1.23s -24dB | rớm
+1366/3979 Ngọc Huyền 1.17s -23dB | rờm
+1367/3979 Ngọc Huyền 1.10s -24dB | rởm
+1368/3979 Ngọc Huyền 1.15s -24dB | rỡm
+1369/3979 Ngọc Huyền 1.13s -22dB | rợm
+1370/3979 Ngọc Huyền 1.04s -23dB | bơm
+1371/3979 Ngọc Huyền 1.11s -25dB | bớm
+1372/3979 Ngọc Huyền 1.06s -22dB | bờm
+1373/3979 Ngọc Huyền 1.04s -24dB | bởm
+1374/3979 Ngọc Huyền 1.06s -23dB | bỡm
+1375/3979 Ngọc Huyền 1.04s -23dB | bợm
+1376/3979 Ngọc Huyền 1.05s -26dB | thơm
+1377/3979 Ngọc Huyền 1.10s -24dB | thớm
+1378/3979 Ngọc Huyền 1.09s -23dB | thờm
+1379/3979 Ngọc Huyền 1.06s -22dB (lần 2) | thởm
+1380/3979 Ngọc Huyền 1.06s -22dB (lần 2) | thỡm
+1381/3979 Ngọc Huyền 1.01s -23dB | thợm
+1382/3979 Ngọc Huyền 1.06s -25dB | ôm
+1383/3979 Ngọc Huyền 1.16s -24dB (lần 2) | xóm
+1384/3979 Ngọc Huyền 1.01s -24dB | tem
+1385/3979 Ngọc Huyền 1.01s -22dB | đêm
+1386/3979 Ngọc Huyền 1.09s -23dB | chim
+1387/3979 Ngọc Huyền 1.05s -22dB | chùm
+1388/3979 Ngọc Huyền 1.07s -22dB | tém
+1389/3979 Ngọc Huyền 1.05s -23dB | tèm
+1390/3979 Ngọc Huyền 0.99s -20dB | tẻm
+1391/3979 Ngọc Huyền 1.03s -23dB | tẽm
+1392/3979 Ngọc Huyền 0.95s -23dB | tẹm
+1393/3979 Ngọc Huyền 1.02s -25dB | kem
+1394/3979 Ngọc Huyền 1.07s -23dB (lần 3) | kém
+1395/3979 Ngọc Huyền 1.04s -24dB | kèm
+1396/3979 Ngọc Huyền 1.02s -22dB | kẻm
+1397/3979 Ngọc Huyền 1.08s -22dB | kẽm
+1398/3979 Ngọc Huyền 1.01s -24dB | kẹm
+1399/3979 Ngọc Huyền 1.08s -22dB (lần 3) | nem
+1400/3979 Ngọc Huyền 1.16s -22dB | ném
+1401/3979 Ngọc Huyền 1.10s -24dB | nèm
+1402/3979 Ngọc Huyền 1.11s -26dB | nẻm
+1403/3979 Ngọc Huyền 1.15s -25dB | nẽm
+1404/3979 Ngọc Huyền 1.00s -22dB | nẹm
+1405/3979 Ngọc Huyền 1.05s -21dB (lần 3) | hem
+1406/3979 Ngọc Huyền 1.17s -22dB (lần 2) | hém
+1407/3979 Ngọc Huyền 1.05s -22dB | hèm
+1408/3979 Ngọc Huyền 0.96s -21dB | hẻm
+1409/3979 Ngọc Huyền 1.11s -24dB | hẽm
+1410/3979 Ngọc Huyền 1.00s -24dB | hẹm
+1411/3979 Ngọc Huyền 1.14s -23dB | đếm
+1412/3979 Ngọc Huyền 1.06s -23dB | đềm
+1413/3979 Ngọc Huyền 1.07s -23dB | đểm
+1414/3979 Ngọc Huyền 1.13s -21dB | đễm
+1415/3979 Ngọc Huyền 1.05s -23dB | đệm
+1416/3979 Ngọc Huyền 1.12s -22dB | nêm
+1417/3979 Ngọc Huyền 1.11s -21dB (lần 2) | nếm
+1418/3979 Ngọc Huyền 1.09s -24dB | nềm
+1419/3979 Ngọc Huyền 1.11s -22dB | nểm
+1420/3979 Ngọc Huyền 1.09s -26dB | nễm
+1421/3979 Ngọc Huyền 1.02s -22dB | nệm
+1422/3979 Ngọc Huyền 1.06s -24dB | mêm
+1423/3979 Ngọc Huyền 1.17s -21dB | mếm
+1424/3979 Ngọc Huyền 1.15s -26dB | mềm
+1425/3979 Ngọc Huyền 1.10s -22dB | mểm
+1426/3979 Ngọc Huyền 1.08s -24dB | mễm
+1427/3979 Ngọc Huyền 1.08s -24dB (lần 3) | mệm
+1428/3979 Ngọc Huyền 1.06s -24dB (lần 2) | thêm
+1429/3979 Ngọc Huyền 1.10s -24dB (lần 2) | thếm
+1430/3979 Ngọc Huyền 1.04s -28dB | thềm
+1431/3979 Ngọc Huyền 0.97s -20dB | thểm
+1432/3979 Ngọc Huyền 1.03s -24dB | thễm
+1433/3979 Ngọc Huyền 0.97s -21dB | thệm
+1434/3979 Ngọc Huyền 1.02s -26dB | tim
+1435/3979 Ngọc Huyền 1.06s -24dB (lần 3) | tím
+1436/3979 Ngọc Huyền 1.03s -25dB | tìm
+1437/3979 Ngọc Huyền 1.03s -24dB | tỉm
+1438/3979 Ngọc Huyền 1.03s -24dB | tĩm
+1439/3979 Ngọc Huyền 0.97s -21dB (lần 2) | tịm
+1440/3979 Ngọc Huyền 1.15s -24dB (lần 2) | chím
+1441/3979 Ngọc Huyền 1.15s -26dB | chìm
+1442/3979 Ngọc Huyền 1.15s -23dB | chỉm
+1443/3979 Ngọc Huyền 1.14s -22dB | chĩm
+1444/3979 Ngọc Huyền 1.06s -24dB | chịm
+1445/3979 Ngọc Huyền 1.02s -21dB | kim
+1446/3979 Ngọc Huyền 1.00s -18dB | kím
+1447/3979 Ngọc Huyền 1.02s -24dB | kìm
+1448/3979 Ngọc Huyền 0.95s -21dB | kỉm
+1449/3979 Ngọc Huyền 1.06s -23dB | kĩm
+1450/3979 Ngọc Huyền 0.98s -23dB | kịm
+1451/3979 Ngọc Huyền 1.11s -21dB | lim
+1452/3979 Ngọc Huyền 1.15s -22dB | lím
+1453/3979 Ngọc Huyền 1.08s -23dB | lìm
+1454/3979 Ngọc Huyền 1.04s -23dB | lỉm
+1455/3979 Ngọc Huyền 1.08s -21dB | lĩm
+1456/3979 Ngọc Huyền 1.03s -23dB | lịm
+1457/3979 Ngọc Huyền 1.00s -18dB | cum
+1458/3979 Ngọc Huyền 1.09s -22dB | cúm
+1459/3979 Ngọc Huyền 1.00s -24dB | cùm
+1460/3979 Ngọc Huyền 1.04s -24dB | củm
+1461/3979 Ngọc Huyền 1.05s -23dB (lần 2) | cũm
+1462/3979 Ngọc Huyền 1.01s -21dB | cụm
+1463/3979 Ngọc Huyền 1.11s -26dB (lần 2) | chum
+1464/3979 Ngọc Huyền 1.07s -27dB | chúm
+1465/3979 Ngọc Huyền 1.04s -23dB | chủm
+1466/3979 Ngọc Huyền 1.10s -22dB | chũm
+1467/3979 Ngọc Huyền 1.00s -20dB | chụm
+1468/3979 Ngọc Huyền 1.06s -26dB | lum
+1469/3979 Ngọc Huyền 1.11s -25dB | lúm
+1470/3979 Ngọc Huyền 1.06s -22dB | lùm
+1471/3979 Ngọc Huyền 1.05s -22dB | lủm
+1472/3979 Ngọc Huyền 1.05s -26dB | lũm
+1473/3979 Ngọc Huyền 1.02s -24dB | lụm
+1474/3979 Ngọc Huyền 1.03s -24dB ⚠ thanh chưa chắc – cần người nghe | tum
+1475/3979 Ngọc Huyền 1.96s -24dB ⚠ đọc lặp tiếng (lần 3) | túm
+1476/3979 Ngọc Huyền 1.02s -23dB (lần 4) | tùm
+1477/3979 Ngọc Huyền 0.99s -20dB (lần 2) | tủm
+1478/3979 Ngọc Huyền 1.02s -23dB | tũm
+1479/3979 Ngọc Huyền 1.01s -24dB | tụm
+1480/3979 Ngọc Huyền 1.03s -22dB | que
+1481/3979 Ngọc Huyền 1.18s -22dB (lần 2) | rán
+1482/3979 Ngọc Huyền 1.11s -23dB | sẻ
+1483/3979 Ngọc Huyền 1.17s -23dB | sim
+1484/3979 Ngọc Huyền 1.05s -24dB (lần 2) | hùm
+1485/3979 Ngọc Huyền 1.03s -22dB | trùm
+1486/3979 Ngọc Huyền 1.05s -24dB | vải
+1487/3979 Ngọc Huyền 1.60s -24dB | bay
+1488/3979 Ngọc Huyền 1.03s -22dB | mây
+1489/3979 Ngọc Huyền 1.09s -24dB | mai
+1490/3979 Ngọc Huyền 1.13s -23dB | mái
+1491/3979 Ngọc Huyền 1.06s -24dB | mài
+1492/3979 Ngọc Huyền 1.10s -24dB | mải
+1493/3979 Ngọc Huyền 1.17s -22dB | mãi
+1494/3979 Ngọc Huyền 1.00s -23dB | mại
+1495/3979 Ngọc Huyền 1.09s -23dB | hai
+1496/3979 Ngọc Huyền 1.05s -22dB | hái
+1497/3979 Ngọc Huyền 0.98s -20dB | hài
+1498/3979 Ngọc Huyền 1.03s -22dB | hải
+1499/3979 Ngọc Huyền 1.08s -24dB | hãi
+1500/3979 Ngọc Huyền 0.98s -26dB (lần 2) | hại
+1501/3979 Ngọc Huyền 1.14s -23dB | vai
+1502/3979 Ngọc Huyền 1.12s -23dB | vái
+1503/3979 Ngọc Huyền 1.13s -25dB (lần 3) | vài
+1504/3979 Ngọc Huyền 1.04s -22dB | vãi
+1505/3979 Ngọc Huyền 1.06s -25dB (lần 2) | vại
+1506/3979 Ngọc Huyền 1.05s -22dB | tái
+1507/3979 Ngọc Huyền 1.09s -24dB | tài
+1508/3979 Ngọc Huyền 1.06s -25dB | tải
+1509/3979 Ngọc Huyền 1.03s -23dB | tãi
+1510/3979 Ngọc Huyền 1.03s -24dB | tại
+1511/3979 Ngọc Huyền 1.11s -23dB | báy
+1512/3979 Ngọc Huyền 1.09s -22dB | bày
+1513/3979 Ngọc Huyền 1.06s -24dB | bảy
+1514/3979 Ngọc Huyền 1.08s -23dB | bãy
+1515/3979 Ngọc Huyền 1.03s -23dB | bạy
+1516/3979 Ngọc Huyền 1.60s -23dB | may
+1517/3979 Ngọc Huyền 1.14s -22dB | máy
+1518/3979 Ngọc Huyền 1.05s -22dB | mày
+1519/3979 Ngọc Huyền 1.06s -22dB | mảy
+1520/3979 Ngọc Huyền 1.04s -22dB (lần 2) | mãy
+1521/3979 Ngọc Huyền 1.00s -22dB | mạy
+1522/3979 Ngọc Huyền 1.00s -23dB | cay
+1523/3979 Ngọc Huyền 1.07s -22dB | cáy
+1524/3979 Ngọc Huyền 1.05s -24dB | cày
+1525/3979 Ngọc Huyền 0.92s -21dB | cảy
+1526/3979 Ngọc Huyền 1.07s -23dB | cãy
+1527/3979 Ngọc Huyền 1.01s -22dB | cạy
+1528/3979 Ngọc Huyền 1.62s -23dB (lần 2) | day
+1529/3979 Ngọc Huyền 1.17s -22dB | dáy
+1530/3979 Ngọc Huyền 1.12s -24dB | dày
+1531/3979 Ngọc Huyền 1.06s -24dB | dảy
+1532/3979 Ngọc Huyền 1.08s -22dB | dãy
+1533/3979 Ngọc Huyền 1.00s -22dB | dạy
+1534/3979 Ngọc Huyền 1.04s -24dB | cây
+1535/3979 Ngọc Huyền 0.98s -23dB (lần 3) | cấy
+1536/3979 Ngọc Huyền 1.03s -25dB | cầy
+1537/3979 Ngọc Huyền 1.09s -22dB | cẩy
+1538/3979 Ngọc Huyền 1.02s -24dB | cẫy
+1539/3979 Ngọc Huyền 0.97s -22dB (lần 3) | cậy
+1540/3979 Ngọc Huyền 1.16s -25dB | mấy
+1541/3979 Ngọc Huyền 1.06s -23dB | mầy
+1542/3979 Ngọc Huyền 1.04s -25dB | mẩy
+1543/3979 Ngọc Huyền 1.13s -24dB | mẫy
+1544/3979 Ngọc Huyền 0.97s -21dB | mậy
+1545/3979 Ngọc Huyền 1.01s -23dB | thây
+1546/3979 Ngọc Huyền 1.06s -21dB | thấy
+1547/3979 Ngọc Huyền 0.98s -21dB | thẩy
+1548/3979 Ngọc Huyền 1.07s -23dB | thẫy
+1549/3979 Ngọc Huyền 0.95s -26dB | thậy
+1550/3979 Ngọc Huyền 0.98s -21dB | đây
+1551/3979 Ngọc Huyền 1.07s -24dB | đấy
+1552/3979 Ngọc Huyền 1.02s -21dB | đầy
+1553/3979 Ngọc Huyền 1.04s -22dB | đẩy
+1554/3979 Ngọc Huyền 1.04s -23dB | đẫy
+1555/3979 Ngọc Huyền 0.93s -23dB | đậy
+1556/3979 Ngọc Huyền 1.21s -24dB | lái
+1557/3979 Ngọc Huyền 1.09s -26dB | ngày
+1558/3979 Ngọc Huyền 1.15s -23dB | chai
+1559/3979 Ngọc Huyền 1.02s -25dB | tay
+1560/3979 Ngọc Huyền 1.07s -22dB | nhảy
+1561/3979 Ngọc Huyền 1.09s -22dB | dây
+1562/3979 Ngọc Huyền 1.17s -22dB | xây
+1563/3979 Ngọc Huyền 1.03s -23dB | gọi
+1564/3979 Ngọc Huyền 1.13s -27dB (lần 4) | môi
+1565/3979 Ngọc Huyền 1.02s -22dB | bơi
+1566/3979 Ngọc Huyền 1.01s -24dB | coi
+1567/3979 Ngọc Huyền 1.06s -22dB | cói
+1568/3979 Ngọc Huyền 1.05s -23dB | còi
+1569/3979 Ngọc Huyền 1.06s -24dB | cỏi
+1570/3979 Ngọc Huyền 1.08s -24dB | cõi
+1571/3979 Ngọc Huyền 1.01s -23dB (lần 3) | cọi
+1572/3979 Ngọc Huyền 1.07s -24dB | đoi
+1573/3979 Ngọc Huyền 1.18s -24dB | đói
+1574/3979 Ngọc Huyền 1.19s -23dB | đòi
+1575/3979 Ngọc Huyền 1.13s -22dB | đỏi
+1576/3979 Ngọc Huyền 1.14s -24dB | đõi
+1577/3979 Ngọc Huyền 1.03s -25dB | đọi
+1578/3979 Ngọc Huyền 1.02s -23dB (lần 4) | hoi
+1579/3979 Ngọc Huyền 1.08s -25dB | hói
+1580/3979 Ngọc Huyền 1.08s -23dB | hòi
+1581/3979 Ngọc Huyền 1.02s -22dB | hỏi
+1582/3979 Ngọc Huyền 1.09s -24dB | hõi
+1583/3979 Ngọc Huyền 1.08s -22dB | họi
+1584/3979 Ngọc Huyền 1.11s -23dB | moi
+1585/3979 Ngọc Huyền 1.18s -24dB (lần 2) | mói
+1586/3979 Ngọc Huyền 1.19s -25dB | mòi
+1587/3979 Ngọc Huyền 1.05s -22dB | mỏi
+1588/3979 Ngọc Huyền 1.10s -23dB | mõi
+1589/3979 Ngọc Huyền 1.01s -23dB | mọi
+1590/3979 Ngọc Huyền 1.08s -23dB | bôi
+1591/3979 Ngọc Huyền 1.08s -25dB | bối
+1592/3979 Ngọc Huyền 1.00s -25dB | bồi
+1593/3979 Ngọc Huyền 1.04s -22dB | bổi
+1594/3979 Ngọc Huyền 1.07s -23dB | bỗi
+1595/3979 Ngọc Huyền 1.05s -22dB | bội
+1596/3979 Ngọc Huyền 1.03s -25dB | đôi
+1597/3979 Ngọc Huyền 1.08s -22dB | đối
+1598/3979 Ngọc Huyền 1.08s -23dB | đồi
+1599/3979 Ngọc Huyền 1.07s -23dB | đổi
+1600/3979 Ngọc Huyền 1.11s -24dB | đỗi
+1601/3979 Ngọc Huyền 1.02s -23dB | đội
+1602/3979 Ngọc Huyền 1.11s -24dB (lần 2) | nôi
+1603/3979 Ngọc Huyền 1.10s -26dB (lần 2) | nối
+1604/3979 Ngọc Huyền 1.16s -24dB | nồi
+1605/3979 Ngọc Huyền 1.05s -21dB | nổi
+1606/3979 Ngọc Huyền 1.10s -24dB | nỗi
+1607/3979 Ngọc Huyền 1.01s -24dB (lần 2) | nội
+1608/3979 Ngọc Huyền 1.05s -22dB (lần 2) | lôi
+1609/3979 Ngọc Huyền 1.06s -23dB | lối
+1610/3979 Ngọc Huyền 1.12s -22dB | lồi
+1611/3979 Ngọc Huyền 1.05s -22dB | lổi
+1612/3979 Ngọc Huyền 1.12s -23dB | lỗi
+1613/3979 Ngọc Huyền 1.01s -23dB | lội
+1614/3979 Ngọc Huyền 1.15s -24dB | bới
+1615/3979 Ngọc Huyền 1.06s -23dB | bời
+1616/3979 Ngọc Huyền 1.09s -23dB | bởi
+1617/3979 Ngọc Huyền 1.07s -22dB | bỡi
+1618/3979 Ngọc Huyền 1.06s -23dB | bợi
+1619/3979 Ngọc Huyền 1.12s -21dB | chơi
+1620/3979 Ngọc Huyền 1.09s -24dB | chới
+1621/3979 Ngọc Huyền 1.12s -22dB (lần 2) | chời
+1622/3979 Ngọc Huyền 1.05s -22dB | chởi
+1623/3979 Ngọc Huyền 1.07s -22dB | chỡi
+1624/3979 Ngọc Huyền 1.02s -25dB | chợi
+1625/3979 Ngọc Huyền 1.14s -22dB (lần 2) | mơi
+1626/3979 Ngọc Huyền 1.08s -22dB | mới
+1627/3979 Ngọc Huyền 1.08s -24dB | mời
+1628/3979 Ngọc Huyền 1.05s -25dB | mởi
+1629/3979 Ngọc Huyền 1.11s -24dB | mỡi
+1630/3979 Ngọc Huyền 1.02s -23dB | mợi
+1631/3979 Ngọc Huyền 1.07s -25dB (lần 2) | hơi
+1632/3979 Ngọc Huyền 1.06s -23dB | hới
+1633/3979 Ngọc Huyền 1.06s -22dB | hời
+1634/3979 Ngọc Huyền 1.03s -23dB | hởi
+1635/3979 Ngọc Huyền 1.02s -21dB | hỡi
+1636/3979 Ngọc Huyền 0.96s -22dB | hợi
+1637/3979 Ngọc Huyền 1.13s -24dB | ngồi
+1638/3979 Ngọc Huyền 1.13s -23dB | chòi
+1639/3979 Ngọc Huyền 0.97s -18dB | ngợi
+1640/3979 Ngọc Huyền 1.15s -23dB | giỏi
+1641/3979 Ngọc Huyền 1.17s -24dB | voi
+1642/3979 Ngọc Huyền 1.07s -23dB | chổi
+1643/3979 Ngọc Huyền 1.09s -22dB (lần 2) | phơi
+1644/3979 Ngọc Huyền 1.17s -24dB (lần 2) | dơi
+1645/3979 Ngọc Huyền 1.12s -21dB | núi
+1646/3979 Ngọc Huyền 1.03s -24dB | gửi
+1647/3979 Ngọc Huyền 1.02s -27dB | chui
+1648/3979 Ngọc Huyền 1.08s -22dB | chúi
+1649/3979 Ngọc Huyền 1.14s -24dB | chùi
+1650/3979 Ngọc Huyền 1.00s -22dB | chủi
+1651/3979 Ngọc Huyền 1.08s -23dB | chũi
+1652/3979 Ngọc Huyền 1.03s -24dB | chụi
+1653/3979 Ngọc Huyền 1.09s -27dB | mui
+1654/3979 Ngọc Huyền 1.08s -22dB | múi
+1655/3979 Ngọc Huyền 1.12s -22dB | mùi
+1656/3979 Ngọc Huyền 1.05s -22dB | mủi
+1657/3979 Ngọc Huyền 1.10s -22dB | mũi
+1658/3979 Ngọc Huyền 1.04s -22dB | mụi
+1659/3979 Ngọc Huyền 1.08s -22dB | nui
+1660/3979 Ngọc Huyền 1.07s -21dB | nùi
+1661/3979 Ngọc Huyền 1.05s -22dB | nủi
+1662/3979 Ngọc Huyền 1.06s -22dB | nũi
+1663/3979 Ngọc Huyền 1.08s -24dB | nụi
+1664/3979 Ngọc Huyền 1.04s -21dB | cui
+1665/3979 Ngọc Huyền 1.08s -23dB (lần 2) | cúi
+1666/3979 Ngọc Huyền 1.07s -23dB | cùi
+1667/3979 Ngọc Huyền 0.94s -20dB | củi
+1668/3979 Ngọc Huyền 1.09s -24dB | cũi
+1669/3979 Ngọc Huyền 0.97s -20dB | cụi
+1670/3979 Ngọc Huyền 1.06s -25dB | gưi
+1671/3979 Ngọc Huyền 1.05s -22dB | gứi
+1672/3979 Ngọc Huyền 1.08s -24dB | gừi
+1673/3979 Ngọc Huyền 1.07s -22dB | gữi
+1674/3979 Ngọc Huyền 1.01s -23dB | gựi
+1675/3979 Ngọc Huyền 1.08s -23dB (lần 2) | ngưi
+1676/3979 Ngọc Huyền 1.06s -24dB | ngứi
+1677/3979 Ngọc Huyền 1.08s -22dB | ngừi
+1678/3979 Ngọc Huyền 0.99s -22dB | ngửi
+1679/3979 Ngọc Huyền 1.09s -23dB | ngữi
+1680/3979 Ngọc Huyền 1.05s -22dB | ngựi
+1681/3979 Ngọc Huyền 1.01s -22dB (lần 3) | cưi
+1682/3979 Ngọc Huyền 1.02s -26dB | cứi
+1683/3979 Ngọc Huyền 1.07s -24dB | cừi
+1684/3979 Ngọc Huyền 1.00s -24dB | cửi
+1685/3979 Ngọc Huyền 1.08s -22dB (lần 2) | cữi
+1686/3979 Ngọc Huyền 0.98s -20dB | cựi
+1687/3979 Ngọc Huyền 1.23s -22dB | sưi
+1688/3979 Ngọc Huyền 1.19s -25dB | sứi
+1689/3979 Ngọc Huyền 1.19s -26dB | sừi
+1690/3979 Ngọc Huyền 1.18s -23dB | sửi
+1691/3979 Ngọc Huyền 1.18s -26dB (lần 2) | sữi
+1692/3979 Ngọc Huyền 1.17s -23dB | sựi
+1693/3979 Ngọc Huyền 1.03s -23dB | túi
+1694/3979 Ngọc Huyền 1.11s -22dB | đùi
+1695/3979 Ngọc Huyền 1.11s -23dB | mèo
+1696/3979 Ngọc Huyền 1.08s -23dB | sao
+1697/3979 Ngọc Huyền 1.09s -24dB | meo
+1698/3979 Ngọc Huyền 1.15s -22dB | méo
+1699/3979 Ngọc Huyền 1.12s -23dB | mẻo
+1700/3979 Ngọc Huyền 1.12s -22dB | mẽo
+1701/3979 Ngọc Huyền 1.09s -24dB | mẹo
+1702/3979 Ngọc Huyền 1.02s -22dB (lần 2) | keo
+1703/3979 Ngọc Huyền 1.08s -23dB (lần 3) | kéo
+1704/3979 Ngọc Huyền 1.07s -23dB | kèo
+1705/3979 Ngọc Huyền 1.00s -23dB | kẻo
+1706/3979 Ngọc Huyền 1.06s -24dB | kẽo
+1707/3979 Ngọc Huyền 1.02s -23dB (lần 4) | kẹo
+1708/3979 Ngọc Huyền 0.98s -23dB (lần 3) | teo
+1709/3979 Ngọc Huyền 1.03s -23dB (lần 2) | téo
+1710/3979 Ngọc Huyền 1.00s -22dB | tèo
+1711/3979 Ngọc Huyền 0.98s -23dB | tẻo
+1712/3979 Ngọc Huyền 1.05s -23dB | tẽo
+1713/3979 Ngọc Huyền 0.89s -24dB | tẹo
+1714/3979 Ngọc Huyền 1.07s -23dB | beo
+1715/3979 Ngọc Huyền 1.05s -22dB | béo
+1716/3979 Ngọc Huyền 1.06s -22dB | bèo
+1717/3979 Ngọc Huyền 1.04s -22dB | bẻo
+1718/3979 Ngọc Huyền 1.09s -23dB | bẽo
+1719/3979 Ngọc Huyền 1.02s -22dB | bẹo
+1720/3979 Ngọc Huyền 1.18s -23dB | sáo
+1721/3979 Ngọc Huyền 1.12s -24dB | sào
+1722/3979 Ngọc Huyền 1.15s -24dB (lần 2) | sảo
+1723/3979 Ngọc Huyền 1.11s -23dB | são
+1724/3979 Ngọc Huyền 1.10s -23dB (lần 2) | sạo
+1725/3979 Ngọc Huyền 1.03s -23dB (lần 2) | cao
+1726/3979 Ngọc Huyền 0.96s -23dB | cáo
+1727/3979 Ngọc Huyền 1.05s -24dB | cào
+1728/3979 Ngọc Huyền 1.01s -23dB (lần 2) | cảo
+1729/3979 Ngọc Huyền 1.00s -23dB | cão
+1730/3979 Ngọc Huyền 1.00s -23dB | cạo
+1731/3979 Ngọc Huyền 1.15s -23dB | bao
+1732/3979 Ngọc Huyền 1.09s -22dB | báo
+1733/3979 Ngọc Huyền 1.08s -23dB | bào
+1734/3979 Ngọc Huyền 1.05s -22dB | bảo
+1735/3979 Ngọc Huyền 1.09s -23dB | bão
+1736/3979 Ngọc Huyền 1.00s -23dB | bạo
+1737/3979 Ngọc Huyền 1.83s -23dB | chao
+1738/3979 Ngọc Huyền 1.11s -23dB | cháo
+1739/3979 Ngọc Huyền 1.11s -23dB | chào
+1740/3979 Ngọc Huyền 1.08s -22dB | chảo
+1741/3979 Ngọc Huyền 1.12s -24dB | chão
+1742/3979 Ngọc Huyền 0.98s -24dB ⚠ thanh chưa chắc – cần người nghe | chạo
+1743/3979 Ngọc Huyền 1.60s -24dB | leo
+1744/3979 Ngọc Huyền 1.08s -23dB (lần 2) | nai
+1745/3979 Ngọc Huyền 0.99s -20dB | theo
+1746/3979 Ngọc Huyền 1.07s -25dB | áo
+1747/3979 Ngọc Huyền 1.09s -22dB (lần 2) | ngôi
+1748/3979 Ngọc Huyền 1.12s -22dB (lần 2) | trèo
+1749/3979 Ngọc Huyền 1.10s -22dB | dao
+1750/3979 Ngọc Huyền 0.99s -21dB | cau
+1751/3979 Ngọc Huyền 0.99s -22dB (lần 2) | cầu
+1752/3979 Ngọc Huyền 1.07s -21dB | nêu
+1753/3979 Ngọc Huyền 1.03s -22dB | cáu
+1754/3979 Ngọc Huyền 0.99s -22dB | càu
+1755/3979 Ngọc Huyền 1.06s -23dB | cảu
+1756/3979 Ngọc Huyền 1.04s -23dB | cãu
+1757/3979 Ngọc Huyền 0.92s -24dB ⚠ thanh chưa chắc – cần người nghe | cạu
+1758/3979 Ngọc Huyền 1.04s -24dB (lần 2) | mau
+1759/3979 Ngọc Huyền 1.12s -23dB | máu
+1760/3979 Ngọc Huyền 1.09s -24dB | màu
+1761/3979 Ngọc Huyền 1.04s -24dB | mảu
+1762/3979 Ngọc Huyền 1.08s -22dB (lần 2) | mãu
+1763/3979 Ngọc Huyền 1.05s -24dB | mạu
+1764/3979 Ngọc Huyền 1.12s -22dB | sau
+1765/3979 Ngọc Huyền 1.26s -24dB (lần 2) | sàu
+1766/3979 Ngọc Huyền 1.12s -23dB | sảu
+1767/3979 Ngọc Huyền 1.15s -23dB | sãu
+1768/3979 Ngọc Huyền 1.12s -24dB ⚠ thanh chưa chắc – cần người nghe | sạu
+1769/3979 Ngọc Huyền 1.14s -22dB | rau
+1770/3979 Ngọc Huyền 1.17s -24dB (lần 2) | ráu
+1771/3979 Ngọc Huyền 1.09s -23dB | ràu
+1772/3979 Ngọc Huyền 1.09s -22dB | rảu
+1773/3979 Ngọc Huyền 1.16s -23dB | rãu
+1774/3979 Ngọc Huyền 1.08s -22dB | rạu
+1775/3979 Ngọc Huyền 1.02s -24dB | câu
+1776/3979 Ngọc Huyền 1.03s -23dB | cấu
+1777/3979 Ngọc Huyền 0.98s -22dB | cẩu
+1778/3979 Ngọc Huyền 1.03s -24dB | cẫu
+1779/3979 Ngọc Huyền 0.96s -22dB | cậu
+1780/3979 Ngọc Huyền 1.15s -27dB (lần 2) | dâu
+1781/3979 Ngọc Huyền 1.10s -22dB | dấu
+1782/3979 Ngọc Huyền 1.07s -23dB | dầu
+1783/3979 Ngọc Huyền 1.08s -23dB | dẩu
+1784/3979 Ngọc Huyền 1.17s -23dB | dẫu
+1785/3979 Ngọc Huyền 1.10s -22dB (lần 2) | dậu
+1786/3979 Ngọc Huyền 1.13s -24dB | sâu
+1787/3979 Ngọc Huyền 1.17s -24dB | sấu
+1788/3979 Ngọc Huyền 1.14s -24dB | sầu
+1789/3979 Ngọc Huyền 1.07s -23dB | sẩu
+1790/3979 Ngọc Huyền 1.11s -24dB | sẫu
+1791/3979 Ngọc Huyền 1.06s -24dB (lần 3) | sậu
+1792/3979 Ngọc Huyền 1.05s -22dB | trấu
+1793/3979 Ngọc Huyền 1.06s -23dB | trầu
+1794/3979 Ngọc Huyền 1.03s -23dB | trẩu
+1795/3979 Ngọc Huyền 1.15s -22dB | trẫu
+1796/3979 Ngọc Huyền 1.05s -23dB | trậu
+1797/3979 Ngọc Huyền 1.13s -23dB | nếu
+1798/3979 Ngọc Huyền 1.12s -21dB | nều
+1799/3979 Ngọc Huyền 0.98s -21dB | nểu
+1800/3979 Ngọc Huyền 1.11s -24dB | nễu
+1801/3979 Ngọc Huyền 1.05s -22dB | nệu
+1802/3979 Ngọc Huyền 1.04s -21dB | kêu
+1803/3979 Ngọc Huyền 1.05s -23dB | kếu
+1804/3979 Ngọc Huyền 1.03s -22dB | kều
+1805/3979 Ngọc Huyền 0.99s -23dB | kểu
+1806/3979 Ngọc Huyền 1.03s -21dB | kễu
+1807/3979 Ngọc Huyền 0.97s -22dB | kệu
+1808/3979 Ngọc Huyền 1.07s -22dB | thêu
+1809/3979 Ngọc Huyền 1.05s -23dB | thếu
+1810/3979 Ngọc Huyền 1.00s -24dB | thều
+1811/3979 Ngọc Huyền 1.07s -22dB | thểu
+1812/3979 Ngọc Huyền 1.01s -22dB (lần 2) | thễu
+1813/3979 Ngọc Huyền 0.99s -21dB | thệu
+1814/3979 Ngọc Huyền 1.14s -22dB (lần 2) | lêu
+1815/3979 Ngọc Huyền 1.06s -26dB | lếu
+1816/3979 Ngọc Huyền 1.07s -24dB | lều
+1817/3979 Ngọc Huyền 1.10s -23dB | lểu
+1818/3979 Ngọc Huyền 1.10s -23dB | lễu
+1819/3979 Ngọc Huyền 1.04s -23dB | lệu
+1820/3979 Ngọc Huyền 1.11s -21dB | nâu
+1821/3979 Ngọc Huyền 1.06s -23dB | bầu
+1822/3979 Ngọc Huyền 1.03s -21dB (lần 2) | trên
+1823/3979 Ngọc Huyền 1.05s -25dB | cải
+1824/3979 Ngọc Huyền 1.02s -23dB | tàu
+1825/3979 Ngọc Huyền 1.07s -24dB | lau
+1826/3979 Ngọc Huyền 1.07s -21dB (lần 2) | châu
+1827/3979 Ngọc Huyền 1.13s -22dB | chấu
+1828/3979 Ngọc Huyền 1.06s -23dB | mếu
+1829/3979 Ngọc Huyền 1.06s -23dB | rìu
+1830/3979 Ngọc Huyền 1.08s -23dB | cừu
+1831/3979 Ngọc Huyền 1.07s -23dB (lần 2) | riu
+1832/3979 Ngọc Huyền 1.08s -25dB | ríu
+1833/3979 Ngọc Huyền 1.11s -22dB | rỉu
+1834/3979 Ngọc Huyền 1.19s -24dB | rĩu
+1835/3979 Ngọc Huyền 1.10s -23dB | rịu
+1836/3979 Ngọc Huyền 1.11s -27dB | diu
+1837/3979 Ngọc Huyền 1.09s -24dB | díu
+1838/3979 Ngọc Huyền 1.07s -23dB | dìu
+1839/3979 Ngọc Huyền 1.07s -23dB | dỉu
+1840/3979 Ngọc Huyền 1.14s -23dB | dĩu
+1841/3979 Ngọc Huyền 1.10s -24dB (lần 2) | dịu
+1842/3979 Ngọc Huyền 1.07s -20dB (lần 3) | xiu
+1843/3979 Ngọc Huyền 1.22s -23dB | xíu
+1844/3979 Ngọc Huyền 1.11s -23dB | xìu
+1845/3979 Ngọc Huyền 1.16s -23dB | xỉu
+1846/3979 Ngọc Huyền 1.16s -23dB | xĩu
+1847/3979 Ngọc Huyền 1.11s -23dB | xịu
+1848/3979 Ngọc Huyền 1.08s -22dB (lần 3) | chiu
+1849/3979 Ngọc Huyền 1.19s -23dB | chíu
+1850/3979 Ngọc Huyền 1.08s -25dB | chìu
+1851/3979 Ngọc Huyền 1.09s -21dB (lần 2) | chỉu
+1852/3979 Ngọc Huyền 1.13s -23dB | chĩu
+1853/3979 Ngọc Huyền 1.10s -25dB (lần 2) | chịu
+1854/3979 Ngọc Huyền 1.02s -22dB | cưu
+1855/3979 Ngọc Huyền 1.02s -22dB | cứu
+1856/3979 Ngọc Huyền 1.03s -26dB | cửu
+1857/3979 Ngọc Huyền 1.09s -24dB (lần 2) | cữu
+1858/3979 Ngọc Huyền 0.90s -20dB | cựu
+1859/3979 Ngọc Huyền 0.99s -21dB | hưu
+1860/3979 Ngọc Huyền 1.06s -21dB (lần 2) | hứu
+1861/3979 Ngọc Huyền 0.99s -19dB | hừu
+1862/3979 Ngọc Huyền 1.01s -23dB | hửu
+1863/3979 Ngọc Huyền 0.97s -23dB | hữu
+1864/3979 Ngọc Huyền 1.01s -22dB | hựu
+1865/3979 Ngọc Huyền 1.02s -20dB | lưu
+1866/3979 Ngọc Huyền 1.08s -21dB | lứu
+1867/3979 Ngọc Huyền 1.05s -23dB | lừu
+1868/3979 Ngọc Huyền 1.10s -24dB | lửu
+1869/3979 Ngọc Huyền 1.03s -21dB | lữu
+1870/3979 Ngọc Huyền 1.03s -22dB | lựu
+1871/3979 Ngọc Huyền 1.04s -21dB | bưu
+1872/3979 Ngọc Huyền 1.09s -23dB | bứu
+1873/3979 Ngọc Huyền 1.00s -23dB | bừu
+1874/3979 Ngọc Huyền 0.99s -21dB | bửu
+1875/3979 Ngọc Huyền 1.03s -22dB | bữu
+1876/3979 Ngọc Huyền 0.99s -20dB | bựu
+1877/3979 Ngọc Huyền 1.17s -26dB | trĩu
+1878/3979 Ngọc Huyền 1.12s -24dB (lần 2) | nay
+1879/3979 Ngọc Huyền 1.13s -22dB | lời
+1880/3979 Ngọc Huyền 0.98s -19dB | êm
+1881/3979 Ngọc Huyền 1.02s -23dB (lần 2) | địu
+1882/3979 Ngọc Huyền 1.12s -22dB | líu
+1883/3979 Ngọc Huyền 0.97s -22dB | lạc
+1884/3979 Ngọc Huyền 0.90s -22dB | mắc
+1885/3979 Ngọc Huyền 0.92s -22dB | gấc
+1886/3979 Ngọc Huyền 0.93s -20dB | bác
+1887/3979 Ngọc Huyền 0.96s -24dB | bạc
+1888/3979 Ngọc Huyền 0.90s -24dB | các
+1889/3979 Ngọc Huyền 0.93s -24dB | cạc
+1890/3979 Ngọc Huyền 1.03s -23dB | lác
+1891/3979 Ngọc Huyền 1.07s -26dB | nhác
+1892/3979 Ngọc Huyền 0.95s -23dB | nhạc
+1893/3979 Ngọc Huyền 0.95s -23dB | mặc
+1894/3979 Ngọc Huyền 0.94s -23dB | lắc
+1895/3979 Ngọc Huyền 0.92s -21dB | lặc
+1896/3979 Ngọc Huyền 0.91s -24dB | đắc
+1897/3979 Ngọc Huyền 0.92s -24dB | đặc
+1898/3979 Ngọc Huyền 0.92s -24dB | hắc
+1899/3979 Ngọc Huyền 0.94s -23dB (lần 2) | hặc
+1900/3979 Ngọc Huyền 1.01s -23dB | gậc
+1901/3979 Ngọc Huyền 0.91s -22dB | bấc
+1902/3979 Ngọc Huyền 0.91s -21dB (lần 2) | bậc
+1903/3979 Ngọc Huyền 0.90s -21dB (lần 2) | nhấc
+1904/3979 Ngọc Huyền 0.92s -22dB | nhậc
+1905/3979 Ngọc Huyền 0.99s -25dB | giấc
+1906/3979 Ngọc Huyền 1.09s -22dB | giậc
+1907/3979 Ngọc Huyền 0.94s -20dB | nhắc
+1908/3979 Ngọc Huyền 0.96s -26dB | hạc
+1909/3979 Ngọc Huyền 1.07s -22dB (lần 3) | đầu
+1910/3979 Ngọc Huyền 0.90s -26dB (lần 2) | tắc
+1911/3979 Ngọc Huyền 1.08s -25dB (lần 2) | sóc
+1912/3979 Ngọc Huyền 0.90s -23dB | cúc
+1913/3979 Ngọc Huyền 0.96s -21dB | mực
+1914/3979 Ngọc Huyền 1.01s -24dB | sọc
+1915/3979 Ngọc Huyền 0.91s -24dB (lần 2) | hóc
+1916/3979 Ngọc Huyền 0.88s -20dB (lần 2) | cóc
+1917/3979 Ngọc Huyền 0.89s -24dB | cọc
+1918/3979 Ngọc Huyền 0.86s -22dB | tóc
+1919/3979 Ngọc Huyền 0.93s -24dB | tọc
+1920/3979 Ngọc Huyền 1.01s -27dB | cộc
+1921/3979 Ngọc Huyền 0.96s -22dB | bốc
+1922/3979 Ngọc Huyền 0.93s -23dB | bộc
+1923/3979 Ngọc Huyền 0.89s -21dB | mốc
+1924/3979 Ngọc Huyền 0.96s -16dB | mộc
+1925/3979 Ngọc Huyền 0.95s -22dB | lốc
+1926/3979 Ngọc Huyền 0.99s -17dB | lộc
+1927/3979 Ngọc Huyền 0.86s -23dB (lần 3) | cục
+1928/3979 Ngọc Huyền 0.89s -23dB (lần 2) | đúc
