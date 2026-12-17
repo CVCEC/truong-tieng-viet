@@ -122,7 +122,7 @@ Tổng cộng: **741 đoạn**.
 |---|---|---|
 | `ghep-ch.mp3` | chờ | dùng chung |
 | `ghep-gh.mp3` | gờ kép | dùng chung |
-| `ghep-gi.mp3` | di | dùng chung |
+| `ghep-gi.mp3` | giờ | dùng chung |
 | `ghep-kh.mp3` | khờ | dùng chung |
 | `ghep-ng.mp3` | ngờ | dùng chung |
 | `ghep-ngh.mp3` | ngờ kép | dùng chung |

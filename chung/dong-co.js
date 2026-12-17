@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // Tệp cũ chung/audio/chu-q.mp3 đọc "quy" nên tools/build.mjs không đưa vào manifest (TEP_CAN_THU_LAI) cho tới khi thu lại.
 const LETTER_SOUND = { a:'a', ă:'á', â:'ớ', b:'bờ', c:'cờ', d:'dờ', đ:'đờ', e:'e', ê:'ê', g:'gờ', h:'hờ', i:'i', k:'ca', l:'lờ', m:'mờ', n:'nờ', o:'o', ô:'ô', ơ:'ơ', p:'pờ', q:'quờ', r:'rờ', s:'sờ', t:'tờ', u:'u', ư:'ư', v:'vờ', x:'xờ', y:'i dài' };
 // Tên đọc của 11 phụ âm ghép
-const DIGRAPH_SOUND = { ch:'chờ', gh:'gờ kép', gi:'di', kh:'khờ', ng:'ngờ', ngh:'ngờ kép', nh:'nhờ', ph:'phờ', qu:'quờ', th:'thờ', tr:'trờ' };
+const DIGRAPH_SOUND = { ch:'chờ', gh:'gờ kép', gi:'giờ', kh:'khờ', ng:'ngờ', ngh:'ngờ kép', nh:'nhờ', ph:'phờ', qu:'quờ', th:'thờ', tr:'trờ' };
 const TONES = ['ngang', 'sac', 'huyen', 'hoi', 'nga', 'nang'];
 const TONE_NAME = { ngang: 'ngang', sac: 'sắc', huyen: 'huyền', hoi: 'hỏi', nga: 'ngã', nang: 'nặng' };
 

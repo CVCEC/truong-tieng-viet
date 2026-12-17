@@ -30,7 +30,7 @@ chung/audio/chu-x.mp3	xờ	bai-01	van
 chung/audio/chu-y.mp3	i dài	bai-01	van
 chung/audio/ghep-ch.mp3	chờ	bai-01	van
 chung/audio/ghep-gh.mp3	gờ kép	bai-01	van
-chung/audio/ghep-gi.mp3	di	bai-01	van
+chung/audio/ghep-gi.mp3	giờ	bai-01	van
 chung/audio/ghep-kh.mp3	khờ	bai-01	van
 chung/audio/ghep-ng.mp3	ngờ	bai-01	van
 chung/audio/ghep-ngh.mp3	ngờ kép	bai-01	van
@@ -327,11 +327,11 @@ chung/audio/tu-bi-boo.mp3	bi bô	bai-03	tu
 chung/audio/tu-boos.mp3	bố	bai-03	tu
 chung/audio/tu-boos-bees-bes.mp3	bố bế bé	bai-03	tu
 chung/audio/tu-cas-cowf.mp3	cá cờ	bai-03	tu
-chung/audio/tu-cowf.mp3	cờ	bai-03	tu
+chung/audio/tu-cor.mp3	cỏ	bai-03	tu
+chung/audio/tu-bos-cor.mp3	bó cỏ	bai-03	tu
 chung/audio/tu-ba-ba.mp3	ba ba	bai-03	tu
 chung/audio/tu-bees-bes.mp3	bế bé	bai-03	tu
 chung/audio/tu-baf-ba.mp3	bà ba	bai-03	tu
-chung/audio/tu-bos-cor.mp3	bó cỏ	bai-03	tu
 chung/audio/tu-beer-cas.mp3	bể cá	bai-03	tu
 chung/audio/tu-ba.mp3	ba	bai-03	tu
 bai-03/audio/tu-bas.mp3	bá	bai-03	tu
@@ -369,11 +369,11 @@ bai-03/audio/tu-caj.mp3	cạ	bai-03	tu
 bai-03/audio/tu-co.mp3	co	bai-03	tu
 chung/audio/tu-cos.mp3	có	bai-03	tu
 bai-03/audio/tu-cof.mp3	cò	bai-03	tu
-chung/audio/tu-cor.mp3	cỏ	bai-03	tu
 bai-03/audio/tu-cox.mp3	cõ	bai-03	tu
 chung/audio/tu-coj.mp3	cọ	bai-03	tu
 chung/audio/tu-cow.mp3	cơ	bai-03	tu
 bai-03/audio/tu-cows.mp3	cớ	bai-03	tu
+chung/audio/tu-cowf.mp3	cờ	bai-03	tu
 bai-03/audio/tu-cowr.mp3	cở	bai-03	tu
 bai-03/audio/tu-cowx.mp3	cỡ	bai-03	tu
 bai-03/audio/tu-cowj.mp3	cợ	bai-03	tu
