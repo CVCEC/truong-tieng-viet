@@ -2,9 +2,14 @@ tep	giong	ly_do	do_dai	chu
 bai-03/audio/tu-caj.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	0.99s/1 tiếng	cạ
 bai-05/audio/tu-hi.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.28s/1 tiếng	hi
 bai-10/audio/tu-chuws.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.06s/1 tiếng	chứ
-bai-104/audio/tu-sown.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.10s/1 tiếng	Sơn
-bai-120/audio/cau-cam.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.55s/1 tiếng	Cam
-bai-141/audio/tu-trangj.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	0.97s/1 tiếng	Trạng
+bai-109/audio/tu-vee.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.31s/1 tiếng	vê
+bai-113/audio/tu-taam.mp3	ngoc-huyen	đọc lặp tiếng	2.07s/1 tiếng	tâm
+bai-115/audio/tu-thaamf.mp3	ngoc-huyen	đọc lặp tiếng	2.05s/1 tiếng	thầm
+bai-120/audio/cau-cam.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.50s/1 tiếng	Cam
+bai-120/audio/tu-ongs.mp3	ngoc-huyen	đọc lặp tiếng	2.07s/1 tiếng	óng
+bai-120/audio/tu-thawms.mp3	ngoc-huyen	đọc lặp tiếng	2.07s/1 tiếng	thắm
+bai-142/audio/tu-dos.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.17s/1 tiếng	Dó
+bai-143/audio/tu-vaanf.mp3	ngoc-huyen	đọc lặp tiếng	2.07s/1 tiếng	vần
 bai-19/audio/tu-thaj.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	0.96s/1 tiếng	thạ
 bai-19/audio/tu-thej.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	0.99s/1 tiếng	thẹ
 bai-20/audio/tu-phaj.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.03s/1 tiếng	phạ
@@ -84,11 +89,20 @@ bai-67/audio/tu-coongs.mp3	ngoc-huyen	đọc lặp tiếng	2.07s/1 tiếng	coón
 bai-68/audio/tu-hoanhs.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.40s/1 tiếng	hoánh
 bai-68/audio/tu-hoanhx.mp3	ngoc-huyen	đọc lặp tiếng	2.06s/1 tiếng	hoãnh
 bai-68/audio/tu-xengj.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.12s/1 tiếng	xẹng
+bai-70/audio/tu-hueenhf.mp3	ngoc-huyen	đọc lặp tiếng	1.88s/1 tiếng	huềnh
+bai-70/audio/tu-hueenhr.mp3	ngoc-huyen	đọc lặp tiếng	2.01s/1 tiếng	huểnh
 bai-70/audio/tu-hueenhs.mp3	ngoc-huyen	đọc lặp tiếng	1.92s/1 tiếng	huếnh
-bai-97/audio/tu-trang.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.15s/1 tiếng	trang
+bai-70/audio/tu-khueenhs.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.08s/1 tiếng	khuếnh
+bai-70/audio/tu-tueenhr.mp3	ngoc-huyen	đọc lặp tiếng	1.99s/1 tiếng	tuểnh
+bai-73/audio/tu-roongj.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.08s/1 tiếng	rộng
+bai-80/audio/tu-toon.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.02s/1 tiếng	tôn
+bai-93/audio/tu-aam.mp3	ngoc-huyen	đọc lặp tiếng	1.95s/1 tiếng	âm
+bai-96/audio/tu-laan.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.04s/1 tiếng	lân
+bai-98/audio/tu-sinh.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.28s/1 tiếng	Sinh
+bai-99/audio/tu-aam.mp3	ngoc-huyen	đọc lặp tiếng	2.07s/1 tiếng	Âm
 chung/audio/chu-e.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.02s/1 tiếng	e
 chung/audio/tu-aams.mp3	ngoc-huyen	đọc lặp tiếng	2.07s/1 tiếng	ấm
-chung/audio/tu-an.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.26s/1 tiếng	an
+chung/audio/tu-an.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.31s/1 tiếng	an
 chung/audio/tu-ban.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.62s/1 tiếng	ban
 chung/audio/tu-caamf.mp3	ngoc-huyen	đọc lặp tiếng	1.92s/1 tiếng	cầm
 chung/audio/tu-caan.mp3	ngoc-huyen	đọc lặp tiếng	1.96s/1 tiếng	cân
@@ -107,13 +121,18 @@ chung/audio/tu-khoas.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1
 chung/audio/tu-luoongs.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.07s/1 tiếng	luống
 chung/audio/tu-oocs.mp3	ngoc-huyen	đọc lặp tiếng	1.65s/1 tiếng	ốc
 chung/audio/tu-quanh.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.03s/1 tiếng	quanh
+chung/audio/tu-queen.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.02s/1 tiếng	quên
 chung/audio/tu-sown.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.13s/1 tiếng	sơn
 chung/audio/tu-taams.mp3	ngoc-huyen	đọc lặp tiếng	2.07s/1 tiếng	tấm
-chung/audio/tu-tan.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.38s/1 tiếng	tan
+chung/audio/tu-tan.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.58s/1 tiếng	tan
 chung/audio/tu-thaan.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	0.98s/1 tiếng	thân
 chung/audio/tu-thungf.mp3	ngoc-huyen	đọc lặp tiếng	1.88s/1 tiếng	thùng
-on-tap-02/audio/cau-ngie.mp3	ngoc-huyen	còn âm tiếng Anh – cần người nghe	1.09s/1 tiếng	ngie
+chung/audio/tu-trung.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.05s/1 tiếng	Trung
+chung/audio/tu-voongf.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.06s/1 tiếng	vồng
+on-tap-02/audio/cau-ngie.mp3	ngoc-huyen	còn âm tiếng Anh – cần người nghe	1.13s/1 tiếng	ngie
 on-tap-03/audio/tu-son.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.37s/1 tiếng	son
-on-tap-03/audio/tu-than.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.51s/1 tiếng	than
+on-tap-03/audio/tu-than.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.46s/1 tiếng	than
+on-tap-04/audio/cau-cowm.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.07s/1 tiếng	cơm
 on-tap-05/audio/cau-of-os-o.mp3	ngoc-huyen	ngắn so với số tiếng	0.38s/3 tiếng	Ò ó o.
-on-tap-05/audio/tu-trao.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.07s/1 tiếng	trao
+on-tap-07/audio/cau-keenh.mp3	ngoc-huyen	thanh chưa chắc – cần người nghe	1.00s/1 tiếng	kênh
+on-tap-10/audio/tu-cawms.mp3	ngoc-huyen	đọc lặp tiếng	2.07s/1 tiếng	cắm
