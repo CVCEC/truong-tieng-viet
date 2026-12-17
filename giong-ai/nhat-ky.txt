@@ -1,439 +1,367 @@
 Tiếng Việt cơ bản (Bài 1–145): 12730 câu · cần tạo 4019 · bỏ qua (bo.txt) 697 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
-Nạp VieNeu 3.8.7: 1.4 giây; backend=onnx
+Nạp VieNeu 3.8.7: 1.7 giây; backend=onnx
   pnnbao-ump/VieNeu-TTS-v3-Turbo: bản đang có trên Hugging Face b5daee790bf7f94da74232259b4d8388dd2b80a7 · ghim b5daee790bf7f94da74232259b4d8388dd2b80a7
   OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano: bản đang có trên Hugging Face 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68 · ghim 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68
   OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX: bản đang có trên Hugging Face ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae · ghim ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae
-1/4019 Ngọc Huyền 0.90s -27dB | a
-2/4019 Ngọc Huyền 0.90s -27dB ⚠ thanh chưa chắc – cần người nghe | á
-3/4019 Ngọc Huyền 2.00s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | ớ
-4/4019 Ngọc Huyền 1.35s -25dB | bờ
-5/4019 Ngọc Huyền 1.28s -26dB | cờ
-6/4019 Ngọc Huyền 1.46s -25dB | dờ
-7/4019 Ngọc Huyền 1.04s -24dB | đờ
-8/4019 Ngọc Huyền 2.01s -24dB (lần 2) | e
-9/4019 Ngọc Huyền 1.07s -24dB | ê
-10/4019 Ngọc Huyền 1.11s -25dB (lần 2) | gờ
-11/4019 Ngọc Huyền 1.36s -26dB | hờ
-12/4019 Ngọc Huyền 1.00s -24dB | i
-13/4019 Ngọc Huyền 1.30s -26dB | ca
-14/4019 Ngọc Huyền 1.36s -25dB (lần 2) | lờ
-15/4019 Ngọc Huyền 1.38s -24dB | mờ
-16/4019 Ngọc Huyền 1.37s -25dB (lần 4) | nờ
-17/4019 Ngọc Huyền 1.83s -22dB (lần 2) | o
-18/4019 Ngọc Huyền 1.01s -24dB | ô
-19/4019 Ngọc Huyền 2.00s -24dB | ơ
-20/4019 Ngọc Huyền 1.31s -26dB | pờ
-21/4019 Ngọc Huyền 1.95s -24dB | quờ
-22/4019 Ngọc Huyền 1.07s -24dB | rờ
+1/4019 Ngọc Huyền 1.02s -25dB | a
+2/4019 Ngọc Huyền 1.01s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | á
+3/4019 Ngọc Huyền 1.79s -24dB (lần 4) | ớ
+4/4019 Ngọc Huyền 1.32s -25dB | bờ
+5/4019 Ngọc Huyền 1.33s -26dB | cờ
+6/4019 Ngọc Huyền 1.49s -25dB | dờ
+7/4019 Ngọc Huyền 1.07s -24dB (lần 2) | đờ
+8/4019 Ngọc Huyền 2.07s -22dB | e
+9/4019 Ngọc Huyền 0.99s -20dB | ê
+10/4019 Ngọc Huyền 1.11s -25dB | gờ
+11/4019 Ngọc Huyền 1.37s -25dB | hờ
+12/4019 Ngọc Huyền 1.05s -24dB | i
+13/4019 Ngọc Huyền 1.27s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | ca
+14/4019 Ngọc Huyền 1.39s -25dB | lờ
+15/4019 Ngọc Huyền 1.29s -25dB | mờ
+16/4019 Ngọc Huyền 1.32s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | nờ
+17/4019 Ngọc Huyền 1.37s -24dB | o
+18/4019 Ngọc Huyền 0.97s -22dB | ô
+19/4019 Ngọc Huyền 1.97s -23dB | ơ
+20/4019 Ngọc Huyền 1.26s -25dB | pờ
+21/4019 Ngọc Huyền 1.88s -24dB | quờ
+22/4019 Ngọc Huyền 1.05s -25dB | rờ
 23/4019 Ngọc Huyền 1.42s -25dB | sờ
-24/4019 Ngọc Huyền 1.30s -26dB | tờ
-25/4019 Ngọc Huyền 0.96s -19dB | u
-26/4019 Ngọc Huyền 1.08s -24dB | ư
-27/4019 Ngọc Huyền 1.35s -25dB | vờ
-28/4019 Ngọc Huyền 1.36s -25dB | xờ
-29/4019 Ngọc Huyền 1.24s -25dB | chờ
-30/4019 Ngọc Huyền 1.43s -25dB | giờ
-31/4019 Ngọc Huyền 1.39s -25dB (lần 3) | khờ
-32/4019 Ngọc Huyền 1.63s -24dB | ngờ
-33/4019 Ngọc Huyền 1.05s -25dB | nhờ
-34/4019 Ngọc Huyền 1.35s -25dB | phờ
-35/4019 Ngọc Huyền 2.29s -24dB | quờ
-36/4019 Ngọc Huyền 1.25s -25dB | thờ
-37/4019 Ngọc Huyền 1.24s -25dB | trờ
-38/4019 Ngọc Huyền 1.52s -24dB | trâu
-39/4019 Ngọc Huyền 1.31s -26dB | nhà
+24/4019 Ngọc Huyền 1.29s -25dB | tờ
+25/4019 Ngọc Huyền 0.97s -20dB | u
+26/4019 Ngọc Huyền 1.12s -25dB | ư
+27/4019 Ngọc Huyền 1.20s -25dB | vờ
+28/4019 Ngọc Huyền 1.49s -25dB | xờ
+29/4019 Ngọc Huyền 1.29s -25dB | chờ
+30/4019 Ngọc Huyền 1.49s -25dB | giờ
+31/4019 Ngọc Huyền 1.36s -25dB | khờ
+32/4019 Ngọc Huyền 1.63s -25dB (lần 3) | ngờ
+33/4019 Ngọc Huyền 1.04s -25dB | nhờ
+34/4019 Ngọc Huyền 1.35s -26dB | phờ
+35/4019 Ngọc Huyền 2.00s -24dB | quờ
+36/4019 Ngọc Huyền 1.22s -25dB | thờ
+37/4019 Ngọc Huyền 1.33s -25dB | trờ
+38/4019 Ngọc Huyền 1.47s -24dB | trâu
+39/4019 Ngọc Huyền 1.22s -26dB | nhà
 40/4019 Ngọc Huyền 1.98s -24dB | cặp
-41/4019 Ngọc Huyền 1.24s -26dB ⚠ thanh chưa chắc – cần người nghe | cá
-42/4019 Ngọc Huyền 1.31s -26dB | gà
-43/4019 Ngọc Huyền 1.29s -25dB | lá
-44/4019 Ngọc Huyền 1.04s -25dB (lần 2) | xe
-45/4019 Ngọc Huyền 1.34s -24dB | vở
-46/4019 Ngọc Huyền 1.68s -24dB ⚠ thanh chưa chắc – cần người nghe | mũ
-47/4019 Ngọc Huyền 1.38s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | nón
-48/4019 Ngọc Huyền 1.00s -24dB | ô
-49/4019 Ngọc Huyền 1.40s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | sen
-50/4019 Ngọc Huyền 1.17s -25dB (lần 4) | tô
-51/4019 Ngọc Huyền 1.25s -25dB (lần 2) | tôm
-52/4019 Ngọc Huyền 1.30s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | ốc
-53/4019 Ngọc Huyền 1.69s -24dB | mắt
-54/4019 Ngọc Huyền 1.54s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | cốc
-55/4019 Ngọc Huyền 1.06s -24dB ⚠ thanh chưa chắc – cần người nghe | ấm
-56/4019 Ngọc Huyền 1.13s -25dB (lần 3) | em
-57/4019 Ngọc Huyền 1.33s -25dB | la
-58/4019 Ngọc Huyền 1.60s -25dB | là
-59/4019 Ngọc Huyền 1.70s -24dB (lần 2) | lạ
-60/4019 Ngọc Huyền 1.75s -24dB (lần 3) | lả
-61/4019 Ngọc Huyền 1.65s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | lã
-62/4019 Ngọc Huyền 1.31s -25dB | ma
-63/4019 Ngọc Huyền 1.62s -24dB | mà
-64/4019 Ngọc Huyền 1.31s -25dB | má
-65/4019 Ngọc Huyền 1.65s -24dB (lần 2) | mạ
-66/4019 Ngọc Huyền 1.67s -25dB (lần 2) | mả
-67/4019 Ngọc Huyền 1.55s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | mã
-68/4019 Ngọc Huyền 0.96s -21dB ⚠ thanh chưa chắc – cần người nghe | chó
-69/4019 Ngọc Huyền 0.96s -20dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | ghế
-70/4019 Ngọc Huyền 1.04s -25dB | gió
-71/4019 Ngọc Huyền 1.42s -25dB | giỏ
-72/4019 Ngọc Huyền 1.37s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | khế
-73/4019 Ngọc Huyền 1.24s -25dB | ngô
-74/4019 Ngọc Huyền 1.81s -25dB | nghệ
-75/4019 Ngọc Huyền 1.35s -25dB | phở
-76/4019 Ngọc Huyền 1.97s -25dB | quả
-77/4019 Ngọc Huyền 1.28s -25dB | thỏ
-78/4019 Ngọc Huyền 2.15s -23dB (lần 2) | trống
-79/4019 Ngọc Huyền 0.96s -22dB | tre
-80/4019 Ngọc Huyền 1.22s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | gỗ
-81/4019 Ngọc Huyền 1.18s -26dB ⚠ thanh chưa chắc – cần người nghe | ghẹ
-82/4019 Ngọc Huyền 1.64s -24dB | ngủ
-83/4019 Ngọc Huyền 1.14s -25dB (lần 2) | nghé
-84/4019 Ngọc Huyền 1.42s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | chữ
-85/4019 Ngọc Huyền 1.85s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | sách
-86/4019 Ngọc Huyền 1.62s -25dB ⚠ thanh chưa chắc – cần người nghe | quốc
-87/4019 Ngọc Huyền 1.75s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | ngữ
-88/4019 Ngọc Huyền 1.71s -24dB ⚠ thanh chưa chắc – cần người nghe | nước
-89/4019 Ngọc Huyền 1.26s -25dB | ta
-90/4019 Ngọc Huyền 1.32s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | con
-91/4019 Ngọc Huyền 1.57s -25dB ⚠ thanh chưa chắc – cần người nghe | cái
-92/4019 Ngọc Huyền 1.88s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | đều
-93/4019 Ngọc Huyền 1.97s -25dB | phải
-94/4019 Ngọc Huyền 1.67s -25dB | học
-95/4019 Ngọc Huyền 2.02s -24dB | miệng
-96/4019 Ngọc Huyền 1.54s -25dB | thì
-97/4019 Ngọc Huyền 1.46s -25dB | đọc
-98/4019 Ngọc Huyền 1.57s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | tai
-99/4019 Ngọc Huyền 1.18s -24dB (lần 2) | nghe
-100/4019 Ngọc Huyền 0.90s -21dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | chớ
-101/4019 Ngọc Huyền 1.10s -25dB | nhè
-102/4019 Ngọc Huyền 1.89s -24dB | láu
-103/4019 Ngọc Huyền 1.75s -24dB | táu
-104/4019 Ngọc Huyền 1.32s -26dB | lên
-105/4019 Ngọc Huyền 2.01s -24dB (lần 2) | sáu
-106/4019 Ngọc Huyền 1.27s -25dB (lần 2) | đang
-107/4019 Ngọc Huyền 1.32s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | vỡ
-108/4019 Ngọc Huyền 1.74s -25dB | lòng
-109/4019 Ngọc Huyền 1.02s -24dB | cho
-110/4019 Ngọc Huyền 1.20s -25dB | thông
-111/4019 Ngọc Huyền 1.25s -25dB | thầy
-112/4019 Ngọc Huyền 1.84s -25dB | khỏi
-113/4019 Ngọc Huyền 1.83s -24dB (lần 2) | mắng
-114/4019 Ngọc Huyền 1.28s -25dB | bi
-115/4019 Ngọc Huyền 1.26s -25dB ⚠ thanh chưa chắc – cần người nghe | bố
-116/4019 Ngọc Huyền 1.27s -26dB | cỏ
-117/4019 Ngọc Huyền 1.32s -26dB | ba
-118/4019 Ngọc Huyền 1.30s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | bá
-119/4019 Ngọc Huyền 1.55s -24dB | bà
-120/4019 Ngọc Huyền 1.66s -25dB | bả
-121/4019 Ngọc Huyền 1.59s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | bã
-122/4019 Ngọc Huyền 1.65s -24dB | bạ
-123/4019 Ngọc Huyền 1.26s -26dB | bê
-124/4019 Ngọc Huyền 1.24s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | bế
-125/4019 Ngọc Huyền 1.54s -24dB | bề
-126/4019 Ngọc Huyền 1.47s -25dB | bể
-127/4019 Ngọc Huyền 1.53s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | bễ
-128/4019 Ngọc Huyền 1.55s -24dB | bệ
-129/4019 Ngọc Huyền 1.24s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | bí
-130/4019 Ngọc Huyền 1.60s -24dB | bì
-131/4019 Ngọc Huyền 1.67s -25dB | bỉ
-132/4019 Ngọc Huyền 1.52s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | bĩ
-133/4019 Ngọc Huyền 1.63s -24dB | bị
-134/4019 Ngọc Huyền 1.23s -25dB | bô
-135/4019 Ngọc Huyền 1.55s -25dB (lần 2) | bồ
-136/4019 Ngọc Huyền 1.58s -24dB | bổ
-137/4019 Ngọc Huyền 1.47s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | bỗ
-138/4019 Ngọc Huyền 1.68s -24dB (lần 2) | bộ
-139/4019 Ngọc Huyền 1.25s -26dB | bu
-140/4019 Ngọc Huyền 1.26s -25dB ⚠ thanh chưa chắc – cần người nghe | bú
-141/4019 Ngọc Huyền 1.57s -25dB | bù
-142/4019 Ngọc Huyền 1.56s -24dB | bủ
-143/4019 Ngọc Huyền 1.53s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | bũ
-144/4019 Ngọc Huyền 1.61s -25dB | bụ
-145/4019 Ngọc Huyền 1.23s -27dB (lần 2) | ca
-146/4019 Ngọc Huyền 1.50s -25dB | cà
-147/4019 Ngọc Huyền 1.53s -25dB | cả
-148/4019 Ngọc Huyền 1.51s -25dB ⚠ thanh chưa chắc – cần người nghe | cã
-149/4019 Ngọc Huyền 1.58s -25dB | cạ
-150/4019 Ngọc Huyền 1.03s -24dB | co
-151/4019 Ngọc Huyền 1.04s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | có
-152/4019 Ngọc Huyền 1.24s -25dB | cò
-153/4019 Ngọc Huyền 1.28s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | cõ
-154/4019 Ngọc Huyền 1.38s -25dB (lần 4) | cọ
-155/4019 Ngọc Huyền 1.02s -25dB | cơ
-156/4019 Ngọc Huyền 1.01s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | cớ
-157/4019 Ngọc Huyền 1.29s -26dB | cờ
-158/4019 Ngọc Huyền 1.35s -25dB | cở
-159/4019 Ngọc Huyền 1.20s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | cỡ
-160/4019 Ngọc Huyền 1.43s -25dB | cợ
-161/4019 Ngọc Huyền 1.22s -25dB (lần 2) | cô
-162/4019 Ngọc Huyền 1.22s -25dB ⚠ thanh chưa chắc – cần người nghe | cố
-163/4019 Ngọc Huyền 1.50s -24dB | cồ
-164/4019 Ngọc Huyền 1.53s -25dB | cổ
-165/4019 Ngọc Huyền 1.47s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | cỗ
-166/4019 Ngọc Huyền 1.63s -25dB | cộ
-167/4019 Ngọc Huyền 1.26s -26dB | cu
-168/4019 Ngọc Huyền 1.22s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | cú
-169/4019 Ngọc Huyền 1.50s -26dB | cù
-170/4019 Ngọc Huyền 1.55s -25dB | củ
-171/4019 Ngọc Huyền 1.50s -25dB (lần 3) | cũ
-172/4019 Ngọc Huyền 1.66s -25dB | cụ
-173/4019 Ngọc Huyền 1.12s -24dB ⚠ thanh chưa chắc – cần người nghe | bé
-174/4019 Ngọc Huyền 1.33s -26dB | bò
-175/4019 Ngọc Huyền 1.13s -24dB ⚠ thanh chưa chắc – cần người nghe | bó
-176/4019 Ngọc Huyền 1.45s -26dB (lần 4) | da
-177/4019 Ngọc Huyền 1.61s -24dB | dì
-178/4019 Ngọc Huyền 1.33s -26dB | đủ
-179/4019 Ngọc Huyền 1.16s -24dB | đỏ
-180/4019 Ngọc Huyền 1.52s -25dB (lần 3) | dê
-181/4019 Ngọc Huyền 1.47s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | dá
-182/4019 Ngọc Huyền 1.79s -25dB | dà
-183/4019 Ngọc Huyền 1.93s -25dB | dả
-184/4019 Ngọc Huyền 1.77s -25dB (lần 4) | dã
-185/4019 Ngọc Huyền 1.79s -25dB | dạ
-186/4019 Ngọc Huyền 1.02s -24dB (lần 3) | do
-187/4019 Ngọc Huyền 1.05s -25dB | dó
-188/4019 Ngọc Huyền 1.54s -25dB | dò
-189/4019 Ngọc Huyền 1.48s -25dB | dỏ
-190/4019 Ngọc Huyền 1.43s -25dB (lần 2) | dõ
-191/4019 Ngọc Huyền 1.48s -25dB | dọ
-192/4019 Ngọc Huyền 1.04s -25dB | de
-193/4019 Ngọc Huyền 1.11s -25dB | dé
-194/4019 Ngọc Huyền 1.46s -25dB | dè
-195/4019 Ngọc Huyền 1.41s -25dB | dẻ
-196/4019 Ngọc Huyền 1.43s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | dẽ
-197/4019 Ngọc Huyền 1.47s -25dB | dẹ
-198/4019 Ngọc Huyền 1.36s -25dB | di
-199/4019 Ngọc Huyền 1.39s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | dí
-200/4019 Ngọc Huyền 1.70s -24dB | dỉ
-201/4019 Ngọc Huyền 1.71s -25dB | dĩ
-202/4019 Ngọc Huyền 1.89s -25dB | dị
-203/4019 Ngọc Huyền 1.43s -25dB (lần 2) | du
-204/4019 Ngọc Huyền 1.44s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | dú
-205/4019 Ngọc Huyền 1.72s -25dB | dù
-206/4019 Ngọc Huyền 1.67s -25dB | dủ
-207/4019 Ngọc Huyền 1.86s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | dũ
-208/4019 Ngọc Huyền 1.79s -24dB | dụ
-209/4019 Ngọc Huyền 0.95s -23dB | đa
-210/4019 Ngọc Huyền 1.02s -27dB ⚠ thanh chưa chắc – cần người nghe | đá
-211/4019 Ngọc Huyền 1.34s -25dB | đà
-212/4019 Ngọc Huyền 1.28s -26dB | đả
-213/4019 Ngọc Huyền 1.29s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | đã
-214/4019 Ngọc Huyền 1.42s -25dB | đạ
-215/4019 Ngọc Huyền 0.99s -22dB | đô
-216/4019 Ngọc Huyền 0.93s -20dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | đố
-217/4019 Ngọc Huyền 1.23s -24dB | đồ
-218/4019 Ngọc Huyền 1.30s -25dB | đổ
-219/4019 Ngọc Huyền 1.22s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | đỗ
-220/4019 Ngọc Huyền 1.35s -25dB (lần 2) | độ
-221/4019 Ngọc Huyền 1.92s -23dB (lần 2) | đê
-222/4019 Ngọc Huyền 0.96s -20dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | đế
-223/4019 Ngọc Huyền 1.32s -25dB | đề
-224/4019 Ngọc Huyền 1.31s -26dB | để
-225/4019 Ngọc Huyền 1.21s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | đễ
-226/4019 Ngọc Huyền 1.44s -25dB | đệ
-227/4019 Ngọc Huyền 0.96s -21dB | đi
-228/4019 Ngọc Huyền 0.97s -23dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | đí
-229/4019 Ngọc Huyền 1.26s -25dB | đì
-230/4019 Ngọc Huyền 1.31s -25dB | đỉ
-231/4019 Ngọc Huyền 1.31s -25dB ⚠ thanh chưa chắc – cần người nghe | đĩ
-232/4019 Ngọc Huyền 1.41s -25dB | đị
-233/4019 Ngọc Huyền 1.05s -23dB | đu
-234/4019 Ngọc Huyền 1.04s -23dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | đú
+41/4019 Ngọc Huyền 1.25s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | cá
+42/4019 Ngọc Huyền 1.35s -25dB | gà
+43/4019 Ngọc Huyền 1.59s -26dB (lần 2) | lá
+44/4019 Ngọc Huyền 1.07s -25dB | xe
+45/4019 Ngọc Huyền 1.32s -25dB | vở
+46/4019 Ngọc Huyền 1.63s -24dB ⚠ thanh chưa chắc – cần người nghe | mũ
+47/4019 Ngọc Huyền 1.35s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | nón
+48/4019 Ngọc Huyền 0.99s -21dB (lần 2) | ô
+49/4019 Ngọc Huyền 1.35s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | sen
+50/4019 Ngọc Huyền 1.27s -26dB | tô
+51/4019 Ngọc Huyền 1.20s -25dB (lần 4) | tôm
+52/4019 Ngọc Huyền 1.30s -25dB ⚠ thanh chưa chắc – cần người nghe | ốc
+53/4019 Ngọc Huyền 1.55s -24dB ⚠ thanh chưa chắc – cần người nghe | mắt
+54/4019 Ngọc Huyền 1.51s -25dB ⚠ thanh chưa chắc – cần người nghe | cốc
+55/4019 Ngọc Huyền 1.07s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | ấm
+56/4019 Ngọc Huyền 1.12s -24dB (lần 3) | em
+57/4019 Ngọc Huyền 1.35s -25dB | la
+58/4019 Ngọc Huyền 1.62s -24dB | là
+59/4019 Ngọc Huyền 1.71s -25dB (lần 2) | lạ
+60/4019 Ngọc Huyền 1.65s -24dB | lả
+61/4019 Ngọc Huyền 1.69s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | lã
+62/4019 Ngọc Huyền 1.28s -26dB | ma
+63/4019 Ngọc Huyền 1.62s -24dB (lần 3) | mà
+64/4019 Ngọc Huyền 1.29s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | má
+65/4019 Ngọc Huyền 1.77s -25dB | mạ
+66/4019 Ngọc Huyền 1.71s -24dB | mả
+67/4019 Ngọc Huyền 1.53s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | mã
+68/4019 Ngọc Huyền 1.02s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | chó
+69/4019 Ngọc Huyền 1.02s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | ghế
+70/4019 Ngọc Huyền 1.05s -25dB | gió
+71/4019 Ngọc Huyền 1.56s -25dB | giỏ
+72/4019 Ngọc Huyền 1.33s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | khế
+73/4019 Ngọc Huyền 1.40s -25dB | ngô
+74/4019 Ngọc Huyền 2.07s -24dB | nghệ
+75/4019 Ngọc Huyền 1.34s -25dB | phở
+76/4019 Ngọc Huyền 2.29s -24dB (lần 2) | quả
+77/4019 Ngọc Huyền 1.35s -25dB | thỏ
+78/4019 Ngọc Huyền 1.67s -23dB (lần 3) | trống
+79/4019 Ngọc Huyền 0.95s -22dB | tre
+80/4019 Ngọc Huyền 1.31s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | gỗ
+81/4019 Ngọc Huyền 1.17s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | ghẹ
+82/4019 Ngọc Huyền 1.60s -24dB | ngủ
+83/4019 Ngọc Huyền 1.17s -25dB (lần 3) | nghé
+84/4019 Ngọc Huyền 1.45s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | chữ
+85/4019 Ngọc Huyền 1.66s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | sách
+86/4019 Ngọc Huyền 1.50s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | quốc
+87/4019 Ngọc Huyền 1.63s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | ngữ
+88/4019 Ngọc Huyền 1.72s -25dB (lần 2) | nước
+89/4019 Ngọc Huyền 1.21s -26dB (lần 2) | ta
+90/4019 Ngọc Huyền 1.36s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | con
+91/4019 Ngọc Huyền 1.63s -25dB ⚠ thanh chưa chắc – cần người nghe | cái
+92/4019 Ngọc Huyền 1.81s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | đều
+93/4019 Ngọc Huyền 2.03s -24dB | phải
+94/4019 Ngọc Huyền 1.65s -25dB | học
+95/4019 Ngọc Huyền 1.92s -24dB | miệng
+96/4019 Ngọc Huyền 1.47s -24dB | thì
+97/4019 Ngọc Huyền 1.46s -26dB | đọc
+98/4019 Ngọc Huyền 1.64s -24dB (lần 4) | tai
+99/4019 Ngọc Huyền 1.75s -25dB (lần 2) | nghe
+100/4019 Ngọc Huyền 1.05s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | chớ
+101/4019 Ngọc Huyền 0.96s -22dB (lần 2) | nhè
+102/4019 Ngọc Huyền 1.86s -24dB | láu
+103/4019 Ngọc Huyền 1.74s -25dB | táu
+104/4019 Ngọc Huyền 1.42s -25dB | lên
+105/4019 Ngọc Huyền 1.96s -24dB (lần 2) | sáu
+106/4019 Ngọc Huyền 1.35s -25dB | đang
+107/4019 Ngọc Huyền 1.30s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | vỡ
+108/4019 Ngọc Huyền 1.83s -24dB | lòng
+109/4019 Ngọc Huyền 0.91s -24dB (lần 3) | cho
+110/4019 Ngọc Huyền 1.19s -25dB | thông
+111/4019 Ngọc Huyền 1.22s -24dB | thầy
+112/4019 Ngọc Huyền 1.59s -25dB | khỏi
+113/4019 Ngọc Huyền 1.69s -25dB (lần 2) | mắng
+114/4019 Ngọc Huyền 1.40s -25dB | bi
+115/4019 Ngọc Huyền 1.19s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | bố
+116/4019 Ngọc Huyền 1.29s -25dB | cỏ
+117/4019 Ngọc Huyền 1.30s -25dB (lần 2) | ba
+118/4019 Ngọc Huyền 1.28s -25dB ⚠ thanh chưa chắc – cần người nghe | bá
+119/4019 Ngọc Huyền 1.69s -24dB | bà
+120/4019 Ngọc Huyền 1.68s -24dB | bả
+121/4019 Ngọc Huyền 1.57s -25dB ⚠ thanh chưa chắc – cần người nghe | bã
+122/4019 Ngọc Huyền 1.78s -25dB | bạ
+123/4019 Ngọc Huyền 1.27s -25dB | bê
+124/4019 Ngọc Huyền 1.23s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | bế
+125/4019 Ngọc Huyền 1.58s -24dB | bề
+126/4019 Ngọc Huyền 1.43s -25dB (lần 2) | bể
+127/4019 Ngọc Huyền 1.39s -25dB ⚠ thanh chưa chắc – cần người nghe | bễ
+128/4019 Ngọc Huyền 1.64s -24dB | bệ
+129/4019 Ngọc Huyền 1.34s -25dB ⚠ thanh chưa chắc – cần người nghe | bí
+130/4019 Ngọc Huyền 1.50s -24dB (lần 2) | bì
+131/4019 Ngọc Huyền 1.63s -24dB (lần 2) | bỉ
+132/4019 Ngọc Huyền 1.54s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | bĩ
+133/4019 Ngọc Huyền 1.72s -24dB | bị
+134/4019 Ngọc Huyền 1.18s -25dB (lần 2) | bô
+135/4019 Ngọc Huyền 1.51s -24dB | bồ
+136/4019 Ngọc Huyền 1.52s -24dB (lần 2) | bổ
+137/4019 Ngọc Huyền 1.52s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | bỗ
+138/4019 Ngọc Huyền 1.64s -24dB | bộ
+139/4019 Ngọc Huyền 1.24s -26dB | bu
+140/4019 Ngọc Huyền 1.26s -26dB | bú
+141/4019 Ngọc Huyền 1.49s -24dB | bù
+142/4019 Ngọc Huyền 1.58s -24dB | bủ
+143/4019 Ngọc Huyền 1.52s -24dB ⚠ thanh chưa chắc – cần người nghe | bũ
+144/4019 Ngọc Huyền 1.67s -24dB (lần 2) | bụ
+145/4019 Ngọc Huyền 1.23s -26dB (lần 3) | ca
+146/4019 Ngọc Huyền 1.46s -26dB | cà
+147/4019 Ngọc Huyền 1.60s -25dB | cả
+148/4019 Ngọc Huyền 1.39s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | cã
+149/4019 Ngọc Huyền 1.70s -25dB | cạ
+150/4019 Ngọc Huyền 1.03s -25dB (lần 2) | co
+151/4019 Ngọc Huyền 0.94s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | có
+152/4019 Ngọc Huyền 1.29s -26dB | cò
+153/4019 Ngọc Huyền 1.31s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | cõ
+154/4019 Ngọc Huyền 1.42s -25dB | cọ
+155/4019 Ngọc Huyền 0.87s -24dB | cơ
+156/4019 Ngọc Huyền 0.93s -23dB ⚠ thanh chưa chắc – cần người nghe | cớ
+157/4019 Ngọc Huyền 1.32s -25dB | cờ
+158/4019 Ngọc Huyền 1.32s -25dB | cở
+159/4019 Ngọc Huyền 1.25s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | cỡ
+160/4019 Ngọc Huyền 1.35s -25dB | cợ
+161/4019 Ngọc Huyền 1.19s -25dB (lần 2) | cô
+162/4019 Ngọc Huyền 1.24s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | cố
+163/4019 Ngọc Huyền 1.48s -25dB | cồ
+164/4019 Ngọc Huyền 1.47s -25dB | cổ
+165/4019 Ngọc Huyền 1.42s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | cỗ
+166/4019 Ngọc Huyền 1.65s -25dB | cộ
+167/4019 Ngọc Huyền 1.19s -25dB | cu
+168/4019 Ngọc Huyền 1.23s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | cú
+169/4019 Ngọc Huyền 1.49s -26dB | cù
+170/4019 Ngọc Huyền 1.59s -25dB | củ
+171/4019 Ngọc Huyền 1.47s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | cũ
+172/4019 Ngọc Huyền 1.62s -25dB | cụ
+173/4019 Ngọc Huyền 1.37s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | bé
+174/4019 Ngọc Huyền 1.31s -25dB | bò
+175/4019 Ngọc Huyền 1.07s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | bó
+176/4019 Ngọc Huyền 1.35s -25dB | da
+177/4019 Ngọc Huyền 1.69s -24dB | dì
+178/4019 Ngọc Huyền 1.31s -25dB | đủ
+179/4019 Ngọc Huyền 1.06s -24dB | đỏ
+180/4019 Ngọc Huyền 1.48s -26dB | dê
+181/4019 Ngọc Huyền 1.40s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | dá
+182/4019 Ngọc Huyền 1.81s -25dB | dà
+183/4019 Ngọc Huyền 2.06s -25dB | dả
+184/4019 Ngọc Huyền 1.76s -27dB (lần 3) | dã
+185/4019 Ngọc Huyền 1.86s -24dB | dạ
+186/4019 Ngọc Huyền 1.09s -25dB | do
+187/4019 Ngọc Huyền 0.95s -23dB (lần 2) | dó
+188/4019 Ngọc Huyền 1.44s -25dB | dò
+189/4019 Ngọc Huyền 1.43s -25dB | dỏ
+190/4019 Ngọc Huyền 1.45s -26dB (lần 3) | dõ
+191/4019 Ngọc Huyền 1.48s -25dB (lần 2) | dọ
+192/4019 Ngọc Huyền 1.04s -25dB (lần 3) | de
+193/4019 Ngọc Huyền 1.04s -25dB | dé
+194/4019 Ngọc Huyền 1.39s -25dB | dè
+195/4019 Ngọc Huyền 1.55s -25dB | dẻ
+196/4019 Ngọc Huyền 1.45s -26dB (lần 3) | dẽ
+197/4019 Ngọc Huyền 1.45s -25dB | dẹ
+198/4019 Ngọc Huyền 1.46s -26dB | di
+199/4019 Ngọc Huyền 1.49s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | dí
+200/4019 Ngọc Huyền 1.78s -25dB | dỉ
+201/4019 Ngọc Huyền 1.74s -24dB (lần 2) | dĩ
+202/4019 Ngọc Huyền 1.86s -24dB | dị
+203/4019 Ngọc Huyền 1.53s -24dB (lần 3) | du
+204/4019 Ngọc Huyền 1.56s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | dú
+205/4019 Ngọc Huyền 1.60s -25dB | dù
+206/4019 Ngọc Huyền 1.71s -24dB | dủ
+207/4019 Ngọc Huyền 1.68s -24dB (lần 4) | dũ
+208/4019 Ngọc Huyền 1.77s -24dB | dụ
+209/4019 Ngọc Huyền 0.92s -24dB (lần 2) | đa
+210/4019 Ngọc Huyền 0.96s -21dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | đá
+211/4019 Ngọc Huyền 1.31s -26dB | đà
+212/4019 Ngọc Huyền 1.31s -26dB | đả
+213/4019 Ngọc Huyền 1.31s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | đã
+214/4019 Ngọc Huyền 1.43s -25dB | đạ
+215/4019 Ngọc Huyền 0.98s -21dB | đô
+216/4019 Ngọc Huyền 1.00s -24dB ⚠ thanh chưa chắc – cần người nghe | đố
+217/4019 Ngọc Huyền 1.31s -26dB | đồ
+218/4019 Ngọc Huyền 1.28s -25dB | đổ
+219/4019 Ngọc Huyền 1.21s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | đỗ
+220/4019 Ngọc Huyền 1.36s -24dB (lần 2) | độ
+221/4019 Ngọc Huyền 1.15s -24dB | đê
+222/4019 Ngọc Huyền 0.99s -22dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | đế
+223/4019 Ngọc Huyền 1.23s -26dB (lần 2) | đề
+224/4019 Ngọc Huyền 1.32s -26dB | để
+225/4019 Ngọc Huyền 1.29s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | đễ
+226/4019 Ngọc Huyền 1.35s -25dB (lần 2) | đệ
+227/4019 Ngọc Huyền 1.02s -24dB (lần 2) | đi
+228/4019 Ngọc Huyền 0.96s -20dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | đí
+229/4019 Ngọc Huyền 1.28s -25dB | đì
+230/4019 Ngọc Huyền 1.29s -25dB | đỉ
+231/4019 Ngọc Huyền 1.22s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | đĩ
+232/4019 Ngọc Huyền 1.29s -25dB (lần 2) | đị
+233/4019 Ngọc Huyền 1.00s -24dB | đu
+234/4019 Ngọc Huyền 0.97s -19dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | đú
 235/4019 Ngọc Huyền 1.29s -25dB | đù
-236/4019 Ngọc Huyền 1.29s -25dB ⚠ thanh chưa chắc – cần người nghe | đũ
-237/4019 Ngọc Huyền 1.42s -24dB | đụ
-238/4019 Ngọc Huyền 1.11s -25dB | đò
-239/4019 Ngọc Huyền 1.44s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | dế
-240/4019 Ngọc Huyền 1.18s -24dB (lần 2) | ở
-241/4019 Ngọc Huyền 1.32s -25dB | bờ
-242/4019 Ngọc Huyền 1.74s -25dB (lần 3) | dỗ
-243/4019 Ngọc Huyền 2.04s -23dB | đo
-244/4019 Ngọc Huyền 1.60s -24dB | e
-245/4019 Ngọc Huyền 1.49s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | kĩ
-246/4019 Ngọc Huyền 1.63s -25dB | kệ
-247/4019 Ngọc Huyền 1.59s -25dB | hồ
-248/4019 Ngọc Huyền 1.68s -25dB | hổ
-249/4019 Ngọc Huyền 1.01s -25dB | ke
-250/4019 Ngọc Huyền 1.03s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | ké
-251/4019 Ngọc Huyền 1.26s -25dB (lần 2) | kè
-252/4019 Ngọc Huyền 1.27s -25dB | kẻ
-253/4019 Ngọc Huyền 1.29s -26dB ⚠ thanh chưa chắc – cần người nghe | kẽ
-254/4019 Ngọc Huyền 1.47s -26dB (lần 2) | kẹ
-255/4019 Ngọc Huyền 1.25s -26dB (lần 3) | kê
-256/4019 Ngọc Huyền 1.26s -26dB ⚠ thanh chưa chắc – cần người nghe | kế
-257/4019 Ngọc Huyền 1.66s -25dB | kề
-258/4019 Ngọc Huyền 1.60s -25dB | kể
-259/4019 Ngọc Huyền 1.57s -25dB ⚠ thanh chưa chắc – cần người nghe | kễ
-260/4019 Ngọc Huyền 1.28s -26dB | ki
-261/4019 Ngọc Huyền 1.24s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | kí
-262/4019 Ngọc Huyền 1.54s -25dB | kì
-263/4019 Ngọc Huyền 1.57s -25dB | kỉ
-264/4019 Ngọc Huyền 1.66s -25dB | kị
-265/4019 Ngọc Huyền 1.27s -26dB | ky
-266/4019 Ngọc Huyền 1.24s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | ký
-267/4019 Ngọc Huyền 1.52s -25dB | kỳ
-268/4019 Ngọc Huyền 1.58s -25dB | kỷ
-269/4019 Ngọc Huyền 1.49s -25dB (lần 4) | kỹ
-270/4019 Ngọc Huyền 1.67s -25dB | kỵ
-271/4019 Ngọc Huyền 1.35s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | ha
-272/4019 Ngọc Huyền 1.30s -26dB ⚠ thanh chưa chắc – cần người nghe | há
-273/4019 Ngọc Huyền 1.64s -25dB | hà
-274/4019 Ngọc Huyền 1.65s -25dB | hả
-275/4019 Ngọc Huyền 1.79s -25dB ⚠ thanh chưa chắc – cần người nghe | hã
-276/4019 Ngọc Huyền 1.75s -24dB | hạ
-277/4019 Ngọc Huyền 1.36s -26dB (lần 3) | hô
-278/4019 Ngọc Huyền 1.33s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | hố
-279/4019 Ngọc Huyền 1.62s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | hỗ
-280/4019 Ngọc Huyền 1.70s -25dB | hộ
-281/4019 Ngọc Huyền 1.03s -25dB | he
-282/4019 Ngọc Huyền 0.97s -24dB | hé
-283/4019 Ngọc Huyền 1.30s -26dB | hè
-284/4019 Ngọc Huyền 1.42s -25dB | hẻ
-285/4019 Ngọc Huyền 1.42s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | hẽ
-286/4019 Ngọc Huyền 1.37s -25dB | hẹ
+236/4019 Ngọc Huyền 1.26s -24dB ⚠ thanh chưa chắc – cần người nghe | đũ
+237/4019 Ngọc Huyền 1.37s -24dB (lần 2) | đụ
+238/4019 Ngọc Huyền 1.06s -25dB | đò
+239/4019 Ngọc Huyền 1.47s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | dế
+240/4019 Ngọc Huyền 1.07s -24dB (lần 2) | ở
+241/4019 Ngọc Huyền 1.36s -24dB | bờ
+242/4019 Ngọc Huyền 1.68s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | dỗ
+243/4019 Ngọc Huyền 1.96s -22dB | đo
+244/4019 Ngọc Huyền 2.07s -23dB (lần 4) | e
+245/4019 Ngọc Huyền 1.49s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | kĩ
+246/4019 Ngọc Huyền 1.57s -25dB | kệ
+247/4019 Ngọc Huyền 1.62s -25dB | hồ
+248/4019 Ngọc Huyền 1.63s -25dB | hổ
+249/4019 Ngọc Huyền 1.04s -24dB | ke
+250/4019 Ngọc Huyền 1.06s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | ké
+251/4019 Ngọc Huyền 1.25s -26dB | kè
+252/4019 Ngọc Huyền 1.34s -25dB | kẻ
+253/4019 Ngọc Huyền 1.23s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | kẽ
+254/4019 Ngọc Huyền 1.42s -25dB (lần 2) | kẹ
+255/4019 Ngọc Huyền 1.28s -26dB | kê
+256/4019 Ngọc Huyền 1.23s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | kế
+257/4019 Ngọc Huyền 1.49s -25dB | kề
+258/4019 Ngọc Huyền 1.48s -25dB | kể
+259/4019 Ngọc Huyền 1.49s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | kễ
+260/4019 Ngọc Huyền 1.23s -25dB | ki
+261/4019 Ngọc Huyền 1.27s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | kí
+262/4019 Ngọc Huyền 1.50s -25dB | kì
+263/4019 Ngọc Huyền 1.59s -25dB | kỉ
+264/4019 Ngọc Huyền 1.62s -25dB | kị
+265/4019 Ngọc Huyền 1.24s -25dB (lần 3) | ky
+266/4019 Ngọc Huyền 1.24s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | ký
+267/4019 Ngọc Huyền 1.57s -25dB | kỳ
+268/4019 Ngọc Huyền 1.59s -25dB | kỷ
+269/4019 Ngọc Huyền 1.54s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | kỹ
+270/4019 Ngọc Huyền 1.63s -25dB | kỵ
+271/4019 Ngọc Huyền 1.36s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | ha
+272/4019 Ngọc Huyền 1.36s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | há
+273/4019 Ngọc Huyền 1.69s -25dB | hà
+274/4019 Ngọc Huyền 1.71s -25dB | hả
+275/4019 Ngọc Huyền 1.59s -26dB ⚠ thanh chưa chắc – cần người nghe | hã
+276/4019 Ngọc Huyền 1.83s -25dB | hạ
+277/4019 Ngọc Huyền 1.37s -26dB ⚠ thanh chưa chắc – cần người nghe | hô
+278/4019 Ngọc Huyền 1.31s -25dB ⚠ thanh chưa chắc – cần người nghe | hố
+279/4019 Ngọc Huyền 1.63s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | hỗ
+280/4019 Ngọc Huyền 1.77s -25dB | hộ
+281/4019 Ngọc Huyền 0.98s -21dB | he
+282/4019 Ngọc Huyền 0.97s -22dB | hé
+283/4019 Ngọc Huyền 1.41s -26dB | hè
+284/4019 Ngọc Huyền 1.35s -25dB | hẻ
+285/4019 Ngọc Huyền 1.33s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | hẽ
+286/4019 Ngọc Huyền 1.44s -25dB | hẹ
 287/4019 Ngọc Huyền 1.26s -26dB ⚠ thanh chưa chắc – cần người nghe | hi
-288/4019 Ngọc Huyền 1.28s -26dB ⚠ thanh chưa chắc – cần người nghe | hí
-289/4019 Ngọc Huyền 1.57s -26dB (lần 2) | hì
-290/4019 Ngọc Huyền 1.55s -25dB | hỉ
-291/4019 Ngọc Huyền 1.54s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | hĩ
-292/4019 Ngọc Huyền 1.81s -25dB | hị
-293/4019 Ngọc Huyền 1.35s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | hu
-294/4019 Ngọc Huyền 1.30s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | hú
-295/4019 Ngọc Huyền 1.60s -25dB | hù
+288/4019 Ngọc Huyền 1.39s -26dB ⚠ thanh chưa chắc – cần người nghe | hí
+289/4019 Ngọc Huyền 1.58s -26dB (lần 2) | hì
+290/4019 Ngọc Huyền 1.64s -25dB | hỉ
+291/4019 Ngọc Huyền 1.52s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | hĩ
+292/4019 Ngọc Huyền 1.76s -25dB | hị
+293/4019 Ngọc Huyền 1.40s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | hu
+294/4019 Ngọc Huyền 1.32s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | hú
+295/4019 Ngọc Huyền 1.62s -25dB | hù
 296/4019 Ngọc Huyền 1.59s -25dB | hủ
-297/4019 Ngọc Huyền 1.59s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | hũ
-298/4019 Ngọc Huyền 1.71s -25dB | hụ
-299/4019 Ngọc Huyền 0.91s -24dB | ho
-300/4019 Ngọc Huyền 1.70s -24dB | dữ
-301/4019 Ngọc Huyền 1.00s -20dB (lần 3) | ê
-302/4019 Ngọc Huyền 1.49s -25dB (lần 3) | lọ
-303/4019 Ngọc Huyền 1.65s -25dB (lần 2) | mì
-304/4019 Ngọc Huyền 1.45s -25dB (lần 2) | mẹ
-305/4019 Ngọc Huyền 1.32s -25dB | lê
-306/4019 Ngọc Huyền 1.34s -25dB | li
-307/4019 Ngọc Huyền 1.10s -24dB | me
-308/4019 Ngọc Huyền 1.01s -24dB (lần 2) | mơ
-309/4019 Ngọc Huyền 1.29s -25dB | lô
-310/4019 Ngọc Huyền 1.33s -26dB (lần 3) | lố
-311/4019 Ngọc Huyền 1.54s -25dB | lồ
-312/4019 Ngọc Huyền 1.69s -24dB (lần 2) | lổ
-313/4019 Ngọc Huyền 1.64s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | lỗ
-314/4019 Ngọc Huyền 1.71s -24dB | lộ
-315/4019 Ngọc Huyền 1.07s -24dB | lơ
-316/4019 Ngọc Huyền 1.05s -24dB ⚠ thanh chưa chắc – cần người nghe | lớ
-317/4019 Ngọc Huyền 1.37s -25dB (lần 4) | lờ
-318/4019 Ngọc Huyền 1.33s -26dB (lần 2) | lở
-319/4019 Ngọc Huyền 1.35s -25dB ⚠ thanh chưa chắc – cần người nghe | lỡ
-320/4019 Ngọc Huyền 1.45s -25dB | lợ
-321/4019 Ngọc Huyền 1.06s -24dB (lần 4) | le
-322/4019 Ngọc Huyền 1.15s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | lé
-323/4019 Ngọc Huyền 1.36s -25dB (lần 4) | lè
-324/4019 Ngọc Huyền 1.32s -25dB | lẻ
-325/4019 Ngọc Huyền 1.32s -25dB (lần 3) | lẽ
-326/4019 Ngọc Huyền 1.45s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | lẹ
-327/4019 Ngọc Huyền 1.23s -25dB | lu
-328/4019 Ngọc Huyền 1.29s -25dB (lần 3) | lú
-329/4019 Ngọc Huyền 1.63s -24dB (lần 3) | lù
-330/4019 Ngọc Huyền 1.60s -24dB (lần 2) | lủ
-331/4019 Ngọc Huyền 1.58s -25dB ⚠ thanh chưa chắc – cần người nghe | lũ
-332/4019 Ngọc Huyền 1.71s -24dB (lần 2) | lụ
-333/4019 Ngọc Huyền 1.35s -25dB | mê
-334/4019 Ngọc Huyền 1.28s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | mế
-335/4019 Ngọc Huyền 1.59s -24dB | mề
-336/4019 Ngọc Huyền 1.58s -25dB | mể
-337/4019 Ngọc Huyền 1.62s -25dB | mễ
-338/4019 Ngọc Huyền 1.67s -24dB | mệ
-339/4019 Ngọc Huyền 1.02s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | mớ
-340/4019 Ngọc Huyền 1.36s -25dB (lần 2) | mờ
-341/4019 Ngọc Huyền 1.41s -24dB (lần 2) | mở
-342/4019 Ngọc Huyền 1.31s -25dB ⚠ thanh chưa chắc – cần người nghe | mỡ
-343/4019 Ngọc Huyền 1.38s -24dB | mợ
-344/4019 Ngọc Huyền 1.37s -25dB | mi
-345/4019 Ngọc Huyền 1.38s -25dB (lần 4) | mí
-346/4019 Ngọc Huyền 1.59s -25dB (lần 2) | mỉ
-347/4019 Ngọc Huyền 1.59s -24dB ⚠ thanh chưa chắc – cần người nghe | mĩ
-348/4019 Ngọc Huyền 1.63s -25dB (lần 2) | mị
+297/4019 Ngọc Huyền 1.60s -25dB ⚠ thanh chưa chắc – cần người nghe | hũ
+298/4019 Ngọc Huyền 1.73s -25dB | hụ
+299/4019 Ngọc Huyền 1.00s -23dB | ho
+300/4019 Ngọc Huyền 1.77s -25dB (lần 2) | dữ
+301/4019 Ngọc Huyền 0.99s -21dB (lần 2) | ê
+302/4019 Ngọc Huyền 1.50s -25dB | lọ
+303/4019 Ngọc Huyền 1.58s -24dB (lần 3) | mì
+304/4019 Ngọc Huyền 1.46s -24dB ⚠ thanh chưa chắc – cần người nghe | mẹ
+305/4019 Ngọc Huyền 1.36s -24dB | lê
+306/4019 Ngọc Huyền 1.37s -24dB | li
+307/4019 Ngọc Huyền 1.13s -24dB | me
+308/4019 Ngọc Huyền 1.01s -24dB (lần 4) | mơ
+309/4019 Ngọc Huyền 1.29s -26dB | lô
+310/4019 Ngọc Huyền 1.31s -25dB (lần 2) | lố
+311/4019 Ngọc Huyền 1.63s -25dB | lồ
+312/4019 Ngọc Huyền 1.62s -25dB (lần 4) | lổ
+313/4019 Ngọc Huyền 1.63s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | lỗ
+314/4019 Ngọc Huyền 1.75s -24dB | lộ
+315/4019 Ngọc Huyền 1.12s -24dB | lơ
+316/4019 Ngọc Huyền 1.10s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | lớ
+317/4019 Ngọc Huyền 1.39s -25dB ⚠ thanh chưa chắc – cần người nghe | lờ
+318/4019 Ngọc Huyền 1.39s -26dB | lở
+319/4019 Ngọc Huyền 1.34s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | lỡ
+320/4019 Ngọc Huyền 1.44s -25dB | lợ
+321/4019 Ngọc Huyền 1.02s -24dB (lần 2) | le
+322/4019 Ngọc Huyền 1.05s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | lé
+323/4019 Ngọc Huyền 1.35s -25dB ⚠ thanh chưa chắc – cần người nghe | lè
+324/4019 Ngọc Huyền 1.41s -25dB | lẻ
+325/4019 Ngọc Huyền 1.35s -24dB (lần 2) | lẽ
+326/4019 Ngọc Huyền 1.45s -24dB (lần 3) | lẹ
+327/4019 Ngọc Huyền 1.30s -25dB | lu
+328/4019 Ngọc Huyền 1.28s -25dB (lần 3) | lú
+329/4019 Ngọc Huyền 1.62s -24dB | lù
+330/4019 Ngọc Huyền 1.60s -24dB | lủ
+331/4019 Ngọc Huyền 1.61s -25dB (lần 4) | lũ
+332/4019 Ngọc Huyền 1.70s -24dB | lụ
+333/4019 Ngọc Huyền 1.23s -25dB | mê
+334/4019 Ngọc Huyền 1.33s -25dB (lần 3) | mế
+335/4019 Ngọc Huyền 1.63s -24dB (lần 2) | mề
+336/4019 Ngọc Huyền 1.67s -24dB | mể
+337/4019 Ngọc Huyền 1.62s -25dB (lần 2) | mễ
+338/4019 Ngọc Huyền 1.61s -24dB (lần 2) | mệ
+339/4019 Ngọc Huyền 1.07s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | mớ
+340/4019 Ngọc Huyền 1.35s -24dB (lần 3) | mờ
+341/4019 Ngọc Huyền 1.38s -24dB | mở
+342/4019 Ngọc Huyền 1.34s -24dB (lần 3) | mỡ
+343/4019 Ngọc Huyền 1.45s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | mợ
+344/4019 Ngọc Huyền 1.36s -24dB | mi
+345/4019 Ngọc Huyền 1.26s -26dB ⚠ thanh chưa chắc – cần người nghe | mí
+346/4019 Ngọc Huyền 1.72s -24dB | mỉ
+347/4019 Ngọc Huyền 1.64s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | mĩ
+348/4019 Ngọc Huyền 1.61s -25dB (lần 2) | mị
 349/4019 Ngọc Huyền 1.28s -25dB | mu
-350/4019 Ngọc Huyền 1.32s -25dB | mú
-351/4019 Ngọc Huyền 1.63s -25dB | mù
-352/4019 Ngọc Huyền 1.62s -25dB (lần 3) | mủ
-353/4019 Ngọc Huyền 1.67s -24dB (lần 4) | mụ
-354/4019 Ngọc Huyền 0.99s -19dB ⚠ thanh chưa chắc – cần người nghe | ý
-355/4019 Ngọc Huyền 1.29s -25dB | na
-356/4019 Ngọc Huyền 1.03s -24dB (lần 2) | nơ
-357/4019 Ngọc Huyền 1.30s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | rễ
-358/4019 Ngọc Huyền 0.89s -22dB | rô
-359/4019 Ngọc Huyền 1.40s -24dB (lần 3) | ná
-360/4019 Ngọc Huyền 1.66s -25dB (lần 3) | nà
-361/4019 Ngọc Huyền 1.73s -24dB | nả
-362/4019 Ngọc Huyền 1.69s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | nã
-363/4019 Ngọc Huyền 1.77s -24dB | nạ
-364/4019 Ngọc Huyền 1.40s -24dB | nê
-365/4019 Ngọc Huyền 1.36s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | nế
-366/4019 Ngọc Huyền 1.59s -24dB (lần 2) | nề
-367/4019 Ngọc Huyền 1.62s -24dB | nể
-368/4019 Ngọc Huyền 1.62s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | nễ
-369/4019 Ngọc Huyền 1.75s -24dB | nệ
-370/4019 Ngọc Huyền 1.14s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | nớ
-371/4019 Ngọc Huyền 1.36s -24dB ⚠ thanh chưa chắc – cần người nghe | nờ
-372/4019 Ngọc Huyền 1.35s -24dB (lần 3) | nở
-373/4019 Ngọc Huyền 1.30s -25dB | nỡ
-374/4019 Ngọc Huyền 1.45s -25dB | nợ
-375/4019 Ngọc Huyền 1.36s -24dB | ni
-376/4019 Ngọc Huyền 1.31s -25dB (lần 2) | ní
-377/4019 Ngọc Huyền 1.54s -25dB (lần 4) | nì
-378/4019 Ngọc Huyền 1.63s -24dB (lần 2) | nỉ
-379/4019 Ngọc Huyền 1.55s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | nĩ
-380/4019 Ngọc Huyền 1.66s -25dB (lần 3) | nị
-381/4019 Ngọc Huyền 1.35s -24dB | nu
-382/4019 Ngọc Huyền 1.27s -25dB | nú
-383/4019 Ngọc Huyền 1.55s -25dB | nù
-384/4019 Ngọc Huyền 1.66s -25dB | nủ
-385/4019 Ngọc Huyền 1.52s -24dB (lần 3) | nũ
-386/4019 Ngọc Huyền 1.63s -24dB | nụ
-387/4019 Ngọc Huyền 0.98s -23dB | ra
-388/4019 Ngọc Huyền 1.02s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | rá
-389/4019 Ngọc Huyền 1.32s -26dB | rà
-390/4019 Ngọc Huyền 1.32s -25dB (lần 2) | rả
-391/4019 Ngọc Huyền 1.26s -25dB ⚠ thanh chưa chắc – cần người nghe | rã
-392/4019 Ngọc Huyền 1.45s -25dB | rạ
-393/4019 Ngọc Huyền 2.07s -23dB | ro
-394/4019 Ngọc Huyền 2.07s -22dB (lần 2) | ró
-395/4019 Ngọc Huyền 1.04s -25dB | rò
-396/4019 Ngọc Huyền 1.14s -24dB | rỏ
-397/4019 Ngọc Huyền 1.08s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | rõ
-398/4019 Ngọc Huyền 1.13s -26dB (lần 3) | rọ
-399/4019 Ngọc Huyền 1.98s -24dB (lần 3) | re
-400/4019 Ngọc Huyền 1.41s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | ré
-401/4019 Ngọc Huyền 1.06s -26dB | rè
-402/4019 Ngọc Huyền 1.05s -24dB | rẻ
-403/4019 Ngọc Huyền 1.08s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | rẽ
-404/4019 Ngọc Huyền 1.16s -26dB (lần 3) | rẹ
-405/4019 Ngọc Huyền 0.98s -20dB | ri
-406/4019 Ngọc Huyền 0.92s -23dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | rí
-407/4019 Ngọc Huyền 1.29s -25dB | rì
-408/4019 Ngọc Huyền 1.26s -25dB | rỉ
-409/4019 Ngọc Huyền 1.25s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | rĩ
-410/4019 Ngọc Huyền 1.36s -25dB | rị
-411/4019 Ngọc Huyền 1.10s -25dB | rư
-412/4019 Ngọc Huyền 1.06s -24dB ⚠ thanh chưa chắc – cần người nghe | rứ
-413/4019 Ngọc Huyền 1.32s -25dB | rừ
-414/4019 Ngọc Huyền 1.27s -25dB | rử
-415/4019 Ngọc Huyền 1.25s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | rữ
-416/4019 Ngọc Huyền 1.51s -24dB (lần 2) | rự
-417/4019 Ngọc Huyền 1.33s -25dB | rổ
-418/4019 Ngọc Huyền 1.32s -26dB | nô
-419/4019 Ngọc Huyền 1.37s -25dB (lần 2) | rộ
-420/4019 Ngọc Huyền 1.62s -25dB | sả
-421/4019 Ngọc Huyền 1.37s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | su
-422/4019 Ngọc Huyền 1.24s -24dB | tò
-423/4019 Ngọc Huyền 1.38s -26dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | sa
-424/4019 Ngọc Huyền 1.54s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | sá
-425/4019 Ngọc Huyền 1.77s -25dB | sà
-426/4019 Ngọc Huyền 1.90s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | sã
-427/4019 Ngọc Huyền 1.89s -25dB | sạ
-428/4019 Ngọc Huyền 1.49s -25dB ⚠ thanh chưa chắc – cần người nghe | sô
-429/4019 Ngọc Huyền 1.29s -26dB ⚠ thanh chưa chắc – cần người nghe | số
-430/4019 Ngọc Huyền 1.71s -25dB | sồ
-431/4019 Ngọc Huyền 1.60s -25dB | sổ
-432/4019 Ngọc Huyền 1.82s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | sỗ
-433/4019 Ngọc Huyền 1.82s -25dB | sộ
-434/4019 Ngọc Huyền 1.55s -25dB ⚠ thanh chưa chắc – cần người nghe | sê
+350/4019 Ngọc Huyền 1.35s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | mú
+351/4019 Ngọc Huyền 1.60s -25dB | mù
+352/4019 Ngọc Huyền 1.73s -24dB | mủ
+353/4019 Ngọc Huyền 1.73s -24dB (lần 3) | mụ
+354/4019 Ngọc Huyền 1.01s -24dB ⚠ thanh chưa chắc – cần người nghe | ý
+355/4019 Ngọc Huyền 1.36s -25dB | na
+356/4019 Ngọc Huyền 1.11s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | nơ
+357/4019 Ngọc Huyền 1.29s -24dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | rễ
+358/4019 Ngọc Huyền 0.98s -21dB (lần 3) | rô
+359/4019 Ngọc Huyền 1.29s -26dB (lần 4) | ná
+360/4019 Ngọc Huyền 1.68s -24dB (lần 3) | nà
+361/4019 Ngọc Huyền 1.72s -24dB | nả
+362/4019 Ngọc Huyền 1.63s -25dB ⚠ thanh chưa chắc – cần người nghe (lần 3) | nã
