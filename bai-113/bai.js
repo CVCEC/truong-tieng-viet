@@ -4,12 +4,12 @@
 const DOC = {
   y: 'Đi đường cẩn thận, đúng luật để an toàn.',
   khoi: [{ tu: 'ô tô' }, { tu: 'xe buýt' }, { tu: 'xe đạp' }, { tu: 'vỉa hè' },
-    { tu: 'đèn giao thông', do: 'Ba mắt ba màu / Đứng ở ngã tư / Đỏ dừng, xanh đi / Vàng thì đi chậm' }],
+    { tu: 'đèn giao thông', do: 'Ba mắt ba màu / Đứng ở ngã tư / Đỏ dừng, xanh đi / Vàng chuẩn bị dừng' }],
   tuMoi: [['giao thông', 'việc đi lại trên đường'], ['đèn tín hiệu', 'đèn xanh, vàng, đỏ ở ngã tư'], ['vạch kẻ đường', 'những vạch trắng để người đi bộ qua đường'], ['vỉa hè', 'phần đường dành cho người đi bộ'],
     ['mũ bảo hiểm', 'mũ cứng bảo vệ đầu khi đi xe'], ['dây an toàn', 'dây giữ người ngồi trên ô tô'], ['ngã tư', 'chỗ hai con đường cắt nhau'], ['quan sát', 'nhìn kĩ xung quanh']],
   tuKho: ['giao thông', 'đèn tín hiệu', 'vạch kẻ đường', 'mũ bảo hiểm', 'dây an toàn', 'quan sát'],
   doan: [
-    { text: 'Ở ngã tư có đèn tín hiệu giao thông. Đèn đỏ thì dừng lại. Đèn vàng thì đi chậm. Đèn xanh thì được đi.',
+    { text: 'Ở ngã tư có đèn tín hiệu giao thông. Đèn đỏ thì dừng lại. Đèn vàng thì dừng lại trước vạch. Đèn xanh thì được đi.',
       hoi: [{ q: 'Đèn đỏ thì làm gì?', dung: 'Dừng lại.', sai: ['Đi thật nhanh.', 'Quay đầu.'] },
             { q: 'Đèn xanh thì làm gì?', dung: 'Được đi.', sai: ['Dừng lại.', 'Ngồi xuống.'] }] },
     { text: 'Người đi bộ đi trên vỉa hè. Khi qua đường, em nắm tay người lớn, đi trên vạch kẻ đường. Em quan sát hai bên rồi mới đi.',
@@ -20,7 +20,7 @@ const DOC = {
             { q: 'Ngồi ô tô, em làm gì?', dung: 'Thắt dây an toàn.', sai: ['Thò đầu ra ngoài.', 'Đứng trên ghế.'] }] }
   ],
   hieu: [
-    { q: 'Đèn vàng thì làm gì?', dung: 'Đi chậm lại.', sai: ['Đi nhanh hơn.', 'Được đi luôn.'] },
+    { q: 'Đèn vàng thì làm gì?', dung: 'Dừng lại trước vạch.', sai: ['Đi nhanh hơn.', 'Được đi luôn.'] },
     { q: 'Vì sao phải đội mũ bảo hiểm?', dung: 'Để bảo vệ đầu.', sai: ['Để trông đẹp hơn.', 'Để che mưa.'] },
     { q: 'Việc nào không an toàn?', dung: 'Chơi đùa dưới lòng đường.', sai: ['Đi trên vỉa hè.', 'Thắt dây an toàn.'] }
   ],

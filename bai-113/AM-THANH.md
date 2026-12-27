@@ -941,7 +941,7 @@ Tổng cộng: **958 đoạn**.
 | `cau-anh-chij-em-laf-nguwowif-thees-naof-vowis-em.mp3` | Anh chị em là người thế nào với em? |  |
 | `cau-nguwowif-thaan-ruootj-thitj.mp3` | Người thân ruột thịt. |  |
 | `cau-nguwowif-qua-dduwowngf.mp3` | Người qua đường. |  |
-| `cau-ba-mawts-ba-mauf-dduwngs-owr-ngax-tuw-ddor-duwngf-xanh-ddi-vangf-thif-ddi-chaamj.mp3` | Ba mắt ba màu, Đứng ở ngã tư, Đỏ dừng, xanh đi, Vàng thì đi chậm |  |
+| `cau-ba-mawts-ba-mauf-dduwngs-owr-ngax-tuw-ddor-duwngf-xanh-ddi-vangf-chuaanr-bij-duwngf.mp3` | Ba mắt ba màu, Đứng ở ngã tư, Đỏ dừng, xanh đi, Vàng chuẩn bị dừng |  |
 | `cau-vieecj-ddi-laij-treen-dduwowngf.mp3` | việc đi lại trên đường |  |
 | `cau-ddenf-xanh-vangf-ddor-owr-ngax-tuw.mp3` | đèn xanh, vàng, đỏ ở ngã tư |  |
 | `cau-nhuwngx-vachj-trawngs-ddeer-nguwowif-ddi-booj-qua-dduwowngf.mp3` | những vạch trắng để người đi bộ qua đường |  |
@@ -952,7 +952,7 @@ Tổng cộng: **958 đoạn**.
 | `cau-nhinf-kix-xung-quanh.mp3` | nhìn kĩ xung quanh |  |
 | `cau-owr-ngax-tuw-cos-ddenf-tins-hieeuj-giao-thoong.mp3` | Ở ngã tư có đèn tín hiệu giao thông. |  |
 | `cau-ddenf-ddor-thif-duwngf-laij.mp3` | Đèn đỏ thì dừng lại. |  |
-| `cau-ddenf-vangf-thif-ddi-chaamj.mp3` | Đèn vàng thì đi chậm. |  |
+| `cau-ddenf-vangf-thif-duwngf-laij-truwowcs-vachj.mp3` | Đèn vàng thì dừng lại trước vạch. |  |
 | `cau-ddenf-xanh-thif-dduwowcj-ddi.mp3` | Đèn xanh thì được đi. |  |
 | `cau-nguwowif-ddi-booj-ddi-treen-viar-hef.mp3` | Người đi bộ đi trên vỉa hè. |  |
 | `cau-khi-qua-dduwowngf-em-nawms-tay-nguwowif-lowns-ddi-treen-vachj-ker-dduwowngf.mp3` | Khi qua đường, em nắm tay người lớn, đi trên vạch kẻ đường. |  |
@@ -984,7 +984,7 @@ Tổng cộng: **958 đoạn**.
 | `cau-thof-ddaauf-ra-ngoaif.mp3` | Thò đầu ra ngoài. |  |
 | `cau-dduwngs-treen-ghees.mp3` | Đứng trên ghế. |  |
 | `cau-ddenf-vangf-thif-lamf-gif.mp3` | Đèn vàng thì làm gì? |  |
-| `cau-ddi-chaamj-laij.mp3` | Đi chậm lại. |  |
+| `cau-duwngf-laij-truwowcs-vachj.mp3` | Dừng lại trước vạch. |  |
 | `cau-ddi-nhanh-hown.mp3` | Đi nhanh hơn. |  |
 | `cau-dduwowcj-ddi-luoon.mp3` | Được đi luôn. |  |
 | `cau-vif-sao-phair-ddooij-mux-baor-hieemr.mp3` | Vì sao phải đội mũ bảo hiểm? |  |
