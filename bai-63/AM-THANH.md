@@ -186,7 +186,7 @@ Tổng cộng: **813 đoạn**.
 | `tu-troong.mp3` | trông |  |
 | `tu-gioongs.mp3` | giống |  |
 | `tu-con.mp3` | con | dùng chung |
-| `tu-trooi.mp3` | trôi |  |
+| `tu-trooi.mp3` | trôi | dùng chung |
 | `tu-baf.mp3` | bà | dùng chung |
 | `tu-keer.mp3` | kể | dùng chung |
 | `tu-coor.mp3` | cổ | dùng chung |

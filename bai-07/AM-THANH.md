@@ -174,7 +174,7 @@ Tổng cộng: **258 đoạn**.
 | `tu-ni.mp3` | ni |  |
 | `tu-nis.mp3` | ní |  |
 | `tu-nif.mp3` | nì |  |
-| `tu-nir.mp3` | nỉ |  |
+| `tu-nir.mp3` | nỉ | dùng chung |
 | `tu-nix.mp3` | nĩ |  |
 | `tu-nij.mp3` | nị |  |
 | `tu-nu.mp3` | nu |  |

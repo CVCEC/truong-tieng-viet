@@ -1,39 +1,38 @@
-/* Bài 90 · Ngày thành lập Quân đội nhân dân Việt Nam — chỉ có dữ liệu; trò chơi ở chung/mau/bo-doc.js
-   Slide rất nặng; Trâu Con soạn theo chủ đề: ngày 22 tháng 12 năm 1944, đội đầu tiên có 34 chiến sĩ; “bộ đội Cụ Hồ”.
-   Thơ mở đầu: Lên Tám (Tản Đà). */
+/* Bài 90 · Cây tre làng em — chỉ có dữ liệu; trò chơi ở chung/mau/bo-doc.js
+   Trâu Con soạn theo chủ đề: cây tre trong đời sống ở làng quê. Thơ mở đầu: Lên Tám (Tản Đà). */
 const DOC = {
-  y: 'Nhớ ơn những người bảo vệ quê hương.',
-  khoi: [{ tu: 'huân chương' }, { tu: 'rừng cây' }, { tu: 'tuần tra' }, { tu: 'hải quân' }, { tu: 'thiệp mời', cau: 'Em làm thiệp tặng chú bộ đội.' }],
-  tuMoi: [['thành lập', 'lập ra, bắt đầu có'], ['chiến sĩ', 'người lính'], ['quân đội', 'tất cả các chú bộ đội'], ['nhân dân', 'tất cả mọi người dân'],
-    ['khu rừng', 'nơi có rất nhiều cây'], ['bảo vệ', 'giữ gìn cho an toàn'], ['bình yên', 'yên ổn, không có chiến tranh'], ['tặng quà', 'trao món quà cho người khác']],
-  tuKho: ['thành lập', 'chiến sĩ', 'quân đội', 'nhân dân', 'bảo vệ', 'bình yên'],
+  y: 'Em yêu cây tre và làng quê xanh mát.',
+  khoi: [{ tu: 'khóm tre' }, { tu: 'măng tre' }, { tu: 'con diều' }, { tu: 'đũa' }, { tu: 'lũy tre' }],
+  tuMoi: [['lũy tre', 'hàng tre mọc dày quanh làng'], ['đốt tre', 'từng khúc ngắn trên thân tre'], ['xào xạc', 'tiếng lá cọ vào nhau'], ['măng', 'cây tre non mới mọc'],
+    ['vót', 'dùng dao làm cho nhẵn và nhỏ'], ['đan', 'luồn các nan qua lại với nhau'], ['bóng mát', 'chỗ có cây che nắng'], ['mát rượi', 'rất mát, rất dễ chịu']],
+  tuKho: ['lũy tre', 'thân tre', 'xào xạc', 'vót', 'đan rổ', 'mát rượi'],
   doan: [
-    { text: 'Ngày 22 tháng 12 năm 1944, đội quân đầu tiên được thành lập trong một khu rừng. Đội chỉ có 34 chiến sĩ. Từ đó, quân đội ngày càng lớn mạnh.',
-      hoi: [{ q: 'Đội quân đầu tiên được thành lập ngày nào?', dung: 'Ngày 22 tháng 12 năm 1944.', sai: ['Ngày 1 tháng 6.', 'Ngày 20 tháng 11.'] },
-            { q: 'Đội quân đầu tiên có bao nhiêu chiến sĩ?', dung: '34 chiến sĩ.', sai: ['Một trăm chiến sĩ.', 'Năm chiến sĩ.'] }] },
-    { text: 'Quân đội nhân dân Việt Nam được gọi thân thương là bộ đội Cụ Hồ. Các chú yêu nhân dân và luôn sẵn sàng bảo vệ đất nước.',
-      hoi: [{ q: 'Quân đội được gọi thân thương là gì?', dung: 'Bộ đội Cụ Hồ.', sai: ['Đội bóng.', 'Đội văn nghệ.'] },
-            { q: 'Các chú luôn sẵn sàng làm gì?', dung: 'Bảo vệ đất nước.', sai: ['Đi du lịch.', 'Đi mua sắm.'] }] },
-    { text: 'Ngày 22 tháng 12, các bạn nhỏ làm thiệp, hát và tặng quà các chú. Nhờ các chú, mọi người được sống bình yên.',
-      hoi: [{ q: 'Ngày 22 tháng 12, các bạn nhỏ làm gì?', dung: 'Làm thiệp, hát và tặng quà các chú.', sai: ['Đi ngủ sớm.', 'Đi bơi.'] },
-            { q: 'Nhờ các chú, mọi người được sống thế nào?', dung: 'Bình yên.', sai: ['Ồn ào.', 'Buồn bã.'] }] }
+    { text: 'Đầu làng em có một lũy tre xanh. Thân tre cao và thẳng, có nhiều đốt. Khi gió thổi, lá tre kêu xào xạc.',
+      hoi: [{ q: 'Lũy tre ở đâu?', dung: 'Ở đầu làng.', sai: ['Ở trong lớp học.', 'Ở ngoài biển.'] },
+            { q: 'Khi gió thổi, lá tre thế nào?', dung: 'Kêu xào xạc.', sai: ['Kêu leng keng.', 'Đứng im.'] }] },
+    { text: 'Ông em vót tre làm đũa. Ông còn đan rổ và làm khung diều cho em. Em dán giấy lên khung rồi thả diều trên đê. Bà em hái măng non về nấu canh.',
+      hoi: [{ q: 'Ông làm gì cho em?', dung: 'Khung diều.', sai: ['Cái cặp da.', 'Đôi dép.'] },
+            { q: 'Bà hái gì về nấu canh?', dung: 'Măng non.', sai: ['Lá tre khô.', 'Quả bưởi.'] }] },
+    { text: 'Trưa hè, chúng em ngồi dưới bóng tre mát rượi. Bà kể chuyện Cây tre trăm đốt. Mùa xuân đến, cả làng lại trồng thêm tre.',
+      hoi: [{ q: 'Trưa hè, chúng em ngồi ở đâu?', dung: 'Dưới bóng tre.', sai: ['Trên mái nhà.', 'Trong xe buýt.'] },
+            { q: 'Mùa xuân, cả làng làm gì?', dung: 'Trồng thêm tre.', sai: ['Chặt hết tre.', 'Đi ngủ sớm.'] }] }
   ],
   hieu: [
-    { q: 'Đội quân đầu tiên được thành lập ở đâu?', dung: 'Trong một khu rừng.', sai: ['Trên một chiếc tàu.', 'Trong thành phố lớn.'] },
-    { q: 'Vì sao các bạn nhỏ tặng quà các chú?', dung: 'Để cảm ơn các chú bảo vệ đất nước.', sai: ['Vì các chú đòi quà.', 'Vì hôm đó là Tết.'] },
-    { q: 'Bài đọc muốn nói điều gì?', dung: 'Nhớ ơn các chú bộ đội.', sai: ['Đi rừng rất vui.', 'Quà càng to càng tốt.'] }
+    { q: 'Cây tre giúp người làm ra những gì?', dung: 'Đũa, rổ và khung diều.', sai: ['Áo len và mũ.', 'Bút chì và vở.'] },
+    { q: 'Bà kể chuyện gì?', dung: 'Cây tre trăm đốt.', sai: ['Rùa và thỏ.', 'Con cáo và chùm nho.'] },
+    { q: 'Vì sao làng luôn xanh?', dung: 'Vì cả làng trồng thêm tre.', sai: ['Vì làng ở gần chợ.', 'Vì ông sơn nhà màu xanh.'] }
   ],
-  thuTu: ['Đội quân đầu tiên được thành lập năm 1944.', 'Đội chỉ có 34 chiến sĩ.', 'Quân đội ngày càng lớn mạnh.', 'Ngày nay, các bạn nhỏ tặng quà các chú.'],
-  cau: { mau: 'Ai làm gì?', nhan: ['Ai?', 'làm', 'gì?'], ds: ['Các chú|bảo vệ|đất nước.', 'Em|làm|thiệp.', 'Các bạn|hát|tặng các chú.', 'Cả lớp|tặng|quà các chú.'] },
+  thuTu: ['Ông vót tre thật nhẵn.', 'Ông làm khung diều.', 'Em dán giấy lên khung.', 'Em thả diều trên đê.'],
+  cau: { mau: 'Ai làm gì?', nhan: ['Ai?', 'làm', 'gì?'], ds: ['Ông|đan|rổ.', 'Bà|hái|măng non.', 'Em|thả|diều.', 'Cả làng|trồng|tre.'] },
   dien: [
-    { cau: 'Đội quân đầu tiên được thành lập trong một khu ___.', dung: 'rừng', sai: ['chợ', 'vườn'] },
-    { cau: 'Đội chỉ có 34 ___ sĩ.', dung: 'chiến', sai: ['bác', 'ca'] },
-    { cau: 'Quân đội được gọi thân thương là bộ đội ___ Hồ.', dung: 'Cụ', sai: ['Chú', 'Bà'] },
-    { cau: 'Các chú luôn sẵn sàng bảo vệ đất ___.', dung: 'nước', sai: ['cát', 'sét'] },
-    { cau: 'Nhờ các chú, mọi người được sống bình ___.', dung: 'yên', sai: ['minh', 'an'] }
+    { cau: 'Đầu làng em có một lũy ___ xanh.', dung: 'tre', sai: ['cá', 'xe'] },
+    { cau: 'Khi gió thổi, lá tre kêu xào ___.', dung: 'xạc', sai: ['rau', 'nấu'] },
+    { cau: 'Ông em ___ tre làm đũa.', dung: 'vót', sai: ['uống', 'hát'] },
+    { cau: 'Bà em hái ___ non về nấu canh.', dung: 'măng', sai: ['đá', 'giấy'] },
+    { cau: 'Trưa hè, chúng em ngồi dưới ___ tre mát rượi.', dung: 'bóng', sai: ['ghế', 'nước'] }
   ],
-  to: ['chiến sĩ', 'quân đội', 'bình yên'],
-  noi: ['Quân đội nhân dân Việt Nam thành lập ngày nào?', 'Em sẽ làm gì tặng các chú bộ đội?', 'Vì sao em biết ơn các chú?'],
-  viet: ['Ngày 22 tháng 12', 'Các chú bộ đội', 'Em làm thiệp', 'Em cảm ơn các chú vì']
+  to: ['lũy tre', 'măng non', 'bóng mát'],
+  noi: ['Ở nhà em có đồ vật nào làm bằng tre?', 'Em thích ngồi chơi dưới cây gì?', 'Em hãy kể một việc giúp cây luôn xanh.'],
+  viet: ['Đầu làng em', 'Ông em', 'Trưa hè', 'Em thích cây tre vì']
 };
 docSetup();

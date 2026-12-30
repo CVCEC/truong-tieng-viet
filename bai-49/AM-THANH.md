@@ -157,7 +157,7 @@ Tổng cộng: **703 đoạn**.
 | `tu-truwngs-gaf.mp3` | trứng gà | dùng chung |
 | `tu-chong-chongs.mp3` | chong chóng | dùng chung |
 | `tu-banhs-chuwng.mp3` | bánh chưng | dùng chung |
-| `tu-bieen.mp3` | biên | dùng chung |
+| `tu-bieen.mp3` | biên |  |
 | `tu-bieens.mp3` | biến |  |
 | `tu-bieenf.mp3` | biền |  |
 | `tu-bieenx.mp3` | biễn |  |

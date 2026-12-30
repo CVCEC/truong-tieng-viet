@@ -210,7 +210,7 @@ Tổng cộng: **860 đoạn**.
 | `tu-xuytj.mp3` | xuỵt |  |
 | `tu-tuyts.mp3` | tuýt |  |
 | `tu-tuytj.mp3` | tuỵt |  |
-| `tu-hawngf.mp3` | hằng |  |
+| `tu-hawngf.mp3` | hằng | dùng chung |
 | `tu-ngayf.mp3` | ngày | dùng chung |
 | `tu-bes.mp3` | bé | dùng chung |
 | `tu-mai.mp3` | mai | dùng chung |

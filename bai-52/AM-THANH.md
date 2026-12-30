@@ -9,7 +9,7 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **735 đoạn**.
+Tổng cộng: **739 đoạn**.
 
 ## Lời thoại (66)
 
@@ -132,7 +132,7 @@ Tổng cộng: **735 đoạn**.
 | `ghep-th.mp3` | thờ | dùng chung |
 | `ghep-tr.mp3` | trờ | dùng chung |
 
-## Tiếng và từ (589)
+## Tiếng và từ (593)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -200,17 +200,21 @@ Tổng cộng: **735 đoạn**.
 | `tu-luoomj.mp3` | luộm |  |
 | `tu-buooir.mp3` | buổi |  |
 | `tu-sangs.mp3` | sáng | dùng chung |
+| `tu-baf.mp3` | bà | dùng chung |
+| `tu-cho.mp3` | cho | dùng chung |
 | `tu-bes.mp3` | bé | dùng chung |
-| `tu-chaof.mp3` | chào | dùng chung |
+| `tu-awn.mp3` | ăn | dùng chung |
 | `tu-mej.mp3` | mẹ | dùng chung |
-| `tu-chayj.mp3` | chạy | dùng chung |
-| `tu-towis.mp3` | tới | dùng chung |
-| `tu-oom.mp3` | ôm | dùng chung |
-| `tu-coor.mp3` | cổ | dùng chung |
-| `tu-coo.mp3` | cô | dùng chung |
-| `tu-chieeuf.mp3` | chiều | dùng chung |
-| `tu-quar.mp3` | quả | dùng chung |
+| `tu-vaf.mp3` | và | dùng chung |
+| `tu-ddi.mp3` | đi | dùng chung |
+| `tu-chowj.mp3` | chợ | dùng chung |
+| `tu-mua.mp3` | mua | dùng chung |
 | `tu-canhs.mp3` | cánh | dùng chung |
+| `tu-naau.mp3` | nâu | dùng chung |
+| `tu-trooi.mp3` | trôi | dùng chung |
+| `tu-treen.mp3` | trên | dùng chung |
+| `tu-bieenr.mp3` | biển | dùng chung |
+| `tu-quar.mp3` | quả | dùng chung |
 | `tu-con.mp3` | con | dùng chung |
 | `tu-cas.mp3` | cá | dùng chung |
 | `tu-hatj.mp3` | hạt | dùng chung |
@@ -772,9 +776,9 @@ Tổng cộng: **735 đoạn**.
 | `cau-hocj-chuwx-vieetj-giups-em-ddieeuf-gif.mp3` | Học chữ Việt giúp em điều gì? |  |
 | `cau-tris-ocs-mowr-mang.mp3` | Trí óc mở mang. |  |
 | `cau-khoong-giups-gif.mp3` | Không giúp gì. | dùng chung |
-| `cau-buooir-sangs-bes-chaof-mej.mp3` | Buổi sáng bé chào mẹ. |  |
-| `cau-chayj-towis-oom-coor-coo.mp3` | Chạy tới ôm cổ cô. |  |
-| `cau-buooir-chieeuf-bes-chaof-coo.mp3` | Buổi chiều bé chào cô. |  |
+| `cau-buooir-sangs-baf-cho-bes-awn-chuoois.mp3` | Buổi sáng, bà cho bé ăn chuối. |  |
+| `cau-mej-vaf-bes-ddi-chowj-mua-muoois.mp3` | Mẹ và bé đi chợ mua muối. |  |
+| `cau-canhs-buoomf-naau-trooi-treen-bieenr.mp3` | Cánh buồm nâu trôi trên biển. |  |
 
 ---
 

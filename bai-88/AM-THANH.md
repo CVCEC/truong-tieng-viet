@@ -122,7 +122,7 @@ Tổng cộng: **959 đoạn**.
 | `ghep-th.mp3` | thờ | dùng chung |
 | `ghep-tr.mp3` | trờ | dùng chung |
 
-## Tiếng và từ (776)
+## Tiếng và từ (777)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -149,9 +149,10 @@ Tổng cộng: **959 đoạn**.
 | `tu-kinh.mp3` | kinh | dùng chung |
 | `tu-vui.mp3` | vui | dùng chung |
 | `tu-buoonf.mp3` | buồn | dùng chung |
-| `tu-hown.mp3` | hơn | dùng chung |
-| `tu-its.mp3` | ít | dùng chung |
-| `tu-kinhs.mp3` | kính | dùng chung |
+| `tu-luas.mp3` | lúa | dùng chung |
+| `tu-hoa.mp3` | hoa | dùng chung |
+| `tu-cuir.mp3` | củi | dùng chung |
+| `tu-bocj.mp3` | bọc | dùng chung |
 | `tu-ghets.mp3` | ghét | dùng chung |
 | `tu-giaanj.mp3` | giận | dùng chung |
 | `tu-anh.mp3` | anh |  |
@@ -744,7 +745,6 @@ Tổng cộng: **959 đoạn**.
 | `tu-tuyeets-rowi.mp3` | tuyết rơi | dùng chung |
 | `tu-khuaays-bootj.mp3` | khuấy bột | dùng chung |
 | `tu-nuwowcs-khoangs.mp3` | nước khoáng | dùng chung |
-| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-khuaays-nuwowcs.mp3` | khuấy nước | dùng chung |
 | `tu-khuaays-chaos.mp3` | khuấy cháo | dùng chung |
 | `tu-ngoe-nguaayr.mp3` | ngoe nguẩy | dùng chung |
@@ -848,6 +848,8 @@ Tổng cộng: **959 đoạn**.
 | `tu-vieen-soir.mp3` | viên sỏi | dùng chung |
 | `tu-muwcj-nuwowcs.mp3` | mực nước | dùng chung |
 | `tu-uoongs-nuwowcs.mp3` | uống nước | dùng chung |
+| `tu-hair-quaan.mp3` | hải quân | dùng chung |
+| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
 | `tu-hair-ddawng.mp3` | hải đăng | dùng chung |
 | `tu-las-thuw.mp3` | lá thư | dùng chung |
 | `tu-mons-quaf.mp3` | món quà | dùng chung |
@@ -874,7 +876,6 @@ Tổng cộng: **959 đoạn**.
 | `tu-caay-chooir.mp3` | cây chổi | dùng chung |
 | `tu-hangf-cau.mp3` | hàng cau | dùng chung |
 | `tu-hoa-hoongf.mp3` | hoa hồng | dùng chung |
-| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
 | `tu-mej-oom-bes.mp3` | mẹ ôm bé | dùng chung |
 | `tu-coo-giaos.mp3` | cô giáo | dùng chung |
 | `tu-lowps-hocj.mp3` | lớp học | dùng chung |
@@ -888,9 +889,9 @@ Tổng cộng: **959 đoạn**.
 | `tu-cuj-giaf.mp3` | cụ già | dùng chung |
 | `tu-ddoongf-hoof.mp3` | đồng hồ | dùng chung |
 | `tu-boos-ddi-lamf.mp3` | bố đi làm | dùng chung |
-| `tu-hair-quaan.mp3` | hải quân | dùng chung |
-| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
+| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-boos-bees-bes.mp3` | bố bế bé | dùng chung |
+| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
 | `tu-thieepj-mowif.mp3` | thiệp mời | dùng chung |
 | `tu-quar-maanj.mp3` | quả mận | dùng chung |
 | `tu-quar-vair.mp3` | quả vải | dùng chung |
@@ -931,7 +932,7 @@ Tổng cộng: **959 đoạn**.
 | `thanh-nga.mp3` | thanh ngã | dùng chung |
 | `thanh-nang.mp3` | thanh nặng | dùng chung |
 
-## Câu nói mẫu (69)
+## Câu nói mẫu (68)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -984,10 +985,10 @@ Tổng cộng: **959 đoạn**.
 | `cau-anh-em-yeeu-thuwowng-nhuwowngf-nhinj-nhau.mp3` | Anh em yêu thương, nhường nhịn nhau. |  |
 | `cau-ai-cungx-giuwx-luas-cho-minhf.mp3` | Ai cũng giữ lúa cho mình. |  |
 | `cau-khoong-caanf-giups-anh-em.mp3` | Không cần giúp anh em. |  |
-| `cau-trong-baif-thow-lamf-anh-khi-em-bes-khocs-anh-lamf-gif.mp3` | Trong bài thơ “Làm anh”, khi em bé khóc, anh làm gì? |  |
-| `cau-anh-phair-doox-danhf.mp3` | Anh phải dỗ dành. |  |
-| `cau-anh-bor-ddi-chowi.mp3` | Anh bỏ đi chơi. |  |
-| `cau-anh-cungx-khocs-theo.mp3` | Anh cũng khóc theo. |  |
+| `cau-khi-em-bes-khocs-anh-chij-neen-lamf-gif.mp3` | Khi em bé khóc, anh chị nên làm gì? |  |
+| `cau-doox-danhf-em.mp3` | Dỗ dành em. |  |
+| `cau-bor-ddi-chowi.mp3` | Bỏ đi chơi. | dùng chung |
+| `cau-cungx-khocs-theo.mp3` | Cũng khóc theo. |  |
 | `cau-tuwf-naof-nois-veef-tinhf-anh-em.mp3` | Từ nào nói về tình anh em? |  |
 | `cau-ddumf-bocj.mp3` | Đùm bọc. |  |
 | `cau-ichs-kir.mp3` | Ích kỉ. |  |
@@ -1002,8 +1003,7 @@ Tổng cộng: **959 đoạn**.
 | `cau-anh-em-ddumf-bocj-nhau.mp3` | Anh em đùm bọc nhau. |  |
 | `cau-nguwowif-em-nghix-anh-conf-phair-nuooi-vowj-con.mp3` | Người em nghĩ anh còn phải nuôi vợ con. |  |
 | `cau-hai-anh-em-kinh-ngacj-thaays-hai-ddoongs-luas-vaanx-bawngf-nhau.mp3` | Hai anh em kinh ngạc thấy hai đống lúa vẫn bằng nhau. |  |
-| `cau-mej-cho-quaf-banhs-chia-em-nhieeuf-hown.mp3` | Mẹ cho quà bánh, chia em nhiều hơn. |  |
-| `cau-anh-thuwowng-em-kinhs-mootj-nhaf.mp3` | Anh thương, em kính một nhà. |  |
+| `cau-anh-em-bieets-nhuwowngf-nhinj-chia-ser-ddumf-bocj-nhau.mp3` | Anh em biết nhường nhịn, chia sẻ, đùm bọc nhau. |  |
 
 ---
 

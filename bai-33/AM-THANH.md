@@ -205,7 +205,7 @@ Tổng cộng: **502 đoạn**.
 | `tu-thaays.mp3` | thấy | dùng chung |
 | `tu-thees.mp3` | thế | dùng chung |
 | `tu-ddoif.mp3` | đòi | dùng chung |
-| `tu-theo.mp3` | theo | dùng chung |
+| `tu-theo.mp3` | theo |  |
 | `tu-bes.mp3` | bé | dùng chung |
 | `tu-cos.mp3` | có | dùng chung |
 | `tu-aos.mp3` | áo | dùng chung |

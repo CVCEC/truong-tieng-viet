@@ -208,7 +208,7 @@ Tổng cộng: **428 đoạn**.
 | `tu-caanr.mp3` | cẩn |  |
 | `tu-caanx.mp3` | cẫn |  |
 | `tu-caanj.mp3` | cận |  |
-| `tu-daan.mp3` | dân | dùng chung |
+| `tu-daan.mp3` | dân |  |
 | `tu-daans.mp3` | dấn |  |
 | `tu-daanf.mp3` | dần |  |
 | `tu-daanr.mp3` | dẩn |  |

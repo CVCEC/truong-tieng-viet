@@ -9,7 +9,7 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **958 đoạn**.
+Tổng cộng: **954 đoạn**.
 
 ## Lời thoại (56)
 
@@ -70,7 +70,7 @@ Tổng cộng: **958 đoạn**.
 | `loi-doc-to-next.mp3` | Nét tiếp theo nhé! | dùng chung |
 | `loi-on-nghe.mp3` | Nghe mình đọc rồi chọn cho đúng nhé! | dùng chung |
 | `loi-on-ga.mp3` | Các bạn đưa mỗi từ về đúng ga nhé! | dùng chung |
-| `loi-welcome.mp3` | Chào các bạn! Hôm nay mình đọc bài “Ngày thành lập Quân đội nhân dân Việt Nam” nhé! |  |
+| `loi-welcome.mp3` | Chào các bạn! Hôm nay mình đọc bài “Cây tre làng em” nhé! |  |
 
 ## Chữ cái (đọc theo âm) (29)
 
@@ -122,49 +122,47 @@ Tổng cộng: **958 đoạn**.
 | `ghep-th.mp3` | thờ | dùng chung |
 | `ghep-tr.mp3` | trờ | dùng chung |
 
-## Tiếng và từ (778)
+## Tiếng và từ (774)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
-| `tu-huaan-chuwowng.mp3` | huân chương | dùng chung |
-| `tu-ruwngf-caay.mp3` | rừng cây | dùng chung |
-| `tu-tuaanf-tra.mp3` | tuần tra | dùng chung |
-| `tu-hair-quaan.mp3` | hải quân | dùng chung |
-| `tu-thieepj-mowif.mp3` | thiệp mời | dùng chung |
-| `tu-thanhf-laapj.mp3` | thành lập |  |
-| `tu-chieens-six.mp3` | chiến sĩ |  |
-| `tu-quaan-ddooij.mp3` | quân đội |  |
-| `tu-nhaan-daan.mp3` | nhân dân |  |
-| `tu-khu-ruwngf.mp3` | khu rừng |  |
-| `tu-baor-veej.mp3` | bảo vệ | dùng chung |
-| `tu-binhf-yeen.mp3` | bình yên |  |
-| `tu-tawngj-quaf.mp3` | tặng quà |  |
-| `tu-ruwngf.mp3` | rừng | dùng chung |
-| `tu-chowj.mp3` | chợ | dùng chung |
-| `tu-vuwownf.mp3` | vườn | dùng chung |
-| `tu-chieens.mp3` | chiến |  |
-| `tu-bacs.mp3` | bác | dùng chung |
-| `tu-ca.mp3` | ca | dùng chung |
-| `tu-cuj.mp3` | Cụ |  |
-| `tu-chus.mp3` | Chú |  |
-| `tu-baf.mp3` | Bà |  |
-| `tu-nuwowcs.mp3` | nước | dùng chung |
-| `tu-cats.mp3` | cát | dùng chung |
-| `tu-sets.mp3` | sét | dùng chung |
-| `tu-yeen.mp3` | yên | dùng chung |
-| `tu-minh.mp3` | minh | dùng chung |
-| `tu-an.mp3` | an | dùng chung |
-| `tu-cacs-chus.mp3` | các chú | dùng chung |
-| `tu-ddaats-nuwowcs.mp3` | đất nước |  |
-| `tu-em.mp3` | em | dùng chung |
-| `tu-lamf.mp3` | làm | dùng chung |
-| `tu-thieepj.mp3` | thiệp | dùng chung |
-| `tu-cacs-banj.mp3` | các bạn | dùng chung |
+| `tu-khoms-tre.mp3` | khóm tre | dùng chung |
+| `tu-mawng-tre.mp3` | măng tre | dùng chung |
+| `tu-con-dieeuf.mp3` | con diều | dùng chung |
+| `tu-dduax.mp3` | đũa | dùng chung |
+| `tu-luyx-tre.mp3` | lũy tre | dùng chung |
+| `tu-ddoots-tre.mp3` | đốt tre |  |
+| `tu-xaof-xacj.mp3` | xào xạc | dùng chung |
+| `tu-mawng.mp3` | măng | dùng chung |
+| `tu-vots.mp3` | vót | dùng chung |
+| `tu-ddan.mp3` | đan | dùng chung |
+| `tu-bongs-mats.mp3` | bóng mát |  |
+| `tu-mats-ruwowij.mp3` | mát rượi | dùng chung |
+| `tu-thaan-tre.mp3` | thân tre |  |
+| `tu-ddan-roor.mp3` | đan rổ |  |
+| `tu-mawng-non.mp3` | măng non |  |
+| `tu-tre.mp3` | tre | dùng chung |
+| `tu-cas.mp3` | cá | dùng chung |
+| `tu-xe.mp3` | xe | dùng chung |
+| `tu-xacj.mp3` | xạc | dùng chung |
+| `tu-rau.mp3` | rau | dùng chung |
+| `tu-naaus.mp3` | nấu | dùng chung |
+| `tu-uoongs.mp3` | uống | dùng chung |
 | `tu-hats.mp3` | hát | dùng chung |
-| `tu-tawngj-cacs-chus.mp3` | tặng các chú |  |
-| `tu-car-lowps.mp3` | cả lớp |  |
-| `tu-tawngj.mp3` | tặng | dùng chung |
-| `tu-quaf-cacs-chus.mp3` | quà các chú |  |
+| `tu-ddas.mp3` | đá | dùng chung |
+| `tu-giaays.mp3` | giấy | dùng chung |
+| `tu-bongs.mp3` | bóng | dùng chung |
+| `tu-ghees.mp3` | ghế | dùng chung |
+| `tu-nuwowcs.mp3` | nước | dùng chung |
+| `tu-oong.mp3` | ông | dùng chung |
+| `tu-roor.mp3` | rổ | dùng chung |
+| `tu-baf.mp3` | bà | dùng chung |
+| `tu-hais.mp3` | hái | dùng chung |
+| `tu-em.mp3` | em | dùng chung |
+| `tu-thar.mp3` | thả | dùng chung |
+| `tu-dieeuf.mp3` | diều | dùng chung |
+| `tu-car-langf.mp3` | cả làng |  |
+| `tu-troongf.mp3` | trồng | dùng chung |
 | `tu-bi-boo.mp3` | bi bô | dùng chung |
 | `tu-ba-ba.mp3` | ba ba | dùng chung |
 | `tu-baf-ba.mp3` | bà ba | dùng chung |
@@ -281,7 +279,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-bes-nghe-baf.mp3` | bé nghe bà | dùng chung |
 | `tu-ddeef-nghij.mp3` | đề nghị | dùng chung |
 | `tu-traf-ddas.mp3` | trà đá | dùng chung |
-| `tu-tre.mp3` | tre | dùng chung |
 | `tu-nhaf-trer.mp3` | nhà trẻ | dùng chung |
 | `tu-cas-tree.mp3` | cá trê | dùng chung |
 | `tu-vux-truj.mp3` | vũ trụ | dùng chung |
@@ -320,7 +317,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-suwax-chua.mp3` | sữa chua | dùng chung |
 | `tu-duwa-lee.mp3` | dưa lê | dùng chung |
 | `tu-chuaf.mp3` | chùa | dùng chung |
-| `tu-dduax.mp3` | đũa | dùng chung |
 | `tu-cuwar-soor.mp3` | cửa sổ | dùng chung |
 | `tu-cuwa-goox.mp3` | cưa gỗ | dùng chung |
 | `tu-banj-thaan.mp3` | bạn thân | dùng chung |
@@ -360,7 +356,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-con-giun.mp3` | con giun | dùng chung |
 | `tu-buns-char.mp3` | bún chả | dùng chung |
 | `tu-caf-chua.mp3` | cà chua | dùng chung |
-| `tu-nons-las.mp3` | nón lá | dùng chung |
 | `tu-lownj-con.mp3` | lợn con | dùng chung |
 | `tu-ddenf-pin.mp3` | đèn pin | dùng chung |
 | `tu-tawm-tre.mp3` | tăm tre | dùng chung |
@@ -368,7 +363,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-tramj-y-tees.mp3` | trạm y tế | dùng chung |
 | `tu-can-ddamr.mp3` | can đảm | dùng chung |
 | `tu-camr-own.mp3` | cảm ơn | dùng chung |
-| `tu-con-tawmf.mp3` | con tằm | dùng chung |
 | `tu-chawm-chir.mp3` | chăm chỉ | dùng chung |
 | `tu-bes-tawms.mp3` | bé tắm | dùng chung |
 | `tu-taams-goox.mp3` | tấm gỗ | dùng chung |
@@ -378,7 +372,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-awn-cowm.mp3` | ăn cơm | dùng chung |
 | `tu-xoms-nhor.mp3` | xóm nhỏ | dùng chung |
 | `tu-lom-khom.mp3` | lom khom | dùng chung |
-| `tu-khoms-tre.mp3` | khóm tre | dùng chung |
 | `tu-chos-ddooms.mp3` | chó đốm | dùng chung |
 | `tu-cooms.mp3` | cốm | dùng chung |
 | `tu-bowm-xe.mp3` | bơm xe | dùng chung |
@@ -507,7 +500,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-saams-sets.mp3` | sấm sét | dùng chung |
 | `tu-trowif-rets.mp3` | trời rét | dùng chung |
 | `tu-con-reets.mp3` | con rết | dùng chung |
-| `tu-deetj-vair.mp3` | dệt vải | dùng chung |
 | `tu-boof-keets.mp3` | bồ kết | dùng chung |
 | `tu-con-vitj.mp3` | con vịt | dùng chung |
 | `tu-rius-rits.mp3` | ríu rít | dùng chung |
@@ -586,7 +578,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-quar-chanh.mp3` | quả chanh | dùng chung |
 | `tu-con-eechs.mp3` | con ếch | dùng chung |
 | `tu-cas-vangf.mp3` | cá vàng | dùng chung |
-| `tu-mawng-tre.mp3` | măng tre | dùng chung |
 | `tu-nhaf-taangf.mp3` | nhà tầng | dùng chung |
 | `tu-cais-bangr.mp3` | cái bảng | dùng chung |
 | `tu-mauf-vangf.mp3` | màu vàng | dùng chung |
@@ -603,9 +594,9 @@ Tổng cộng: **958 đoạn**.
 | `tu-cais-vongx.mp3` | cái võng | dùng chung |
 | `tu-con-coong.mp3` | con công | dùng chung |
 | `tu-cais-coongr.mp3` | cái cổng | dùng chung |
-| `tu-cais-thungs.mp3` | cái thúng | dùng chung |
 | `tu-thungf-racs.mp3` | thùng rác | dùng chung |
 | `tu-cur-guwngf.mp3` | củ gừng | dùng chung |
+| `tu-ruwngf-caay.mp3` | rừng cây | dùng chung |
 | `tu-bowf-bieenr.mp3` | bờ biển | dùng chung |
 | `tu-xem-xieecs.mp3` | xem xiếc | dùng chung |
 | `tu-ddanf-kieens.mp3` | đàn kiến | dùng chung |
@@ -640,7 +631,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-bieets-bowi.mp3` | biết bơi | dùng chung |
 | `tu-quar-sung.mp3` | quả sung | dùng chung |
 | `tu-chim-yeens.mp3` | chim yến | dùng chung |
-| `tu-con-dieeuf.mp3` | con diều | dùng chung |
 | `tu-cais-chieeng.mp3` | cái chiêng | dùng chung |
 | `tu-quar-chuoois.mp3` | quả chuối | dùng chung |
 | `tu-canhs-buoomf.mp3` | cánh buồm | dùng chung |
@@ -724,13 +714,14 @@ Tổng cộng: **958 đoạn**.
 | `tu-caay-vanj-tuees.mp3` | cây vạn tuế | dùng chung |
 | `tu-thuee-xe.mp3` | thuê xe | dùng chung |
 | `tu-xum-xuee.mp3` | xum xuê | dùng chung |
-| `tu-luyx-tre.mp3` | lũy tre | dùng chung |
 | `tu-huy-hieeuj.mp3` | huy hiệu | dùng chung |
 | `tu-khuy-aos.mp3` | khuy áo | dùng chung |
 | `tu-truwowngf-hocj.mp3` | trường học | dùng chung |
 | `tu-quar-xoaif.mp3` | quả xoài | dùng chung |
 | `tu-hoa-hueej.mp3` | hoa huệ | dùng chung |
 | `tu-vox-thuaatj.mp3` | võ thuật | dùng chung |
+| `tu-tuaanf-tra.mp3` | tuần tra | dùng chung |
+| `tu-huaan-chuwowng.mp3` | huân chương | dùng chung |
 | `tu-chuaanr-bij.mp3` | chuẩn bị | dùng chung |
 | `tu-ngheej-thuaatj.mp3` | nghệ thuật | dùng chung |
 | `tu-luaatj-leej.mp3` | luật lệ | dùng chung |
@@ -743,7 +734,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-tuyeets-rowi.mp3` | tuyết rơi | dùng chung |
 | `tu-khuaays-bootj.mp3` | khuấy bột | dùng chung |
 | `tu-nuwowcs-khoangs.mp3` | nước khoáng | dùng chung |
-| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-khuaays-nuwowcs.mp3` | khuấy nước | dùng chung |
 | `tu-khuaays-chaos.mp3` | khuấy cháo | dùng chung |
 | `tu-ngoe-nguaayr.mp3` | ngoe nguẩy | dùng chung |
@@ -834,7 +824,6 @@ Tổng cộng: **958 đoạn**.
 | `tu-xaf-beng.mp3` | xà beng | dùng chung |
 | `tu-chim-yeengr.mp3` | chim yểng | dùng chung |
 | `tu-quaanf-soocs.mp3` | quần soóc | dùng chung |
-| `tu-baf.mp3` | bà | dùng chung |
 | `tu-boos.mp3` | bố | dùng chung |
 | `tu-mej.mp3` | mẹ | dùng chung |
 | `tu-chij.mp3` | chị | dùng chung |
@@ -848,6 +837,8 @@ Tổng cộng: **958 đoạn**.
 | `tu-vieen-soir.mp3` | viên sỏi | dùng chung |
 | `tu-muwcj-nuwowcs.mp3` | mực nước | dùng chung |
 | `tu-uoongs-nuwowcs.mp3` | uống nước | dùng chung |
+| `tu-hair-quaan.mp3` | hải quân | dùng chung |
+| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
 | `tu-hair-ddawng.mp3` | hải đăng | dùng chung |
 | `tu-las-thuw.mp3` | lá thư | dùng chung |
 | `tu-mons-quaf.mp3` | món quà | dùng chung |
@@ -874,20 +865,22 @@ Tổng cộng: **958 đoạn**.
 | `tu-caay-chooir.mp3` | cây chổi | dùng chung |
 | `tu-hangf-cau.mp3` | hàng cau | dùng chung |
 | `tu-hoa-hoongf.mp3` | hoa hồng | dùng chung |
-| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
 | `tu-mej-oom-bes.mp3` | mẹ ôm bé | dùng chung |
 | `tu-coo-giaos.mp3` | cô giáo | dùng chung |
 | `tu-lowps-hocj.mp3` | lớp học | dùng chung |
 | `tu-sachs-vowr.mp3` | sách vở | dùng chung |
 | `tu-buts-chif.mp3` | bút chì | dùng chung |
+| `tu-ddooif-nuis.mp3` | đồi núi | dùng chung |
 | `tu-con-thuyeenf.mp3` | con thuyền | dùng chung |
 | `tu-truwngs-gaf.mp3` | trứng gà | dùng chung |
-| `tu-cais-troongs.mp3` | cái trống | dùng chung |
 | `tu-banhs-chuwng.mp3` | bánh chưng | dùng chung |
 | `tu-cuj-giaf.mp3` | cụ già | dùng chung |
 | `tu-ddoongf-hoof.mp3` | đồng hồ | dùng chung |
 | `tu-boos-ddi-lamf.mp3` | bố đi làm | dùng chung |
+| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-boos-bees-bes.mp3` | bố bế bé | dùng chung |
+| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
+| `tu-thieepj-mowif.mp3` | thiệp mời | dùng chung |
 | `tu-quar-maanj.mp3` | quả mận | dùng chung |
 | `tu-quar-vair.mp3` | quả vải | dùng chung |
 | `tu-con-saau.mp3` | con sâu | dùng chung |
@@ -902,8 +895,11 @@ Tổng cộng: **958 đoạn**.
 | `tu-bees-bes.mp3` | bế bé | dùng chung |
 | `tu-chia-quaf.mp3` | chia quà | dùng chung |
 | `tu-banj-bef.mp3` | bạn bè | dùng chung |
-| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
-| `tu-ddooif-nuis.mp3` | đồi núi | dùng chung |
+| `tu-con-tawmf.mp3` | con tằm | dùng chung |
+| `tu-deetj-vair.mp3` | dệt vải | dùng chung |
+| `tu-nons-las.mp3` | nón lá | dùng chung |
+| `tu-cais-troongs.mp3` | cái trống | dùng chung |
+| `tu-cais-thungs.mp3` | cái thúng | dùng chung |
 
 ## Câu thơ (12)
 
@@ -941,68 +937,68 @@ Tổng cộng: **958 đoạn**.
 | `cau-longf-mej-dduwowcj-vis-vowis-gif.mp3` | Lòng mẹ được ví với gì? |  |
 | `cau-soong-bieenr.mp3` | Sông biển. |  |
 | `cau-hatj-cats.mp3` | Hạt cát. |  |
-| `cau-em-lamf-thieepj-tawngj-chus-booj-ddooij.mp3` | Em làm thiệp tặng chú bộ đội. |  |
-| `cau-laapj-ra-bawts-ddaauf-cos.mp3` | lập ra, bắt đầu có |  |
-| `cau-nguwowif-linhs.mp3` | người lính |  |
-| `cau-taats-car-cacs-chus-booj-ddooij.mp3` | tất cả các chú bộ đội |  |
-| `cau-taats-car-moij-nguwowif-daan.mp3` | tất cả mọi người dân |  |
-| `cau-nowi-cos-raats-nhieeuf-caay.mp3` | nơi có rất nhiều cây |  |
-| `cau-giuwx-ginf-cho-an-toanf.mp3` | giữ gìn cho an toàn | dùng chung |
-| `cau-yeen-oonr-khoong-cos-chieens-tranh.mp3` | yên ổn, không có chiến tranh |  |
-| `cau-trao-mons-quaf-cho-nguwowif-khacs.mp3` | trao món quà cho người khác |  |
-| `cau-ngayf-22-thangs-12-nawm-1944-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-trong-mootj-khu-ruwngf.mp3` | Ngày 22 tháng 12 năm 1944, đội quân đầu tiên được thành lập trong một khu rừng. |  |
-| `cau-ddooij-chir-cos-34-chieens-six.mp3` | Đội chỉ có 34 chiến sĩ. |  |
-| `cau-tuwf-ddos-quaan-ddooij-ngayf-cangf-lowns-manhj.mp3` | Từ đó, quân đội ngày càng lớn mạnh. |  |
-| `cau-quaan-ddooij-nhaan-daan-vieetj-nam-dduwowcj-goij-thaan-thuwowng-laf-booj-ddooij-cuj-hoof.mp3` | Quân đội nhân dân Việt Nam được gọi thân thương là bộ đội Cụ Hồ. |  |
-| `cau-cacs-chus-yeeu-nhaan-daan-vaf-luoon-sawnx-sangf-baor-veej-ddaats-nuwowcs.mp3` | Các chú yêu nhân dân và luôn sẵn sàng bảo vệ đất nước. |  |
-| `cau-ngayf-22-thangs-12-cacs-banj-nhor-lamf-thieepj-hats-vaf-tawngj-quaf-cacs-chus.mp3` | Ngày 22 tháng 12, các bạn nhỏ làm thiệp, hát và tặng quà các chú. |  |
-| `cau-nhowf-cacs-chus-moij-nguwowif-dduwowcj-soongs-binhf-yeen.mp3` | Nhờ các chú, mọi người được sống bình yên. |  |
-| `cau-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-ngayf-naof.mp3` | Đội quân đầu tiên được thành lập ngày nào? |  |
-| `cau-ngayf-22-thangs-12-nawm-1944.mp3` | Ngày 22 tháng 12 năm 1944. |  |
-| `cau-ngayf-1-thangs-6.mp3` | Ngày 1 tháng 6. | dùng chung |
-| `cau-ngayf-20-thangs-11.mp3` | Ngày 20 tháng 11. | dùng chung |
-| `cau-ddooij-quaan-ddaauf-tieen-cos-bao-nhieeu-chieens-six.mp3` | Đội quân đầu tiên có bao nhiêu chiến sĩ? |  |
-| `cau-34-chieens-six.mp3` | 34 chiến sĩ. |  |
-| `cau-mootj-trawm-chieens-six.mp3` | Một trăm chiến sĩ. |  |
-| `cau-nawm-chieens-six.mp3` | Năm chiến sĩ. |  |
-| `cau-quaan-ddooij-dduwowcj-goij-thaan-thuwowng-laf-gif.mp3` | Quân đội được gọi thân thương là gì? |  |
-| `cau-booj-ddooij-cuj-hoof.mp3` | Bộ đội Cụ Hồ. |  |
-| `cau-ddooij-bongs.mp3` | Đội bóng. |  |
-| `cau-ddooij-vawn-ngheej.mp3` | Đội văn nghệ. |  |
-| `cau-cacs-chus-luoon-sawnx-sangf-lamf-gif.mp3` | Các chú luôn sẵn sàng làm gì? |  |
-| `cau-baor-veej-ddaats-nuwowcs.mp3` | Bảo vệ đất nước. | dùng chung |
-| `cau-ddi-du-lichj.mp3` | Đi du lịch. |  |
-| `cau-ddi-mua-sawms.mp3` | Đi mua sắm. |  |
-| `cau-ngayf-22-thangs-12-cacs-banj-nhor-lamf-gif.mp3` | Ngày 22 tháng 12, các bạn nhỏ làm gì? |  |
-| `cau-lamf-thieepj-hats-vaf-tawngj-quaf-cacs-chus.mp3` | Làm thiệp, hát và tặng quà các chú. |  |
+| `cau-hangf-tre-mocj-dayf-quanh-langf.mp3` | hàng tre mọc dày quanh làng |  |
+| `cau-tuwngf-khucs-ngawns-treen-thaan-tre.mp3` | từng khúc ngắn trên thân tre |  |
+| `cau-tieengs-las-coj-vaof-nhau.mp3` | tiếng lá cọ vào nhau |  |
+| `cau-caay-tre-non-mowis-mocj.mp3` | cây tre non mới mọc |  |
+| `cau-dungf-dao-lamf-cho-nhawnx-vaf-nhor.mp3` | dùng dao làm cho nhẵn và nhỏ |  |
+| `cau-luoonf-cacs-nan-qua-laij-vowis-nhau.mp3` | luồn các nan qua lại với nhau |  |
+| `cau-choox-cos-caay-che-nawngs.mp3` | chỗ có cây che nắng |  |
+| `cau-raats-mats-raats-deex-chiuj.mp3` | rất mát, rất dễ chịu |  |
+| `cau-ddaauf-langf-em-cos-mootj-luyx-tre-xanh.mp3` | Đầu làng em có một lũy tre xanh. |  |
+| `cau-thaan-tre-cao-vaf-thawngr-cos-nhieeuf-ddoots.mp3` | Thân tre cao và thẳng, có nhiều đốt. |  |
+| `cau-khi-gios-thooir-las-tre-keeu-xaof-xacj.mp3` | Khi gió thổi, lá tre kêu xào xạc. |  |
+| `cau-oong-em-vots-tre-lamf-dduax.mp3` | Ông em vót tre làm đũa. |  |
+| `cau-oong-conf-ddan-roor-vaf-lamf-khung-dieeuf-cho-em.mp3` | Ông còn đan rổ và làm khung diều cho em. |  |
+| `cau-em-dans-giaays-leen-khung-rooif-thar-dieeuf-treen-ddee.mp3` | Em dán giấy lên khung rồi thả diều trên đê. |  |
+| `cau-baf-em-hais-mawng-non-veef-naaus-canh.mp3` | Bà em hái măng non về nấu canh. |  |
+| `cau-truwa-hef-chungs-em-ngooif-duwowis-bongs-tre-mats-ruwowij.mp3` | Trưa hè, chúng em ngồi dưới bóng tre mát rượi. |  |
+| `cau-baf-keer-chuyeenj-caay-tre-trawm-ddoots.mp3` | Bà kể chuyện Cây tre trăm đốt. |  |
+| `cau-muaf-xuaan-ddeens-car-langf-laij-troongf-theem-tre.mp3` | Mùa xuân đến, cả làng lại trồng thêm tre. |  |
+| `cau-luyx-tre-owr-ddaau.mp3` | Lũy tre ở đâu? |  |
+| `cau-owr-ddaauf-langf.mp3` | Ở đầu làng. |  |
+| `cau-owr-trong-lowps-hocj.mp3` | Ở trong lớp học. |  |
+| `cau-owr-ngoaif-bieenr.mp3` | Ở ngoài biển. |  |
+| `cau-khi-gios-thooir-las-tre-thees-naof.mp3` | Khi gió thổi, lá tre thế nào? |  |
+| `cau-keeu-xaof-xacj.mp3` | Kêu xào xạc. |  |
+| `cau-keeu-leng-keng.mp3` | Kêu leng keng. |  |
+| `cau-dduwngs-im.mp3` | Đứng im. | dùng chung |
+| `cau-oong-lamf-gif-cho-em.mp3` | Ông làm gì cho em? |  |
+| `cau-khung-dieeuf.mp3` | Khung diều. |  |
+| `cau-cais-cawpj-da.mp3` | Cái cặp da. |  |
+| `cau-ddooi-deps.mp3` | Đôi dép. |  |
+| `cau-baf-hais-gif-veef-naaus-canh.mp3` | Bà hái gì về nấu canh? |  |
+| `cau-mawng-non.mp3` | Măng non. |  |
+| `cau-las-tre-khoo.mp3` | Lá tre khô. |  |
+| `cau-quar-buwowir.mp3` | Quả bưởi. | dùng chung |
+| `cau-truwa-hef-chungs-em-ngooif-owr-ddaau.mp3` | Trưa hè, chúng em ngồi ở đâu? |  |
+| `cau-duwowis-bongs-tre.mp3` | Dưới bóng tre. |  |
+| `cau-treen-mais-nhaf.mp3` | Trên mái nhà. | dùng chung |
+| `cau-trong-xe-buyts.mp3` | Trong xe buýt. |  |
+| `cau-muaf-xuaan-car-langf-lamf-gif.mp3` | Mùa xuân, cả làng làm gì? |  |
+| `cau-troongf-theem-tre.mp3` | Trồng thêm tre. |  |
+| `cau-chawtj-heets-tre.mp3` | Chặt hết tre. |  |
 | `cau-ddi-ngur-sowms.mp3` | Đi ngủ sớm. | dùng chung |
-| `cau-ddi-bowi.mp3` | Đi bơi. | dùng chung |
-| `cau-nhowf-cacs-chus-moij-nguwowif-dduwowcj-soongs-thees-naof.mp3` | Nhờ các chú, mọi người được sống thế nào? |  |
-| `cau-binhf-yeen.mp3` | Bình yên. |  |
-| `cau-oonf-aof.mp3` | Ồn ào. | dùng chung |
-| `cau-buoonf-bax.mp3` | Buồn bã. | dùng chung |
-| `cau-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-owr-ddaau.mp3` | Đội quân đầu tiên được thành lập ở đâu? |  |
-| `cau-trong-mootj-khu-ruwngf.mp3` | Trong một khu rừng. |  |
-| `cau-treen-mootj-chieecs-tauf.mp3` | Trên một chiếc tàu. |  |
-| `cau-trong-thanhf-phoos-lowns.mp3` | Trong thành phố lớn. |  |
-| `cau-vif-sao-cacs-banj-nhor-tawngj-quaf-cacs-chus.mp3` | Vì sao các bạn nhỏ tặng quà các chú? |  |
-| `cau-ddeer-camr-own-cacs-chus-baor-veej-ddaats-nuwowcs.mp3` | Để cảm ơn các chú bảo vệ đất nước. |  |
-| `cau-vif-cacs-chus-ddoif-quaf.mp3` | Vì các chú đòi quà. |  |
-| `cau-vif-hoom-ddos-laf-teets.mp3` | Vì hôm đó là Tết. |  |
-| `cau-baif-ddocj-muoons-nois-ddieeuf-gif.mp3` | Bài đọc muốn nói điều gì? | dùng chung |
-| `cau-nhows-own-cacs-chus-booj-ddooij.mp3` | Nhớ ơn các chú bộ đội. |  |
-| `cau-ddi-ruwngf-raats-vui.mp3` | Đi rừng rất vui. |  |
-| `cau-quaf-cangf-to-cangf-toots.mp3` | Quà càng to càng tốt. |  |
-| `cau-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-nawm-1944.mp3` | Đội quân đầu tiên được thành lập năm 1944. |  |
-| `cau-quaan-ddooij-ngayf-cangf-lowns-manhj.mp3` | Quân đội ngày càng lớn mạnh. |  |
-| `cau-ngayf-nay-cacs-banj-nhor-tawngj-quaf-cacs-chus.mp3` | Ngày nay, các bạn nhỏ tặng quà các chú. |  |
-| `cau-cacs-chus-baor-veej-ddaats-nuwowcs.mp3` | Các chú bảo vệ đất nước. |  |
-| `cau-em-lamf-thieepj.mp3` | Em làm thiệp. |  |
-| `cau-cacs-banj-hats-tawngj-cacs-chus.mp3` | Các bạn hát tặng các chú. |  |
-| `cau-car-lowps-tawngj-quaf-cacs-chus.mp3` | Cả lớp tặng quà các chú. |  |
-| `cau-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-trong-mootj-khu-ruwngf.mp3` | Đội quân đầu tiên được thành lập trong một khu rừng. |  |
-| `cau-quaan-ddooij-dduwowcj-goij-thaan-thuwowng-laf-booj-ddooij-cuj-hoof.mp3` | Quân đội được gọi thân thương là bộ đội Cụ Hồ. |  |
-| `cau-cacs-chus-luoon-sawnx-sangf-baor-veej-ddaats-nuwowcs.mp3` | Các chú luôn sẵn sàng bảo vệ đất nước. |  |
+| `cau-caay-tre-giups-nguwowif-lamf-ra-nhuwngx-gif.mp3` | Cây tre giúp người làm ra những gì? |  |
+| `cau-dduax-roor-vaf-khung-dieeuf.mp3` | Đũa, rổ và khung diều. |  |
+| `cau-aos-len-vaf-mux.mp3` | Áo len và mũ. |  |
+| `cau-buts-chif-vaf-vowr.mp3` | Bút chì và vở. |  |
+| `cau-baf-keer-chuyeenj-gif.mp3` | Bà kể chuyện gì? |  |
+| `cau-caay-tre-trawm-ddoots.mp3` | Cây tre trăm đốt. |  |
+| `cau-ruaf-vaf-thor.mp3` | Rùa và thỏ. |  |
+| `cau-con-caos-vaf-chumf-nho.mp3` | Con cáo và chùm nho. |  |
+| `cau-vif-sao-langf-luoon-xanh.mp3` | Vì sao làng luôn xanh? |  |
+| `cau-vif-car-langf-troongf-theem-tre.mp3` | Vì cả làng trồng thêm tre. |  |
+| `cau-vif-langf-owr-gaanf-chowj.mp3` | Vì làng ở gần chợ. |  |
+| `cau-vif-oong-sown-nhaf-mauf-xanh.mp3` | Vì ông sơn nhà màu xanh. |  |
+| `cau-oong-vots-tre-thaatj-nhawnx.mp3` | Ông vót tre thật nhẵn. |  |
+| `cau-oong-lamf-khung-dieeuf.mp3` | Ông làm khung diều. |  |
+| `cau-em-dans-giaays-leen-khung.mp3` | Em dán giấy lên khung. |  |
+| `cau-em-thar-dieeuf-treen-ddee.mp3` | Em thả diều trên đê. | dùng chung |
+| `cau-oong-ddan-roor.mp3` | Ông đan rổ. |  |
+| `cau-baf-hais-mawng-non.mp3` | Bà hái măng non. |  |
+| `cau-em-thar-dieeuf.mp3` | Em thả diều. |  |
+| `cau-car-langf-troongf-tre.mp3` | Cả làng trồng tre. |  |
 
 ---
 

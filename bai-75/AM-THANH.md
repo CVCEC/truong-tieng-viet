@@ -159,7 +159,7 @@ Tổng cộng: **933 đoạn**.
 | `tu-ddoif-quaf.mp3` | đòi quà |  |
 | `tu-xeeps.mp3` | xếp | dùng chung |
 | `tu-ddoof-chowi.mp3` | đồ chơi | dùng chung |
-| `tu-gaaps.mp3` | gấp | dùng chung |
+| `tu-gaaps.mp3` | gấp |  |
 | `tu-quaanf-aos-nhor.mp3` | quần áo nhỏ |  |
 | `tu-tuwj-chuaanr-bij.mp3` | tự chuẩn bị |  |
 | `tu-sachs-vowr.mp3` | sách vở | dùng chung |
@@ -940,7 +940,7 @@ Tổng cộng: **933 đoạn**.
 | `cau-muwowif-tuooir.mp3` | Mười tuổi. |  |
 | `cau-mooix-sangs-banj-nhor-lamf-gif.mp3` | Mỗi sáng, bạn nhỏ làm gì? |  |
 | `cau-tuwj-kieemr-tra-cawpj-ddeer-khoong-queen-ddoof-dungf.mp3` | Tự kiểm tra cặp để không quên đồ dùng. |  |
-| `cau-ngur-daayj-thaatj-muoonj.mp3` | Ngủ dậy thật muộn. | dùng chung |
+| `cau-ngur-daayj-thaatj-muoonj.mp3` | Ngủ dậy thật muộn. |  |
 | `cau-nhowf-mej-mawcj-aos.mp3` | Nhờ mẹ mặc áo. |  |
 | `cau-owr-nhaf-banj-nhor-lamf-nhuwngx-vieecj-gif.mp3` | Ở nhà, bạn nhỏ làm những việc gì? |  |
 | `cau-xeeps-ddoof-chowi-gaaps-quaanf-aos-giups-em-bes-mang-deps.mp3` | Xếp đồ chơi, gấp quần áo, giúp em bé mang dép. |  |
@@ -948,7 +948,7 @@ Tổng cộng: **933 đoạn**.
 | `cau-chir-ngooif-chowi.mp3` | Chỉ ngồi chơi. | dùng chung |
 | `cau-khi-lamf-chuwa-kheos-banj-nhor-lamf-gif.mp3` | Khi làm chưa khéo, bạn nhỏ làm gì? |  |
 | `cau-kieen-nhaanx-suwar-laij.mp3` | Kiên nhẫn sửa lại. |  |
-| `cau-bor-ddi-chowi.mp3` | Bỏ đi chơi. |  |
+| `cau-bor-ddi-chowi.mp3` | Bỏ đi chơi. | dùng chung |
 | `cau-khocs-vaf-giaanj-dooix.mp3` | Khóc và giận dỗi. |  |
 | `cau-lowns-leen-cos-phair-chir-laf-cao-hown-khoong.mp3` | Lớn lên có phải chỉ là cao hơn không? |  |
 | `cau-khoong-lowns-leen-conf-laf-bieets-tuwj-laapj.mp3` | Không, lớn lên còn là biết tự lập. |  |

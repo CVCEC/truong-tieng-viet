@@ -978,7 +978,7 @@ Tổng cộng: **956 đoạn**.
 | `cau-ngayf-gioox-toor-moij-nguwowif-lamf-gif.mp3` | Ngày giỗ tổ, mọi người làm gì? |  |
 | `cau-veef-ddeenf-daang-huwowng.mp3` | Về đền dâng hương. |  |
 | `cau-ddi-xem-phim.mp3` | Đi xem phim. |  |
-| `cau-ddi-bowi.mp3` | Đi bơi. | dùng chung |
+| `cau-ddi-bowi.mp3` | Đi bơi. |  |
 | `cau-vif-sao-cos-ngayf-gioox-toor-hungf-vuwowng.mp3` | Vì sao có ngày Giỗ Tổ Hùng Vương? |  |
 | `cau-ddeer-nhows-own-cacs-vua-hungf-duwngj-nuwowcs.mp3` | Để nhớ ơn các vua Hùng dựng nước. |  |
 | `cau-ddeer-awn-banhs-keoj.mp3` | Để ăn bánh kẹo. |  |

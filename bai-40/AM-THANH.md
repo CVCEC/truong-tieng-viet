@@ -162,7 +162,7 @@ Tổng cộng: **582 đoạn**.
 | `tu-hetj.mp3` | hẹt |  |
 | `tu-kets.mp3` | két |  |
 | `tu-ketj.mp3` | kẹt |  |
-| `tu-sets.mp3` | sét | dùng chung |
+| `tu-sets.mp3` | sét |  |
 | `tu-setj.mp3` | sẹt |  |
 | `tu-keets.mp3` | kết |  |
 | `tu-keetj.mp3` | kệt |  |
@@ -211,7 +211,7 @@ Tổng cộng: **582 đoạn**.
 | `tu-chuwx.mp3` | chữ | dùng chung |
 | `tu-saams.mp3` | sấm | dùng chung |
 | `tu-reets.mp3` | rết | dùng chung |
-| `tu-deetj.mp3` | dệt |  |
+| `tu-deetj.mp3` | dệt | dùng chung |
 | `tu-vair.mp3` | vải | dùng chung |
 | `tu-boof.mp3` | bồ | dùng chung |
 | `tu-rius.mp3` | ríu | dùng chung |

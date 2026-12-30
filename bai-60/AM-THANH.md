@@ -9,7 +9,7 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **829 đoạn**.
+Tổng cộng: **830 đoạn**.
 
 ## Lời thoại (66)
 
@@ -132,7 +132,7 @@ Tổng cộng: **829 đoạn**.
 | `ghep-th.mp3` | thờ | dùng chung |
 | `ghep-tr.mp3` | trờ | dùng chung |
 
-## Tiếng và từ (688)
+## Tiếng và từ (689)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -223,22 +223,23 @@ Tổng cộng: **829 đoạn**.
 | `tu-ngoawts.mp3` | ngoắt |  |
 | `tu-ngoawtj.mp3` | ngoặt |  |
 | `tu-chus.mp3` | chú | dùng chung |
-| `tu-bes.mp3` | bé | dùng chung |
+| `tu-socs.mp3` | sóc | dùng chung |
 | `tu-loawts.mp3` | loắt | dùng chung |
-| `tu-cais.mp3` | cái | dùng chung |
-| `tu-xawcs.mp3` | xắc |  |
-| `tu-xinh.mp3` | xinh |  |
-| `tu-chaan.mp3` | chân | dùng chung |
-| `tu-ddaauf.mp3` | đầu | dùng chung |
-| `tu-ngheenh.mp3` | nghênh |  |
+| `tu-leo.mp3` | leo | dùng chung |
+| `tu-caay.mp3` | cây | dùng chung |
+| `tu-banj.mp3` | bạn | dùng chung |
+| `tu-loan.mp3` | loan |  |
+| `tu-tocs.mp3` | tóc | dùng chung |
+| `tu-thichs.mp3` | thích | dùng chung |
+| `tu-xem.mp3` | xem | dùng chung |
+| `tu-hinhf.mp3` | hình | dùng chung |
+| `tu-bes.mp3` | bé | dùng chung |
 | `tu-raats.mp3` | rất | dùng chung |
 | `tu-ngoan.mp3` | ngoan | dùng chung |
 | `tu-laij.mp3` | lại | dùng chung |
 | `tu-hocj.mp3` | học | dùng chung |
 | `tu-gioir.mp3` | giỏi | dùng chung |
 | `tu-mays.mp3` | máy | dùng chung |
-| `tu-tocs.mp3` | tóc | dùng chung |
-| `tu-hinhf.mp3` | hình | dùng chung |
 | `tu-sachs.mp3` | sách | dùng chung |
 | `tu-hoa.mp3` | hoa | dùng chung |
 | `tu-xoan.mp3` | xoan | dùng chung |
@@ -865,8 +866,8 @@ Tổng cộng: **829 đoạn**.
 | `cau-khi-cha-mej-dayj-ddieeuf-hay-em-lamf-gif.mp3` | Khi cha mẹ dạy điều hay, em làm gì? | dùng chung |
 | `cau-em-vaang-lowif-vaf-lamf-theo.mp3` | Em vâng lời và làm theo. | dùng chung |
 | `cau-em-bor-ngoaif-tai.mp3` | Em bỏ ngoài tai. | dùng chung |
-| `cau-chus-bes-loawts-choawts-cais-xawcs-xinh-xinh.mp3` | Chú bé loắt choắt, cái xắc xinh xinh. |  |
-| `cau-cais-chaan-thoawn-thoawts-cais-ddaauf-ngheenh-ngheenh.mp3` | Cái chân thoăn thoắt, cái đầu nghênh nghênh. |  |
+| `cau-chus-socs-loawts-choawts-leo-caay-thoawn-thoawts.mp3` | Chú sóc loắt choắt, leo cây thoăn thoắt. |  |
+| `cau-banj-loan-tocs-xoawn-thichs-xem-hoatj-hinhf.mp3` | Bạn Loan tóc xoăn thích xem hoạt hình. |  |
 | `cau-bes-toanf-raats-ngoan-laij-hocj-gioir-toans.mp3` | Bé Toàn rất ngoan, lại học giỏi toán. |  |
 
 ---

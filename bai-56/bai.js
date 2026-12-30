@@ -1,5 +1,5 @@
 /* Bài 56 · Vần ươc, ươt — chỉ có dữ liệu; trò chơi ở chung/mau/bo-am.js (loai: 'van'), tranh ở chung/tranh.js
-   Sửa so với slide: slide không có thơ Lên Sáu, trò thơ ôn lại một khổ đã học; khóa "bước – bước nhanh", "lướt – lướt thướt" đổi thành "thước – thước kẻ", "lướt – lướt ván" (dễ vẽ); giữ hai dòng thơ "Ca nô đi trước, ván lướt theo sau"; đoạn xếp hàng và đoạn dược sĩ rút gọn (bỏ "xếp hàng", "phần", "trật tự", "giống", "thành", "cứu người"); bỏ "dây cước", "dược sĩ", "thướt tha"; thêm "bước đi", "cầu trượt", "tóc mượt". */
+   Sửa so với slide: slide không có thơ Lên Sáu, trò thơ ôn lại một khổ đã học; khóa "bước – bước nhanh", "lướt – lướt thướt" đổi thành "thước – thước kẻ", "lướt – lướt ván" (dễ vẽ); câu đọc thứ nhất do Trâu Con soạn (30-12-2026); đoạn xếp hàng và đoạn dược sĩ rút gọn (bỏ "xếp hàng", "phần", "trật tự", "giống", "thành", "cứu người"); bỏ "dây cước", "dược sĩ", "thướt tha"; thêm "bước đi", "cầu trượt", "tóc mượt". */
 Object.assign(PHRASES, {
   'welcome': 'Chào các bạn! Hôm nay mình học vần ươc và vần ươt nhé!'
 });
@@ -17,7 +17,7 @@ const AM = {
   ],
   bang: { ươc: ['th', 'b', 'l', 'n'], ươt: ['l', 'm', 'tr', 's'] },
   tu: { ươc: ['chiếc lược', 'nước ngọt', 'bước đi'], ươt: ['lần lượt', 'cầu trượt', 'tóc mượt'] },
-  cau: ['Ca nô đi trước, ván lướt theo sau.', 'Các bạn lần lượt lấy cơm.', 'Bé dùng thước kẻ.']
+  cau: ['Bố lướt ván, bé ngồi ca nô.', 'Các bạn lần lượt lấy cơm.', 'Bé dùng thước kẻ.']
 };
 
 amSetup();

@@ -9,7 +9,7 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **700 đoạn**.
+Tổng cộng: **692 đoạn**.
 
 ## Lời thoại (66)
 
@@ -132,7 +132,7 @@ Tổng cộng: **700 đoạn**.
 | `ghep-th.mp3` | thờ | dùng chung |
 | `ghep-tr.mp3` | trờ | dùng chung |
 
-## Tiếng và từ (559)
+## Tiếng và từ (551)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -226,36 +226,29 @@ Tổng cộng: **700 đoạn**.
 | `tu-daangr.mp3` | dẩng |  |
 | `tu-daangx.mp3` | dẫng |  |
 | `tu-daangj.mp3` | dậng |  |
-| `tu-hoom.mp3` | hôm | dùng chung |
-| `tu-nay.mp3` | nay | dùng chung |
 | `tu-trowif.mp3` | trời | dùng chung |
-| `tu-chang.mp3` | chang |  |
-| `tu-meof.mp3` | mèo | dùng chung |
-| `tu-con.mp3` | con | dùng chung |
-| `tu-ddi.mp3` | đi | dùng chung |
-| `tu-hocj.mp3` | học | dùng chung |
-| `tu-chawngr.mp3` | chẳng |  |
-| `tu-mang.mp3` | mang | dùng chung |
-| `tu-thuws.mp3` | thứ |  |
-| `tu-gif.mp3` | gì | dùng chung |
-| `tu-chir.mp3` | chỉ | dùng chung |
-| `tu-mootj.mp3` | một | dùng chung |
-| `tu-cais.mp3` | cái | dùng chung |
-| `tu-buts.mp3` | bút | dùng chung |
-| `tu-chif.mp3` | chì | dùng chung |
+| `tu-bes.mp3` | bé | dùng chung |
+| `tu-ddooij.mp3` | đội | dùng chung |
+| `tu-mux.mp3` | mũ | dùng chung |
+| `tu-mej.mp3` | mẹ | dùng chung |
+| `tu-mua.mp3` | mua | dùng chung |
 | `tu-cas.mp3` | cá | dùng chung |
+| `tu-cho.mp3` | cho | dùng chung |
+| `tu-hawngf.mp3` | hằng | dùng chung |
+| `tu-niu.mp3` | niu |  |
 | `tu-tre.mp3` | tre | dùng chung |
 | `tu-nhaf.mp3` | nhà | dùng chung |
+| `tu-cais.mp3` | cái | dùng chung |
 | `tu-mauf.mp3` | màu | dùng chung |
 | `tu-las.mp3` | lá | dùng chung |
 | `tu-ddanhs.mp3` | đánh | dùng chung |
 | `tu-rawmf.mp3` | rằm | dùng chung |
-| `tu-niu.mp3` | niu |  |
 | `tu-lowif.mp3` | lời | dùng chung |
 | `tu-sachs.mp3` | sách | dùng chung |
 | `tu-vowr.mp3` | vở | dùng chung |
 | `tu-towf.mp3` | tờ | dùng chung |
 | `tu-lichj.mp3` | lịch | dùng chung |
+| `tu-con.mp3` | con | dùng chung |
 | `tu-eechs.mp3` | ếch | dùng chung |
 | `tu-xucs.mp3` | xúc | dùng chung |
 | `tu-xichs.mp3` | xích | dùng chung |
@@ -297,7 +290,6 @@ Tổng cộng: **700 đoạn**.
 | `tu-lee.mp3` | lê | dùng chung |
 | `tu-li.mp3` | li | dùng chung |
 | `tu-le-le.mp3` | le le | dùng chung |
-| `tu-mux.mp3` | mũ | dùng chung |
 | `tu-me.mp3` | me | dùng chung |
 | `tu-mow.mp3` | mơ | dùng chung |
 | `tu-na.mp3` | na | dùng chung |
@@ -736,9 +728,9 @@ Tổng cộng: **700 đoạn**.
 | `cau-ngayf-xuwa-nguwowif-ta-dducs-tieenf-bawngf-gif.mp3` | Ngày xưa người ta đúc tiền bằng gì? |  |
 | `cau-bawngf-vangf-bacj.mp3` | Bằng vàng, bạc. |  |
 | `cau-bawngf-giaays-vunj.mp3` | Bằng giấy vụn. |  |
-| `cau-hoom-nay-trowif-nawngs-chang-chang.mp3` | Hôm nay trời nắng chang chang. |  |
-| `cau-meof-con-ddi-hocj-chawngr-mang-thuws-gif.mp3` | Mèo con đi học chẳng mang thứ gì. |  |
-| `cau-chir-mang-mootj-cais-buts-chif.mp3` | Chỉ mang một cái bút chì. |  |
+| `cau-trowif-nawngs-bes-ddooij-mux-vangf.mp3` | Trời nắng, bé đội mũ vàng. |  |
+| `cau-mej-mua-cas-vangf-cho-bes-hawngf.mp3` | Mẹ mua cá vàng cho bé Hằng. |  |
+| `cau-bes-hawngf-naang-niu-cas-vangf.mp3` | Bé Hằng nâng niu cá vàng. |  |
 
 ---
 

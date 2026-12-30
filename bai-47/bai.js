@@ -1,5 +1,5 @@
 /* Bài 47 · Vần ang, ăng, âng — chỉ có dữ liệu; trò chơi ở chung/mau/bo-am.js (loai: 'van'), tranh ở chung/tranh.js
-   Sửa so với slide: slide không có thơ Lên Sáu, trò thơ ôn lại một khổ đã học; khóa "mang – hổ mang", "bằng – bằng nhau" đổi thành "vàng – cá vàng", "măng – măng tre" (dễ vẽ, an toàn cho trẻ); đoạn "Tháng năm… Lăng Bác Hồ" và đoạn Nhà hát Lớn bỏ (nhiều vần chưa học); giữ ba dòng thơ "Mèo con đi học"; thêm "lá bàng", "trời nắng", "đánh răng", "trăng rằm". */
+   Sửa so với slide: slide không có thơ Lên Sáu, trò thơ ôn lại một khổ đã học; khóa "mang – hổ mang", "bằng – bằng nhau" đổi thành "vàng – cá vàng", "măng – măng tre" (dễ vẽ, an toàn cho trẻ); đoạn "Tháng năm… Lăng Bác Hồ" và đoạn Nhà hát Lớn bỏ (nhiều vần chưa học); ba câu đọc do Trâu Con soạn (30-12-2026); thêm "lá bàng", "trời nắng", "đánh răng", "trăng rằm". */
 Object.assign(PHRASES, {
   'welcome': 'Chào các bạn! Hôm nay mình học các vần ang, ăng, âng nhé!'
 });
@@ -18,7 +18,7 @@ const AM = {
   ],
   bang: { ang: ['v', 'b', 'h', 'th'], ăng: ['m', 'n', 'r', 'tr'], âng: ['t', 'v', 'n', 'd'] },
   tu: { ang: ['cái bảng', 'màu vàng', 'lá bàng'], ăng: ['trời nắng', 'đánh răng', 'trăng rằm'], âng: ['vầng trăng', 'nâng niu', 'vâng lời'] },
-  cau: ['Hôm nay trời nắng chang chang.', 'Mèo con đi học chẳng mang thứ gì.', 'Chỉ mang một cái bút chì.']
+  cau: ['Trời nắng, bé đội mũ vàng.', 'Mẹ mua cá vàng cho bé Hằng.', 'Bé Hằng nâng niu cá vàng.']
 };
 
 amSetup();

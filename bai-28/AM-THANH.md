@@ -196,7 +196,7 @@ Tổng cộng: **471 đoạn**.
 | `tu-coomr.mp3` | cổm |  |
 | `tu-coomx.mp3` | cỗm |  |
 | `tu-coomj.mp3` | cộm |  |
-| `tu-hoom.mp3` | hôm | dùng chung |
+| `tu-hoom.mp3` | hôm |  |
 | `tu-hooms.mp3` | hốm |  |
 | `tu-hoomf.mp3` | hồm |  |
 | `tu-hoomr.mp3` | hổm |  |

@@ -1,6 +1,6 @@
 /* Bài 88 · Tình anh em — chỉ có dữ liệu; trò chơi ở chung/mau/bo-doc.js
    Theo slide: ý nghĩa tình anh em; từ ngữ (hòa thuận, yêu thương, nhường nhịn, chăm sóc, kính trọng, đoàn kết, chia sẻ);
-   chuyện “Hai anh em” (bó lúa) với 7 câu hỏi; bài thơ “Làm anh”. Thơ mở đầu: Lên Tám (Tản Đà). */
+   chuyện “Hai anh em” (bó lúa) với 7 câu hỏi. Thơ mở đầu: Lên Tám (Tản Đà). */
 const DOC = {
   y: 'Anh em thương yêu, nhường nhịn nhau.',
   khoi: [{ tu: 'giúp em' }, { tu: 'bế bé' }, { tu: 'cánh đồng', do: 'Lúa xanh mơn mởn / Trải dài tít xa / Bác nông dân ra / Cấy cày vất vả' }, { tu: 'chia quà', tranh: 'Bà cho quà, bé chia quà cho cả nhà.' }, { tu: 'bạn bè' }],
@@ -20,7 +20,7 @@ const DOC = {
   ],
   hieu: [
     { q: 'Câu chuyện khuyên chúng ta điều gì?', dung: 'Anh em yêu thương, nhường nhịn nhau.', sai: ['Ai cũng giữ lúa cho mình.', 'Không cần giúp anh em.'] },
-    { q: 'Trong bài thơ “Làm anh”, khi em bé khóc, anh làm gì?', dung: 'Anh phải dỗ dành.', sai: ['Anh bỏ đi chơi.', 'Anh cũng khóc theo.'] },
+    { q: 'Khi em bé khóc, anh chị nên làm gì?', dung: 'Dỗ dành em.', sai: ['Bỏ đi chơi.', 'Cũng khóc theo.'] },
     { q: 'Từ nào nói về tình anh em?', dung: 'Đùm bọc.', sai: ['Ích kỉ.', 'Tranh giành.'] }
   ],
   thuTu: ['Hai anh em chia lúa thành hai đống bằng nhau.', 'Người em ôm lúa bỏ sang đống của anh.', 'Người anh ôm lúa bỏ sang đống của em.', 'Hai anh em gặp nhau và ôm chầm lấy nhau.'],
@@ -29,8 +29,8 @@ const DOC = {
     { cau: 'Hai anh em chia lúa thành hai đống ___ nhau.', dung: 'bằng', sai: ['khác', 'xa'] },
     { cau: 'Người em nghĩ anh còn phải nuôi ___ con.', dung: 'vợ', sai: ['gà', 'mèo'] },
     { cau: 'Hai anh em ___ ngạc thấy hai đống lúa vẫn bằng nhau.', dung: 'kinh', sai: ['vui', 'buồn'] },
-    { cau: 'Mẹ cho quà bánh, chia em nhiều ___.', dung: 'hơn', sai: ['ít', 'xa'] },
-    { cau: 'Anh thương, em ___ một nhà.', dung: 'kính', sai: ['ghét', 'giận'] }
+    { cau: 'Một đêm, hai người gặp nhau, tay ai cũng ôm bó ___.', dung: 'lúa', sai: ['hoa', 'củi'] },
+    { cau: 'Anh em biết nhường nhịn, chia sẻ, đùm ___ nhau.', dung: 'bọc', sai: ['ghét', 'giận'] }
   ],
   to: ['anh em', 'nhường nhịn', 'hòa thuận'],
   noi: ['Em có anh, chị hay em không? Kể về người đó.', 'Em đã nhường nhịn anh chị em thế nào?', 'Kể lại chuyện Hai anh em.'],

@@ -256,7 +256,7 @@ Tổng cộng: **741 đoạn**.
 | `tu-ruwngj.mp3` | rựng |  |
 | `tu-trong.mp3` | trong | dùng chung |
 | `tu-ddaamf.mp3` | đầm | dùng chung |
-| `tu-gif.mp3` | gì | dùng chung |
+| `tu-gif.mp3` | gì |  |
 | `tu-ddepj.mp3` | đẹp | dùng chung |
 | `tu-bawngf.mp3` | bằng | dùng chung |
 | `tu-sen.mp3` | sen | dùng chung |

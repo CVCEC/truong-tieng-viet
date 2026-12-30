@@ -9,7 +9,7 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **730 đoạn**.
+Tổng cộng: **729 đoạn**.
 
 ## Lời thoại (66)
 
@@ -132,7 +132,7 @@ Tổng cộng: **730 đoạn**.
 | `ghep-th.mp3` | thờ | dùng chung |
 | `ghep-tr.mp3` | trờ | dùng chung |
 
-## Tiếng và từ (591)
+## Tiếng và từ (590)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -166,23 +166,22 @@ Tổng cộng: **730 đoạn**.
 | `tu-truwowtj.mp3` | trượt | dùng chung |
 | `tu-suwowts.mp3` | sướt |  |
 | `tu-suwowtj.mp3` | sượt |  |
+| `tu-boos.mp3` | bố | dùng chung |
+| `tu-vans.mp3` | ván | dùng chung |
+| `tu-bes.mp3` | bé | dùng chung |
+| `tu-ngooif.mp3` | ngồi | dùng chung |
 | `tu-ca.mp3` | ca | dùng chung |
 | `tu-noo.mp3` | nô | dùng chung |
-| `tu-ddi.mp3` | đi | dùng chung |
-| `tu-truwowcs.mp3` | trước |  |
-| `tu-vans.mp3` | ván | dùng chung |
-| `tu-theo.mp3` | theo | dùng chung |
-| `tu-sau.mp3` | sau | dùng chung |
 | `tu-cacs.mp3` | các | dùng chung |
 | `tu-banj.mp3` | bạn | dùng chung |
 | `tu-laanf.mp3` | lần | dùng chung |
 | `tu-laays.mp3` | lấy | dùng chung |
 | `tu-cowm.mp3` | cơm | dùng chung |
-| `tu-bes.mp3` | bé | dùng chung |
 | `tu-dungf.mp3` | dùng |  |
 | `tu-ker.mp3` | kẻ | dùng chung |
 | `tu-chieecs.mp3` | chiếc | dùng chung |
 | `tu-ngotj.mp3` | ngọt | dùng chung |
+| `tu-ddi.mp3` | đi | dùng chung |
 | `tu-caauf.mp3` | cầu | dùng chung |
 | `tu-tocs.mp3` | tóc | dùng chung |
 | `tu-quar.mp3` | quả | dùng chung |
@@ -768,7 +767,7 @@ Tổng cộng: **730 đoạn**.
 | `cau-trong-giowf-hocj-em-lamf-gif.mp3` | Trong giờ học, em làm gì? | dùng chung |
 | `cau-em-ddocj-to-vaf-lawngs-nghe-coo.mp3` | Em đọc to và lắng nghe cô. | dùng chung |
 | `cau-em-nois-chuyeenj-rieeng-vowis-banj.mp3` | Em nói chuyện riêng với bạn. | dùng chung |
-| `cau-ca-noo-ddi-truwowcs-vans-luwowts-theo-sau.mp3` | Ca nô đi trước, ván lướt theo sau. |  |
+| `cau-boos-luwowts-vans-bes-ngooif-ca-noo.mp3` | Bố lướt ván, bé ngồi ca nô. |  |
 | `cau-cacs-banj-laanf-luwowtj-laays-cowm.mp3` | Các bạn lần lượt lấy cơm. |  |
 | `cau-bes-dungf-thuwowcs-ker.mp3` | Bé dùng thước kẻ. |  |
 

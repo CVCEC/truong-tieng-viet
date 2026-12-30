@@ -322,14 +322,12 @@ Tổng cộng: **954 đoạn**.
 | `tu-tawm-tre.mp3` | tăm tre | dùng chung |
 | `tu-cur-saam.mp3` | củ sâm | dùng chung |
 | `tu-can-ddamr.mp3` | can đảm | dùng chung |
-| `tu-con-tawmf.mp3` | con tằm | dùng chung |
 | `tu-chawm-chir.mp3` | chăm chỉ | dùng chung |
 | `tu-taams-goox.mp3` | tấm gỗ | dùng chung |
 | `tu-maamf-cor.mp3` | mầm cỏ | dùng chung |
 | `tu-con-toom.mp3` | con tôm | dùng chung |
 | `tu-xoms-nhor.mp3` | xóm nhỏ | dùng chung |
 | `tu-lom-khom.mp3` | lom khom | dùng chung |
-| `tu-khoms-tre.mp3` | khóm tre | dùng chung |
 | `tu-chos-ddooms.mp3` | chó đốm | dùng chung |
 | `tu-rowm-khoo.mp3` | rơm khô | dùng chung |
 | `tu-quar-thowm.mp3` | quả thơm | dùng chung |
@@ -419,7 +417,6 @@ Tổng cộng: **954 đoạn**.
 | `tu-saams-sets.mp3` | sấm sét | dùng chung |
 | `tu-trowif-rets.mp3` | trời rét | dùng chung |
 | `tu-con-reets.mp3` | con rết | dùng chung |
-| `tu-deetj-vair.mp3` | dệt vải | dùng chung |
 | `tu-boof-keets.mp3` | bồ kết | dùng chung |
 | `tu-con-vitj.mp3` | con vịt | dùng chung |
 | `tu-rius-rits.mp3` | ríu rít | dùng chung |
@@ -480,7 +477,6 @@ Tổng cộng: **954 đoạn**.
 | `tu-quar-chanh.mp3` | quả chanh | dùng chung |
 | `tu-con-eechs.mp3` | con ếch | dùng chung |
 | `tu-cas-vangf.mp3` | cá vàng | dùng chung |
-| `tu-mawng-tre.mp3` | măng tre | dùng chung |
 | `tu-nhaf-taangf.mp3` | nhà tầng | dùng chung |
 | `tu-cais-bangr.mp3` | cái bảng | dùng chung |
 | `tu-las-bangf.mp3` | lá bàng | dùng chung |
@@ -489,7 +485,6 @@ Tổng cộng: **954 đoạn**.
 | `tu-boong-sungs.mp3` | bông súng | dùng chung |
 | `tu-cais-vongx.mp3` | cái võng | dùng chung |
 | `tu-con-coong.mp3` | con công | dùng chung |
-| `tu-cais-thungs.mp3` | cái thúng | dùng chung |
 | `tu-cur-guwngf.mp3` | củ gừng | dùng chung |
 | `tu-xem-xieecs.mp3` | xem xiếc | dùng chung |
 | `tu-ddanf-kieens.mp3` | đàn kiến | dùng chung |
@@ -591,12 +586,12 @@ Tổng cộng: **954 đoạn**.
 | `tu-caay-vanj-tuees.mp3` | cây vạn tuế | dùng chung |
 | `tu-thuee-xe.mp3` | thuê xe | dùng chung |
 | `tu-xum-xuee.mp3` | xum xuê | dùng chung |
-| `tu-luyx-tre.mp3` | lũy tre | dùng chung |
 | `tu-huy-hieeuj.mp3` | huy hiệu | dùng chung |
 | `tu-khuy-aos.mp3` | khuy áo | dùng chung |
 | `tu-truwowngf-hocj.mp3` | trường học | dùng chung |
 | `tu-quar-xoaif.mp3` | quả xoài | dùng chung |
 | `tu-vox-thuaatj.mp3` | võ thuật | dùng chung |
+| `tu-huaan-chuwowng.mp3` | huân chương | dùng chung |
 | `tu-chuaanr-bij.mp3` | chuẩn bị | dùng chung |
 | `tu-ngheej-thuaatj.mp3` | nghệ thuật | dùng chung |
 | `tu-luaatj-leej.mp3` | luật lệ | dùng chung |
@@ -706,6 +701,8 @@ Tổng cộng: **954 đoạn**.
 | `tu-vieen-soir.mp3` | viên sỏi | dùng chung |
 | `tu-muwcj-nuwowcs.mp3` | mực nước | dùng chung |
 | `tu-uoongs-nuwowcs.mp3` | uống nước | dùng chung |
+| `tu-hair-quaan.mp3` | hải quân | dùng chung |
+| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
 | `tu-hair-ddawng.mp3` | hải đăng | dùng chung |
 | `tu-las-thuw.mp3` | lá thư | dùng chung |
 | `tu-mons-quaf.mp3` | món quà | dùng chung |
@@ -728,7 +725,6 @@ Tổng cộng: **954 đoạn**.
 | `tu-caay-chooir.mp3` | cây chổi | dùng chung |
 | `tu-hangf-cau.mp3` | hàng cau | dùng chung |
 | `tu-truwngs-gaf.mp3` | trứng gà | dùng chung |
-| `tu-cais-troongs.mp3` | cái trống | dùng chung |
 | `tu-quar-maanj.mp3` | quả mận | dùng chung |
 | `tu-quar-vair.mp3` | quả vải | dùng chung |
 | `tu-con-saau.mp3` | con sâu | dùng chung |
@@ -739,9 +735,13 @@ Tổng cộng: **954 đoạn**.
 | `tu-bees-bes.mp3` | bế bé | dùng chung |
 | `tu-chia-quaf.mp3` | chia quà | dùng chung |
 | `tu-banj-bef.mp3` | bạn bè | dùng chung |
-| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
-| `tu-huaan-chuwowng.mp3` | huân chương | dùng chung |
-| `tu-hair-quaan.mp3` | hải quân | dùng chung |
+| `tu-con-tawmf.mp3` | con tằm | dùng chung |
+| `tu-deetj-vair.mp3` | dệt vải | dùng chung |
+| `tu-cais-troongs.mp3` | cái trống | dùng chung |
+| `tu-cais-thungs.mp3` | cái thúng | dùng chung |
+| `tu-khoms-tre.mp3` | khóm tre | dùng chung |
+| `tu-mawng-tre.mp3` | măng tre | dùng chung |
+| `tu-luyx-tre.mp3` | lũy tre | dùng chung |
 | `tu-chaof-coo.mp3` | chào cô | dùng chung |
 | `tu-bawts-tay.mp3` | bắt tay | dùng chung |
 | `tu-tuwowi-cuwowif.mp3` | tươi cười | dùng chung |

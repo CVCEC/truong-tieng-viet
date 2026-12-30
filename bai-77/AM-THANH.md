@@ -946,7 +946,7 @@ Tổng cộng: **942 đoạn**.
 | `cau-gianf-hoa-giaays-mocj-owr-ddaau.mp3` | Giàn hoa giấy mọc ở đâu? |  |
 | `cau-truwowcs-coongr-nhaf.mp3` | Trước cổng nhà. |  |
 | `cau-been-bowf-ao.mp3` | Bên bờ ao. | dùng chung |
-| `cau-trong-lowps-hocj.mp3` | Trong lớp học. | dùng chung |
+| `cau-trong-lowps-hocj.mp3` | Trong lớp học. |  |
 | `cau-mooix-sangs-chumf-hoa-mauf-gif-ddons-nawngs.mp3` | Mỗi sáng, chùm hoa màu gì đón nắng? |  |
 | `cau-hoongf-thawms.mp3` | Hồng thắm. |  |
 | `cau-vangf-tuwowi.mp3` | Vàng tươi. | dùng chung |
@@ -958,7 +958,7 @@ Tổng cộng: **942 đoạn**.
 | `cau-khi-gios-thooir-canhs-hoa-thees-naof.mp3` | Khi gió thổi, cánh hoa thế nào? |  |
 | `cau-khex-lay-ddoongj.mp3` | Khẽ lay động. |  |
 | `cau-rowi-heets-xuoongs.mp3` | Rơi hết xuống. |  |
-| `cau-dduwngs-im.mp3` | Đứng im. |  |
+| `cau-dduwngs-im.mp3` | Đứng im. | dùng chung |
 | `cau-hoa-giaays-cos-huwowng-thowm-ddaamj-khoong.mp3` | Hoa giấy có hương thơm đậm không? |  |
 | `cau-khoong-cos-huwowng-thowm-ddaamj.mp3` | Không có hương thơm đậm. |  |
 | `cau-cos-raats-thowm.mp3` | Có, rất thơm. |  |

@@ -138,7 +138,7 @@ Tổng cộng: **923 đoạn**.
 | `tu-ca-gacs.mp3` | ca gác |  |
 | `tu-nhawns-nhur.mp3` | nhắn nhủ |  |
 | `tu-mong-ngongs.mp3` | mong ngóng |  |
-| `tu-vuwngx-vangf.mp3` | vững vàng | dùng chung |
+| `tu-vuwngx-vangf.mp3` | vững vàng |  |
 | `tu-tuwj-haof.mp3` | tự hào | dùng chung |
 | `tu-boos.mp3` | bố | dùng chung |
 | `tu-quaf.mp3` | quà | dùng chung |
@@ -932,7 +932,7 @@ Tổng cộng: **923 đoạn**.
 | `cau-boos-coong-tacs-owr-ddaau.mp3` | Bố công tác ở đâu? |  |
 | `cau-owr-mootj-honf-ddaor-xa.mp3` | Ở một hòn đảo xa. |  |
 | `cau-owr-tramj-y-tees-xax.mp3` | Ở trạm y tế xã. |  |
-| `cau-owr-truwowngf-hocj.mp3` | Ở trường học. |  |
+| `cau-owr-truwowngf-hocj.mp3` | Ở trường học. | dùng chung |
 | `cau-boos-keer-nhuwngx-gif-trong-thuw.mp3` | Bố kể những gì trong thư? |  |
 | `cau-ngonj-hair-ddawng-songs-bieenr-nhuwngx-ca-gacs-ddeem.mp3` | Ngọn hải đăng, sóng biển, những ca gác đêm. |  |
 | `cau-vuwownf-nho-vaf-con-caos.mp3` | Vườn nho và con cáo. |  |

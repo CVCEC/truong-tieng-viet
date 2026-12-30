@@ -9,7 +9,7 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **954 đoạn**.
+Tổng cộng: **951 đoạn**.
 
 ## Lời thoại (56)
 
@@ -127,40 +127,38 @@ Tổng cộng: **954 đoạn**.
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
 | `tu-boos-ddi-lamf.mp3` | bố đi làm | dùng chung |
-| `tu-hair-quaan.mp3` | hải quân | dùng chung |
-| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
+| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-boos-bees-bes.mp3` | bố bế bé | dùng chung |
+| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
 | `tu-thieepj-mowif.mp3` | thiệp mời | dùng chung |
-| `tu-booj-ddooij.mp3` | bộ đội | dùng chung |
-| `tu-ddaor-xa.mp3` | đảo xa |  |
-| `tu-veef-pheps.mp3` | về phép |  |
-| `tu-nghinf.mp3` | nghìn |  |
-| `tu-vuwngx-vangf.mp3` | vững vàng | dùng chung |
-| `tu-hi-sinh.mp3` | hi sinh | dùng chung |
 | `tu-truj-cootj.mp3` | trụ cột | dùng chung |
-| `tu-yeen-taam.mp3` | yên tâm |  |
+| `tu-lawngj-lex.mp3` | lặng lẽ |  |
+| `tu-hi-sinh.mp3` | hi sinh | dùng chung |
+| `tu-camr-own.mp3` | cảm ơn | dùng chung |
+| `tu-lais-xe.mp3` | lái xe |  |
+| `tu-ghees-lais.mp3` | ghế lái |  |
+| `tu-buwcs-tranh.mp3` | bức tranh |  |
+| `tu-chuyeens-xe.mp3` | chuyến xe |  |
 | `tu-boos.mp3` | bố | dùng chung |
 | `tu-yeeu-boos.mp3` | yêu bố |  |
-| `tu-bacs-six.mp3` | bác sĩ | dùng chung |
-| `tu-ca-six.mp3` | ca sĩ | dùng chung |
-| `tu-pheps.mp3` | phép | dùng chung |
-| `tu-quee.mp3` | quê | dùng chung |
-| `tu-chowj.mp3` | chợ | dùng chung |
-| `tu-nhows.mp3` | nhớ | dùng chung |
+| `tu-cootj.mp3` | cột | dùng chung |
+| `tu-caay.mp3` | cây | dùng chung |
+| `tu-nhaf.mp3` | nhà | dùng chung |
+| `tu-lais.mp3` | lái | dùng chung |
+| `tu-awn.mp3` | ăn | dùng chung |
+| `tu-hats.mp3` | hát | dùng chung |
+| `tu-toois.mp3` | tối |  |
+| `tu-nongs.mp3` | nóng | dùng chung |
+| `tu-xa.mp3` | xa | dùng chung |
+| `tu-truyeenj.mp3` | truyện | dùng chung |
 | `tu-banhs.mp3` | bánh | dùng chung |
 | `tu-keoj.mp3` | kẹo | dùng chung |
-| `tu-ngoan.mp3` | ngoan | dùng chung |
-| `tu-buoonf.mp3` | buồn | dùng chung |
-| `tu-xa.mp3` | xa | dùng chung |
-| `tu-vuwngx.mp3` | vững | dùng chung |
-| `tu-mauf.mp3` | màu | dùng chung |
-| `tu-las.mp3` | lá | dùng chung |
-| `tu-guwir.mp3` | gửi | dùng chung |
-| `tu-lowif-chucs.mp3` | lời chúc | dùng chung |
+| `tu-tranh.mp3` | tranh | dùng chung |
+| `tu-banf.mp3` | bàn | dùng chung |
+| `tu-giuwowngf.mp3` | giường | dùng chung |
 | `tu-em.mp3` | em | dùng chung |
-| `tu-lamf.mp3` | làm | dùng chung |
-| `tu-thieepj-tawngj-boos.mp3` | thiệp tặng bố |  |
-| `tu-baor-veej.mp3` | bảo vệ | dùng chung |
+| `tu-vex.mp3` | vẽ | dùng chung |
+| `tu-ddocj.mp3` | đọc | dùng chung |
 | `tu-oom.mp3` | ôm | dùng chung |
 | `tu-boos-thaatj-chawtj.mp3` | bố thật chặt |  |
 | `tu-bi-boo.mp3` | bi bô | dùng chung |
@@ -190,6 +188,7 @@ Tổng cộng: **954 đoạn**.
 | `tu-hoof-cas.mp3` | hồ cá | dùng chung |
 | `tu-cas-hoos.mp3` | cá hố | dùng chung |
 | `tu-his-his.mp3` | hí hí | dùng chung |
+| `tu-las.mp3` | lá | dùng chung |
 | `tu-loj.mp3` | lọ | dùng chung |
 | `tu-mif-ys.mp3` | mì Ý | dùng chung |
 | `tu-mej-bees-bes.mp3` | mẹ bế bé | dùng chung |
@@ -214,6 +213,7 @@ Tổng cộng: **954 đoạn**.
 | `tu-oo-too.mp3` | ô tô | dùng chung |
 | `tu-tof-mof.mp3` | tò mò | dùng chung |
 | `tu-sow-mi.mp3` | sơ mi | dùng chung |
+| `tu-ca-six.mp3` | ca sĩ | dùng chung |
 | `tu-lo-sowj.mp3` | lo sợ | dùng chung |
 | `tu-ti-his.mp3` | ti hí | dùng chung |
 | `tu-suw-tuwr.mp3` | sư tử | dùng chung |
@@ -366,7 +366,6 @@ Tổng cộng: **954 đoạn**.
 | `tu-cur-saam.mp3` | củ sâm | dùng chung |
 | `tu-tramj-y-tees.mp3` | trạm y tế | dùng chung |
 | `tu-can-ddamr.mp3` | can đảm | dùng chung |
-| `tu-camr-own.mp3` | cảm ơn | dùng chung |
 | `tu-con-tawmf.mp3` | con tằm | dùng chung |
 | `tu-chawm-chir.mp3` | chăm chỉ | dùng chung |
 | `tu-bes-tawms.mp3` | bé tắm | dùng chung |
@@ -456,6 +455,7 @@ Tổng cộng: **954 đoạn**.
 | `tu-cur-lacj.mp3` | củ lạc | dùng chung |
 | `tu-mawcs-aos.mp3` | mắc áo | dùng chung |
 | `tu-banr-nhacj.mp3` | bản nhạc | dùng chung |
+| `tu-bacs-six.mp3` | bác sĩ | dùng chung |
 | `tu-con-hacj.mp3` | con hạc | dùng chung |
 | `tu-lawcs-ddaauf.mp3` | lắc đầu | dùng chung |
 | `tu-mawcj-aos.mp3` | mặc áo | dùng chung |
@@ -750,7 +750,6 @@ Tổng cộng: **954 đoạn**.
 | `tu-tuyeets-rowi.mp3` | tuyết rơi | dùng chung |
 | `tu-khuaays-bootj.mp3` | khuấy bột | dùng chung |
 | `tu-nuwowcs-khoangs.mp3` | nước khoáng | dùng chung |
-| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-khuaays-nuwowcs.mp3` | khuấy nước | dùng chung |
 | `tu-khuaays-chaos.mp3` | khuấy cháo | dùng chung |
 | `tu-ngoe-nguaayr.mp3` | ngoe nguẩy | dùng chung |
@@ -854,6 +853,8 @@ Tổng cộng: **954 đoạn**.
 | `tu-vieen-soir.mp3` | viên sỏi | dùng chung |
 | `tu-muwcj-nuwowcs.mp3` | mực nước | dùng chung |
 | `tu-uoongs-nuwowcs.mp3` | uống nước | dùng chung |
+| `tu-hair-quaan.mp3` | hải quân | dùng chung |
+| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
 | `tu-hair-ddawng.mp3` | hải đăng | dùng chung |
 | `tu-las-thuw.mp3` | lá thư | dùng chung |
 | `tu-mons-quaf.mp3` | món quà | dùng chung |
@@ -884,7 +885,6 @@ Tổng cộng: **954 đoạn**.
 | `tu-hangf-cau.mp3` | hàng cau | dùng chung |
 | `tu-maam-cowm.mp3` | mâm cơm | dùng chung |
 | `tu-hoa-hoongf.mp3` | hoa hồng | dùng chung |
-| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
 | `tu-mej-oom-bes.mp3` | mẹ ôm bé | dùng chung |
 | `tu-coo-giaos.mp3` | cô giáo | dùng chung |
 | `tu-lowps-hocj.mp3` | lớp học | dùng chung |
@@ -926,7 +926,7 @@ Tổng cộng: **954 đoạn**.
 | `thanh-nga.mp3` | thanh ngã | dùng chung |
 | `thanh-nang.mp3` | thanh nặng | dùng chung |
 
-## Câu nói mẫu (69)
+## Câu nói mẫu (66)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -935,22 +935,24 @@ Tổng cộng: **954 đoạn**.
 | `cau-em-ngoan-ddeer-mej-ddowx-lo.mp3` | Em ngoan để mẹ đỡ lo. |  |
 | `cau-em-lamf-mej-theem-meetj.mp3` | Em làm mẹ thêm mệt. |  |
 | `cau-em-lamf-thieepj-tawngj-boos.mp3` | Em làm thiệp tặng bố. | dùng chung |
-| `cau-nguwowif-linhs-baor-veej-ddaats-nuwowcs.mp3` | người lính bảo vệ đất nước | dùng chung |
-| `cau-ddaor-owr-giuwax-bieenr-xa-ddaats-lieenf.mp3` | đảo ở giữa biển, xa đất liền |  |
-| `cau-dduwowcj-nghir-ddeer-veef-thawm-nhaf.mp3` | được nghỉ để về thăm nhà |  |
-| `cau-soos-raats-nhieeuf.mp3` | số rất nhiều |  |
-| `cau-chawcs-chawns-khoong-lung-lay.mp3` | chắc chắn, không lung lay |  |
-| `cau-chiuj-vaats-var-vif-nguwowif-khacs.mp3` | chịu vất vả vì người khác | dùng chung |
 | `cau-nguwowif-choongs-ddowx-lo-cho-car-nhaf.mp3` | người chống đỡ, lo cho cả nhà |  |
-| `cau-khoong-lo-lawngs.mp3` | không lo lắng |  |
+| `cau-im-lawngj-khoong-nois-ra.mp3` | im lặng, không nói ra |  |
+| `cau-chiuj-vaats-var-vif-nguwowif-khacs.mp3` | chịu vất vả vì người khác | dùng chung |
+| `cau-nois-lowif-bieets-own.mp3` | nói lời biết ơn |  |
+| `cau-ddieeuf-khieenr-xe-chayj.mp3` | điều khiển xe chạy |  |
+| `cau-choox-ngooif-cuar-nguwowif-lais-xe.mp3` | chỗ ngồi của người lái xe |  |
+| `cau-hinhf-dduwowcj-vex-treen-giaays.mp3` | hình được vẽ trên giấy |  |
+| `cau-mootj-laanf-xe-chayj-tuwf-ddaauf-towis-cuoois.mp3` | một lần xe chạy từ đầu tới cuối |  |
 | `cau-ngayf-cuar-cha-laf-chur-nhaatj-tuaanf-thuws-ba-cuar-thangs-saus.mp3` | Ngày của Cha là Chủ nhật tuần thứ ba của tháng Sáu. | dùng chung |
 | `cau-ddaay-laf-dipj-cacs-con-camr-own-boos.mp3` | Đây là dịp các con cảm ơn bố. |  |
 | `cau-boos-laf-truj-cootj-lawngj-lex-hi-sinh-cho-car-nhaf.mp3` | Bố là trụ cột, lặng lẽ hi sinh cho cả nhà. |  |
-| `cau-trong-baif-thow-quaf-cuar-boos-boos-em-laf-booj-ddooij-owr-taanj-vungf-ddaor-xa.mp3` | Trong bài thơ “Quà của bố”, bố em là bộ đội ở tận vùng đảo xa. |  |
-| `cau-boos-chuwa-laanf-naof-veef-pheps-maf-luoon-luoon-cos-quaf.mp3` | Bố chưa lần nào về phép mà luôn luôn có quà. |  |
-| `cau-boos-guwir-nghinf-cais-nhows-nghinf-cais-thuwowng-nghinf-lowif-chucs-vaf-nghinf-cais-hoon.mp3` | Bố gửi nghìn cái nhớ, nghìn cái thương, nghìn lời chúc và nghìn cái hôn. |  |
-| `cau-boos-cho-quaf-nhieeuf-vif-em-raats-ngoan.mp3` | Bố cho quà nhiều vì em rất ngoan. |  |
-| `cau-em-ngoan-neen-boos-yeen-taam-tay-sungs-luoon-vuwngx-vangf.mp3` | Em ngoan nên bố yên tâm, tay súng luôn vững vàng. |  |
+| `cau-boos-em-lais-xe-buyts.mp3` | Bố em lái xe buýt. |  |
+| `cau-trowif-conf-toois-boos-ddax-ddi-lamf.mp3` | Trời còn tối, bố đã đi làm. |  |
+| `cau-toois-veef-boos-vaanx-ddocj-truyeenj-cho-em-nghe.mp3` | Tối về, bố vẫn đọc truyện cho em nghe. |  |
+| `cau-nawm-nay-em-tuwj-lamf-quaf-tawngj-boos.mp3` | Năm nay, em tự làm quà tặng bố. |  |
+| `cau-em-vex-chieecs-xe-buyts-vaf-vieets-con-yeeu-boos.mp3` | Em vẽ chiếc xe buýt và viết: “Con yêu bố!” |  |
+| `cau-boos-dans-buwcs-tranh-canhj-ghees-lais.mp3` | Bố dán bức tranh cạnh ghế lái. |  |
+| `cau-chuyeens-xe-naof-cuar-boos-cungx-cos-quaf-cuar-em.mp3` | Chuyến xe nào của bố cũng có quà của em. |  |
 | `cau-ngayf-cuar-cha-laf-ngayf-naof.mp3` | Ngày của Cha là ngày nào? | dùng chung |
 | `cau-chur-nhaatj-tuaanf-thuws-ba-thangs-saus.mp3` | Chủ nhật tuần thứ ba tháng Sáu. | dùng chung |
 | `cau-ngayf-20-thangs-11.mp3` | Ngày 20 tháng 11. | dùng chung |
@@ -959,46 +961,41 @@ Tổng cộng: **954 đoạn**.
 | `cau-ddeer-cacs-con-camr-own-boos.mp3` | Để các con cảm ơn bố. |  |
 | `cau-ddeer-ddi-xem-xieecs.mp3` | Để đi xem xiếc. |  |
 | `cau-ddeer-nghir-hocj.mp3` | Để nghỉ học. |  |
-| `cau-boos-cuar-em-bes-lamf-ngheef-gif.mp3` | Bố của em bé làm nghề gì? |  |
-| `cau-booj-ddooij-hair-quaan.mp3` | Bộ đội hải quân. |  |
+| `cau-boos-em-lamf-ngheef-gif.mp3` | Bố em làm nghề gì? |  |
+| `cau-lais-xe-buyts.mp3` | Lái xe buýt. |  |
 | `cau-bacs-six.mp3` | Bác sĩ. | dùng chung |
 | `cau-thowj-xaay.mp3` | Thợ xây. | dùng chung |
-| `cau-boos-owr-ddaau.mp3` | Bố ở đâu? |  |
-| `cau-owr-vungf-ddaor-xa.mp3` | Ở vùng đảo xa. |  |
-| `cau-owr-ngay-canhj-nhaf.mp3` | Ở ngay cạnh nhà. |  |
-| `cau-owr-trong-ruwngf.mp3` | Ở trong rừng. |  |
-| `cau-boos-guwir-cho-em-mons-quaf-gif.mp3` | Bố gửi cho em món quà gì? |  |
-| `cau-cais-nhows-cais-thuwowng-lowif-chucs-cais-hoon.mp3` | Cái nhớ, cái thương, lời chúc, cái hôn. |  |
+| `cau-toois-veef-boos-lamf-gif.mp3` | Tối về, bố làm gì? |  |
+| `cau-ddocj-truyeenj-cho-em-nghe.mp3` | Đọc truyện cho em nghe. |  |
+| `cau-ddi-ngur-ngay.mp3` | Đi ngủ ngay. | dùng chung |
+| `cau-ddi-chowj.mp3` | Đi chợ. | dùng chung |
+| `cau-em-tawngj-boos-mons-quaf-gif.mp3` | Em tặng bố món quà gì? |  |
+| `cau-buwcs-tranh-chieecs-xe-buyts.mp3` | Bức tranh chiếc xe buýt. |  |
 | `cau-xe-ddapj-mowis.mp3` | Xe đạp mới. |  |
 | `cau-banhs-keoj.mp3` | Bánh kẹo. | dùng chung |
-| `cau-vif-sao-boos-cho-quaf-nhieeuf-thees.mp3` | Vì sao bố cho quà nhiều thế? |  |
-| `cau-vif-em-raats-ngoan.mp3` | Vì em rất ngoan. |  |
-| `cau-vif-boos-nhieeuf-tieenf.mp3` | Vì bố nhiều tiền. |  |
-| `cau-vif-em-ddoif-quaf.mp3` | Vì em đòi quà. |  |
-| `cau-tay-sungs-luoon-vuwngx-vangf-nghiax-laf-gif.mp3` | “Tay súng luôn vững vàng” nghĩa là gì? |  |
-| `cau-em-ngoan-neen-boos-yeen-taam-lamf-vieecj.mp3` | Em ngoan nên bố yên tâm làm việc. |  |
-| `cau-boos-thichs-chowi-sungs.mp3` | Bố thích chơi súng. |  |
-| `cau-boos-raats-khoer.mp3` | Bố rất khỏe. |  |
-| `cau-em-bes-yeeu-boos-thees-naof.mp3` | Em bé yêu bố thế nào? |  |
-| `cau-em-bes-raats-yeeu-boos.mp3` | Em bé rất yêu bố. |  |
-| `cau-em-bes-khoong-nhows-boos.mp3` | Em bé không nhớ bố. |  |
-| `cau-em-bes-giaanj-boos.mp3` | Em bé giận bố. |  |
+| `cau-boos-dans-buwcs-tranh-owr-ddaau.mp3` | Bố dán bức tranh ở đâu? |  |
+| `cau-canhj-ghees-lais.mp3` | Cạnh ghế lái. |  |
+| `cau-owr-truwowngf-hocj.mp3` | Ở trường học. | dùng chung |
+| `cau-ngoaif-coongr-nhaf.mp3` | Ngoài cổng nhà. |  |
+| `cau-vif-sao-boos-ddi-lamf-khi-trowif-conf-toois.mp3` | Vì sao bố đi làm khi trời còn tối? |  |
+| `cau-vif-boos-chawm-lo-cho-car-nhaf.mp3` | Vì bố chăm lo cho cả nhà. |  |
+| `cau-vif-boos-thichs-trowif-toois.mp3` | Vì bố thích trời tối. |  |
+| `cau-vif-boos-ddi-chowi.mp3` | Vì bố đi chơi. |  |
+| `cau-vif-sao-boos-dans-buwcs-tranh-canhj-ghees-lais.mp3` | Vì sao bố dán bức tranh cạnh ghế lái? |  |
+| `cau-vif-boos-raats-quys-mons-quaf-cuar-em.mp3` | Vì bố rất quý món quà của em. |  |
+| `cau-vif-xe-bij-hongr.mp3` | Vì xe bị hỏng. |  |
+| `cau-vif-boos-khoong-thichs-tranh.mp3` | Vì bố không thích tranh. |  |
 | `cau-em-cos-theer-lamf-gif-vaof-ngayf-cuar-cha.mp3` | Em có thể làm gì vào Ngày của Cha? |  |
 | `cau-lamf-thieepj-vaf-nois-con-yeeu-boos.mp3` | Làm thiệp và nói “Con yêu bố”. |  |
 | `cau-khoong-nois-gif-car.mp3` | Không nói gì cả. |  |
 | `cau-ddoif-boos-mua-ddoof-chowi.mp3` | Đòi bố mua đồ chơi. |  |
-| `cau-boos-em-laf-booj-ddooij-owr-ddaor-xa.mp3` | Bố em là bộ đội ở đảo xa. |  |
-| `cau-boos-chuwa-laanf-naof-veef-pheps.mp3` | Bố chưa lần nào về phép. |  |
-| `cau-boos-guwir-nghinf-cais-nhows-nghinf-cais-thuwowng.mp3` | Bố gửi nghìn cái nhớ, nghìn cái thương. |  |
-| `cau-em-ngoan-neen-boos-yeen-taam.mp3` | Em ngoan nên bố yên tâm. |  |
-| `cau-boos-guwir-lowif-chucs.mp3` | Bố gửi lời chúc. |  |
-| `cau-boos-baor-veej-bieenr-ddaor.mp3` | Bố bảo vệ biển đảo. |  |
+| `cau-em-vex-chieecs-xe-buyts.mp3` | Em vẽ chiếc xe buýt. |  |
+| `cau-em-vieets-con-yeeu-boos.mp3` | Em viết: “Con yêu bố!” |  |
+| `cau-em-tawngj-boos-buwcs-tranh.mp3` | Em tặng bố bức tranh. |  |
+| `cau-boos-lais-xe-buyts.mp3` | Bố lái xe buýt. |  |
+| `cau-em-vex-buwcs-tranh.mp3` | Em vẽ bức tranh. |  |
+| `cau-boos-ddocj-truyeenj.mp3` | Bố đọc truyện. |  |
 | `cau-em-oom-boos-thaatj-chawtj.mp3` | Em ôm bố thật chặt. |  |
-| `cau-boos-em-laf-booj-ddooij-owr-taanj-vungf-ddaor-xa.mp3` | Bố em là bộ đội ở tận vùng đảo xa. |  |
-| `cau-chuwa-laanf-naof-veef-pheps-maf-luoon-luoon-cos-quaf.mp3` | Chưa lần nào về phép mà luôn luôn có quà. |  |
-| `cau-boos-guwir-nghinf-cais-nhows.mp3` | Bố gửi nghìn cái nhớ. |  |
-| `cau-boos-cho-quaf-nhieeuf-thees-vif-bieets-em-raats-ngoan.mp3` | Bố cho quà nhiều thế vì biết em rất ngoan. |  |
-| `cau-tay-sungs-luoon-vuwngx-vangf.mp3` | Tay súng luôn vững vàng. |  |
 
 ---
 

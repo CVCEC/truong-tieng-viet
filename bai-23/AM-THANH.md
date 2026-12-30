@@ -176,7 +176,7 @@ Tổng cộng: **378 đoạn**.
 | `tu-luaf.mp3` | lùa |  |
 | `tu-luar.mp3` | lủa |  |
 | `tu-luax.mp3` | lũa |  |
-| `tu-luaj.mp3` | lụa |  |
+| `tu-luaj.mp3` | lụa | dùng chung |
 | `tu-muwa.mp3` | mưa | dùng chung |
 | `tu-muwas.mp3` | mứa |  |
 | `tu-muwaf.mp3` | mừa |  |

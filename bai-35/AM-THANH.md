@@ -207,7 +207,7 @@ Tổng cộng: **527 đoạn**.
 | `tu-baf.mp3` | bà | dùng chung |
 | `tu-ddax.mp3` | đã | dùng chung |
 | `tu-giaf.mp3` | già | dùng chung |
-| `tu-nay.mp3` | nay | dùng chung |
+| `tu-nay.mp3` | nay |  |
 | `tu-nghir.mp3` | nghỉ | dùng chung |
 | `tu-lowif.mp3` | lời | dùng chung |
 | `tu-keer.mp3` | kể | dùng chung |

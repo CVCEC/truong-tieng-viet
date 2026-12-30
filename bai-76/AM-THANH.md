@@ -141,7 +141,7 @@ Tổng cộng: **938 đoạn**.
 | `tu-laaps-los.mp3` | lấp ló |  |
 | `tu-thu-hoachj.mp3` | thu hoạch | dùng chung |
 | `tu-chawm-bons.mp3` | chăm bón |  |
-| `tu-mats-ruwowij.mp3` | mát rượi |  |
+| `tu-mats-ruwowij.mp3` | mát rượi | dùng chung |
 | `tu-muwowps.mp3` | mướp | dùng chung |
 | `tu-hoa.mp3` | hoa | dùng chung |
 | `tu-gianf.mp3` | giàn | dùng chung |
@@ -942,7 +942,7 @@ Tổng cộng: **938 đoạn**.
 | `cau-buwax-canh-muwowps-thowm-ngotj-lamf-em-nhows-coong-chawm-socs-cuar-moij-nguwowif.mp3` | Bữa canh mướp thơm ngọt làm em nhớ công chăm sóc của mọi người. |  |
 | `cau-oong-vaf-banj-nhor-gieo-muwowps-owr-ddaau.mp3` | Ông và bạn nhỏ gieo mướp ở đâu? |  |
 | `cau-been-bowf-ao.mp3` | Bên bờ ao. | dùng chung |
-| `cau-treen-mais-nhaf.mp3` | Trên mái nhà. |  |
+| `cau-treen-mais-nhaf.mp3` | Trên mái nhà. | dùng chung |
 | `cau-trong-vuwownf-nho.mp3` | Trong vườn nho. |  |
 | `cau-caay-muwowps-leo-gianf-bawngf-booj-phaanj-naof.mp3` | Cây mướp leo giàn bằng bộ phận nào? |  |
 | `cau-bawngf-nhuwngx-tua-cuoons-nhor.mp3` | Bằng những tua cuốn nhỏ. |  |

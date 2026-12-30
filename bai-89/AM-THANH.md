@@ -9,7 +9,7 @@ Giọng: bé trai, phát âm chuẩn, nhẹ nhàng, trầm ấm, tròn vành rõ
 
 Tên file kiểu Telex: `ă → aw`, `â → aa`, `ê → ee`, `ô → oo`, `ơ → ow`, `ư → uw`, `đ → dd`; dấu thanh ở cuối tiếng: sắc `s`, huyền `f`, hỏi `r`, ngã `x`, nặng `j`.
 
-Tổng cộng: **953 đoạn**.
+Tổng cộng: **946 đoạn**.
 
 ## Lời thoại (56)
 
@@ -70,7 +70,7 @@ Tổng cộng: **953 đoạn**.
 | `loi-doc-to-next.mp3` | Nét tiếp theo nhé! | dùng chung |
 | `loi-on-nghe.mp3` | Nghe mình đọc rồi chọn cho đúng nhé! | dùng chung |
 | `loi-on-ga.mp3` | Các bạn đưa mỗi từ về đúng ga nhé! | dùng chung |
-| `loi-welcome.mp3` | Chào các bạn! Hôm nay mình đọc bài “Chú bộ đội” nhé! |  |
+| `loi-welcome.mp3` | Chào các bạn! Hôm nay mình đọc bài “Làng nghề Việt Nam” nhé! |  |
 
 ## Chữ cái (đọc theo âm) (29)
 
@@ -122,45 +122,45 @@ Tổng cộng: **953 đoạn**.
 | `ghep-th.mp3` | thờ | dùng chung |
 | `ghep-tr.mp3` | trờ | dùng chung |
 
-## Tiếng và từ (774)
+## Tiếng và từ (771)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
-| `tu-hair-quaan.mp3` | hải quân | dùng chung |
-| `tu-tuaanf-tra.mp3` | tuần tra | dùng chung |
-| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
-| `tu-huaan-chuwowng.mp3` | huân chương | dùng chung |
-| `tu-ddooif-nuis.mp3` | đồi núi | dùng chung |
-| `tu-booj-ddooij.mp3` | bộ đội | dùng chung |
-| `tu-bieen-giowis.mp3` | biên giới |  |
-| `tu-canh-gacs.mp3` | canh gác |  |
-| `tu-lux-lutj.mp3` | lũ lụt | dùng chung |
-| `tu-dungx-camr.mp3` | dũng cảm |  |
-| `tu-kir-luaatj.mp3` | kỉ luật |  |
-| `tu-bieets-own.mp3` | biết ơn | dùng chung |
-| `tu-bieen.mp3` | biên | dùng chung |
-| `tu-thees.mp3` | thế | dùng chung |
-| `tu-cuwar.mp3` | cửa | dùng chung |
-| `tu-ddaor.mp3` | đảo | dùng chung |
-| `tu-hoof.mp3` | hồ | dùng chung |
-| `tu-soong.mp3` | sông | dùng chung |
-| `tu-luaatj.mp3` | luật | dùng chung |
-| `tu-nieemj.mp3` | niệm |  |
-| `tu-lucj.mp3` | lục |  |
-| `tu-dungx.mp3` | dũng |  |
-| `tu-nhuts.mp3` | nhút |  |
-| `tu-vui.mp3` | vui | dùng chung |
-| `tu-bieets.mp3` | biết | dùng chung |
-| `tu-queen.mp3` | quên | dùng chung |
-| `tu-xin.mp3` | xin | dùng chung |
-| `tu-chus-booj-ddooij.mp3` | chú bộ đội |  |
-| `tu-chus-hair-quaan.mp3` | chú hải quân |  |
-| `tu-cacs-chus.mp3` | các chú | dùng chung |
-| `tu-giups.mp3` | giúp | dùng chung |
-| `tu-daan.mp3` | dân | dùng chung |
+| `tu-con-tawmf.mp3` | con tằm | dùng chung |
+| `tu-deetj-vair.mp3` | dệt vải | dùng chung |
+| `tu-nons-las.mp3` | nón lá | dùng chung |
+| `tu-cais-troongs.mp3` | cái trống | dùng chung |
+| `tu-cais-thungs.mp3` | cái thúng | dùng chung |
+| `tu-langf-ngheef.mp3` | làng nghề |  |
+| `tu-truyeenf-thoongs.mp3` | truyền thống | dùng chung |
+| `tu-thowj.mp3` | thợ | dùng chung |
+| `tu-tow-tawmf.mp3` | tơ tằm |  |
+| `tu-luaj.mp3` | lụa | dùng chung |
+| `tu-gooms.mp3` | gốm |  |
+| `tu-nawnj.mp3` | nặn | dùng chung |
+| `tu-kheos-leos.mp3` | khéo léo |  |
+| `tu-deetj-luaj.mp3` | dệt lụa |  |
+| `tu-ngheef.mp3` | nghề | dùng chung |
+| `tu-bieenr.mp3` | biển | dùng chung |
+| `tu-xe.mp3` | xe | dùng chung |
+| `tu-tawmf.mp3` | tằm | dùng chung |
+| `tu-cas.mp3` | cá | dùng chung |
+| `tu-meof.mp3` | mèo | dùng chung |
+| `tu-nons.mp3` | nón | dùng chung |
+| `tu-las.mp3` | lá | dùng chung |
+| `tu-len.mp3` | len | dùng chung |
+| `tu-nir.mp3` | nỉ | dùng chung |
+| `tu-awn.mp3` | ăn | dùng chung |
+| `tu-hats.mp3` | hát | dùng chung |
+| `tu-coo-thowj.mp3` | cô thợ |  |
+| `tu-deetj.mp3` | dệt | dùng chung |
 | `tu-em.mp3` | em | dùng chung |
-| `tu-gaaps.mp3` | gấp | dùng chung |
-| `tu-chawn-gonj-gangf.mp3` | chăn gọn gàng |  |
+| `tu-cais-bats.mp3` | cái bát |  |
+| `tu-baf.mp3` | bà | dùng chung |
+| `tu-lamf.mp3` | làm | dùng chung |
+| `tu-cha-mej.mp3` | cha mẹ | dùng chung |
+| `tu-dayj.mp3` | dạy | dùng chung |
+| `tu-con-chaus.mp3` | con cháu |  |
 | `tu-bi-boo.mp3` | bi bô | dùng chung |
 | `tu-ba-ba.mp3` | ba ba | dùng chung |
 | `tu-baf-ba.mp3` | bà ba | dùng chung |
@@ -187,7 +187,6 @@ Tổng cộng: **953 đoạn**.
 | `tu-hoof-cas.mp3` | hồ cá | dùng chung |
 | `tu-cas-hoos.mp3` | cá hố | dùng chung |
 | `tu-his-his.mp3` | hí hí | dùng chung |
-| `tu-las.mp3` | lá | dùng chung |
 | `tu-loj.mp3` | lọ | dùng chung |
 | `tu-mif-ys.mp3` | mì Ý | dùng chung |
 | `tu-mej-bees-bes.mp3` | mẹ bế bé | dùng chung |
@@ -229,7 +228,6 @@ Tổng cộng: **953 đoạn**.
 | `tu-ves-xe.mp3` | vé xe | dùng chung |
 | `tu-chus-chos.mp3` | chú chó | dùng chung |
 | `tu-chef.mp3` | chè | dùng chung |
-| `tu-cha-mej.mp3` | cha mẹ | dùng chung |
 | `tu-ddi-chowj.mp3` | đi chợ | dùng chung |
 | `tu-chos-xuf.mp3` | chó xù | dùng chung |
 | `tu-chowj-cas.mp3` | chợ cá | dùng chung |
@@ -356,7 +354,6 @@ Tổng cộng: **953 đoạn**.
 | `tu-con-giun.mp3` | con giun | dùng chung |
 | `tu-buns-char.mp3` | bún chả | dùng chung |
 | `tu-caf-chua.mp3` | cà chua | dùng chung |
-| `tu-nons-las.mp3` | nón lá | dùng chung |
 | `tu-lownj-con.mp3` | lợn con | dùng chung |
 | `tu-ddenf-pin.mp3` | đèn pin | dùng chung |
 | `tu-tawm-tre.mp3` | tăm tre | dùng chung |
@@ -364,7 +361,6 @@ Tổng cộng: **953 đoạn**.
 | `tu-tramj-y-tees.mp3` | trạm y tế | dùng chung |
 | `tu-can-ddamr.mp3` | can đảm | dùng chung |
 | `tu-camr-own.mp3` | cảm ơn | dùng chung |
-| `tu-con-tawmf.mp3` | con tằm | dùng chung |
 | `tu-chawm-chir.mp3` | chăm chỉ | dùng chung |
 | `tu-bes-tawms.mp3` | bé tắm | dùng chung |
 | `tu-taams-goox.mp3` | tấm gỗ | dùng chung |
@@ -503,7 +499,6 @@ Tổng cộng: **953 đoạn**.
 | `tu-saams-sets.mp3` | sấm sét | dùng chung |
 | `tu-trowif-rets.mp3` | trời rét | dùng chung |
 | `tu-con-reets.mp3` | con rết | dùng chung |
-| `tu-deetj-vair.mp3` | dệt vải | dùng chung |
 | `tu-boof-keets.mp3` | bồ kết | dùng chung |
 | `tu-con-vitj.mp3` | con vịt | dùng chung |
 | `tu-rius-rits.mp3` | ríu rít | dùng chung |
@@ -599,7 +594,6 @@ Tổng cộng: **953 đoạn**.
 | `tu-cais-vongx.mp3` | cái võng | dùng chung |
 | `tu-con-coong.mp3` | con công | dùng chung |
 | `tu-cais-coongr.mp3` | cái cổng | dùng chung |
-| `tu-cais-thungs.mp3` | cái thúng | dùng chung |
 | `tu-thungf-racs.mp3` | thùng rác | dùng chung |
 | `tu-cur-guwngf.mp3` | củ gừng | dùng chung |
 | `tu-ruwngf-caay.mp3` | rừng cây | dùng chung |
@@ -728,6 +722,8 @@ Tổng cộng: **953 đoạn**.
 | `tu-quar-xoaif.mp3` | quả xoài | dùng chung |
 | `tu-hoa-hueej.mp3` | hoa huệ | dùng chung |
 | `tu-vox-thuaatj.mp3` | võ thuật | dùng chung |
+| `tu-tuaanf-tra.mp3` | tuần tra | dùng chung |
+| `tu-huaan-chuwowng.mp3` | huân chương | dùng chung |
 | `tu-chuaanr-bij.mp3` | chuẩn bị | dùng chung |
 | `tu-ngheej-thuaatj.mp3` | nghệ thuật | dùng chung |
 | `tu-luaatj-leej.mp3` | luật lệ | dùng chung |
@@ -740,7 +736,6 @@ Tổng cộng: **953 đoạn**.
 | `tu-tuyeets-rowi.mp3` | tuyết rơi | dùng chung |
 | `tu-khuaays-bootj.mp3` | khuấy bột | dùng chung |
 | `tu-nuwowcs-khoangs.mp3` | nước khoáng | dùng chung |
-| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-khuaays-nuwowcs.mp3` | khuấy nước | dùng chung |
 | `tu-khuaays-chaos.mp3` | khuấy cháo | dùng chung |
 | `tu-ngoe-nguaayr.mp3` | ngoe nguẩy | dùng chung |
@@ -831,7 +826,6 @@ Tổng cộng: **953 đoạn**.
 | `tu-xaf-beng.mp3` | xà beng | dùng chung |
 | `tu-chim-yeengr.mp3` | chim yểng | dùng chung |
 | `tu-quaanf-soocs.mp3` | quần soóc | dùng chung |
-| `tu-baf.mp3` | bà | dùng chung |
 | `tu-boos.mp3` | bố | dùng chung |
 | `tu-mej.mp3` | mẹ | dùng chung |
 | `tu-chij.mp3` | chị | dùng chung |
@@ -845,6 +839,8 @@ Tổng cộng: **953 đoạn**.
 | `tu-vieen-soir.mp3` | viên sỏi | dùng chung |
 | `tu-muwcj-nuwowcs.mp3` | mực nước | dùng chung |
 | `tu-uoongs-nuwowcs.mp3` | uống nước | dùng chung |
+| `tu-hair-quaan.mp3` | hải quân | dùng chung |
+| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
 | `tu-hair-ddawng.mp3` | hải đăng | dùng chung |
 | `tu-las-thuw.mp3` | lá thư | dùng chung |
 | `tu-mons-quaf.mp3` | món quà | dùng chung |
@@ -871,20 +867,21 @@ Tổng cộng: **953 đoạn**.
 | `tu-caay-chooir.mp3` | cây chổi | dùng chung |
 | `tu-hangf-cau.mp3` | hàng cau | dùng chung |
 | `tu-hoa-hoongf.mp3` | hoa hồng | dùng chung |
-| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
 | `tu-mej-oom-bes.mp3` | mẹ ôm bé | dùng chung |
 | `tu-coo-giaos.mp3` | cô giáo | dùng chung |
 | `tu-lowps-hocj.mp3` | lớp học | dùng chung |
 | `tu-sachs-vowr.mp3` | sách vở | dùng chung |
 | `tu-buts-chif.mp3` | bút chì | dùng chung |
+| `tu-ddooif-nuis.mp3` | đồi núi | dùng chung |
 | `tu-con-thuyeenf.mp3` | con thuyền | dùng chung |
 | `tu-truwngs-gaf.mp3` | trứng gà | dùng chung |
-| `tu-cais-troongs.mp3` | cái trống | dùng chung |
 | `tu-banhs-chuwng.mp3` | bánh chưng | dùng chung |
 | `tu-cuj-giaf.mp3` | cụ già | dùng chung |
 | `tu-ddoongf-hoof.mp3` | đồng hồ | dùng chung |
 | `tu-boos-ddi-lamf.mp3` | bố đi làm | dùng chung |
+| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-boos-bees-bes.mp3` | bố bế bé | dùng chung |
+| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
 | `tu-thieepj-mowif.mp3` | thiệp mời | dùng chung |
 | `tu-quar-maanj.mp3` | quả mận | dùng chung |
 | `tu-quar-vair.mp3` | quả vải | dùng chung |
@@ -929,7 +926,7 @@ Tổng cộng: **953 đoạn**.
 | `thanh-nga.mp3` | thanh ngã | dùng chung |
 | `thanh-nang.mp3` | thanh nặng | dùng chung |
 
-## Câu nói mẫu (65)
+## Câu nói mẫu (61)
 
 | Tên file | Trâu Con nói | Ghi chú |
 |---|---|---|
@@ -937,67 +934,63 @@ Tổng cộng: **953 đoạn**.
 | `cau-khi-mej-ooms-em-lamf-gif.mp3` | Khi mẹ ốm, em làm gì? |  |
 | `cau-em-hoir-thawm-vaf-giups-mej.mp3` | Em hỏi thăm và giúp mẹ. |  |
 | `cau-em-vaanx-ddoif-mej-naaus-mons-minhf-thichs.mp3` | Em vẫn đòi mẹ nấu món mình thích. |  |
-| `cau-nguwowif-linhs-baor-veej-ddaats-nuwowcs.mp3` | người lính bảo vệ đất nước | dùng chung |
-| `cau-nowi-giaps-vowis-nuwowcs-khacs.mp3` | nơi giáp với nước khác |  |
-| `cau-troong-giuwx-khoong-ddeer-ker-xaaus-vaof.mp3` | trông giữ, không để kẻ xấu vào |  |
-| `cau-ddi-xem-xets-ddeer-giuwx-an-toanf.mp3` | đi xem xét để giữ an toàn |  |
-| `cau-nuwowcs-daang-cao-ngaapj-nhaf-cuwar.mp3` | nước dâng cao, ngập nhà cửa |  |
-| `cau-khoong-sowj-khos-khoong-sowj-nguy-hieemr.mp3` | không sợ khó, không sợ nguy hiểm |  |
-| `cau-lamf-ddungs-nooij-quy-giowf-giaacs.mp3` | làm đúng nội quy, giờ giấc |  |
-| `cau-nhows-coong-nguwowif-ddax-giups-minhf.mp3` | nhớ công người đã giúp mình | dùng chung |
-| `cau-cacs-chus-booj-ddooij-baor-veej-ddaats-nuwowcs.mp3` | Các chú bộ đội bảo vệ đất nước. |  |
-| `cau-cos-chus-canh-gacs-owr-bieen-giowis-treen-nuis-cao.mp3` | Có chú canh gác ở biên giới trên núi cao. |  |
-| `cau-cos-chus-hair-quaan-tuaanf-tra-ngoaif-bieenr-ddaor.mp3` | Có chú hải quân tuần tra ngoài biển đảo. |  |
-| `cau-owr-doanh-traij-cacs-chus-daayj-raats-sowms.mp3` | Ở doanh trại, các chú dậy rất sớm. |  |
-| `cau-cacs-chus-taapj-theer-ducj-gaaps-chawn-manf-gonj-gangf-vaf-lamf-vieecj-ddungs-giowf.mp3` | Các chú tập thể dục, gấp chăn màn gọn gàng và làm việc đúng giờ. |  |
-| `cau-cacs-chus-soongs-raats-kir-luaatj.mp3` | Các chú sống rất kỉ luật. |  |
-| `cau-khi-cos-lux-lutj-cacs-chus-dungx-camr-giups-daan.mp3` | Khi có lũ lụt, các chú dũng cảm giúp dân. |  |
-| `cau-cacs-chus-cheof-thuyeenf-dduwa-cacs-cuj-giaf-vaf-em-nhor-ddeens-nowi-an-toanf.mp3` | Các chú chèo thuyền đưa các cụ già và em nhỏ đến nơi an toàn. |  |
-| `cau-ai-cungx-bieets-own-cacs-chus.mp3` | Ai cũng biết ơn các chú. |  |
-| `cau-cacs-chus-booj-ddooij-lamf-gif.mp3` | Các chú bộ đội làm gì? |  |
-| `cau-baor-veej-ddaats-nuwowcs.mp3` | Bảo vệ đất nước. | dùng chung |
-| `cau-bans-hangf-owr-chowj.mp3` | Bán hàng ở chợ. |  |
-| `cau-dayj-hocj-owr-truwowngf.mp3` | Dạy học ở trường. |  |
-| `cau-chus-hair-quaan-lamf-vieecj-owr-ddaau.mp3` | Chú hải quân làm việc ở đâu? |  |
-| `cau-ngoaif-bieenr-ddaor.mp3` | Ngoài biển đảo. |  |
-| `cau-trong-lowps-hocj.mp3` | Trong lớp học. | dùng chung |
-| `cau-trong-beenhj-vieenj.mp3` | Trong bệnh viện. |  |
-| `cau-owr-doanh-traij-cacs-chus-daayj-lucs-naof.mp3` | Ở doanh trại, các chú dậy lúc nào? |  |
-| `cau-daayj-raats-sowms.mp3` | Dậy rất sớm. |  |
-| `cau-daayj-raats-muoonj.mp3` | Dậy rất muộn. |  |
-| `cau-khoong-ngur.mp3` | Không ngủ. |  |
-| `cau-cacs-chus-gaaps-chawn-manf-thees-naof.mp3` | Các chú gấp chăn màn thế nào? |  |
-| `cau-gonj-gangf.mp3` | Gọn gàng. |  |
-| `cau-buwaf-boonj.mp3` | Bừa bộn. |  |
-| `cau-khoong-gaaps.mp3` | Không gấp. |  |
-| `cau-khi-cos-lux-lutj-cacs-chus-lamf-gif.mp3` | Khi có lũ lụt, các chú làm gì? |  |
-| `cau-dungx-camr-giups-daan.mp3` | Dũng cảm giúp dân. |  |
-| `cau-ddi-nghir-mats.mp3` | Đi nghỉ mát. |  |
-| `cau-owr-trong-nhaf.mp3` | Ở trong nhà. |  |
-| `cau-cacs-chus-dduwa-ai-ddeens-nowi-an-toanf.mp3` | Các chú đưa ai đến nơi an toàn? |  |
-| `cau-cacs-cuj-giaf-vaf-em-nhor.mp3` | Các cụ già và em nhỏ. |  |
-| `cau-cacs-con-gaf.mp3` | Các con gà. |  |
-| `cau-cacs-xe-oo-too.mp3` | Các xe ô tô. |  |
-| `cau-vif-sao-cacs-chus-booj-ddooij-gaaps-chawn-manf-gonj-gangf.mp3` | Vì sao các chú bộ đội gấp chăn màn gọn gàng? |  |
-| `cau-vif-cacs-chus-soongs-raats-kir-luaatj.mp3` | Vì các chú sống rất kỉ luật. |  |
-| `cau-vif-cacs-chus-khoong-ngur.mp3` | Vì các chú không ngủ. |  |
-| `cau-vif-cos-khachs-ddeens-chowi.mp3` | Vì có khách đến chơi. |  |
-| `cau-tuwf-naof-nois-veef-cacs-chus-booj-ddooij.mp3` | Từ nào nói về các chú bộ đội? |  |
-| `cau-dungx-camr.mp3` | Dũng cảm. |  |
-| `cau-luwowif-bieengs.mp3` | Lười biếng. | dùng chung |
-| `cau-nhuts-nhats.mp3` | Nhút nhát. |  |
-| `cau-em-hocj-dduwowcj-gif-owr-cacs-chus.mp3` | Em học được gì ở các chú? |  |
-| `cau-daayj-sowms-gonj-gangf-lamf-vieecj-ddungs-giowf.mp3` | Dậy sớm, gọn gàng, làm việc đúng giờ. |  |
-| `cau-ngur-daayj-thaatj-muoonj.mp3` | Ngủ dậy thật muộn. | dùng chung |
-| `cau-ddeer-ddoof-buwaf-boonj.mp3` | Để đồ bừa bộn. |  |
-| `cau-cacs-chus-daayj-raats-sowms.mp3` | Các chú dậy rất sớm. |  |
-| `cau-cacs-chus-taapj-theer-ducj.mp3` | Các chú tập thể dục. |  |
-| `cau-cacs-chus-gaaps-chawn-manf-gonj-gangf.mp3` | Các chú gấp chăn màn gọn gàng. |  |
-| `cau-cacs-chus-lamf-vieecj-ddungs-giowf.mp3` | Các chú làm việc đúng giờ. |  |
-| `cau-chus-booj-ddooij-canh-gacs-bieen-giowis.mp3` | Chú bộ đội canh gác biên giới. |  |
-| `cau-chus-hair-quaan-tuaanf-tra-bieenr-ddaor.mp3` | Chú hải quân tuần tra biển đảo. |  |
-| `cau-cacs-chus-giups-daan.mp3` | Các chú giúp dân. |  |
-| `cau-em-gaaps-chawn-gonj-gangf.mp3` | Em gấp chăn gọn gàng. |  |
+| `cau-langf-cos-nhieeuf-nhaf-cungf-lamf-mootj-ngheef.mp3` | làng có nhiều nhà cùng làm một nghề |  |
+| `cau-cos-tuwf-xuwa-dduwowcj-giuwx-ddeens-nay.mp3` | có từ xưa, được giữ đến nay | dùng chung |
+| `cau-nguwowif-lamf-ngheef-bawngf-tay.mp3` | người làm nghề bằng tay |  |
+| `cau-sowij-meemf-do-con-tawmf-nhar-ra.mp3` | sợi mềm do con tằm nhả ra |  |
+| `cau-vair-meemf-vaf-minj-deetj-tuwf-tow.mp3` | vải mềm và mịn, dệt từ tơ |  |
+| `cau-ddoof-lamf-bawngf-ddaats-nung-trong-lof.mp3` | đồ làm bằng đất, nung trong lò |  |
+| `cau-dungf-tay-lamf-ddaats-thanhf-hinhf.mp3` | dùng tay làm đất thành hình |  |
+| `cau-lamf-vieecj-bawngf-tay-raats-ddepj.mp3` | làm việc bằng tay rất đẹp |  |
+| `cau-vieetj-nam-cos-nhieeuf-langf-ngheef-truyeenf-thoongs.mp3` | Việt Nam có nhiều làng nghề truyền thống. |  |
+| `cau-owr-ddos-nhieeuf-nhaf-trong-langf-cungf-lamf-mootj-ngheef.mp3` | Ở đó, nhiều nhà trong làng cùng làm một nghề. |  |
+| `cau-oong-baf-dayj-cha-mej-cha-mej-dayj-con-chaus.mp3` | Ông bà dạy cha mẹ, cha mẹ dạy con cháu. |  |
+| `cau-langf-vanj-phucs-deetj-luaj-tuwf-tow-tawmf.mp3` | Làng Vạn Phúc dệt lụa từ tơ tằm. |  |
+| `cau-langf-bats-trangf-lamf-gooms-cais-bats-cais-ddiax-aams-traf.mp3` | Làng Bát Tràng làm gốm: cái bát, cái đĩa, ấm trà. |  |
+| `cau-langf-chuoong-lamf-nons-las-trawngs-tinh.mp3` | Làng Chuông làm nón lá trắng tinh. |  |
+| `cau-mej-dduwa-em-ddeens-bats-trangf.mp3` | Mẹ đưa em đến Bát Tràng. |  |
+| `cau-coo-thowj-kheos-leos-dayj-em-nawnj-mootj-cais-bats-nhor.mp3` | Cô thợ khéo léo dạy em nặn một cái bát nhỏ. |  |
+| `cau-cais-bats-howi-meos-nhuwng-em-raats-vui.mp3` | Cái bát hơi méo, nhưng em rất vui. |  |
+| `cau-em-bieets-lamf-ra-mootj-cais-bats-ddepj-thaatj-khoong-deex.mp3` | Em biết làm ra một cái bát đẹp thật không dễ. |  |
+| `cau-owr-langf-ngheef-nhieeuf-nhaf-lamf-gif.mp3` | Ở làng nghề, nhiều nhà làm gì? |  |
+| `cau-cungf-lamf-mootj-ngheef.mp3` | Cùng làm một nghề. |  |
+| `cau-cungf-ddi-du-lichj.mp3` | Cùng đi du lịch. |  |
+| `cau-mooix-nhaf-nuooi-mootj-con-voi.mp3` | Mỗi nhà nuôi một con voi. |  |
+| `cau-ai-dayj-ngheef-cho-con-chaus.mp3` | Ai dạy nghề cho con cháu? |  |
+| `cau-cha-mej.mp3` | Cha mẹ. | dùng chung |
+| `cau-cacs-banj-nhor.mp3` | Các bạn nhỏ. | dùng chung |
+| `cau-khachs-du-lichj.mp3` | Khách du lịch. |  |
+| `cau-langf-vanj-phucs-lamf-gif.mp3` | Làng Vạn Phúc làm gì? |  |
+| `cau-deetj-luaj-tuwf-tow-tawmf.mp3` | Dệt lụa từ tơ tằm. |  |
+| `cau-lamf-banhs-mif.mp3` | Làm bánh mì. |  |
+| `cau-ddongs-tauf-thuyr.mp3` | Đóng tàu thủy. |  |
+| `cau-langf-naof-lamf-gooms.mp3` | Làng nào làm gốm? |  |
+| `cau-langf-bats-trangf.mp3` | Làng Bát Tràng. |  |
+| `cau-langf-chuoong.mp3` | Làng Chuông. |  |
+| `cau-langf-vanj-phucs.mp3` | Làng Vạn Phúc. |  |
+| `cau-coo-thowj-dayj-em-lamf-gif.mp3` | Cô thợ dạy em làm gì? |  |
+| `cau-nawnj-mootj-cais-bats-nhor.mp3` | Nặn một cái bát nhỏ. |  |
+| `cau-deetj-mootj-taams-luaj.mp3` | Dệt một tấm lụa. |  |
+| `cau-naaus-mootj-nooif-canh.mp3` | Nấu một nồi canh. |  |
+| `cau-cais-bats-cuar-em-thees-naof.mp3` | Cái bát của em thế nào? |  |
+| `cau-howi-meos.mp3` | Hơi méo. |  |
+| `cau-raats-to.mp3` | Rất to. |  |
+| `cau-bij-vowx.mp3` | Bị vỡ. |  |
+| `cau-vif-sao-ngheef-cuar-langf-conf-ddeens-ngayf-nay.mp3` | Vì sao nghề của làng còn đến ngày nay? |  |
+| `cau-vif-nguwowif-lowns-dayj-laij-cho-con-chaus.mp3` | Vì người lớn dạy lại cho con cháu. |  |
+| `cau-vif-cos-mays-bay.mp3` | Vì có máy bay. |  |
+| `cau-vif-khoong-ai-lamf-nuwax.mp3` | Vì không ai làm nữa. |  |
+| `cau-nons-las-lamf-owr-langf-naof.mp3` | Nón lá làm ở làng nào? |  |
+| `cau-sau-chuyeens-ddi-em-hieeur-ddieeuf-gif.mp3` | Sau chuyến đi, em hiểu điều gì? |  |
+| `cau-lamf-ra-mootj-cais-bats-ddepj-khoong-deex.mp3` | Làm ra một cái bát đẹp không dễ. |  |
+| `cau-nawnj-bats-raats-chans.mp3` | Nặn bát rất chán. |  |
+| `cau-bats-mocj-owr-treen-caay.mp3` | Bát mọc ở trên cây. |  |
+| `cau-coo-thowj-dayj-em-nawnj-bats.mp3` | Cô thợ dạy em nặn bát. |  |
+| `cau-em-nawnj-mootj-cais-bats-nhor.mp3` | Em nặn một cái bát nhỏ. |  |
+| `cau-coo-thowj-deetj-luaj.mp3` | Cô thợ dệt lụa. |  |
+| `cau-em-nawnj-cais-bats.mp3` | Em nặn cái bát. |  |
+| `cau-baf-lamf-nons-las.mp3` | Bà làm nón lá. |  |
+| `cau-cha-mej-dayj-con-chaus.mp3` | Cha mẹ dạy con cháu. |  |
 
 ---
 

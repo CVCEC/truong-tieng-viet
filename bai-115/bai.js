@@ -1,6 +1,6 @@
 /* Bài 115 · Ngày của Cha (phần 2) — chỉ có dữ liệu; trò chơi ở chung/mau/bo-doc.js
    Theo slide: Ngày của Cha (Chủ nhật tuần 3 tháng 6), cha hi sinh thầm lặng, là trụ cột gia đình; kể về bố, làm thiệp tặng bố.
-   Bài thơ “Quà của bố” đã dùng ở Bài 85, nên bài này Trâu Con soạn đoạn đọc về một ngày bên bố.
+   Bài 85 kể chuyện bố lái xe buýt; bài này Trâu Con soạn đoạn đọc về một ngày bên bố.
    Thơ mở đầu: Lên Tám (Tản Đà). */
 const DOC = {
   y: 'Bố hi sinh thầm lặng, em biết ơn và yêu bố.',

@@ -741,7 +741,6 @@ Tổng cộng: **948 đoạn**.
 | `tu-tuyeets-rowi.mp3` | tuyết rơi | dùng chung |
 | `tu-khuaays-bootj.mp3` | khuấy bột | dùng chung |
 | `tu-nuwowcs-khoangs.mp3` | nước khoáng | dùng chung |
-| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-khuaays-nuwowcs.mp3` | khuấy nước | dùng chung |
 | `tu-khuaays-chaos.mp3` | khuấy cháo | dùng chung |
 | `tu-ngoe-nguaayr.mp3` | ngoe nguẩy | dùng chung |
@@ -847,6 +846,8 @@ Tổng cộng: **948 đoạn**.
 | `tu-vieen-soir.mp3` | viên sỏi | dùng chung |
 | `tu-muwcj-nuwowcs.mp3` | mực nước | dùng chung |
 | `tu-uoongs-nuwowcs.mp3` | uống nước | dùng chung |
+| `tu-hair-quaan.mp3` | hải quân | dùng chung |
+| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
 | `tu-hair-ddawng.mp3` | hải đăng | dùng chung |
 | `tu-las-thuw.mp3` | lá thư | dùng chung |
 | `tu-mons-quaf.mp3` | món quà | dùng chung |
@@ -877,7 +878,6 @@ Tổng cộng: **948 đoạn**.
 | `tu-hangf-cau.mp3` | hàng cau | dùng chung |
 | `tu-maam-cowm.mp3` | mâm cơm | dùng chung |
 | `tu-hoa-hoongf.mp3` | hoa hồng | dùng chung |
-| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
 | `tu-mej-oom-bes.mp3` | mẹ ôm bé | dùng chung |
 | `tu-coo-giaos.mp3` | cô giáo | dùng chung |
 | `tu-lowps-hocj.mp3` | lớp học | dùng chung |
@@ -891,9 +891,9 @@ Tổng cộng: **948 đoạn**.
 | `tu-cuj-giaf.mp3` | cụ già | dùng chung |
 | `tu-ddoongf-hoof.mp3` | đồng hồ | dùng chung |
 | `tu-boos-ddi-lamf.mp3` | bố đi làm | dùng chung |
-| `tu-hair-quaan.mp3` | hải quân | dùng chung |
-| `tu-bieenr-ddaor.mp3` | biển đảo | dùng chung |
+| `tu-xe-buyts.mp3` | xe buýt | dùng chung |
 | `tu-boos-bees-bes.mp3` | bố bế bé | dùng chung |
+| `tu-vex-tranh.mp3` | vẽ tranh | dùng chung |
 | `tu-thieepj-mowif.mp3` | thiệp mời | dùng chung |
 
 ## Câu thơ (12)

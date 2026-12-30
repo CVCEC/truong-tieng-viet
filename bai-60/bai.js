@@ -19,7 +19,7 @@ const AM = {
   ],
   bang: { oan: ['kh', 't', 'h', 'đ'], oăn: ['x', 'kh', 'ng', 'th'], oat: ['h', 'l', 's', 'th'], oăt: ['ch', 'h', 'th', 'ng'] },
   tu: { oan: ['sách toán', 'hoa xoan', 'bé ngoan'], oăn: ['băn khoăn', 'ngoằn ngoèo', 'dây xoắn'], oat: ['hàng loạt', 'soát vé', 'toát mồ hôi'], oăt: ['nhọn hoắt', 'thoăn thoắt', 'khúc ngoặt'] },
-  cau: ['Chú bé loắt choắt, cái xắc xinh xinh.', 'Cái chân thoăn thoắt, cái đầu nghênh nghênh.', 'Bé Toàn rất ngoan, lại học giỏi toán.']
+  cau: ['Chú sóc loắt choắt, leo cây thoăn thoắt.', 'Bạn Loan tóc xoăn thích xem hoạt hình.', 'Bé Toàn rất ngoan, lại học giỏi toán.']
 };
 
 amSetup();

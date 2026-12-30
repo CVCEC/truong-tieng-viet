@@ -743,7 +743,7 @@ bai-07/audio/tu-nowj.mp3	nợ	bai-07	tu
 bai-07/audio/tu-ni.mp3	ni	bai-07	tu
 bai-07/audio/tu-nis.mp3	ní	bai-07	tu
 bai-07/audio/tu-nif.mp3	nì	bai-07	tu
-bai-07/audio/tu-nir.mp3	nỉ	bai-07	tu
+chung/audio/tu-nir.mp3	nỉ	bai-07	tu
 bai-07/audio/tu-nix.mp3	nĩ	bai-07	tu
 bai-07/audio/tu-nij.mp3	nị	bai-07	tu
 bai-07/audio/tu-nu.mp3	nu	bai-07	tu
@@ -1764,7 +1764,7 @@ chung/audio/tu-luas.mp3	lúa	bai-23	tu
 bai-23/audio/tu-luaf.mp3	lùa	bai-23	tu
 bai-23/audio/tu-luar.mp3	lủa	bai-23	tu
 bai-23/audio/tu-luax.mp3	lũa	bai-23	tu
-bai-23/audio/tu-luaj.mp3	lụa	bai-23	tu
+chung/audio/tu-luaj.mp3	lụa	bai-23	tu
 chung/audio/tu-muwa.mp3	mưa	bai-23	tu
 bai-23/audio/tu-muwas.mp3	mứa	bai-23	tu
 bai-23/audio/tu-muwaf.mp3	mừa	bai-23	tu
@@ -1885,7 +1885,7 @@ chung/audio/tu-caanf.mp3	cần	bai-24	tu
 bai-24/audio/tu-caanr.mp3	cẩn	bai-24	tu
 bai-24/audio/tu-caanx.mp3	cẫn	bai-24	tu
 bai-24/audio/tu-caanj.mp3	cận	bai-24	tu
-chung/audio/tu-daan.mp3	dân	bai-24	tu
+bai-24/audio/tu-daan.mp3	dân	bai-24	tu
 bai-24/audio/tu-daans.mp3	dấn	bai-24	tu
 bai-24/audio/tu-daanf.mp3	dần	bai-24	tu
 bai-24/audio/tu-daanr.mp3	dẩn	bai-24	tu
@@ -2356,7 +2356,7 @@ bai-28/audio/tu-coomf.mp3	cồm	bai-28	tu
 bai-28/audio/tu-coomr.mp3	cổm	bai-28	tu
 bai-28/audio/tu-coomx.mp3	cỗm	bai-28	tu
 bai-28/audio/tu-coomj.mp3	cộm	bai-28	tu
-chung/audio/tu-hoom.mp3	hôm	bai-28	tu
+bai-28/audio/tu-hoom.mp3	hôm	bai-28	tu
 bai-28/audio/tu-hooms.mp3	hốm	bai-28	tu
 bai-28/audio/tu-hoomf.mp3	hồm	bai-28	tu
 bai-28/audio/tu-hoomr.mp3	hổm	bai-28	tu
@@ -2910,7 +2910,7 @@ bai-33/audio/tu-chaox.mp3	chão	bai-33	tu
 bai-33/audio/tu-chaoj.mp3	chạo	bai-33	tu
 chung/audio/tu-leo.mp3	leo	bai-33	tu
 bai-33/audio/tu-nai.mp3	nai	bai-33	tu
-chung/audio/tu-theo.mp3	theo	bai-33	tu
+bai-33/audio/tu-theo.mp3	theo	bai-33	tu
 chung/audio/tu-aos.mp3	áo	bai-33	tu
 chung/audio/tu-ngooi.mp3	ngôi	bai-33	tu
 chung/audio/tu-treof.mp3	trèo	bai-33	tu
@@ -3112,7 +3112,7 @@ bai-35/audio/tu-buwur.mp3	bửu	bai-35	tu
 bai-35/audio/tu-buwux.mp3	bữu	bai-35	tu
 bai-35/audio/tu-buwuj.mp3	bựu	bai-35	tu
 chung/audio/tu-triux.mp3	trĩu	bai-35	tu
-chung/audio/tu-nay.mp3	nay	bai-35	tu
+bai-35/audio/tu-nay.mp3	nay	bai-35	tu
 chung/audio/tu-lowif.mp3	lời	bai-35	tu
 bai-35/audio/tu-eem.mp3	êm	bai-35	tu
 chung/audio/tu-ddiuj.mp3	địu	bai-35	tu
@@ -3418,7 +3418,7 @@ bai-40/audio/tu-hets.mp3	hét	bai-40	tu
 bai-40/audio/tu-hetj.mp3	hẹt	bai-40	tu
 bai-40/audio/tu-kets.mp3	két	bai-40	tu
 bai-40/audio/tu-ketj.mp3	kẹt	bai-40	tu
-chung/audio/tu-sets.mp3	sét	bai-40	tu
+bai-40/audio/tu-sets.mp3	sét	bai-40	tu
 bai-40/audio/tu-setj.mp3	sẹt	bai-40	tu
 bai-40/audio/tu-keets.mp3	kết	bai-40	tu
 bai-40/audio/tu-keetj.mp3	kệt	bai-40	tu
@@ -3438,7 +3438,7 @@ chung/audio/tu-ddeens.mp3	đến	bai-40	tu
 chung/audio/tu-rets.mp3	rét	bai-40	tu
 chung/audio/tu-nets.mp3	nét	bai-40	tu
 chung/audio/tu-reets.mp3	rết	bai-40	tu
-bai-40/audio/tu-deetj.mp3	dệt	bai-40	tu
+chung/audio/tu-deetj.mp3	dệt	bai-40	tu
 chung/audio/tu-rits.mp3	rít	bai-40	tu
 bai-40/audio/tu-thitj.mp3	thịt	bai-40	tu
 bai-40/audio/cau-teets-ddeens-bes-vaf-boos-mej-ddi-chucs-teets-nhaf-baf-nooij.mp3	Tết đến, bé và bố mẹ đi chúc tết nhà bà nội.	bai-40	
@@ -3945,17 +3945,13 @@ bai-47/audio/tu-daangf.mp3	dầng	bai-47	tu
 bai-47/audio/tu-daangr.mp3	dẩng	bai-47	tu
 bai-47/audio/tu-daangx.mp3	dẫng	bai-47	tu
 bai-47/audio/tu-daangj.mp3	dậng	bai-47	tu
-bai-47/audio/tu-chang.mp3	chang	bai-47	tu
-bai-47/audio/tu-chawngr.mp3	chẳng	bai-47	tu
-chung/audio/tu-mang.mp3	mang	bai-47	tu
-bai-47/audio/tu-thuws.mp3	thứ	bai-47	tu
-chung/audio/tu-gif.mp3	gì	bai-47	tu
+chung/audio/tu-hawngf.mp3	hằng	bai-47	tu
+bai-47/audio/tu-niu.mp3	niu	bai-47	tu
 chung/audio/tu-ddanhs.mp3	đánh	bai-47	tu
 chung/audio/tu-rawmf.mp3	rằm	bai-47	tu
-bai-47/audio/tu-niu.mp3	niu	bai-47	tu
-bai-47/audio/cau-hoom-nay-trowif-nawngs-chang-chang.mp3	Hôm nay trời nắng chang chang.	bai-47	
-bai-47/audio/cau-meof-con-ddi-hocj-chawngr-mang-thuws-gif.mp3	Mèo con đi học chẳng mang thứ gì.	bai-47	
-bai-47/audio/cau-chir-mang-mootj-cais-buts-chif.mp3	Chỉ mang một cái bút chì.	bai-47	
+bai-47/audio/cau-trowif-nawngs-bes-ddooij-mux-vangf.mp3	Trời nắng, bé đội mũ vàng.	bai-47	
+bai-47/audio/cau-mej-mua-cas-vangf-cho-bes-hawngf.mp3	Mẹ mua cá vàng cho bé Hằng.	bai-47	
+bai-47/audio/cau-bes-hawngf-naang-niu-cas-vangf.mp3	Bé Hằng nâng niu cá vàng.	bai-47	
 bai-47/audio/loi-kn-b47-1.mp3	Hôm nay mình học: ghép tiếng có vần ang, ăng, âng.	bai-47	
 bai-47/audio/loi-kn-b47-2.mp3	đọc từ và câu có ang, ăng, âng.	bai-47	
 bai-47/audio/loi-kn-b47-3.mp3	tô và viết ang, ăng, âng.	bai-47	
@@ -4082,8 +4078,10 @@ bai-48/audio/tu-ruwngr.mp3	rửng	bai-48	tu
 bai-48/audio/tu-ruwngx.mp3	rững	bai-48	tu
 bai-48/audio/tu-ruwngj.mp3	rựng	bai-48	tu
 chung/audio/tu-trong.mp3	trong	bai-48	tu
+bai-48/audio/tu-gif.mp3	gì	bai-48	tu
 chung/audio/tu-bawngf.mp3	bằng	bai-48	tu
 bai-48/audio/tu-luwng.mp3	lưng	bai-48	tu
+chung/audio/tu-mang.mp3	mang	bai-48	tu
 chung/audio/tu-boong.mp3	bông	bai-48	tu
 chung/audio/tu-ong.mp3	ong	bai-48	tu
 chung/audio/tu-racs.mp3	rác	bai-48	tu
@@ -4120,7 +4118,7 @@ chung/audio/tu-con-dieecj.mp3	con diệc	bai-49	tu
 chung/audio/tu-sof-ddieepj.mp3	sò điệp	bai-49	tu
 chung/audio/tu-rau-dieeps.mp3	rau diếp	bai-49	tu
 chung/audio/tu-tieeps-suwcs.mp3	tiếp sức	bai-49	tu
-chung/audio/tu-bieen.mp3	biên	bai-49	tu
+bai-49/audio/tu-bieen.mp3	biên	bai-49	tu
 bai-49/audio/tu-bieens.mp3	biến	bai-49	tu
 bai-49/audio/tu-bieenf.mp3	biền	bai-49	tu
 bai-49/audio/tu-bieenx.mp3	biễn	bai-49	tu
@@ -4405,12 +4403,11 @@ bai-52/audio/tu-luoomx.mp3	luỗm	bai-52	tu
 bai-52/audio/tu-luoomj.mp3	luộm	bai-52	tu
 bai-52/audio/tu-buooir.mp3	buổi	bai-52	tu
 chung/audio/tu-sangs.mp3	sáng	bai-52	tu
-chung/audio/tu-chayj.mp3	chạy	bai-52	tu
-chung/audio/tu-towis.mp3	tới	bai-52	tu
+chung/audio/tu-trooi.mp3	trôi	bai-52	tu
 chung/audio/tu-muoomx.mp3	muỗm	bai-52	tu
-bai-52/audio/cau-buooir-sangs-bes-chaof-mej.mp3	Buổi sáng bé chào mẹ.	bai-52	
-bai-52/audio/cau-chayj-towis-oom-coor-coo.mp3	Chạy tới ôm cổ cô.	bai-52	
-bai-52/audio/cau-buooir-chieeuf-bes-chaof-coo.mp3	Buổi chiều bé chào cô.	bai-52	
+bai-52/audio/cau-buooir-sangs-baf-cho-bes-awn-chuoois.mp3	Buổi sáng, bà cho bé ăn chuối.	bai-52	
+bai-52/audio/cau-mej-vaf-bes-ddi-chowj-mua-muoois.mp3	Mẹ và bé đi chợ mua muối.	bai-52	
+bai-52/audio/cau-canhs-buoomf-naau-trooi-treen-bieenr.mp3	Cánh buồm nâu trôi trên biển.	bai-52	
 bai-52/audio/loi-kn-b52-1.mp3	Hôm nay mình học: ghép tiếng có vần uôi, uôm.	bai-52	
 bai-52/audio/loi-kn-b52-2.mp3	đọc từ và câu có uôi, uôm.	bai-52	
 bai-52/audio/loi-kn-b52-3.mp3	tô và viết uôi, uôm.	bai-52	
@@ -4634,12 +4631,11 @@ bai-56/audio/tu-truwowts.mp3	trướt	bai-56	tu
 chung/audio/tu-truwowtj.mp3	trượt	bai-56	tu
 bai-56/audio/tu-suwowts.mp3	sướt	bai-56	tu
 bai-56/audio/tu-suwowtj.mp3	sượt	bai-56	tu
-bai-56/audio/tu-truwowcs.mp3	trước	bai-56	tu
 chung/audio/tu-vans.mp3	ván	bai-56	tu
 chung/audio/tu-laanf.mp3	lần	bai-56	tu
 chung/audio/tu-laays.mp3	lấy	bai-56	tu
 bai-56/audio/tu-dungf.mp3	dùng	bai-56	tu
-bai-56/audio/cau-ca-noo-ddi-truwowcs-vans-luwowts-theo-sau.mp3	Ca nô đi trước, ván lướt theo sau.	bai-56	
+bai-56/audio/cau-boos-luwowts-vans-bes-ngooif-ca-noo.mp3	Bố lướt ván, bé ngồi ca nô.	bai-56	
 bai-56/audio/cau-cacs-banj-laanf-luwowtj-laays-cowm.mp3	Các bạn lần lượt lấy cơm.	bai-56	
 bai-56/audio/cau-bes-dungf-thuwowcs-ker.mp3	Bé dùng thước kẻ.	bai-56	
 bai-56/audio/loi-kn-b56-1.mp3	Hôm nay mình học: ghép tiếng có vần ươc, ươt.	bai-56	
@@ -4925,9 +4921,7 @@ bai-60/audio/tu-thoawtj.mp3	thoặt	bai-60	tu
 bai-60/audio/tu-ngoawts.mp3	ngoắt	bai-60	tu
 bai-60/audio/tu-ngoawtj.mp3	ngoặt	bai-60	tu
 chung/audio/tu-loawts.mp3	loắt	bai-60	tu
-bai-60/audio/tu-xawcs.mp3	xắc	bai-60	tu
-bai-60/audio/tu-xinh.mp3	xinh	bai-60	tu
-bai-60/audio/tu-ngheenh.mp3	nghênh	bai-60	tu
+bai-60/audio/tu-loan.mp3	loan	bai-60	tu
 chung/audio/tu-raats.mp3	rất	bai-60	tu
 chung/audio/tu-ngoan.mp3	ngoan	bai-60	tu
 chung/audio/tu-xoan.mp3	xoan	bai-60	tu
@@ -4938,8 +4932,8 @@ bai-60/audio/tu-moof.mp3	mồ	bai-60	tu
 bai-60/audio/tu-hooi.mp3	hôi	bai-60	tu
 bai-60/audio/tu-nhonj.mp3	nhọn	bai-60	tu
 chung/audio/tu-khucs.mp3	khúc	bai-60	tu
-bai-60/audio/cau-chus-bes-loawts-choawts-cais-xawcs-xinh-xinh.mp3	Chú bé loắt choắt, cái xắc xinh xinh.	bai-60	
-bai-60/audio/cau-cais-chaan-thoawn-thoawts-cais-ddaauf-ngheenh-ngheenh.mp3	Cái chân thoăn thoắt, cái đầu nghênh nghênh.	bai-60	
+bai-60/audio/cau-chus-socs-loawts-choawts-leo-caay-thoawn-thoawts.mp3	Chú sóc loắt choắt, leo cây thoăn thoắt.	bai-60	
+bai-60/audio/cau-banj-loan-tocs-xoawn-thichs-xem-hoatj-hinhf.mp3	Bạn Loan tóc xoăn thích xem hoạt hình.	bai-60	
 bai-60/audio/cau-bes-toanf-raats-ngoan-laij-hocj-gioir-toans.mp3	Bé Toàn rất ngoan, lại học giỏi toán.	bai-60	
 bai-60/audio/loi-kn-b60-1.mp3	Hôm nay mình học: ghép tiếng có vần oan, oăn, oat, oăt.	bai-60	
 bai-60/audio/loi-kn-b60-2.mp3	đọc từ và câu có oan, oăn, oat, oăt.	bai-60	
@@ -5142,7 +5136,6 @@ bai-63/audio/tu-duyeets.mp3	duyết	bai-63	tu
 chung/audio/tu-duyeetj.mp3	duyệt	bai-63	tu
 bai-63/audio/tu-troong.mp3	trông	bai-63	tu
 bai-63/audio/tu-gioongs.mp3	giống	bai-63	tu
-bai-63/audio/tu-trooi.mp3	trôi	bai-63	tu
 chung/audio/tu-tichs.mp3	tích	bai-63	tu
 chung/audio/tu-nguwowif.mp3	người	bai-63	tu
 chung/audio/tu-truyeenj.mp3	truyện	bai-63	tu
@@ -5225,7 +5218,6 @@ bai-64/audio/tu-xuyts.mp3	xuýt	bai-64	tu
 bai-64/audio/tu-xuytj.mp3	xuỵt	bai-64	tu
 bai-64/audio/tu-tuyts.mp3	tuýt	bai-64	tu
 bai-64/audio/tu-tuytj.mp3	tuỵt	bai-64	tu
-bai-64/audio/tu-hawngf.mp3	hằng	bai-64	tu
 chung/audio/tu-ngay.mp3	ngay	bai-64	tu
 bai-64/audio/tu-ngawns.mp3	ngắn	bai-64	tu
 chung/audio/tu-uoongs.mp3	uống	bai-64	tu
@@ -5297,6 +5289,7 @@ bai-65/audio/tu-loachj.mp3	loạch	bai-65	tu
 bai-65/audio/tu-ngoachs.mp3	ngoách	bai-65	tu
 bai-65/audio/tu-ngoachj.mp3	ngoạch	bai-65	tu
 chung/audio/tu-tawngj.mp3	tặng	bai-65	tu
+bai-65/audio/tu-towis.mp3	tới	bai-65	tu
 chung/audio/tu-daif.mp3	dài	bai-65	tu
 bai-65/audio/tu-lieens.mp3	liến	bai-65	tu
 chung/audio/tu-rachs.mp3	rách	bai-65	tu
@@ -6058,7 +6051,7 @@ chung/audio/tu-ddoongf-ddooij.mp3	đồng đội	bai-74	tu
 bai-74/audio/tu-ca-gacs.mp3	ca gác	bai-74	tu
 bai-74/audio/tu-nhawns-nhur.mp3	nhắn nhủ	bai-74	tu
 bai-74/audio/tu-mong-ngongs.mp3	mong ngóng	bai-74	tu
-chung/audio/tu-vuwngx-vangf.mp3	vững vàng	bai-74	tu
+bai-74/audio/tu-vuwngx-vangf.mp3	vững vàng	bai-74	tu
 chung/audio/tu-tuwj-haof.mp3	tự hào	bai-74	tu
 bai-74/audio/tu-con-caos.mp3	con cáo	bai-74	tu
 bai-74/audio/tu-vuwts-bor.mp3	vứt bỏ	bai-74	tu
@@ -6091,7 +6084,7 @@ bai-74/audio/cau-boos-laf-thaayf-giaos.mp3	Bố là thầy giáo.	bai-74
 bai-74/audio/cau-boos-coong-tacs-owr-ddaau.mp3	Bố công tác ở đâu?	bai-74	
 bai-74/audio/cau-owr-mootj-honf-ddaor-xa.mp3	Ở một hòn đảo xa.	bai-74	
 bai-74/audio/cau-owr-tramj-y-tees-xax.mp3	Ở trạm y tế xã.	bai-74	
-bai-74/audio/cau-owr-truwowngf-hocj.mp3	Ở trường học.	bai-74	
+chung/audio/cau-owr-truwowngf-hocj.mp3	Ở trường học.	bai-74	
 bai-74/audio/cau-boos-keer-nhuwngx-gif-trong-thuw.mp3	Bố kể những gì trong thư?	bai-74	
 bai-74/audio/cau-ngonj-hair-ddawng-songs-bieenr-nhuwngx-ca-gacs-ddeem.mp3	Ngọn hải đăng, sóng biển, những ca gác đêm.	bai-74	
 bai-74/audio/cau-vuwownf-nho-vaf-con-caos.mp3	Vườn nho và con cáo.	bai-74	
@@ -6156,7 +6149,7 @@ chung/audio/tu-kieen-nhaanx.mp3	kiên nhẫn	bai-75	tu
 bai-75/audio/tu-vooij-vangf.mp3	vội vàng	bai-75	tu
 chung/audio/tu-khocs.mp3	khóc	bai-75	tu
 bai-75/audio/tu-ddoif-quaf.mp3	đòi quà	bai-75	tu
-chung/audio/tu-gaaps.mp3	gấp	bai-75	tu
+bai-75/audio/tu-gaaps.mp3	gấp	bai-75	tu
 bai-75/audio/tu-quaanf-aos-nhor.mp3	quần áo nhỏ	bai-75	tu
 bai-75/audio/tu-tuwj-chuaanr-bij.mp3	tự chuẩn bị	bai-75	tu
 bai-75/audio/tu-giups-em-bes.mp3	giúp em bé	bai-75	tu
@@ -6182,7 +6175,7 @@ bai-75/audio/cau-saus-tuooir.mp3	Sáu tuổi.	bai-75
 bai-75/audio/cau-muwowif-tuooir.mp3	Mười tuổi.	bai-75	
 bai-75/audio/cau-mooix-sangs-banj-nhor-lamf-gif.mp3	Mỗi sáng, bạn nhỏ làm gì?	bai-75	
 bai-75/audio/cau-tuwj-kieemr-tra-cawpj-ddeer-khoong-queen-ddoof-dungf.mp3	Tự kiểm tra cặp để không quên đồ dùng.	bai-75	
-chung/audio/cau-ngur-daayj-thaatj-muoonj.mp3	Ngủ dậy thật muộn.	bai-75	
+bai-75/audio/cau-ngur-daayj-thaatj-muoonj.mp3	Ngủ dậy thật muộn.	bai-75	
 bai-75/audio/cau-nhowf-mej-mawcj-aos.mp3	Nhờ mẹ mặc áo.	bai-75	
 bai-75/audio/cau-owr-nhaf-banj-nhor-lamf-nhuwngx-vieecj-gif.mp3	Ở nhà, bạn nhỏ làm những việc gì?	bai-75	
 bai-75/audio/cau-xeeps-ddoof-chowi-gaaps-quaanf-aos-giups-em-bes-mang-deps.mp3	Xếp đồ chơi, gấp quần áo, giúp em bé mang dép.	bai-75	
@@ -6190,7 +6183,7 @@ bai-75/audio/cau-naaus-cowm-vaf-ddi-chowj.mp3	Nấu cơm và đi chợ.	bai-75
 chung/audio/cau-chir-ngooif-chowi.mp3	Chỉ ngồi chơi.	bai-75	
 bai-75/audio/cau-khi-lamf-chuwa-kheos-banj-nhor-lamf-gif.mp3	Khi làm chưa khéo, bạn nhỏ làm gì?	bai-75	
 bai-75/audio/cau-kieen-nhaanx-suwar-laij.mp3	Kiên nhẫn sửa lại.	bai-75	
-bai-75/audio/cau-bor-ddi-chowi.mp3	Bỏ đi chơi.	bai-75	
+chung/audio/cau-bor-ddi-chowi.mp3	Bỏ đi chơi.	bai-75	
 bai-75/audio/cau-khocs-vaf-giaanj-dooix.mp3	Khóc và giận dỗi.	bai-75	
 bai-75/audio/cau-lowns-leen-cos-phair-chir-laf-cao-hown-khoong.mp3	Lớn lên có phải chỉ là cao hơn không?	bai-75	
 bai-75/audio/cau-khoong-lowns-leen-conf-laf-bieets-tuwj-laapj.mp3	Không, lớn lên còn là biết tự lập.	bai-75	
@@ -6241,7 +6234,7 @@ bai-76/audio/tu-tua-cuoons.mp3	tua cuốn	bai-76	tu
 bai-76/audio/tu-sum-suee.mp3	sum suê	bai-76	tu
 bai-76/audio/tu-laaps-los.mp3	lấp ló	bai-76	tu
 bai-76/audio/tu-chawm-bons.mp3	chăm bón	bai-76	tu
-bai-76/audio/tu-mats-ruwowij.mp3	mát rượi	bai-76	tu
+chung/audio/tu-mats-ruwowij.mp3	mát rượi	bai-76	tu
 bai-76/audio/tu-gieo.mp3	gieo	bai-76	tu
 bai-76/audio/tu-ra-quar.mp3	ra quả	bai-76	tu
 bai-76/audio/tu-heos-khoo.mp3	héo khô	bai-76	tu
@@ -6273,7 +6266,7 @@ bai-76/audio/cau-cuoois-muaf-car-nhaf-hais-dduwowcj-mootj-roor-muwowps.mp3	Cuố
 bai-76/audio/cau-buwax-canh-muwowps-thowm-ngotj-lamf-em-nhows-coong-chawm-socs-cuar-moij-nguwowif.mp3	Bữa canh mướp thơm ngọt làm em nhớ công chăm sóc của mọi người.	bai-76	
 bai-76/audio/cau-oong-vaf-banj-nhor-gieo-muwowps-owr-ddaau.mp3	Ông và bạn nhỏ gieo mướp ở đâu?	bai-76	
 chung/audio/cau-been-bowf-ao.mp3	Bên bờ ao.	bai-76	
-bai-76/audio/cau-treen-mais-nhaf.mp3	Trên mái nhà.	bai-76	
+chung/audio/cau-treen-mais-nhaf.mp3	Trên mái nhà.	bai-76	
 bai-76/audio/cau-trong-vuwownf-nho.mp3	Trong vườn nho.	bai-76	
 bai-76/audio/cau-caay-muwowps-leo-gianf-bawngf-booj-phaanj-naof.mp3	Cây mướp leo giàn bằng bộ phận nào?	bai-76	
 bai-76/audio/cau-bawngf-nhuwngx-tua-cuoons-nhor.mp3	Bằng những tua cuốn nhỏ.	bai-76	
@@ -6363,7 +6356,7 @@ bai-77/audio/cau-hoa-giaays-khoong-cos-huwowng-thowm-ddaamj-nhuwng-vaanx-lamf-co
 bai-77/audio/cau-em-yeeu-ver-ddepj-gianr-dij-beenf-bir-cuar-caay-vaf-thuwowngf-cungf-baf-nhawtj-las-khoo-quanh-goocs.mp3	Em yêu vẻ đẹp giản dị, bền bỉ của cây và thường cùng bà nhặt lá khô quanh gốc.	bai-77	
 bai-77/audio/cau-gianf-hoa-giaays-mocj-owr-ddaau.mp3	Giàn hoa giấy mọc ở đâu?	bai-77	
 bai-77/audio/cau-truwowcs-coongr-nhaf.mp3	Trước cổng nhà.	bai-77	
-chung/audio/cau-trong-lowps-hocj.mp3	Trong lớp học.	bai-77	
+bai-77/audio/cau-trong-lowps-hocj.mp3	Trong lớp học.	bai-77	
 bai-77/audio/cau-mooix-sangs-chumf-hoa-mauf-gif-ddons-nawngs.mp3	Mỗi sáng, chùm hoa màu gì đón nắng?	bai-77	
 bai-77/audio/cau-hoongf-thawms.mp3	Hồng thắm.	bai-77	
 bai-77/audio/cau-xanh-lam.mp3	Xanh lam.	bai-77	
@@ -6374,7 +6367,7 @@ bai-77/audio/cau-vif-hoa-mocj-treen-giaays.mp3	Vì hoa mọc trên giấy.	bai-7
 bai-77/audio/cau-khi-gios-thooir-canhs-hoa-thees-naof.mp3	Khi gió thổi, cánh hoa thế nào?	bai-77	
 bai-77/audio/cau-khex-lay-ddoongj.mp3	Khẽ lay động.	bai-77	
 bai-77/audio/cau-rowi-heets-xuoongs.mp3	Rơi hết xuống.	bai-77	
-bai-77/audio/cau-dduwngs-im.mp3	Đứng im.	bai-77	
+chung/audio/cau-dduwngs-im.mp3	Đứng im.	bai-77	
 bai-77/audio/cau-hoa-giaays-cos-huwowng-thowm-ddaamj-khoong.mp3	Hoa giấy có hương thơm đậm không?	bai-77	
 bai-77/audio/cau-khoong-cos-huwowng-thowm-ddaamj.mp3	Không có hương thơm đậm.	bai-77	
 bai-77/audio/cau-cos-raats-thowm.mp3	Có, rất thơm.	bai-77	
@@ -6760,6 +6753,7 @@ chung/audio/tu-aan-caanf.mp3	ân cần	bai-82	tu
 chung/audio/tu-leex-pheps.mp3	lễ phép	bai-82	tu
 bai-82/audio/tu-lowif-hay.mp3	lời hay	bai-82	tu
 bai-82/audio/tu-hieenf.mp3	hiền	bai-82	tu
+chung/audio/tu-chayj.mp3	chạy	bai-82	tu
 bai-82/audio/tu-thaayf-giaos.mp3	thầy giáo	bai-82	tu
 chung/audio/tu-cacs-banj.mp3	các bạn	bai-82	tu
 bai-82/audio/cau-em-lamf-thieepj-tawngj-coo.mp3	Em làm thiệp tặng cô.	bai-82	
@@ -6879,7 +6873,7 @@ bai-83/audio/cau-owr-trong-chowj.mp3	Ở trong chợ.	bai-83
 bai-83/audio/cau-ngayf-gioox-toor-moij-nguwowif-lamf-gif.mp3	Ngày giỗ tổ, mọi người làm gì?	bai-83	
 bai-83/audio/cau-veef-ddeenf-daang-huwowng.mp3	Về đền dâng hương.	bai-83	
 bai-83/audio/cau-ddi-xem-phim.mp3	Đi xem phim.	bai-83	
-chung/audio/cau-ddi-bowi.mp3	Đi bơi.	bai-83	
+bai-83/audio/cau-ddi-bowi.mp3	Đi bơi.	bai-83	
 bai-83/audio/cau-vif-sao-cos-ngayf-gioox-toor-hungf-vuwowng.mp3	Vì sao có ngày Giỗ Tổ Hùng Vương?	bai-83	
 bai-83/audio/cau-ddeer-nhows-own-cacs-vua-hungf-duwngj-nuwowcs.mp3	Để nhớ ơn các vua Hùng dựng nước.	bai-83	
 bai-83/audio/cau-ddeer-awn-banhs-keoj.mp3	Để ăn bánh kẹo.	bai-83	
@@ -6996,82 +6990,73 @@ bai-85/audio/cau-ba-nawm-ddaauf-ddowif-mej-luoon-lo-lawngs-cho-con-tuwngf-chuts.
 bai-85/audio/cau-mej-chawm-minhf-tuwf-bes-em-lamf-gif.mp3	Mẹ chăm mình từ bé, em làm gì?	bai-85	
 bai-85/audio/cau-em-ngoan-ddeer-mej-ddowx-lo.mp3	Em ngoan để mẹ đỡ lo.	bai-85	
 bai-85/audio/cau-em-lamf-mej-theem-meetj.mp3	Em làm mẹ thêm mệt.	bai-85	
-chung/audio/tu-booj-ddooij.mp3	bộ đội	bai-85	tu
-bai-85/audio/tu-ddaor-xa.mp3	đảo xa	bai-85	tu
-bai-85/audio/tu-veef-pheps.mp3	về phép	bai-85	tu
-bai-85/audio/tu-nghinf.mp3	nghìn	bai-85	tu
-chung/audio/tu-hi-sinh.mp3	hi sinh	bai-85	tu
 chung/audio/tu-truj-cootj.mp3	trụ cột	bai-85	tu
-bai-85/audio/tu-yeen-taam.mp3	yên tâm	bai-85	tu
+bai-85/audio/tu-lawngj-lex.mp3	lặng lẽ	bai-85	tu
+chung/audio/tu-hi-sinh.mp3	hi sinh	bai-85	tu
+bai-85/audio/tu-lais-xe.mp3	lái xe	bai-85	tu
+bai-85/audio/tu-ghees-lais.mp3	ghế lái	bai-85	tu
+bai-85/audio/tu-buwcs-tranh.mp3	bức tranh	bai-85	tu
+bai-85/audio/tu-chuyeens-xe.mp3	chuyến xe	bai-85	tu
 bai-85/audio/tu-yeeu-boos.mp3	yêu bố	bai-85	tu
-chung/audio/tu-pheps.mp3	phép	bai-85	tu
-chung/audio/tu-vuwngx.mp3	vững	bai-85	tu
-chung/audio/tu-lowif-chucs.mp3	lời chúc	bai-85	tu
-bai-85/audio/tu-thieepj-tawngj-boos.mp3	thiệp tặng bố	bai-85	tu
-chung/audio/tu-baor-veej.mp3	bảo vệ	bai-85	tu
+bai-85/audio/tu-toois.mp3	tối	bai-85	tu
 bai-85/audio/tu-boos-thaatj-chawtj.mp3	bố thật chặt	bai-85	tu
 chung/audio/cau-em-lamf-thieepj-tawngj-boos.mp3	Em làm thiệp tặng bố.	bai-85	
-chung/audio/cau-nguwowif-linhs-baor-veej-ddaats-nuwowcs.mp3	người lính bảo vệ đất nước	bai-85	
-bai-85/audio/cau-ddaor-owr-giuwax-bieenr-xa-ddaats-lieenf.mp3	đảo ở giữa biển, xa đất liền	bai-85	
-bai-85/audio/cau-dduwowcj-nghir-ddeer-veef-thawm-nhaf.mp3	được nghỉ để về thăm nhà	bai-85	
-bai-85/audio/cau-soos-raats-nhieeuf.mp3	số rất nhiều	bai-85	
-bai-85/audio/cau-chawcs-chawns-khoong-lung-lay.mp3	chắc chắn, không lung lay	bai-85	
-chung/audio/cau-chiuj-vaats-var-vif-nguwowif-khacs.mp3	chịu vất vả vì người khác	bai-85	
 bai-85/audio/cau-nguwowif-choongs-ddowx-lo-cho-car-nhaf.mp3	người chống đỡ, lo cho cả nhà	bai-85	
-bai-85/audio/cau-khoong-lo-lawngs.mp3	không lo lắng	bai-85	
+bai-85/audio/cau-im-lawngj-khoong-nois-ra.mp3	im lặng, không nói ra	bai-85	
+chung/audio/cau-chiuj-vaats-var-vif-nguwowif-khacs.mp3	chịu vất vả vì người khác	bai-85	
+bai-85/audio/cau-nois-lowif-bieets-own.mp3	nói lời biết ơn	bai-85	
+bai-85/audio/cau-ddieeuf-khieenr-xe-chayj.mp3	điều khiển xe chạy	bai-85	
+bai-85/audio/cau-choox-ngooif-cuar-nguwowif-lais-xe.mp3	chỗ ngồi của người lái xe	bai-85	
+bai-85/audio/cau-hinhf-dduwowcj-vex-treen-giaays.mp3	hình được vẽ trên giấy	bai-85	
+bai-85/audio/cau-mootj-laanf-xe-chayj-tuwf-ddaauf-towis-cuoois.mp3	một lần xe chạy từ đầu tới cuối	bai-85	
 chung/audio/cau-ngayf-cuar-cha-laf-chur-nhaatj-tuaanf-thuws-ba-cuar-thangs-saus.mp3	Ngày của Cha là Chủ nhật tuần thứ ba của tháng Sáu.	bai-85	
 bai-85/audio/cau-ddaay-laf-dipj-cacs-con-camr-own-boos.mp3	Đây là dịp các con cảm ơn bố.	bai-85	
 bai-85/audio/cau-boos-laf-truj-cootj-lawngj-lex-hi-sinh-cho-car-nhaf.mp3	Bố là trụ cột, lặng lẽ hi sinh cho cả nhà.	bai-85	
-bai-85/audio/cau-trong-baif-thow-quaf-cuar-boos-boos-em-laf-booj-ddooij-owr-taanj-vungf-ddaor-xa.mp3	Trong bài thơ “Quà của bố”, bố em là bộ đội ở tận vùng đảo xa.	bai-85	
-bai-85/audio/cau-boos-chuwa-laanf-naof-veef-pheps-maf-luoon-luoon-cos-quaf.mp3	Bố chưa lần nào về phép mà luôn luôn có quà.	bai-85	
-bai-85/audio/cau-boos-guwir-nghinf-cais-nhows-nghinf-cais-thuwowng-nghinf-lowif-chucs-vaf-nghinf-cais-hoon.mp3	Bố gửi nghìn cái nhớ, nghìn cái thương, nghìn lời chúc và nghìn cái hôn.	bai-85	
-bai-85/audio/cau-boos-cho-quaf-nhieeuf-vif-em-raats-ngoan.mp3	Bố cho quà nhiều vì em rất ngoan.	bai-85	
-bai-85/audio/cau-em-ngoan-neen-boos-yeen-taam-tay-sungs-luoon-vuwngx-vangf.mp3	Em ngoan nên bố yên tâm, tay súng luôn vững vàng.	bai-85	
+bai-85/audio/cau-boos-em-lais-xe-buyts.mp3	Bố em lái xe buýt.	bai-85	
+bai-85/audio/cau-trowif-conf-toois-boos-ddax-ddi-lamf.mp3	Trời còn tối, bố đã đi làm.	bai-85	
+bai-85/audio/cau-toois-veef-boos-vaanx-ddocj-truyeenj-cho-em-nghe.mp3	Tối về, bố vẫn đọc truyện cho em nghe.	bai-85	
+bai-85/audio/cau-nawm-nay-em-tuwj-lamf-quaf-tawngj-boos.mp3	Năm nay, em tự làm quà tặng bố.	bai-85	
+bai-85/audio/cau-em-vex-chieecs-xe-buyts-vaf-vieets-con-yeeu-boos.mp3	Em vẽ chiếc xe buýt và viết: “Con yêu bố!”	bai-85	
+bai-85/audio/cau-boos-dans-buwcs-tranh-canhj-ghees-lais.mp3	Bố dán bức tranh cạnh ghế lái.	bai-85	
+bai-85/audio/cau-chuyeens-xe-naof-cuar-boos-cungx-cos-quaf-cuar-em.mp3	Chuyến xe nào của bố cũng có quà của em.	bai-85	
 chung/audio/cau-ngayf-cuar-cha-laf-ngayf-naof.mp3	Ngày của Cha là ngày nào?	bai-85	
 chung/audio/cau-chur-nhaatj-tuaanf-thuws-ba-thangs-saus.mp3	Chủ nhật tuần thứ ba tháng Sáu.	bai-85	
 bai-85/audio/cau-ngayf-cuar-cha-laf-dipj-ddeer-lamf-gif.mp3	Ngày của Cha là dịp để làm gì?	bai-85	
 bai-85/audio/cau-ddeer-cacs-con-camr-own-boos.mp3	Để các con cảm ơn bố.	bai-85	
 bai-85/audio/cau-ddeer-ddi-xem-xieecs.mp3	Để đi xem xiếc.	bai-85	
 bai-85/audio/cau-ddeer-nghir-hocj.mp3	Để nghỉ học.	bai-85	
-bai-85/audio/cau-boos-cuar-em-bes-lamf-ngheef-gif.mp3	Bố của em bé làm nghề gì?	bai-85	
-bai-85/audio/cau-booj-ddooij-hair-quaan.mp3	Bộ đội hải quân.	bai-85	
+bai-85/audio/cau-boos-em-lamf-ngheef-gif.mp3	Bố em làm nghề gì?	bai-85	
+bai-85/audio/cau-lais-xe-buyts.mp3	Lái xe buýt.	bai-85	
 chung/audio/cau-bacs-six.mp3	Bác sĩ.	bai-85	
 chung/audio/cau-thowj-xaay.mp3	Thợ xây.	bai-85	
-bai-85/audio/cau-boos-owr-ddaau.mp3	Bố ở đâu?	bai-85	
-bai-85/audio/cau-owr-vungf-ddaor-xa.mp3	Ở vùng đảo xa.	bai-85	
-bai-85/audio/cau-owr-ngay-canhj-nhaf.mp3	Ở ngay cạnh nhà.	bai-85	
-bai-85/audio/cau-owr-trong-ruwngf.mp3	Ở trong rừng.	bai-85	
-bai-85/audio/cau-boos-guwir-cho-em-mons-quaf-gif.mp3	Bố gửi cho em món quà gì?	bai-85	
-bai-85/audio/cau-cais-nhows-cais-thuwowng-lowif-chucs-cais-hoon.mp3	Cái nhớ, cái thương, lời chúc, cái hôn.	bai-85	
+bai-85/audio/cau-toois-veef-boos-lamf-gif.mp3	Tối về, bố làm gì?	bai-85	
+bai-85/audio/cau-ddocj-truyeenj-cho-em-nghe.mp3	Đọc truyện cho em nghe.	bai-85	
+chung/audio/cau-ddi-ngur-ngay.mp3	Đi ngủ ngay.	bai-85	
+bai-85/audio/cau-em-tawngj-boos-mons-quaf-gif.mp3	Em tặng bố món quà gì?	bai-85	
+bai-85/audio/cau-buwcs-tranh-chieecs-xe-buyts.mp3	Bức tranh chiếc xe buýt.	bai-85	
 bai-85/audio/cau-xe-ddapj-mowis.mp3	Xe đạp mới.	bai-85	
-bai-85/audio/cau-vif-sao-boos-cho-quaf-nhieeuf-thees.mp3	Vì sao bố cho quà nhiều thế?	bai-85	
-bai-85/audio/cau-vif-em-raats-ngoan.mp3	Vì em rất ngoan.	bai-85	
-bai-85/audio/cau-vif-boos-nhieeuf-tieenf.mp3	Vì bố nhiều tiền.	bai-85	
-bai-85/audio/cau-vif-em-ddoif-quaf.mp3	Vì em đòi quà.	bai-85	
-bai-85/audio/cau-tay-sungs-luoon-vuwngx-vangf-nghiax-laf-gif.mp3	“Tay súng luôn vững vàng” nghĩa là gì?	bai-85	
-bai-85/audio/cau-em-ngoan-neen-boos-yeen-taam-lamf-vieecj.mp3	Em ngoan nên bố yên tâm làm việc.	bai-85	
-bai-85/audio/cau-boos-thichs-chowi-sungs.mp3	Bố thích chơi súng.	bai-85	
-bai-85/audio/cau-boos-raats-khoer.mp3	Bố rất khỏe.	bai-85	
-bai-85/audio/cau-em-bes-yeeu-boos-thees-naof.mp3	Em bé yêu bố thế nào?	bai-85	
-bai-85/audio/cau-em-bes-raats-yeeu-boos.mp3	Em bé rất yêu bố.	bai-85	
-bai-85/audio/cau-em-bes-khoong-nhows-boos.mp3	Em bé không nhớ bố.	bai-85	
-bai-85/audio/cau-em-bes-giaanj-boos.mp3	Em bé giận bố.	bai-85	
+bai-85/audio/cau-boos-dans-buwcs-tranh-owr-ddaau.mp3	Bố dán bức tranh ở đâu?	bai-85	
+bai-85/audio/cau-canhj-ghees-lais.mp3	Cạnh ghế lái.	bai-85	
+bai-85/audio/cau-ngoaif-coongr-nhaf.mp3	Ngoài cổng nhà.	bai-85	
+bai-85/audio/cau-vif-sao-boos-ddi-lamf-khi-trowif-conf-toois.mp3	Vì sao bố đi làm khi trời còn tối?	bai-85	
+bai-85/audio/cau-vif-boos-chawm-lo-cho-car-nhaf.mp3	Vì bố chăm lo cho cả nhà.	bai-85	
+bai-85/audio/cau-vif-boos-thichs-trowif-toois.mp3	Vì bố thích trời tối.	bai-85	
+bai-85/audio/cau-vif-boos-ddi-chowi.mp3	Vì bố đi chơi.	bai-85	
+bai-85/audio/cau-vif-sao-boos-dans-buwcs-tranh-canhj-ghees-lais.mp3	Vì sao bố dán bức tranh cạnh ghế lái?	bai-85	
+bai-85/audio/cau-vif-boos-raats-quys-mons-quaf-cuar-em.mp3	Vì bố rất quý món quà của em.	bai-85	
+bai-85/audio/cau-vif-xe-bij-hongr.mp3	Vì xe bị hỏng.	bai-85	
+bai-85/audio/cau-vif-boos-khoong-thichs-tranh.mp3	Vì bố không thích tranh.	bai-85	
 bai-85/audio/cau-em-cos-theer-lamf-gif-vaof-ngayf-cuar-cha.mp3	Em có thể làm gì vào Ngày của Cha?	bai-85	
 bai-85/audio/cau-lamf-thieepj-vaf-nois-con-yeeu-boos.mp3	Làm thiệp và nói “Con yêu bố”.	bai-85	
 bai-85/audio/cau-khoong-nois-gif-car.mp3	Không nói gì cả.	bai-85	
 bai-85/audio/cau-ddoif-boos-mua-ddoof-chowi.mp3	Đòi bố mua đồ chơi.	bai-85	
-bai-85/audio/cau-boos-em-laf-booj-ddooij-owr-ddaor-xa.mp3	Bố em là bộ đội ở đảo xa.	bai-85	
-bai-85/audio/cau-boos-chuwa-laanf-naof-veef-pheps.mp3	Bố chưa lần nào về phép.	bai-85	
-bai-85/audio/cau-boos-guwir-nghinf-cais-nhows-nghinf-cais-thuwowng.mp3	Bố gửi nghìn cái nhớ, nghìn cái thương.	bai-85	
-bai-85/audio/cau-em-ngoan-neen-boos-yeen-taam.mp3	Em ngoan nên bố yên tâm.	bai-85	
-bai-85/audio/cau-boos-guwir-lowif-chucs.mp3	Bố gửi lời chúc.	bai-85	
-bai-85/audio/cau-boos-baor-veej-bieenr-ddaor.mp3	Bố bảo vệ biển đảo.	bai-85	
+bai-85/audio/cau-em-vex-chieecs-xe-buyts.mp3	Em vẽ chiếc xe buýt.	bai-85	
+bai-85/audio/cau-em-vieets-con-yeeu-boos.mp3	Em viết: “Con yêu bố!”	bai-85	
+bai-85/audio/cau-em-tawngj-boos-buwcs-tranh.mp3	Em tặng bố bức tranh.	bai-85	
+bai-85/audio/cau-boos-lais-xe-buyts.mp3	Bố lái xe buýt.	bai-85	
+bai-85/audio/cau-em-vex-buwcs-tranh.mp3	Em vẽ bức tranh.	bai-85	
+bai-85/audio/cau-boos-ddocj-truyeenj.mp3	Bố đọc truyện.	bai-85	
 bai-85/audio/cau-em-oom-boos-thaatj-chawtj.mp3	Em ôm bố thật chặt.	bai-85	
-bai-85/audio/cau-boos-em-laf-booj-ddooij-owr-taanj-vungf-ddaor-xa.mp3	Bố em là bộ đội ở tận vùng đảo xa.	bai-85	
-bai-85/audio/cau-chuwa-laanf-naof-veef-pheps-maf-luoon-luoon-cos-quaf.mp3	Chưa lần nào về phép mà luôn luôn có quà.	bai-85	
-bai-85/audio/cau-boos-guwir-nghinf-cais-nhows.mp3	Bố gửi nghìn cái nhớ.	bai-85	
-bai-85/audio/cau-boos-cho-quaf-nhieeuf-thees-vif-bieets-em-raats-ngoan.mp3	Bố cho quà nhiều thế vì biết em rất ngoan.	bai-85	
-bai-85/audio/cau-tay-sungs-luoon-vuwngx-vangf.mp3	Tay súng luôn vững vàng.	bai-85	
 bai-85/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Ngày của Cha” nhé!	bai-85	
 bai-86/audio/tho-ln-70-1.mp3	Thân con mẹ lo cho	bai-86	
 bai-86/audio/tho-ln-70-2.mp3	Thân mẹ, mẹ không lo	bai-86	
@@ -7194,7 +7179,6 @@ bai-87/audio/cau-chir-cos-banj-bef.mp3	Chỉ có bạn bè.	bai-87
 bai-87/audio/cau-chir-cos-thaayf-coo.mp3	Chỉ có thầy cô.	bai-87	
 bai-87/audio/cau-sum-hopj-been-maam-cowm.mp3	Sum họp bên mâm cơm.	bai-87	
 bai-87/audio/cau-mooix-nguwowif-awn-mootj-nowi.mp3	Mỗi người ăn một nơi.	bai-87	
-chung/audio/cau-ddi-ngur-ngay.mp3	Đi ngủ ngay.	bai-87	
 bai-87/audio/cau-mowif-oong-baf-mowif-boos-mej.mp3	Mời ông bà, mời bố mẹ.	bai-87	
 bai-87/audio/cau-awn-truwowcs-mootj-minhf.mp3	Ăn trước một mình.	bai-87	
 chung/audio/cau-xem-ti-vi.mp3	Xem ti vi.	bai-87	
@@ -7241,7 +7225,7 @@ bai-88/audio/tu-xucs-ddoongj.mp3	xúc động	bai-88	tu
 chung/audio/tu-anh-em.mp3	anh em	bai-88	tu
 bai-88/audio/tu-khacs.mp3	khác	bai-88	tu
 bai-88/audio/tu-vowj.mp3	vợ	bai-88	tu
-chung/audio/tu-its.mp3	ít	bai-88	tu
+chung/audio/tu-bocj.mp3	bọc	bai-88	tu
 chung/audio/tu-ghets.mp3	ghét	bai-88	tu
 bai-88/audio/tu-anh.mp3	anh	bai-88	tu
 bai-88/audio/tu-doox-danhf.mp3	dỗ dành	bai-88	tu
@@ -7293,10 +7277,9 @@ bai-88/audio/cau-caau-chuyeenj-khuyeen-chungs-ta-ddieeuf-gif.mp3	Câu chuyện k
 bai-88/audio/cau-anh-em-yeeu-thuwowng-nhuwowngf-nhinj-nhau.mp3	Anh em yêu thương, nhường nhịn nhau.	bai-88	
 bai-88/audio/cau-ai-cungx-giuwx-luas-cho-minhf.mp3	Ai cũng giữ lúa cho mình.	bai-88	
 bai-88/audio/cau-khoong-caanf-giups-anh-em.mp3	Không cần giúp anh em.	bai-88	
-bai-88/audio/cau-trong-baif-thow-lamf-anh-khi-em-bes-khocs-anh-lamf-gif.mp3	Trong bài thơ “Làm anh”, khi em bé khóc, anh làm gì?	bai-88	
-bai-88/audio/cau-anh-phair-doox-danhf.mp3	Anh phải dỗ dành.	bai-88	
-bai-88/audio/cau-anh-bor-ddi-chowi.mp3	Anh bỏ đi chơi.	bai-88	
-bai-88/audio/cau-anh-cungx-khocs-theo.mp3	Anh cũng khóc theo.	bai-88	
+bai-88/audio/cau-khi-em-bes-khocs-anh-chij-neen-lamf-gif.mp3	Khi em bé khóc, anh chị nên làm gì?	bai-88	
+bai-88/audio/cau-doox-danhf-em.mp3	Dỗ dành em.	bai-88	
+bai-88/audio/cau-cungx-khocs-theo.mp3	Cũng khóc theo.	bai-88	
 bai-88/audio/cau-tuwf-naof-nois-veef-tinhf-anh-em.mp3	Từ nào nói về tình anh em?	bai-88	
 bai-88/audio/cau-ddumf-bocj.mp3	Đùm bọc.	bai-88	
 bai-88/audio/cau-ichs-kir.mp3	Ích kỉ.	bai-88	
@@ -7311,8 +7294,7 @@ bai-88/audio/cau-chij-chia-quaf-banhs.mp3	Chị chia quà bánh.	bai-88
 bai-88/audio/cau-anh-em-ddumf-bocj-nhau.mp3	Anh em đùm bọc nhau.	bai-88	
 bai-88/audio/cau-nguwowif-em-nghix-anh-conf-phair-nuooi-vowj-con.mp3	Người em nghĩ anh còn phải nuôi vợ con.	bai-88	
 bai-88/audio/cau-hai-anh-em-kinh-ngacj-thaays-hai-ddoongs-luas-vaanx-bawngf-nhau.mp3	Hai anh em kinh ngạc thấy hai đống lúa vẫn bằng nhau.	bai-88	
-bai-88/audio/cau-mej-cho-quaf-banhs-chia-em-nhieeuf-hown.mp3	Mẹ cho quà bánh, chia em nhiều hơn.	bai-88	
-bai-88/audio/cau-anh-thuwowng-em-kinhs-mootj-nhaf.mp3	Anh thương, em kính một nhà.	bai-88	
+bai-88/audio/cau-anh-em-bieets-nhuwowngf-nhinj-chia-ser-ddumf-bocj-nhau.mp3	Anh em biết nhường nhịn, chia sẻ, đùm bọc nhau.	bai-88	
 bai-88/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Tình anh em” nhé!	bai-88	
 bai-89/audio/tho-ln-73-1.mp3	Thân mẹ, mẹ coi thường	bai-89	
 bai-89/audio/tho-ln-73-2.mp3	Thân con quý như vàng	bai-89	
@@ -7322,78 +7304,73 @@ bai-89/audio/cau-mej-coi-con-quys-nhuw-vangf-con-soots-laf-mej-lo-thuoocs-ngay.m
 bai-89/audio/cau-khi-mej-ooms-em-lamf-gif.mp3	Khi mẹ ốm, em làm gì?	bai-89	
 bai-89/audio/cau-em-hoir-thawm-vaf-giups-mej.mp3	Em hỏi thăm và giúp mẹ.	bai-89	
 bai-89/audio/cau-em-vaanx-ddoif-mej-naaus-mons-minhf-thichs.mp3	Em vẫn đòi mẹ nấu món mình thích.	bai-89	
-bai-89/audio/tu-bieen-giowis.mp3	biên giới	bai-89	tu
-bai-89/audio/tu-canh-gacs.mp3	canh gác	bai-89	tu
-chung/audio/tu-lux-lutj.mp3	lũ lụt	bai-89	tu
-bai-89/audio/tu-dungx-camr.mp3	dũng cảm	bai-89	tu
-bai-89/audio/tu-kir-luaatj.mp3	kỉ luật	bai-89	tu
-bai-89/audio/tu-nieemj.mp3	niệm	bai-89	tu
-bai-89/audio/tu-lucj.mp3	lục	bai-89	tu
-bai-89/audio/tu-dungx.mp3	dũng	bai-89	tu
-bai-89/audio/tu-nhuts.mp3	nhút	bai-89	tu
-bai-89/audio/tu-chus-booj-ddooij.mp3	chú bộ đội	bai-89	tu
-bai-89/audio/tu-chus-hair-quaan.mp3	chú hải quân	bai-89	tu
-chung/audio/tu-cacs-chus.mp3	các chú	bai-89	tu
-bai-89/audio/tu-chawn-gonj-gangf.mp3	chăn gọn gàng	bai-89	tu
-bai-89/audio/cau-nowi-giaps-vowis-nuwowcs-khacs.mp3	nơi giáp với nước khác	bai-89	
-bai-89/audio/cau-troong-giuwx-khoong-ddeer-ker-xaaus-vaof.mp3	trông giữ, không để kẻ xấu vào	bai-89	
-bai-89/audio/cau-ddi-xem-xets-ddeer-giuwx-an-toanf.mp3	đi xem xét để giữ an toàn	bai-89	
-bai-89/audio/cau-nuwowcs-daang-cao-ngaapj-nhaf-cuwar.mp3	nước dâng cao, ngập nhà cửa	bai-89	
-bai-89/audio/cau-khoong-sowj-khos-khoong-sowj-nguy-hieemr.mp3	không sợ khó, không sợ nguy hiểm	bai-89	
-bai-89/audio/cau-lamf-ddungs-nooij-quy-giowf-giaacs.mp3	làm đúng nội quy, giờ giấc	bai-89	
-chung/audio/cau-nhows-coong-nguwowif-ddax-giups-minhf.mp3	nhớ công người đã giúp mình	bai-89	
-bai-89/audio/cau-cacs-chus-booj-ddooij-baor-veej-ddaats-nuwowcs.mp3	Các chú bộ đội bảo vệ đất nước.	bai-89	
-bai-89/audio/cau-cos-chus-canh-gacs-owr-bieen-giowis-treen-nuis-cao.mp3	Có chú canh gác ở biên giới trên núi cao.	bai-89	
-bai-89/audio/cau-cos-chus-hair-quaan-tuaanf-tra-ngoaif-bieenr-ddaor.mp3	Có chú hải quân tuần tra ngoài biển đảo.	bai-89	
-bai-89/audio/cau-owr-doanh-traij-cacs-chus-daayj-raats-sowms.mp3	Ở doanh trại, các chú dậy rất sớm.	bai-89	
-bai-89/audio/cau-cacs-chus-taapj-theer-ducj-gaaps-chawn-manf-gonj-gangf-vaf-lamf-vieecj-ddungs-giowf.mp3	Các chú tập thể dục, gấp chăn màn gọn gàng và làm việc đúng giờ.	bai-89	
-bai-89/audio/cau-cacs-chus-soongs-raats-kir-luaatj.mp3	Các chú sống rất kỉ luật.	bai-89	
-bai-89/audio/cau-khi-cos-lux-lutj-cacs-chus-dungx-camr-giups-daan.mp3	Khi có lũ lụt, các chú dũng cảm giúp dân.	bai-89	
-bai-89/audio/cau-cacs-chus-cheof-thuyeenf-dduwa-cacs-cuj-giaf-vaf-em-nhor-ddeens-nowi-an-toanf.mp3	Các chú chèo thuyền đưa các cụ già và em nhỏ đến nơi an toàn.	bai-89	
-bai-89/audio/cau-ai-cungx-bieets-own-cacs-chus.mp3	Ai cũng biết ơn các chú.	bai-89	
-bai-89/audio/cau-cacs-chus-booj-ddooij-lamf-gif.mp3	Các chú bộ đội làm gì?	bai-89	
-chung/audio/cau-baor-veej-ddaats-nuwowcs.mp3	Bảo vệ đất nước.	bai-89	
-bai-89/audio/cau-bans-hangf-owr-chowj.mp3	Bán hàng ở chợ.	bai-89	
-bai-89/audio/cau-dayj-hocj-owr-truwowngf.mp3	Dạy học ở trường.	bai-89	
-bai-89/audio/cau-chus-hair-quaan-lamf-vieecj-owr-ddaau.mp3	Chú hải quân làm việc ở đâu?	bai-89	
-bai-89/audio/cau-ngoaif-bieenr-ddaor.mp3	Ngoài biển đảo.	bai-89	
-bai-89/audio/cau-trong-beenhj-vieenj.mp3	Trong bệnh viện.	bai-89	
-bai-89/audio/cau-owr-doanh-traij-cacs-chus-daayj-lucs-naof.mp3	Ở doanh trại, các chú dậy lúc nào?	bai-89	
-bai-89/audio/cau-daayj-raats-sowms.mp3	Dậy rất sớm.	bai-89	
-bai-89/audio/cau-daayj-raats-muoonj.mp3	Dậy rất muộn.	bai-89	
-bai-89/audio/cau-khoong-ngur.mp3	Không ngủ.	bai-89	
-bai-89/audio/cau-cacs-chus-gaaps-chawn-manf-thees-naof.mp3	Các chú gấp chăn màn thế nào?	bai-89	
-bai-89/audio/cau-gonj-gangf.mp3	Gọn gàng.	bai-89	
-bai-89/audio/cau-buwaf-boonj.mp3	Bừa bộn.	bai-89	
-bai-89/audio/cau-khoong-gaaps.mp3	Không gấp.	bai-89	
-bai-89/audio/cau-khi-cos-lux-lutj-cacs-chus-lamf-gif.mp3	Khi có lũ lụt, các chú làm gì?	bai-89	
-bai-89/audio/cau-dungx-camr-giups-daan.mp3	Dũng cảm giúp dân.	bai-89	
-bai-89/audio/cau-ddi-nghir-mats.mp3	Đi nghỉ mát.	bai-89	
-bai-89/audio/cau-owr-trong-nhaf.mp3	Ở trong nhà.	bai-89	
-bai-89/audio/cau-cacs-chus-dduwa-ai-ddeens-nowi-an-toanf.mp3	Các chú đưa ai đến nơi an toàn?	bai-89	
-bai-89/audio/cau-cacs-cuj-giaf-vaf-em-nhor.mp3	Các cụ già và em nhỏ.	bai-89	
-bai-89/audio/cau-cacs-con-gaf.mp3	Các con gà.	bai-89	
-bai-89/audio/cau-cacs-xe-oo-too.mp3	Các xe ô tô.	bai-89	
-bai-89/audio/cau-vif-sao-cacs-chus-booj-ddooij-gaaps-chawn-manf-gonj-gangf.mp3	Vì sao các chú bộ đội gấp chăn màn gọn gàng?	bai-89	
-bai-89/audio/cau-vif-cacs-chus-soongs-raats-kir-luaatj.mp3	Vì các chú sống rất kỉ luật.	bai-89	
-bai-89/audio/cau-vif-cacs-chus-khoong-ngur.mp3	Vì các chú không ngủ.	bai-89	
-bai-89/audio/cau-vif-cos-khachs-ddeens-chowi.mp3	Vì có khách đến chơi.	bai-89	
-bai-89/audio/cau-tuwf-naof-nois-veef-cacs-chus-booj-ddooij.mp3	Từ nào nói về các chú bộ đội?	bai-89	
-bai-89/audio/cau-dungx-camr.mp3	Dũng cảm.	bai-89	
-chung/audio/cau-luwowif-bieengs.mp3	Lười biếng.	bai-89	
-bai-89/audio/cau-nhuts-nhats.mp3	Nhút nhát.	bai-89	
-bai-89/audio/cau-em-hocj-dduwowcj-gif-owr-cacs-chus.mp3	Em học được gì ở các chú?	bai-89	
-bai-89/audio/cau-daayj-sowms-gonj-gangf-lamf-vieecj-ddungs-giowf.mp3	Dậy sớm, gọn gàng, làm việc đúng giờ.	bai-89	
-bai-89/audio/cau-ddeer-ddoof-buwaf-boonj.mp3	Để đồ bừa bộn.	bai-89	
-bai-89/audio/cau-cacs-chus-daayj-raats-sowms.mp3	Các chú dậy rất sớm.	bai-89	
-bai-89/audio/cau-cacs-chus-taapj-theer-ducj.mp3	Các chú tập thể dục.	bai-89	
-bai-89/audio/cau-cacs-chus-gaaps-chawn-manf-gonj-gangf.mp3	Các chú gấp chăn màn gọn gàng.	bai-89	
-bai-89/audio/cau-cacs-chus-lamf-vieecj-ddungs-giowf.mp3	Các chú làm việc đúng giờ.	bai-89	
-bai-89/audio/cau-chus-booj-ddooij-canh-gacs-bieen-giowis.mp3	Chú bộ đội canh gác biên giới.	bai-89	
-bai-89/audio/cau-chus-hair-quaan-tuaanf-tra-bieenr-ddaor.mp3	Chú hải quân tuần tra biển đảo.	bai-89	
-bai-89/audio/cau-cacs-chus-giups-daan.mp3	Các chú giúp dân.	bai-89	
-bai-89/audio/cau-em-gaaps-chawn-gonj-gangf.mp3	Em gấp chăn gọn gàng.	bai-89	
-bai-89/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Chú bộ đội” nhé!	bai-89	
+bai-89/audio/tu-langf-ngheef.mp3	làng nghề	bai-89	tu
+chung/audio/tu-truyeenf-thoongs.mp3	truyền thống	bai-89	tu
+bai-89/audio/tu-tow-tawmf.mp3	tơ tằm	bai-89	tu
+bai-89/audio/tu-gooms.mp3	gốm	bai-89	tu
+chung/audio/tu-nawnj.mp3	nặn	bai-89	tu
+bai-89/audio/tu-kheos-leos.mp3	khéo léo	bai-89	tu
+bai-89/audio/tu-deetj-luaj.mp3	dệt lụa	bai-89	tu
+bai-89/audio/tu-coo-thowj.mp3	cô thợ	bai-89	tu
+bai-89/audio/tu-cais-bats.mp3	cái bát	bai-89	tu
+bai-89/audio/tu-con-chaus.mp3	con cháu	bai-89	tu
+bai-89/audio/cau-langf-cos-nhieeuf-nhaf-cungf-lamf-mootj-ngheef.mp3	làng có nhiều nhà cùng làm một nghề	bai-89	
+chung/audio/cau-cos-tuwf-xuwa-dduwowcj-giuwx-ddeens-nay.mp3	có từ xưa, được giữ đến nay	bai-89	
+bai-89/audio/cau-nguwowif-lamf-ngheef-bawngf-tay.mp3	người làm nghề bằng tay	bai-89	
+bai-89/audio/cau-sowij-meemf-do-con-tawmf-nhar-ra.mp3	sợi mềm do con tằm nhả ra	bai-89	
+bai-89/audio/cau-vair-meemf-vaf-minj-deetj-tuwf-tow.mp3	vải mềm và mịn, dệt từ tơ	bai-89	
+bai-89/audio/cau-ddoof-lamf-bawngf-ddaats-nung-trong-lof.mp3	đồ làm bằng đất, nung trong lò	bai-89	
+bai-89/audio/cau-dungf-tay-lamf-ddaats-thanhf-hinhf.mp3	dùng tay làm đất thành hình	bai-89	
+bai-89/audio/cau-lamf-vieecj-bawngf-tay-raats-ddepj.mp3	làm việc bằng tay rất đẹp	bai-89	
+bai-89/audio/cau-vieetj-nam-cos-nhieeuf-langf-ngheef-truyeenf-thoongs.mp3	Việt Nam có nhiều làng nghề truyền thống.	bai-89	
+bai-89/audio/cau-owr-ddos-nhieeuf-nhaf-trong-langf-cungf-lamf-mootj-ngheef.mp3	Ở đó, nhiều nhà trong làng cùng làm một nghề.	bai-89	
+bai-89/audio/cau-oong-baf-dayj-cha-mej-cha-mej-dayj-con-chaus.mp3	Ông bà dạy cha mẹ, cha mẹ dạy con cháu.	bai-89	
+bai-89/audio/cau-langf-vanj-phucs-deetj-luaj-tuwf-tow-tawmf.mp3	Làng Vạn Phúc dệt lụa từ tơ tằm.	bai-89	
+bai-89/audio/cau-langf-bats-trangf-lamf-gooms-cais-bats-cais-ddiax-aams-traf.mp3	Làng Bát Tràng làm gốm: cái bát, cái đĩa, ấm trà.	bai-89	
+bai-89/audio/cau-langf-chuoong-lamf-nons-las-trawngs-tinh.mp3	Làng Chuông làm nón lá trắng tinh.	bai-89	
+bai-89/audio/cau-mej-dduwa-em-ddeens-bats-trangf.mp3	Mẹ đưa em đến Bát Tràng.	bai-89	
+bai-89/audio/cau-coo-thowj-kheos-leos-dayj-em-nawnj-mootj-cais-bats-nhor.mp3	Cô thợ khéo léo dạy em nặn một cái bát nhỏ.	bai-89	
+bai-89/audio/cau-cais-bats-howi-meos-nhuwng-em-raats-vui.mp3	Cái bát hơi méo, nhưng em rất vui.	bai-89	
+bai-89/audio/cau-em-bieets-lamf-ra-mootj-cais-bats-ddepj-thaatj-khoong-deex.mp3	Em biết làm ra một cái bát đẹp thật không dễ.	bai-89	
+bai-89/audio/cau-owr-langf-ngheef-nhieeuf-nhaf-lamf-gif.mp3	Ở làng nghề, nhiều nhà làm gì?	bai-89	
+bai-89/audio/cau-cungf-lamf-mootj-ngheef.mp3	Cùng làm một nghề.	bai-89	
+bai-89/audio/cau-cungf-ddi-du-lichj.mp3	Cùng đi du lịch.	bai-89	
+bai-89/audio/cau-mooix-nhaf-nuooi-mootj-con-voi.mp3	Mỗi nhà nuôi một con voi.	bai-89	
+bai-89/audio/cau-ai-dayj-ngheef-cho-con-chaus.mp3	Ai dạy nghề cho con cháu?	bai-89	
+chung/audio/cau-cacs-banj-nhor.mp3	Các bạn nhỏ.	bai-89	
+bai-89/audio/cau-khachs-du-lichj.mp3	Khách du lịch.	bai-89	
+bai-89/audio/cau-langf-vanj-phucs-lamf-gif.mp3	Làng Vạn Phúc làm gì?	bai-89	
+bai-89/audio/cau-deetj-luaj-tuwf-tow-tawmf.mp3	Dệt lụa từ tơ tằm.	bai-89	
+bai-89/audio/cau-lamf-banhs-mif.mp3	Làm bánh mì.	bai-89	
+bai-89/audio/cau-ddongs-tauf-thuyr.mp3	Đóng tàu thủy.	bai-89	
+bai-89/audio/cau-langf-naof-lamf-gooms.mp3	Làng nào làm gốm?	bai-89	
+bai-89/audio/cau-langf-bats-trangf.mp3	Làng Bát Tràng.	bai-89	
+bai-89/audio/cau-langf-chuoong.mp3	Làng Chuông.	bai-89	
+bai-89/audio/cau-langf-vanj-phucs.mp3	Làng Vạn Phúc.	bai-89	
+bai-89/audio/cau-coo-thowj-dayj-em-lamf-gif.mp3	Cô thợ dạy em làm gì?	bai-89	
+bai-89/audio/cau-nawnj-mootj-cais-bats-nhor.mp3	Nặn một cái bát nhỏ.	bai-89	
+bai-89/audio/cau-deetj-mootj-taams-luaj.mp3	Dệt một tấm lụa.	bai-89	
+bai-89/audio/cau-naaus-mootj-nooif-canh.mp3	Nấu một nồi canh.	bai-89	
+bai-89/audio/cau-cais-bats-cuar-em-thees-naof.mp3	Cái bát của em thế nào?	bai-89	
+bai-89/audio/cau-howi-meos.mp3	Hơi méo.	bai-89	
+bai-89/audio/cau-raats-to.mp3	Rất to.	bai-89	
+bai-89/audio/cau-bij-vowx.mp3	Bị vỡ.	bai-89	
+bai-89/audio/cau-vif-sao-ngheef-cuar-langf-conf-ddeens-ngayf-nay.mp3	Vì sao nghề của làng còn đến ngày nay?	bai-89	
+bai-89/audio/cau-vif-nguwowif-lowns-dayj-laij-cho-con-chaus.mp3	Vì người lớn dạy lại cho con cháu.	bai-89	
+bai-89/audio/cau-vif-cos-mays-bay.mp3	Vì có máy bay.	bai-89	
+bai-89/audio/cau-vif-khoong-ai-lamf-nuwax.mp3	Vì không ai làm nữa.	bai-89	
+bai-89/audio/cau-nons-las-lamf-owr-langf-naof.mp3	Nón lá làm ở làng nào?	bai-89	
+bai-89/audio/cau-sau-chuyeens-ddi-em-hieeur-ddieeuf-gif.mp3	Sau chuyến đi, em hiểu điều gì?	bai-89	
+bai-89/audio/cau-lamf-ra-mootj-cais-bats-ddepj-khoong-deex.mp3	Làm ra một cái bát đẹp không dễ.	bai-89	
+bai-89/audio/cau-nawnj-bats-raats-chans.mp3	Nặn bát rất chán.	bai-89	
+bai-89/audio/cau-bats-mocj-owr-treen-caay.mp3	Bát mọc ở trên cây.	bai-89	
+bai-89/audio/cau-coo-thowj-dayj-em-nawnj-bats.mp3	Cô thợ dạy em nặn bát.	bai-89	
+bai-89/audio/cau-em-nawnj-mootj-cais-bats-nhor.mp3	Em nặn một cái bát nhỏ.	bai-89	
+bai-89/audio/cau-coo-thowj-deetj-luaj.mp3	Cô thợ dệt lụa.	bai-89	
+bai-89/audio/cau-em-nawnj-cais-bats.mp3	Em nặn cái bát.	bai-89	
+bai-89/audio/cau-baf-lamf-nons-las.mp3	Bà làm nón lá.	bai-89	
+bai-89/audio/cau-cha-mej-dayj-con-chaus.mp3	Cha mẹ dạy con cháu.	bai-89	
+bai-89/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Làng nghề Việt Nam” nhé!	bai-89	
 bai-90/audio/tho-ln-74-1.mp3	Thân con còn nhỏ bé	bai-90	
 bai-90/audio/tho-ln-74-2.mp3	Lòng mẹ khôn xiết kể	bai-90	
 bai-90/audio/tho-ln-74-3.mp3	Thân con như tôm cua	bai-90	
@@ -7402,80 +7379,77 @@ bai-90/audio/cau-con-nhor-nhuw-toom-cua-longf-mej-roongj-nhuw-soong-bieenr.mp3	C
 bai-90/audio/cau-longf-mej-dduwowcj-vis-vowis-gif.mp3	Lòng mẹ được ví với gì?	bai-90	
 bai-90/audio/cau-soong-bieenr.mp3	Sông biển.	bai-90	
 bai-90/audio/cau-hatj-cats.mp3	Hạt cát.	bai-90	
-bai-90/audio/tu-thanhf-laapj.mp3	thành lập	bai-90	tu
-bai-90/audio/tu-chieens-six.mp3	chiến sĩ	bai-90	tu
-bai-90/audio/tu-quaan-ddooij.mp3	quân đội	bai-90	tu
-bai-90/audio/tu-nhaan-daan.mp3	nhân dân	bai-90	tu
-bai-90/audio/tu-khu-ruwngf.mp3	khu rừng	bai-90	tu
-bai-90/audio/tu-binhf-yeen.mp3	bình yên	bai-90	tu
-bai-90/audio/tu-tawngj-quaf.mp3	tặng quà	bai-90	tu
-bai-90/audio/tu-chieens.mp3	chiến	bai-90	tu
-bai-90/audio/tu-cuj.mp3	Cụ	bai-90	tu
-bai-90/audio/tu-chus.mp3	Chú	bai-90	tu
-bai-90/audio/tu-baf.mp3	Bà	bai-90	tu
-chung/audio/tu-minh.mp3	minh	bai-90	tu
-chung/audio/tu-an.mp3	an	bai-90	tu
-bai-90/audio/tu-ddaats-nuwowcs.mp3	đất nước	bai-90	tu
-bai-90/audio/tu-tawngj-cacs-chus.mp3	tặng các chú	bai-90	tu
-bai-90/audio/tu-car-lowps.mp3	cả lớp	bai-90	tu
-bai-90/audio/tu-quaf-cacs-chus.mp3	quà các chú	bai-90	tu
-bai-90/audio/cau-em-lamf-thieepj-tawngj-chus-booj-ddooij.mp3	Em làm thiệp tặng chú bộ đội.	bai-90	
-bai-90/audio/cau-laapj-ra-bawts-ddaauf-cos.mp3	lập ra, bắt đầu có	bai-90	
-bai-90/audio/cau-nguwowif-linhs.mp3	người lính	bai-90	
-bai-90/audio/cau-taats-car-cacs-chus-booj-ddooij.mp3	tất cả các chú bộ đội	bai-90	
-bai-90/audio/cau-taats-car-moij-nguwowif-daan.mp3	tất cả mọi người dân	bai-90	
-bai-90/audio/cau-nowi-cos-raats-nhieeuf-caay.mp3	nơi có rất nhiều cây	bai-90	
-chung/audio/cau-giuwx-ginf-cho-an-toanf.mp3	giữ gìn cho an toàn	bai-90	
-bai-90/audio/cau-yeen-oonr-khoong-cos-chieens-tranh.mp3	yên ổn, không có chiến tranh	bai-90	
-bai-90/audio/cau-trao-mons-quaf-cho-nguwowif-khacs.mp3	trao món quà cho người khác	bai-90	
-bai-90/audio/cau-ngayf-22-thangs-12-nawm-1944-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-trong-mootj-khu-ruwngf.mp3	Ngày 22 tháng 12 năm 1944, đội quân đầu tiên được thành lập trong một khu rừng.	bai-90	
-bai-90/audio/cau-ddooij-chir-cos-34-chieens-six.mp3	Đội chỉ có 34 chiến sĩ.	bai-90	
-bai-90/audio/cau-tuwf-ddos-quaan-ddooij-ngayf-cangf-lowns-manhj.mp3	Từ đó, quân đội ngày càng lớn mạnh.	bai-90	
-bai-90/audio/cau-quaan-ddooij-nhaan-daan-vieetj-nam-dduwowcj-goij-thaan-thuwowng-laf-booj-ddooij-cuj-hoof.mp3	Quân đội nhân dân Việt Nam được gọi thân thương là bộ đội Cụ Hồ.	bai-90	
-bai-90/audio/cau-cacs-chus-yeeu-nhaan-daan-vaf-luoon-sawnx-sangf-baor-veej-ddaats-nuwowcs.mp3	Các chú yêu nhân dân và luôn sẵn sàng bảo vệ đất nước.	bai-90	
-bai-90/audio/cau-ngayf-22-thangs-12-cacs-banj-nhor-lamf-thieepj-hats-vaf-tawngj-quaf-cacs-chus.mp3	Ngày 22 tháng 12, các bạn nhỏ làm thiệp, hát và tặng quà các chú.	bai-90	
-bai-90/audio/cau-nhowf-cacs-chus-moij-nguwowif-dduwowcj-soongs-binhf-yeen.mp3	Nhờ các chú, mọi người được sống bình yên.	bai-90	
-bai-90/audio/cau-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-ngayf-naof.mp3	Đội quân đầu tiên được thành lập ngày nào?	bai-90	
-bai-90/audio/cau-ngayf-22-thangs-12-nawm-1944.mp3	Ngày 22 tháng 12 năm 1944.	bai-90	
-bai-90/audio/cau-ddooij-quaan-ddaauf-tieen-cos-bao-nhieeu-chieens-six.mp3	Đội quân đầu tiên có bao nhiêu chiến sĩ?	bai-90	
-bai-90/audio/cau-34-chieens-six.mp3	34 chiến sĩ.	bai-90	
-bai-90/audio/cau-mootj-trawm-chieens-six.mp3	Một trăm chiến sĩ.	bai-90	
-bai-90/audio/cau-nawm-chieens-six.mp3	Năm chiến sĩ.	bai-90	
-bai-90/audio/cau-quaan-ddooij-dduwowcj-goij-thaan-thuwowng-laf-gif.mp3	Quân đội được gọi thân thương là gì?	bai-90	
-bai-90/audio/cau-booj-ddooij-cuj-hoof.mp3	Bộ đội Cụ Hồ.	bai-90	
-bai-90/audio/cau-ddooij-bongs.mp3	Đội bóng.	bai-90	
-bai-90/audio/cau-ddooij-vawn-ngheej.mp3	Đội văn nghệ.	bai-90	
-bai-90/audio/cau-cacs-chus-luoon-sawnx-sangf-lamf-gif.mp3	Các chú luôn sẵn sàng làm gì?	bai-90	
-bai-90/audio/cau-ddi-du-lichj.mp3	Đi du lịch.	bai-90	
-bai-90/audio/cau-ddi-mua-sawms.mp3	Đi mua sắm.	bai-90	
-bai-90/audio/cau-ngayf-22-thangs-12-cacs-banj-nhor-lamf-gif.mp3	Ngày 22 tháng 12, các bạn nhỏ làm gì?	bai-90	
-bai-90/audio/cau-lamf-thieepj-hats-vaf-tawngj-quaf-cacs-chus.mp3	Làm thiệp, hát và tặng quà các chú.	bai-90	
-bai-90/audio/cau-nhowf-cacs-chus-moij-nguwowif-dduwowcj-soongs-thees-naof.mp3	Nhờ các chú, mọi người được sống thế nào?	bai-90	
-bai-90/audio/cau-binhf-yeen.mp3	Bình yên.	bai-90	
-chung/audio/cau-oonf-aof.mp3	Ồn ào.	bai-90	
-chung/audio/cau-buoonf-bax.mp3	Buồn bã.	bai-90	
-bai-90/audio/cau-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-owr-ddaau.mp3	Đội quân đầu tiên được thành lập ở đâu?	bai-90	
-bai-90/audio/cau-trong-mootj-khu-ruwngf.mp3	Trong một khu rừng.	bai-90	
-bai-90/audio/cau-treen-mootj-chieecs-tauf.mp3	Trên một chiếc tàu.	bai-90	
-bai-90/audio/cau-trong-thanhf-phoos-lowns.mp3	Trong thành phố lớn.	bai-90	
-bai-90/audio/cau-vif-sao-cacs-banj-nhor-tawngj-quaf-cacs-chus.mp3	Vì sao các bạn nhỏ tặng quà các chú?	bai-90	
-bai-90/audio/cau-ddeer-camr-own-cacs-chus-baor-veej-ddaats-nuwowcs.mp3	Để cảm ơn các chú bảo vệ đất nước.	bai-90	
-bai-90/audio/cau-vif-cacs-chus-ddoif-quaf.mp3	Vì các chú đòi quà.	bai-90	
-bai-90/audio/cau-vif-hoom-ddos-laf-teets.mp3	Vì hôm đó là Tết.	bai-90	
-bai-90/audio/cau-nhows-own-cacs-chus-booj-ddooij.mp3	Nhớ ơn các chú bộ đội.	bai-90	
-bai-90/audio/cau-ddi-ruwngf-raats-vui.mp3	Đi rừng rất vui.	bai-90	
-bai-90/audio/cau-quaf-cangf-to-cangf-toots.mp3	Quà càng to càng tốt.	bai-90	
-bai-90/audio/cau-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-nawm-1944.mp3	Đội quân đầu tiên được thành lập năm 1944.	bai-90	
-bai-90/audio/cau-quaan-ddooij-ngayf-cangf-lowns-manhj.mp3	Quân đội ngày càng lớn mạnh.	bai-90	
-bai-90/audio/cau-ngayf-nay-cacs-banj-nhor-tawngj-quaf-cacs-chus.mp3	Ngày nay, các bạn nhỏ tặng quà các chú.	bai-90	
-bai-90/audio/cau-cacs-chus-baor-veej-ddaats-nuwowcs.mp3	Các chú bảo vệ đất nước.	bai-90	
-bai-90/audio/cau-em-lamf-thieepj.mp3	Em làm thiệp.	bai-90	
-bai-90/audio/cau-cacs-banj-hats-tawngj-cacs-chus.mp3	Các bạn hát tặng các chú.	bai-90	
-bai-90/audio/cau-car-lowps-tawngj-quaf-cacs-chus.mp3	Cả lớp tặng quà các chú.	bai-90	
-bai-90/audio/cau-ddooij-quaan-ddaauf-tieen-dduwowcj-thanhf-laapj-trong-mootj-khu-ruwngf.mp3	Đội quân đầu tiên được thành lập trong một khu rừng.	bai-90	
-bai-90/audio/cau-quaan-ddooij-dduwowcj-goij-thaan-thuwowng-laf-booj-ddooij-cuj-hoof.mp3	Quân đội được gọi thân thương là bộ đội Cụ Hồ.	bai-90	
-bai-90/audio/cau-cacs-chus-luoon-sawnx-sangf-baor-veej-ddaats-nuwowcs.mp3	Các chú luôn sẵn sàng bảo vệ đất nước.	bai-90	
-bai-90/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Ngày thành lập Quân đội nhân dân Việt Nam” nhé!	bai-90	
+bai-90/audio/tu-ddoots-tre.mp3	đốt tre	bai-90	tu
+chung/audio/tu-xaof-xacj.mp3	xào xạc	bai-90	tu
+chung/audio/tu-vots.mp3	vót	bai-90	tu
+bai-90/audio/tu-bongs-mats.mp3	bóng mát	bai-90	tu
+bai-90/audio/tu-thaan-tre.mp3	thân tre	bai-90	tu
+bai-90/audio/tu-ddan-roor.mp3	đan rổ	bai-90	tu
+bai-90/audio/tu-mawng-non.mp3	măng non	bai-90	tu
+chung/audio/tu-xacj.mp3	xạc	bai-90	tu
+chung/audio/tu-oong.mp3	ông	bai-90	tu
+bai-90/audio/tu-car-langf.mp3	cả làng	bai-90	tu
+chung/audio/tu-troongf.mp3	trồng	bai-90	tu
+bai-90/audio/cau-hangf-tre-mocj-dayf-quanh-langf.mp3	hàng tre mọc dày quanh làng	bai-90	
+bai-90/audio/cau-tuwngf-khucs-ngawns-treen-thaan-tre.mp3	từng khúc ngắn trên thân tre	bai-90	
+bai-90/audio/cau-tieengs-las-coj-vaof-nhau.mp3	tiếng lá cọ vào nhau	bai-90	
+bai-90/audio/cau-caay-tre-non-mowis-mocj.mp3	cây tre non mới mọc	bai-90	
+bai-90/audio/cau-dungf-dao-lamf-cho-nhawnx-vaf-nhor.mp3	dùng dao làm cho nhẵn và nhỏ	bai-90	
+bai-90/audio/cau-luoonf-cacs-nan-qua-laij-vowis-nhau.mp3	luồn các nan qua lại với nhau	bai-90	
+bai-90/audio/cau-choox-cos-caay-che-nawngs.mp3	chỗ có cây che nắng	bai-90	
+bai-90/audio/cau-raats-mats-raats-deex-chiuj.mp3	rất mát, rất dễ chịu	bai-90	
+bai-90/audio/cau-ddaauf-langf-em-cos-mootj-luyx-tre-xanh.mp3	Đầu làng em có một lũy tre xanh.	bai-90	
+bai-90/audio/cau-thaan-tre-cao-vaf-thawngr-cos-nhieeuf-ddoots.mp3	Thân tre cao và thẳng, có nhiều đốt.	bai-90	
+bai-90/audio/cau-khi-gios-thooir-las-tre-keeu-xaof-xacj.mp3	Khi gió thổi, lá tre kêu xào xạc.	bai-90	
+bai-90/audio/cau-oong-em-vots-tre-lamf-dduax.mp3	Ông em vót tre làm đũa.	bai-90	
+bai-90/audio/cau-oong-conf-ddan-roor-vaf-lamf-khung-dieeuf-cho-em.mp3	Ông còn đan rổ và làm khung diều cho em.	bai-90	
+bai-90/audio/cau-em-dans-giaays-leen-khung-rooif-thar-dieeuf-treen-ddee.mp3	Em dán giấy lên khung rồi thả diều trên đê.	bai-90	
+bai-90/audio/cau-baf-em-hais-mawng-non-veef-naaus-canh.mp3	Bà em hái măng non về nấu canh.	bai-90	
+bai-90/audio/cau-truwa-hef-chungs-em-ngooif-duwowis-bongs-tre-mats-ruwowij.mp3	Trưa hè, chúng em ngồi dưới bóng tre mát rượi.	bai-90	
+bai-90/audio/cau-baf-keer-chuyeenj-caay-tre-trawm-ddoots.mp3	Bà kể chuyện Cây tre trăm đốt.	bai-90	
+bai-90/audio/cau-muaf-xuaan-ddeens-car-langf-laij-troongf-theem-tre.mp3	Mùa xuân đến, cả làng lại trồng thêm tre.	bai-90	
+bai-90/audio/cau-luyx-tre-owr-ddaau.mp3	Lũy tre ở đâu?	bai-90	
+bai-90/audio/cau-owr-ddaauf-langf.mp3	Ở đầu làng.	bai-90	
+bai-90/audio/cau-owr-trong-lowps-hocj.mp3	Ở trong lớp học.	bai-90	
+bai-90/audio/cau-owr-ngoaif-bieenr.mp3	Ở ngoài biển.	bai-90	
+bai-90/audio/cau-khi-gios-thooir-las-tre-thees-naof.mp3	Khi gió thổi, lá tre thế nào?	bai-90	
+bai-90/audio/cau-keeu-xaof-xacj.mp3	Kêu xào xạc.	bai-90	
+bai-90/audio/cau-keeu-leng-keng.mp3	Kêu leng keng.	bai-90	
+bai-90/audio/cau-oong-lamf-gif-cho-em.mp3	Ông làm gì cho em?	bai-90	
+bai-90/audio/cau-khung-dieeuf.mp3	Khung diều.	bai-90	
+bai-90/audio/cau-cais-cawpj-da.mp3	Cái cặp da.	bai-90	
+bai-90/audio/cau-ddooi-deps.mp3	Đôi dép.	bai-90	
+bai-90/audio/cau-baf-hais-gif-veef-naaus-canh.mp3	Bà hái gì về nấu canh?	bai-90	
+bai-90/audio/cau-mawng-non.mp3	Măng non.	bai-90	
+bai-90/audio/cau-las-tre-khoo.mp3	Lá tre khô.	bai-90	
+chung/audio/cau-quar-buwowir.mp3	Quả bưởi.	bai-90	
+bai-90/audio/cau-truwa-hef-chungs-em-ngooif-owr-ddaau.mp3	Trưa hè, chúng em ngồi ở đâu?	bai-90	
+bai-90/audio/cau-duwowis-bongs-tre.mp3	Dưới bóng tre.	bai-90	
+bai-90/audio/cau-trong-xe-buyts.mp3	Trong xe buýt.	bai-90	
+bai-90/audio/cau-muaf-xuaan-car-langf-lamf-gif.mp3	Mùa xuân, cả làng làm gì?	bai-90	
+bai-90/audio/cau-troongf-theem-tre.mp3	Trồng thêm tre.	bai-90	
+bai-90/audio/cau-chawtj-heets-tre.mp3	Chặt hết tre.	bai-90	
+bai-90/audio/cau-caay-tre-giups-nguwowif-lamf-ra-nhuwngx-gif.mp3	Cây tre giúp người làm ra những gì?	bai-90	
+bai-90/audio/cau-dduax-roor-vaf-khung-dieeuf.mp3	Đũa, rổ và khung diều.	bai-90	
+bai-90/audio/cau-aos-len-vaf-mux.mp3	Áo len và mũ.	bai-90	
+bai-90/audio/cau-buts-chif-vaf-vowr.mp3	Bút chì và vở.	bai-90	
+bai-90/audio/cau-baf-keer-chuyeenj-gif.mp3	Bà kể chuyện gì?	bai-90	
+bai-90/audio/cau-caay-tre-trawm-ddoots.mp3	Cây tre trăm đốt.	bai-90	
+bai-90/audio/cau-ruaf-vaf-thor.mp3	Rùa và thỏ.	bai-90	
+bai-90/audio/cau-con-caos-vaf-chumf-nho.mp3	Con cáo và chùm nho.	bai-90	
+bai-90/audio/cau-vif-sao-langf-luoon-xanh.mp3	Vì sao làng luôn xanh?	bai-90	
+bai-90/audio/cau-vif-car-langf-troongf-theem-tre.mp3	Vì cả làng trồng thêm tre.	bai-90	
+bai-90/audio/cau-vif-langf-owr-gaanf-chowj.mp3	Vì làng ở gần chợ.	bai-90	
+bai-90/audio/cau-vif-oong-sown-nhaf-mauf-xanh.mp3	Vì ông sơn nhà màu xanh.	bai-90	
+bai-90/audio/cau-oong-vots-tre-thaatj-nhawnx.mp3	Ông vót tre thật nhẵn.	bai-90	
+bai-90/audio/cau-oong-lamf-khung-dieeuf.mp3	Ông làm khung diều.	bai-90	
+bai-90/audio/cau-em-dans-giaays-leen-khung.mp3	Em dán giấy lên khung.	bai-90	
+chung/audio/cau-em-thar-dieeuf-treen-ddee.mp3	Em thả diều trên đê.	bai-90	
+bai-90/audio/cau-oong-ddan-roor.mp3	Ông đan rổ.	bai-90	
+bai-90/audio/cau-baf-hais-mawng-non.mp3	Bà hái măng non.	bai-90	
+bai-90/audio/cau-em-thar-dieeuf.mp3	Em thả diều.	bai-90	
+bai-90/audio/cau-car-langf-troongf-tre.mp3	Cả làng trồng tre.	bai-90	
+bai-90/audio/loi-welcome.mp3	Chào các bạn! Hôm nay mình đọc bài “Cây tre làng em” nhé!	bai-90	
 bai-91/audio/tho-ln-75-1.mp3	Sông bể chưa là đâu	bai-91	
 bai-91/audio/tho-ln-75-2.mp3	Cha mẹ ân tình sâu	bai-91	
 bai-91/audio/tho-ln-75-3.mp3	Nuôi con mới lên tám	bai-91	
@@ -7501,7 +7475,6 @@ chung/audio/tu-ow.mp3	ơ	bai-91	tu
 chung/audio/tu-khoong.mp3	không	bai-91	tu
 bai-91/audio/tu-thooi.mp3	thôi	bai-91	tu
 bai-91/audio/tu-chaus.mp3	cháu	bai-91	tu
-chung/audio/tu-oong.mp3	ông	bai-91	tu
 bai-91/audio/cau-nois-lowif-chaof-khi-gawpj-nhau.mp3	nói lời chào khi gặp nhau	bai-91	
 bai-91/audio/cau-hai-tay-ddawtj-truwowcs-nguwcj-khi-chaof.mp3	hai tay đặt trước ngực khi chào	bai-91	
 bai-91/audio/cau-loaif-chim-nhor-loong-xanh-mawts-cos-vongf-trawngs.mp3	loài chim nhỏ, lông xanh, mắt có vòng trắng	bai-91	
@@ -7537,6 +7510,7 @@ chung/audio/cau-tamj-bieetj.mp3	“Tạm biệt!”	bai-91
 bai-91/audio/cau-chucs-ngur-ngon.mp3	“Chúc ngủ ngon!”	bai-91	
 bai-91/audio/cau-chim-vanhf-khuyeen-laf-chus-chim-thees-naof.mp3	Chim vành khuyên là chú chim thế nào?	bai-91	
 bai-91/audio/cau-ngoan-ngoanx-leex-pheps.mp3	Ngoan ngoãn, lễ phép.	bai-91	
+chung/audio/cau-luwowif-bieengs.mp3	Lười biếng.	bai-91	
 bai-91/audio/cau-hay-caix-nhau.mp3	Hay cãi nhau.	bai-91	
 bai-91/audio/cau-gawpj-coo-sown-ca-chim-vanhf-khuyeen-lamf-gif.mp3	Gặp cô sơn ca, chim vành khuyên làm gì?	bai-91	
 bai-91/audio/cau-chaof-coo.mp3	Chào cô.	bai-91	
@@ -7575,6 +7549,7 @@ chung/audio/tu-cais-kim.mp3	cái kim	bai-92	tu
 bai-92/audio/tu-ca-dao.mp3	ca dao	bai-92	tu
 bai-92/audio/tu-tucj-nguwx.mp3	tục ngữ	bai-92	tu
 chung/audio/tu-oong-baf.mp3	ông bà	bai-92	tu
+chung/audio/tu-baor-veej.mp3	bảo vệ	bai-92	tu
 bai-92/audio/tu-kho-lanhj.mp3	kho lạnh	bai-92	tu
 bai-92/audio/tu-quys-meens.mp3	quý mến	bai-92	tu
 bai-92/audio/tu-lowif-chaof.mp3	lời chào	bai-92	tu
@@ -7609,7 +7584,6 @@ bai-92/audio/cau-bacs-ddi-timf-vaf-cuwus-dduwowcj-coo.mp3	Bác đi tìm và cứ
 bai-92/audio/cau-nhowf-chawm-chaof-hoir-coo-dduwowcj-moij-nguwowif-quys-meens.mp3	Nhờ chăm chào hỏi, cô được mọi người quý mến.	bai-92	
 bai-92/audio/cau-ai-ddeer-laij-ca-dao-tucj-nguwx.mp3	Ai để lại ca dao, tục ngữ?	bai-92	
 bai-92/audio/cau-oong-baf-ta.mp3	Ông bà ta.	bai-92	
-chung/audio/cau-cacs-banj-nhor.mp3	Các bạn nhỏ.	bai-92	
 bai-92/audio/cau-nguwowif-mays.mp3	Người máy.	bai-92	
 bai-92/audio/cau-caau-lowif-chaof-cao-hown-maam-coox-dayj-em-ddieeuf-gif.mp3	Câu “Lời chào cao hơn mâm cỗ” dạy em điều gì?	bai-92	
 bai-92/audio/cau-bieets-chaof-hoir.mp3	Biết chào hỏi.	bai-92	
@@ -8105,7 +8079,6 @@ bai-98/audio/tu-uwowcs.mp3	ước	bai-98	tu
 chung/audio/tu-treo.mp3	treo	bai-98	tu
 bai-98/audio/tu-ddenf-laaps-lanhs.mp3	đèn lấp lánh	bai-98	tu
 bai-98/audio/tu-gawns.mp3	gắn	bai-98	tu
-bai-98/audio/tu-nawnj.mp3	nặn	bai-98	tu
 bai-98/audio/tu-quaf-tawngj-baf.mp3	quà tặng bà	bai-98	tu
 bai-98/audio/cau-em-gois-quaf-tawngj-banj.mp3	Em gói quà tặng bạn.	bai-98	
 bai-98/audio/cau-leex-ngayf-25-thangs-12-conf-goij-laf-noel.mp3	lễ ngày 25 tháng 12, còn gọi là Noel	bai-98	
@@ -8179,6 +8152,7 @@ bai-99/audio/tu-phaos-hoa.mp3	pháo hoa	bai-99	tu
 bai-99/audio/tu-duwowng-lichj.mp3	Dương lịch	bai-99	tu
 bai-99/audio/tu-giao-thuwaf.mp3	giao thừa	bai-99	tu
 bai-99/audio/tu-ddeems-nguwowcj.mp3	đếm ngược	bai-99	tu
+chung/audio/tu-lowif-chucs.mp3	lời chúc	bai-99	tu
 bai-99/audio/tu-ddieeuf-huwas.mp3	điều hứa	bai-99	tu
 bai-99/audio/tu-quys-thowif-gian.mp3	quý thời gian	bai-99	tu
 chung/audio/tu-nawm-mowis.mp3	năm mới	bai-99	tu
@@ -8662,7 +8636,6 @@ bai-104/audio/cau-moij-nguwowif-nawms-chawtj-sowij-daay.mp3	Mọi người nắm
 bai-104/audio/cau-car-ddooij-cungf-keos-ddeeuf-tay.mp3	Cả đội cùng kéo đều tay.	bai-104	
 bai-104/audio/cau-ddooij-ddoanf-keets-ddax-thawngs.mp3	Đội đoàn kết đã thắng.	bai-104	
 bai-104/audio/cau-cacs-banj-chowi-oo-awn-quan.mp3	Các bạn chơi ô ăn quan.	bai-104	
-bai-104/audio/cau-em-thar-dieeuf-treen-ddee.mp3	Em thả diều trên đê.	bai-104	
 bai-104/audio/cau-car-ddooij-keos-sowij-daay.mp3	Cả đội kéo sợi dây.	bai-104	
 bai-104/audio/cau-ngheej-nhaan-ddieeuf-khieenr-con-roois.mp3	Nghệ nhân điều khiển con rối.	bai-104	
 bai-104/audio/cau-cacs-banj-nhor-chowi-oo-awn-quan.mp3	Các bạn nhỏ chơi ô ăn quan.	bai-104	
@@ -9029,7 +9002,6 @@ bai-109/audio/tu-hanf.mp3	Hàn	bai-109	tu
 bai-109/audio/tu-ddoan.mp3	Đoan	bai-109	tu
 bai-109/audio/tu-vee.mp3	vê	bai-109	tu
 bai-109/audio/tu-vuwts.mp3	vứt	bai-109	tu
-bai-109/audio/tu-vots.mp3	vót	bai-109	tu
 bai-109/audio/tu-tronf-xinh.mp3	tròn xinh	bai-109	tu
 bai-109/audio/tu-tronf-detj.mp3	tròn dẹt	bai-109	tu
 bai-109/audio/tu-nhaan-ddaauj-xanh.mp3	nhân đậu xanh	bai-109	tu
@@ -9206,6 +9178,7 @@ bai-111/audio/tu-xuwa.mp3	xưa	bai-111	tu
 bai-111/audio/tu-dung.mp3	dung	bai-111	tu
 bai-111/audio/tu-nhieeu.mp3	nhiêu	bai-111	tu
 bai-111/audio/tu-nhieeuf.mp3	nhiều	bai-111	tu
+bai-111/audio/tu-its.mp3	ít	bai-111	tu
 bai-111/audio/tu-chuyeenj-coor-tichs.mp3	chuyện cổ tích	bai-111	tu
 bai-111/audio/tu-tranh-tawngj-mej.mp3	tranh tặng mẹ	bai-111	tu
 bai-111/audio/tu-deps-gonj-gangf.mp3	dép gọn gàng	bai-111	tu
@@ -9451,6 +9424,7 @@ chung/audio/tu-coong-coongj.mp3	công cộng	bai-114	tu
 chung/audio/tu-xeeps-hangf.mp3	xếp hàng	bai-114	tu
 bai-114/audio/tu-baos-ngay.mp3	báo ngay	bai-114	tu
 chung/audio/tu-an-toanf.mp3	an toàn	bai-114	tu
+bai-114/audio/tu-an.mp3	an	bai-114	tu
 bai-114/audio/tu-nhaan.mp3	nhân	bai-114	tu
 bai-114/audio/tu-ddi-theo.mp3	đi theo	bai-114	tu
 bai-114/audio/tu-nhaanj-quaf.mp3	nhận quà	bai-114	tu
@@ -9531,6 +9505,7 @@ bai-115/audio/cau-nhuwngx-honf-ddas-rowif-nhau.mp3	Những hòn đá rời nhau.
 bai-115/audio/tu-thaamf-lawngj.mp3	thầm lặng	bai-115	tu
 bai-115/audio/tu-choox-duwaj.mp3	chỗ dựa	bai-115	tu
 bai-115/audio/tu-taapj-ddapj-xe.mp3	tập đạp xe	bai-115	tu
+bai-115/audio/tu-vuwngx.mp3	vững	bai-115	tu
 bai-115/audio/tu-thaamf.mp3	thầm	bai-115	tu
 bai-115/audio/tu-im.mp3	im	bai-115	tu
 chung/audio/tu-ruwar.mp3	rửa	bai-115	tu
@@ -9544,6 +9519,7 @@ bai-115/audio/cau-lawngj-lex-khoong-nois-ra.mp3	lặng lẽ, không nói ra	bai-
 bai-115/audio/cau-nguwowif-minhf-tin-nhowf-caayj.mp3	người mình tin, nhờ cậy	bai-115	
 bai-115/audio/cau-hocj-ddi-xe-ddapj.mp3	học đi xe đạp	bai-115	
 bai-115/audio/cau-chawcs-khoong-ngax.mp3	chắc, không ngã	bai-115	
+bai-115/audio/cau-nhows-coong-nguwowif-ddax-giups-minhf.mp3	nhớ công người đã giúp mình	bai-115	
 bai-115/audio/cau-boos-laf-truj-cootj-cuar-gia-ddinhf.mp3	Bố là trụ cột của gia đình.	bai-115	
 bai-115/audio/cau-boos-hi-sinh-thaamf-lawngj-laf-choox-duwaj-vuwngx-chawcs-cuar-em.mp3	Bố hi sinh thầm lặng, là chỗ dựa vững chắc của em.	bai-115	
 bai-115/audio/cau-sangs-chur-nhaatj-boos-dayj-em-taapj-ddapj-xe.mp3	Sáng chủ nhật, bố dạy em tập đạp xe.	bai-115	
@@ -10021,7 +9997,6 @@ chung/audio/tu-quyeenr-sachs.mp3	quyển sách	bai-121	tu
 bai-121/audio/tu-ddocj-sachs.mp3	đọc sách	bai-121	tu
 bai-121/audio/tu-hieeur.mp3	hiểu	bai-121	tu
 bai-121/audio/tu-tuwf.mp3	từ	bai-121	tu
-bai-121/audio/tu-bocj.mp3	bọc	bai-121	tu
 bai-121/audio/tu-dduwa-em.mp3	đưa em	bai-121	tu
 bai-121/audio/tu-ddeens-thuw-vieenj.mp3	đến thư viện	bai-121	tu
 bai-121/audio/tu-sachs-leen-gias.mp3	sách lên giá	bai-121	tu
@@ -10116,6 +10091,7 @@ bai-123/audio/cau-con-vaatj-soongs-trong-ruwngf.mp3	con vật sống trong rừn
 bai-123/audio/cau-muix-daif-cuar-con-voi.mp3	mũi dài của con voi	bai-123	
 bai-123/audio/cau-nhayr-tuwf-canhf-nayf-sang-canhf-khacs.mp3	nhảy từ cành này sang cành khác	bai-123	
 bai-123/audio/cau-nowi-nuooi-nhieeuf-con-vaatj-cho-moij-nguwowif-xem.mp3	nơi nuôi nhiều con vật cho mọi người xem	bai-123	
+bai-123/audio/cau-giuwx-ginf-cho-an-toanf.mp3	giữ gìn cho an toàn	bai-123	
 bai-123/audio/cau-cos-nhieeuf-ddoongj-vaatj-soongs-treen-canj.mp3	Có nhiều động vật sống trên cạn.	bai-123	
 bai-123/audio/cau-chos-meof-gaf-traau-laf-vaatj-nuooi-trong-nhaf.mp3	Chó, mèo, gà, trâu là vật nuôi trong nhà.	bai-123	
 bai-123/audio/cau-voi-hoor-khir-huwowu-laf-thus-ruwngf.mp3	Voi, hổ, khỉ, hươu là thú rừng.	bai-123	
@@ -10299,6 +10275,7 @@ bai-125/audio/cau-khoong-cos-muif.mp3	Không có mùi.	bai-125
 bai-125/audio/cau-ngayf-teets-mieenf-nam-cos-hoa-gif.mp3	Ngày Tết, miền Nam có hoa gì?	bai-125	
 bai-125/audio/cau-hoa-cucs-vanj-thoj-mang-ys-nghiax-gif.mp3	Hoa cúc vạn thọ mang ý nghĩa gì?	bai-125	
 bai-125/audio/cau-soongs-laau.mp3	Sống lâu.	bai-125	
+bai-125/audio/cau-buoonf-bax.mp3	Buồn bã.	bai-125	
 bai-125/audio/cau-chia-tay.mp3	Chia tay.	bai-125	
 bai-125/audio/cau-hoa-hoongf-nois-lowif-gif.mp3	Hoa hồng nói lời gì?	bai-125	
 bai-125/audio/cau-lowif-yeeu-thuwowng.mp3	Lời yêu thương.	bai-125	
@@ -10420,11 +10397,11 @@ bai-127/audio/tu-trong-lanhf.mp3	trong lành	bai-127	tu
 bai-127/audio/tu-las-phooir-xanh.mp3	lá phổi xanh	bai-127	tu
 bai-127/audio/tu-chawtj-phas.mp3	chặt phá	bai-127	tu
 bai-127/audio/tu-chays-ruwngf.mp3	cháy rừng	bai-127	tu
+bai-127/audio/tu-lux-lutj.mp3	lũ lụt	bai-127	tu
 bai-127/audio/tu-troongf-caay.mp3	trồng cây	bai-127	tu
 bai-127/audio/tu-chung-tay.mp3	chung tay	bai-127	tu
 bai-127/audio/tu-ruwngf-xanh.mp3	rừng xanh	bai-127	tu
 bai-127/audio/tu-lanhf.mp3	lành	bai-127	tu
-chung/audio/tu-troongf.mp3	trồng	bai-127	tu
 bai-127/audio/tu-caay-non.mp3	cây non	bai-127	tu
 bai-127/audio/tu-nuwowcs-cho-caay.mp3	nước cho cây	bai-127	tu
 bai-127/audio/tu-chungs-em.mp3	chúng em	bai-127	tu
@@ -10506,8 +10483,6 @@ bai-128/audio/tu-las-vangf.mp3	lá vàng	bai-128	tu
 bai-128/audio/tu-khai-giangr.mp3	khai giảng	bai-128	tu
 bai-128/audio/tu-tuwuj-truwowngf.mp3	tựu trường	bai-128	tu
 bai-128/audio/tu-diuj-mats.mp3	dịu mát	bai-128	tu
-chung/audio/tu-xaof-xacj.mp3	xào xạc	bai-128	tu
-bai-128/audio/tu-xacj.mp3	xạc	bai-128	tu
 bai-128/audio/tu-xacs.mp3	xác	bai-128	tu
 bai-128/audio/tu-xaof.mp3	xào	bai-128	tu
 bai-128/audio/tu-tuwuj.mp3	tựu	bai-128	tu
@@ -10586,7 +10561,6 @@ bai-129/audio/cau-ngayf-nhaf-giaos-em-lamf-gif.mp3	Ngày Nhà giáo, em làm gì
 bai-129/audio/cau-em-lamf-thieepj-camr-own-thaayf-coo.mp3	Em làm thiệp cảm ơn thầy cô.	bai-129	
 bai-129/audio/cau-em-khoong-nhows-ddeens-thaayf-coo.mp3	Em không nhớ đến thầy cô.	bai-129	
 bai-129/audio/tu-aos-daif.mp3	áo dài	bai-129	tu
-bai-129/audio/tu-truyeenf-thoongs.mp3	truyền thống	bai-129	tu
 bai-129/audio/tu-taf-aos.mp3	tà áo	bai-129	tu
 bai-129/audio/tu-thuwowts-tha.mp3	thướt tha	bai-129	tu
 bai-129/audio/tu-trang-phucj.mp3	trang phục	bai-129	tu
@@ -10606,7 +10580,6 @@ bai-129/audio/tu-aos-daif-trawngs.mp3	áo dài trắng	bai-129	tu
 bai-129/audio/tu-aos-daif-nhor.mp3	áo dài nhỏ	bai-129	tu
 bai-129/audio/cau-aos-gif-cos-hai-taf-bay-bay-trong-gios-ngayf-teets-mej-mawcj-duyeen-dangs-thuwowts-tha.mp3	Áo gì có hai tà, Bay bay trong gió, Ngày Tết mẹ mặc, Duyên dáng, thướt tha	bai-129	
 bai-129/audio/cau-aos-truyeenf-thoongs-cuar-nguwowif-vieetj-cos-hai-taf-daif.mp3	áo truyền thống của người Việt, có hai tà dài	bai-129	
-bai-129/audio/cau-cos-tuwf-xuwa-dduwowcj-giuwx-ddeens-nay.mp3	có từ xưa, được giữ đến nay	bai-129	
 bai-129/audio/cau-phaanf-vatj-aos-daif-phias-truwowcs-vaf-phias-sau.mp3	phần vạt áo dài phía trước và phía sau	bai-129	
 bai-129/audio/cau-meemf-maij-duyeen-dangs.mp3	mềm mại, duyên dáng	bai-129	
 bai-129/audio/cau-quaanf-aos-mawcj.mp3	quần áo mặc	bai-129	
@@ -11275,6 +11248,7 @@ bai-138/audio/tu-taanj-mawts.mp3	tận mắt	bai-138	tu
 bai-138/audio/tu-suwj-thaatj.mp3	sự thật	bai-138	tu
 bai-138/audio/tu-nhaatj-kis.mp3	nhật kí	bai-138	tu
 bai-138/audio/tu-doix.mp3	dõi	bai-138	tu
+chung/audio/tu-minh.mp3	minh	bai-138	tu
 bai-138/audio/tu-caay-muwowps.mp3	cây mướp	bai-138	tu
 bai-138/audio/tu-mooix-ngayf.mp3	mỗi ngày	bai-138	tu
 bai-138/audio/tu-banj-bij-ngax.mp3	bạn bị ngã	bai-138	tu
@@ -11741,6 +11715,7 @@ bai-144/audio/tu-xin-pheps.mp3	xin phép	bai-144	tu
 bai-144/audio/tu-nhax-nhawnj.mp3	nhã nhặn	bai-144	tu
 bai-144/audio/tu-tuwf-choois.mp3	từ chối	bai-144	tu
 bai-144/audio/tu-huwr.mp3	hử	bai-144	tu
+bai-144/audio/tu-pheps.mp3	phép	bai-144	tu
 bai-144/audio/tu-tuwj.mp3	tự	bai-144	tu
 bai-144/audio/tu-vaof-nhaf-aj.mp3	vào nhà ạ	bai-144	tu
 bai-144/audio/tu-banj-lamf-own.mp3	bạn làm ơn	bai-144	tu
@@ -12412,6 +12387,7 @@ on-tap-08/audio/cau-cungf-ddanhs-chieeng.mp3	Cùng đánh chiêng.	on-tap-08
 on-tap-08/audio/cau-cungf-tawms-soong.mp3	Cùng tắm sông.	on-tap-08	
 on-tap-08/audio/cau-khung-canhr-thees-naof.mp3	Khung cảnh thế nào?	on-tap-08	
 on-tap-08/audio/cau-yeen-binhf.mp3	Yên bình.	on-tap-08	
+chung/audio/cau-oonf-aof.mp3	Ồn ào.	on-tap-08	
 on-tap-08/audio/cau-toois-om.mp3	Tối om.	on-tap-08	
 chung/audio/cau-ddoanj-vawn-keer-veef-canhr-gif.mp3	Đoạn văn kể về cảnh gì?	on-tap-08	
 on-tap-08/audio/cau-car-nhaf-veef-thawm-langf-quee.mp3	Cả nhà về thăm làng quê.	on-tap-08	
@@ -12484,7 +12460,6 @@ on-tap-09/audio/cau-ddang-awn-chuoois.mp3	Đang ăn chuối.	on-tap-09
 on-tap-09/audio/cau-ddang-truwowtj-cor.mp3	Đang trượt cỏ.	on-tap-09	
 on-tap-09/audio/cau-cais-gif-luwowts-treen-mawtj-nuwowcs.mp3	Cái gì lướt trên mặt nước?	on-tap-09	
 on-tap-09/audio/cau-thuyeenf-buoomf.mp3	Thuyền buồm.	on-tap-09	
-chung/audio/cau-quar-buwowir.mp3	Quả bưởi.	on-tap-09	
 on-tap-09/audio/cau-baf-mowif-hai-oong-chaus-awn-gif.mp3	Bà mời hai ông cháu ăn gì?	on-tap-09	
 on-tap-09/audio/cau-buwowir-vaf-chuoois-chins.mp3	Bưởi và chuối chín.	on-tap-09	
 on-tap-09/audio/cau-rau-tuwowi.mp3	Rau tươi.	on-tap-09	
