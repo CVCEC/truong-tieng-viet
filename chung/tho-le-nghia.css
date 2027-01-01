@@ -30,3 +30,6 @@
 .tln-sau b{color:var(--wood-ink)}
 .tln-sau-icon{font-size:26px}
 @media (max-width:560px){.tln-dau small{margin-left:0}}
+
+.tln-chu-thich{margin:12px 0 0; padding:10px 12px; background:var(--straw-soft); border-left:4px solid var(--straw); border-radius:12px; font-size:.95rem; line-height:1.5}
+
