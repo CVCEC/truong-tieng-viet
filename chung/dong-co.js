@@ -578,13 +578,28 @@ const App = {
     const the = (id, them) => {
       const g = GAMES[id]; const s = best[id] || 0;
       const so = g.nhan ? pickL(g.nhan) : them ? tt('Chơi thêm', 'More practice') : tt('Trò chơi ', 'Game ') + g.num;
-      return h('button', { class: 'gcard' + (them ? ' them' : ''), type: 'button', onclick: () => { this.unlockAudio(); this.go(id); } },
-        h('span', { class: 'gicon', html: typeof ICONS[g.icon] === 'function' ? ICONS[g.icon]('vowel') : ICONS[g.icon] }),
-        h('span', { class: 'gnum' }, so + (g.levels.length > 1 ? ' · ' + g.levels.length + tt(' vòng', ' rounds') : '')),
-        h('span', { class: 'gname' }, gx(g, 'title')),
-        h('span', { class: 'gdesc' }, gx(g, 'desc')),
-        laBuoc(id) ? h('span', { class: 'gstars gkhong' }, tt('Không tính sao', 'No stars')) :
-        h('span', { class: 'gstars', 'aria-label': s ? tt(s + ' trên 3 sao', s + ' of 3 stars') : tt('Chưa chơi', 'Not played yet'), html: s ? '★'.repeat(s) + '<span class="off">' + '★'.repeat(3 - s) + '</span>' : '' }));
+      // Thẻ gọn (góp ý chuyên môn 01-01-2027: thẻ nhiều chữ nhìn bị ngộp): chỉ biểu tượng, nhãn, tên trò, sao.
+      // Dòng mô tả cách chơi ẩn sau nút "?" trên thẻ; bấm thì mở ô nhỏ ngay dưới thẻ (bấm lại để đóng).
+      const moTa = h('p', { class: 'gmo', id: 'gmo-' + id, hidden: true }, gx(g, 'desc'));
+      const hoi = h('button', { class: 'ghoi', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'gmo-' + id, 'aria-label': tt('Cách chơi: ', 'How to play: ') + gx(g, 'title'), onclick: e => {
+        const mo = moTa.hidden;
+        document.querySelectorAll('.gmo').forEach(x => { x.hidden = true; });
+        document.querySelectorAll('.ghoi').forEach(x => x.setAttribute('aria-expanded', 'false'));
+        moTa.hidden = !mo; e.currentTarget.setAttribute('aria-expanded', String(mo)); e.stopPropagation(); } }, '?');
+      if (!window.__ghoiDong) { // bấm ra ngoài hoặc phím Esc thì đóng ô cách chơi
+        window.__ghoiDong = true;
+        const dong = () => { document.querySelectorAll('.gmo').forEach(x => { x.hidden = true; }); document.querySelectorAll('.ghoi').forEach(x => x.setAttribute('aria-expanded', 'false')); };
+        document.addEventListener('click', e => { if (!e.target.closest('.gmo')) dong(); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') dong(); });
+      }
+      return h('div', { class: 'gcard-o' + (them ? ' them' : '') }, h('div', { class: 'gcard-k' },
+        h('button', { class: 'gcard' + (them ? ' them' : ''), type: 'button', onclick: () => { this.unlockAudio(); this.go(id); } },
+          h('span', { class: 'gicon', html: typeof ICONS[g.icon] === 'function' ? ICONS[g.icon]('vowel') : ICONS[g.icon] }),
+          h('span', { class: 'gnum' }, so + (g.levels.length > 1 ? ' · ' + g.levels.length + tt(' vòng', ' rounds') : '')),
+          h('span', { class: 'gname' }, gx(g, 'title')),
+          laBuoc(id) ? h('span', { class: 'gstars gkhong' }, tt('Không tính sao', 'No stars')) :
+          h('span', { class: 'gstars', 'aria-label': s ? tt(s + ' trên 3 sao', s + ' of 3 stars') : tt('Chưa chơi', 'Not played yet'), html: s ? '★'.repeat(s) + '<span class="off">' + '★'.repeat(3 - s) + '</span>' : '' })),
+        hoi), moTa);
     };
     const chang = GAME_ORDER.some(id => GAMES[id].nhan);
     uiText($('#menuTitle'), chang ? 'Chọn chặng' : 'Chọn trò chơi', chang ? 'Choose a stage' : 'Choose a game');

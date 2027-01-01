@@ -111,8 +111,15 @@ h1 .ten-vi{display:block; margin-top:4px; font-size:.62em; font-weight:800; opac
 .check h3{margin:12px 0 0; font:800 16px/1.2 var(--font-display); color:var(--charcoal)}
 .voice-note{margin:12px 0 0; max-width:560px; font-size:14.5px; color:var(--peach-ink); background:var(--peach); border-radius:14px; padding:10px 14px}
 .menu-title{margin:8px 0 12px; font:800 24px/1.1 var(--font-display); color:var(--charcoal)}
-.cards{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px}
-.cards .gcard:last-child:nth-child(3n+1){grid-column:1 / -1} /* thẻ lẻ cuối cùng trải hết hàng */
+.cards{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px 20px}
+.cards .gcard-o:last-child:nth-child(3n+1){grid-column:1 / -1} /* thẻ lẻ cuối cùng trải hết hàng */
+/* Thẻ gọn + nút "?" mở cách chơi (góp ý chuyên môn 01-01-2027) */
+.gcard-o{position:relative; display:flex; flex-direction:column}
+.gcard-o .gcard{flex:1; width:100%; min-height:96px; align-content:center; padding-right:64px}
+.ghoi{position:absolute; right:10px; bottom:10px; width:44px; height:44px; border-radius:50%; border:3px solid var(--charcoal); background:var(--paper); font:800 20px/1 var(--font-display); color:var(--charcoal); cursor:pointer; z-index:1}
+.gcard-k{position:relative; flex:1; display:flex}
+.ghoi[aria-expanded="true"]{background:var(--straw)}
+.gmo{position:absolute; top:100%; left:0; right:0; z-index:5; margin:6px 0 0; box-shadow:0 4px 0 var(--straw); padding:10px 14px; background:var(--straw-soft); border:2px solid var(--straw); border-radius:16px; font-size:15px; line-height:1.4; color:var(--ink); font-weight:700}
 @media (max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.cards{grid-template-columns:1fr}}
 .gcard{
