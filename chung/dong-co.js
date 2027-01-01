@@ -145,7 +145,14 @@ TONES.forEach(t => { CLIPS['t:' + t] = 'thanh ' + TONE_NAME[t]; });
 function clipFile(id) {
   const i = id.indexOf(':'); const k = id.slice(0, i), v = id.slice(i + 1);
   const prefix = { l: 'chu', d: 'ghep', w: 'tu', p: 'tho', t: 'thanh', k: 'cau', m: 'mau', n: 'net', s: 'loi' }[k] || 'x';
-  const body = k === 'p' ? v.padStart(2, '0') : (k === 'l' || k === 'w' || k === 'k') ? VN.telex(v) : v;
+  let body = k === 'p' ? v.padStart(2, '0') : (k === 'l' || k === 'w' || k === 'k') ? VN.telex(v) : v;
+  // Tên tệp tối đa 255 byte (Linux/macOS/Windows): câu dài (vd. lời "Thơ nói gì?" 01-01-2027) lấy 60 ký tự đầu + mã băm 8 ký tự.
+  // Ngưỡng 150 để mọi tên tệp cũ (dài nhất ~130) giữ nguyên.
+  if (body.length > 150) {
+    let h = 0x811c9dc5; const s = String(v).normalize('NFC');
+    for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+    body = body.slice(0, 60).replace(/-+$/, '') + '-' + h.toString(16).padStart(8, '0');
+  }
   return prefix + '-' + body + '.mp3';
 }
 

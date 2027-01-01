@@ -118,6 +118,7 @@ h1 .ten-vi{display:block; margin-top:4px; font-size:.62em; font-weight:800; opac
 .gcard-o .gcard{flex:1; width:100%; min-height:96px; align-content:center; padding-right:64px}
 .ghoi{position:absolute; right:10px; bottom:10px; width:44px; height:44px; border-radius:50%; border:3px solid var(--charcoal); background:var(--paper); font:800 20px/1 var(--font-display); color:var(--charcoal); cursor:pointer; z-index:1}
 .gcard-k{position:relative; flex:1; display:flex}
+.gcard-o .gcard .gname{padding-right:0}
 .ghoi[aria-expanded="true"]{background:var(--straw)}
 .gmo{position:absolute; top:100%; left:0; right:0; z-index:5; margin:6px 0 0; box-shadow:0 4px 0 var(--straw); padding:10px 14px; background:var(--straw-soft); border:2px solid var(--straw); border-radius:16px; font-size:15px; line-height:1.4; color:var(--ink); font-weight:700}
 @media (max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
