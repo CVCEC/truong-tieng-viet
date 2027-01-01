@@ -74,3 +74,51 @@ Nạp VieNeu 3.8.7: 1.6 giây; backend=onnx
 69/118 Ngọc Huyền 16.81s -18dB | Lẫy là lúc em bé biết lật người từ nằm ngửa sang nằm sấp. Ba tháng em bé biết lẫy, ba tuổi
 70/118 Ngọc Huyền 15.48s -18dB | Mẹ lo cho con mà quên lo cho chính mình. Trời rét, mẹ nhường áo ấm cho con và chịu lạnh; n
 71/118 Ngọc Huyền 17.04s -18dB | Dù đứa con đã được ấm no, lòng mẹ vẫn chưa hết lo: lo con ra đường, lo con ở trường, lo ch
+72/118 Ngọc Huyền 16.71s -18dB | Khi con ngã thì lòng mẹ đau, khi con khóc thì lòng mẹ buồn, vì con như một phần ruột thịt 
+73/118 Ngọc Huyền 16.92s -18dB | Mẹ coi nhẹ sức khoẻ của mình nhưng quý con như vàng. Mẹ ốm sốt vẫn dầm mưa gió đi làm, còn
+74/118 Ngọc Huyền 16.99s -18dB | Nhà thơ so sánh đứa con nhỏ bé như con tôm, con cua, còn lòng mẹ rộng lớn như sông, như bi
+75/118 Ngọc Huyền 16.46s -18dB | Sông biển dù sâu vẫn có bờ, còn ân tình của cha mẹ thì sâu hơn, không gì đo được. Cha mẹ n
+76/118 Ngọc Huyền 16.20s -18dB | Lúa con gái là cây lúa còn non, đang xanh tươi và lớn nhanh. Nhà thơ ví tuổi thơ như lúa n
+77/118 Ngọc Huyền 15.38s -18dB | Vỡ bọng là lúc chim non vừa rời tổ, lông cánh còn đang mọc, chưa đủ cứng cáp. Cha mẹ mong 
+78/118 Ngọc Huyền 16.46s -18dB | Nên đời là thành công, nên người là có đạo đức tốt. Vì mong điều đó, cha mẹ dù vất vả vẫn 
+79/118 Ngọc Huyền 15.40s -18dB | Cơm ăn, áo mặc, bút giấy đều do cha mẹ lo. Hai thân là cha mẹ, còn công phu là rất nhiều c
+80/118 Ngọc Huyền 17.07s -18dB | Công nuôi dưỡng là nhờ cha mẹ, còn công dạy dỗ là nhờ thầy cô. Cha mẹ nuôi thân thể lớn kh
+81/118 Ngọc Huyền 18.40s -18dB | Nhà thơ ví sự học sâu như biển đại dương, dài như một con đường xa không thấy điểm cuối. G
+82/118 Ngọc Huyền 16.95s -18dB | Luân thường là đạo làm người, nên ai cũng cần hiểu và giữ. Nhà thơ nói chúng mình đi học l
+83/118 Ngọc Huyền 16.32s -18dB | Chữ hiếu là đạo làm con, trước hết là biết ơn cha mẹ đã sinh ra và nuôi dạy mình. Nhà thơ 
+84/118 Ngọc Huyền 16.97s -18dB | Nghĩ đến núi cao biển rộng rồi nghĩ đến công ơn cha mẹ, bạn nhỏ thấy tình cảm của mình còn
+85/118 Ngọc Huyền 15.33s -18dB | Biển thì rộng, núi thì cao, ơn cha mẹ lớn không đo được. Bạn nhỏ băn khoăn không biết báo 
+86/118 Ngọc Huyền 15.52s -18dB | Đạo hiếu rộng như bể, nghĩa là như biển, nên cả đời người con cũng chưa dễ làm trọn. Chửa 
+87/118 Ngọc Huyền 16.56s -18dB | Hai thân là cha mẹ. Ở nhà, các bạn ra vào quanh quẩn bên chân cha mẹ, gần gũi và yêu thươn
+88/118 Ngọc Huyền 15.42s -18dB | Nhà thơ giải thích: mùa xuân như cha mẹ, ngọn cỏ như chúng mình. Nhờ nắng ấm mùa xuân, cỏ 
+89/118 Ngọc Huyền 17.20s -18dB | Bạn nhỏ thấy mình như ngọn cỏ xuân, ngày ngày vui chơi trước sân. Nhưng khi chơi, bạn vẫn 
+90/118 Ngọc Huyền 15.82s -18dB | Nhà thơ nhắc rằng người lớn ít lúc được vui mà nhiều điều phải lo, vì đi làm vất vả để chă
+91/118 Ngọc Huyền 15.70s -18dB | Nhà thơ khuyên chúng mình đặt lòng mình vào lòng cha mẹ để hiểu cha mẹ nghĩ gì. Quần áo là
+92/118 Ngọc Huyền 14.86s -18dB | Trèo cao dễ ngã đau, chơi lâu dưới nắng dễ bị cảm và ốm lâu. Nhà thơ nói thân thể chúng mì
+93/118 Ngọc Huyền 15.61s -18dB | Bạn nhỏ hiểu mình còn trẻ thơ, chưa giúp được cha mẹ việc lớn. Nhưng có một điều làm được 
+94/118 Ngọc Huyền 13.65s -18dB | Đạo hiếu rộng như biển mà thân chúng mình còn nhỏ bé. Nhớn lên là cách nói xưa của lớn lên
+95/118 Ngọc Huyền 14.85s -18dB | Nhà thơ nói nếu thật lòng hiếu thảo với cha mẹ thì phải đem tấm lòng ấy ra thương anh chị 
+96/118 Ngọc Huyền 15.08s -18dB | Anh chị em chung một giọt máu, anh chị sinh trước, em sinh sau. Mỗi người có dáng vẻ và tí
+97/118 Ngọc Huyền 14.79s -18dB | Tình thịt xương là tình ruột thịt, khác hẳn người đi đường, tức là người lạ gặp rồi đi qua
+98/118 Ngọc Huyền 12.88s -18dB | Thương nhau thì nhường nhau miếng ăn, nhường nhau tấm áo, chiếc chăn. No ấm chỉ là chuyện 
+99/118 Ngọc Huyền 14.35s -18dB | Anh chị em không xa cách, cùng sinh trưởng, tức là cùng lớn lên, trong một nhà. Nhà thơ ví
+100/118 Ngọc Huyền 15.67s -18dB | Nhìn hoa ta thấy lan ra lan, cúc ra cúc, mỗi loài một vẻ, một hương thơm riêng. Anh chị em
+101/118 Ngọc Huyền 14.41s -18dB | Hoa cúc, hoa lan là những loài hoa đẹp và quý trên đời. Hoa nở tốt thì người ta càng quý c
+102/118 Ngọc Huyền 13.67s -18dB | Anh chị em trong một nhà thân thiết như những bông hoa trong một chậu. Hữu ái nghĩa là thâ
+103/118 Ngọc Huyền 14.56s -18dB | Nhà thơ hỏi ai sinh ra cha mẹ, và trả lời là ông bà. Họ hàng có bên nội là phía bố và bên 
+104/118 Ngọc Huyền 15.62s -18dB | Họ nội, họ ngoại là hai chi, tức là hai nhánh của gia đình. Trong đó có chú, thím, cô, cậu
+105/118 Ngọc Huyền 14.47s -18dB | Tôn trưởng là những người lớn tuổi, vai trên trong họ hàng như ông bà, cô chú. Ở trường có
+106/118 Ngọc Huyền 15.64s -18dB | Sự thông minh là trời đất cho sẵn, nhưng muốn thành người tốt thì phải học đạo lý để sửa m
+107/118 Ngọc Huyền 15.18s -18dB | Việc học bắt đầu từ luân thường, tức là cách cư xử đúng, rồi mở rộng ra mọi điều trong cuộ
+108/118 Ngọc Huyền 14.26s -18dB | Cha mẹ vất vả sinh con, nuôi con và cho con đi học. Nhà thơ nói con hay thì cha mẹ vinh, t
+109/118 Ngọc Huyền 14.27s -18dB | Nghĩ đến cha mẹ, bạn nhỏ muốn cố gắng để giỏi giang, tiến bộ. Chăm cố nghĩa là chăm chỉ và
+110/118 Ngọc Huyền 15.17s -18dB | Người có tài và đức thì được tiếng thơm, gọi là thanh danh; người lười học lại ác thì bị m
+111/118 Ngọc Huyền 15.56s -18dB | Học sách thì phải quý sách, giữ sách vở sạch sẽ. Mỗi tờ giấy làm ra rất công phu, có công 
+112/118 Ngọc Huyền 14.27s -18dB | Có thầy cô dạy dỗ thì chúng mình mới hiểu biết và giỏi giang, nên học thầy phải biết ơn th
+113/118 Ngọc Huyền 16.16s -18dB | Đi học có thầy dạy, lại vui vì có bạn; cùng bạn thi đua nên học không thấy chán. Bạn hiền,
+114/118 Ngọc Huyền 14.40s -18dB | Thầy cô dạy ta thì ta biết ơn; có bạn hiền thì được tư ích, tức là được giúp đỡ thêm. Nhưn
+115/118 Ngọc Huyền 14.36s -18dB | Tuổi còn xanh là tuổi thơ, lúc trí óc thanh minh, tức là trong sáng, thông suốt như bầu tr
+116/118 Ngọc Huyền 16.71s -18dB | Nhà thơ chỉ cho chúng mình thấy có nhiều người lớn làm gì cũng dở dang, tiếc nuối cả đời. 
+117/118 Ngọc Huyền 14.12s -18dB | Tư chất là trí thông minh sẵn có, và ai sinh ra cũng có. Nhưng lười học thì ai cũng sẽ dốt
+118/118 Ngọc Huyền 16.04s -18dB | Ngày tháng trôi nhanh như chim bay qua trời, không bao giờ quay lại. Vì thế bạn nhỏ biết n
+Lần này: Hải Đăng 0, Ngọc Huyền 118.
