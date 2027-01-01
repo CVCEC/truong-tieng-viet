@@ -94,7 +94,14 @@
    "sai": "Không ai cả.",
    "hoiEn": "Who guides you and teaches you?",
    "dungEn": "My parents and teachers.",
-   "saiEn": "No one."
+   "saiEn": "No one.",
+   "chuThich": [
+    {
+     "tu": "ngu si",
+     "vi": "“Ngu si” là từ của người xưa, nghĩa là chưa hiểu biết, chưa được học, như em bé mới bước vào lớp vỡ lòng. Nhà thơ không chê ai cả: học là để mở mang trí óc.",
+     "en": "“Ngu si” is an old word meaning not yet knowing, not yet taught, like a small child just starting school. The poet is not insulting anyone: we learn to open our minds."
+    }
+   ]
   },
   {
    "so": 6,

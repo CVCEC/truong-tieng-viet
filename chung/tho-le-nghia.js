@@ -53,7 +53,9 @@ const TLN = (() => {
     return h('div', { class: 'tln-tho' },
       h('button', { class: 'tln-dau', type: 'button', onclick: () => { App.unlockAudio(); Speech.say(['s:tln-tieu-de']); } },
         h('strong', null, ten().toUpperCase()), h('span', null, ui('Thơ: Tản Đà', 'Poem by Tản Đà')), h('small', null, ui((D.on ? 'Ôn lại · ' : '') + 'Đoạn ' + D.so, (D.on ? 'Review · ' : '') + 'Part ' + D.so))),
-      h('div', { class: 'tln-cau' }, lines));
+      h('div', { class: 'tln-cau' }, lines),
+      // Chú thích từ cổ ngay dưới câu thơ (góp ý chuyên môn 01-01-2027): ví dụ "ngu si" = chưa hiểu biết, không phải lời chê
+      (D.chuThich || []).map(c => h('p', { class: 'tln-chu-thich', lang: NgonNgu.en ? 'en' : 'vi' }, h('span', { class: 'tln-ct-icon', 'aria-hidden': 'true' }, '💬 '), NgonNgu.en ? c.en : c.vi)));
   }
   const cauBtn = (t, i) => h('button', { class: 'tln-dong', type: 'button', lang: 'vi', onclick: e => { App.unlockAudio(); Speech.say([pid(i)]); bounce(e.currentTarget, 'speaking', 1400); } },
     h('span', { class: 'who' }), h('span', { class: 'ltxt' }, t));
