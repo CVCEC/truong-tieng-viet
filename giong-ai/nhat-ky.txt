@@ -1,190 +1,76 @@
-Tiếng Việt cơ bản (Bài 1–145): 12705 câu · cần tạo 184 · bỏ qua (bo.txt) 4787 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
-Nạp VieNeu 3.8.7: 1.5 giây; backend=onnx
+Tiếng Việt cơ bản (Bài 1–145): 12705 câu · cần tạo 118 · bỏ qua (bo.txt) 4787 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
+Nạp VieNeu 3.8.7: 1.6 giây; backend=onnx
   pnnbao-ump/VieNeu-TTS-v3-Turbo: bản đang có trên Hugging Face b5daee790bf7f94da74232259b4d8388dd2b80a7 · ghim b5daee790bf7f94da74232259b4d8388dd2b80a7
   OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano: bản đang có trên Hugging Face 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68 · ghim 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68
   OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX: bản đang có trên Hugging Face ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae · ghim ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae
-1/184 Ngọc Huyền 1.71s -18dB | Trời nắng, bé đội mũ vàng.
-2/184 Ngọc Huyền 1.57s -18dB | Mẹ mua cá vàng cho bé Hằng.
-3/184 Ngọc Huyền 1.35s -18dB | Bé Hằng nâng niu cá vàng.
-4/184 Ngọc Huyền 1.73s -18dB | Buổi sáng, bà cho bé ăn chuối.
-5/184 Ngọc Huyền 1.55s -18dB | Mẹ và bé đi chợ mua muối.
-6/184 Ngọc Huyền 1.38s -18dB | Cánh buồm nâu trôi trên biển.
-7/184 Ngọc Huyền 1.74s -18dB | Bố lướt ván, bé ngồi ca nô.
-8/184 Ngọc Huyền 2.24s -22dB ⚠ thanh chưa chắc – cần người nghe (lần 4) | loan
-9/184 Ngọc Huyền 2.17s -18dB | Chú sóc loắt choắt, leo cây thoăn thoắt.
-10/184 Ngọc Huyền 1.88s -19dB | Bạn Loan tóc xoăn thích xem hoạt hình.
-11/184 Ngọc Huyền 0.65s -19dB | lặng lẽ
-12/184 Ngọc Huyền 0.69s -19dB | lái xe
-13/184 Ngọc Huyền 0.63s -19dB | ghế lái
-14/184 Ngọc Huyền 0.62s -19dB | bức tranh
-15/184 Ngọc Huyền 0.71s -18dB | chuyến xe
-16/184 Ngọc Huyền 1.07s -23dB | tối
-17/184 Ngọc Huyền 1.33s -18dB | im lặng, không nói ra
-18/184 Ngọc Huyền 0.98s -18dB | nói lời biết ơn
-19/184 Ngọc Huyền 1.01s -18dB | điều khiển xe chạy
-20/184 Ngọc Huyền 1.29s -18dB | chỗ ngồi của người lái xe
-21/184 Ngọc Huyền 1.19s -18dB | hình được vẽ trên giấy
-22/184 Ngọc Huyền 1.78s -18dB | một lần xe chạy từ đầu tới cuối
-23/184 Ngọc Huyền 1.08s -18dB | Bố em lái xe buýt.
-24/184 Ngọc Huyền 1.83s -18dB | Trời còn tối, bố đã đi làm.
-25/184 Ngọc Huyền 2.20s -18dB | Tối về, bố vẫn đọc truyện cho em nghe.
-26/184 Ngọc Huyền 2.02s -18dB | Năm nay, em tự làm quà tặng bố.
-27/184 Ngọc Huyền 2.35s -20dB | Em vẽ chiếc xe buýt và viết: “Con yêu bố!”
-28/184 Ngọc Huyền 1.59s -18dB | Bố dán bức tranh cạnh ghế lái.
-29/184 Ngọc Huyền 1.98s -18dB | Chuyến xe nào của bố cũng có quà của em.
-30/184 Ngọc Huyền 1.09s -18dB | Bố em làm nghề gì?
-31/184 Ngọc Huyền 0.77s -19dB | Lái xe buýt.
-32/184 Ngọc Huyền 1.32s -18dB | Tối về, bố làm gì?
-33/184 Ngọc Huyền 1.15s -18dB | Đọc truyện cho em nghe.
-34/184 Ngọc Huyền 1.38s -18dB | Em tặng bố món quà gì?
-35/184 Ngọc Huyền 1.09s -18dB | Bức tranh chiếc xe buýt.
-36/184 Ngọc Huyền 1.27s -18dB | Bố dán bức tranh ở đâu?
-37/184 Ngọc Huyền 0.80s -19dB | Cạnh ghế lái.
-38/184 Ngọc Huyền 0.85s -19dB | Ngoài cổng nhà.
-39/184 Ngọc Huyền 1.88s -18dB | Vì sao bố đi làm khi trời còn tối?
-40/184 Ngọc Huyền 1.47s -18dB | Vì bố chăm lo cho cả nhà.
-41/184 Ngọc Huyền 1.20s -18dB | Vì bố thích trời tối.
-42/184 Ngọc Huyền 0.92s -18dB | Vì bố đi chơi.
-43/184 Ngọc Huyền 1.93s -18dB | Vì sao bố dán bức tranh cạnh ghế lái?
-44/184 Ngọc Huyền 1.78s -18dB | Vì bố rất quý món quà của em.
-45/184 Ngọc Huyền 0.95s -18dB | Vì xe bị hỏng.
-46/184 Ngọc Huyền 1.16s -18dB | Vì bố không thích tranh.
-47/184 Ngọc Huyền 1.18s -18dB | Em vẽ chiếc xe buýt.
-48/184 Ngọc Huyền 1.43s -18dB | Em viết: “Con yêu bố!”
-49/184 Ngọc Huyền 1.17s -18dB | Em tặng bố bức tranh.
-50/184 Ngọc Huyền 0.91s -18dB | Bố lái xe buýt.
-51/184 Ngọc Huyền 0.99s -19dB | Em vẽ bức tranh.
-52/184 Ngọc Huyền 0.76s -18dB | Bố đọc truyện.
-53/184 Ngọc Huyền 2.11s -18dB | Khi em bé khóc, anh chị nên làm gì?
-54/184 Ngọc Huyền 0.86s -19dB | Dỗ dành em.
-55/184 Ngọc Huyền 0.81s -18dB | Cũng khóc theo.
-56/184 Ngọc Huyền 2.57s -18dB | Anh em biết nhường nhịn, chia sẻ, đùm bọc nhau.
-57/184 Ngọc Huyền 0.80s -19dB | làng nghề
-58/184 Ngọc Huyền 0.59s -19dB | tơ tằm
-59/184 Ngọc Huyền 1.13s -22dB | gốm
-60/184 Ngọc Huyền 0.66s -19dB | khéo léo
-61/184 Ngọc Huyền 0.57s -19dB | dệt lụa
-62/184 Ngọc Huyền 0.59s -19dB | cô thợ
-63/184 Ngọc Huyền 0.51s -19dB | cái bát
-64/184 Ngọc Huyền 0.72s -19dB | con cháu
-65/184 Ngọc Huyền 1.70s -18dB | làng có nhiều nhà cùng làm một nghề
-66/184 Ngọc Huyền 1.12s -18dB | người làm nghề bằng tay
-67/184 Ngọc Huyền 1.66s -18dB | sợi mềm do con tằm nhả ra
-68/184 Ngọc Huyền 1.79s -18dB | vải mềm và mịn, dệt từ tơ
-69/184 Ngọc Huyền 1.83s -18dB | đồ làm bằng đất, nung trong lò
-70/184 Ngọc Huyền 1.37s -18dB | dùng tay làm đất thành hình
-71/184 Ngọc Huyền 1.32s -18dB | làm việc bằng tay rất đẹp
-72/184 Ngọc Huyền 1.68s -18dB | Việt Nam có nhiều làng nghề truyền thống.
-73/184 Ngọc Huyền 2.30s -18dB | Ở đó, nhiều nhà trong làng cùng làm một nghề.
-74/184 Ngọc Huyền 2.42s -18dB | Ông bà dạy cha mẹ, cha mẹ dạy con cháu.
-75/184 Ngọc Huyền 1.81s -18dB | Làng Vạn Phúc dệt lụa từ tơ tằm.
-76/184 Ngọc Huyền 3.00s -18dB | Làng Bát Tràng làm gốm: cái bát, cái đĩa, ấm trà.
-77/184 Ngọc Huyền 1.69s -18dB | Làng Chuông làm nón lá trắng tinh.
-78/184 Ngọc Huyền 1.30s -18dB | Mẹ đưa em đến Bát Tràng.
-79/184 Ngọc Huyền 2.22s -18dB | Cô thợ khéo léo dạy em nặn một cái bát nhỏ.
-80/184 Ngọc Huyền 2.05s -18dB | Cái bát hơi méo, nhưng em rất vui.
-81/184 Ngọc Huyền 2.48s -18dB | Em biết làm ra một cái bát đẹp thật không dễ.
-82/184 Ngọc Huyền 1.66s -18dB | Ở làng nghề, nhiều nhà làm gì?
-83/184 Ngọc Huyền 0.90s -18dB | Cùng làm một nghề.
-84/184 Ngọc Huyền 0.83s -18dB | Cùng đi du lịch.
-85/184 Ngọc Huyền 1.42s -18dB | Mỗi nhà nuôi một con voi.
-86/184 Ngọc Huyền 1.34s -18dB | Ai dạy nghề cho con cháu?
-87/184 Ngọc Huyền 0.68s -19dB | Khách du lịch.
-88/184 Ngọc Huyền 1.26s -18dB | Làng Vạn Phúc làm gì?
-89/184 Ngọc Huyền 1.14s -18dB | Dệt lụa từ tơ tằm.
-90/184 Ngọc Huyền 0.82s -18dB | Làm bánh mì.
-91/184 Ngọc Huyền 0.85s -19dB | Đóng tàu thủy.
-92/184 Ngọc Huyền 0.97s -18dB | Làng nào làm gốm?
-93/184 Ngọc Huyền 0.87s -19dB | Làng Bát Tràng.
-94/184 Ngọc Huyền 0.67s -19dB | Làng Chuông.
-95/184 Ngọc Huyền 0.76s -18dB | Làng Vạn Phúc.
-96/184 Ngọc Huyền 1.22s -18dB | Cô thợ dạy em làm gì?
-97/184 Ngọc Huyền 1.16s -18dB | Nặn một cái bát nhỏ.
-98/184 Ngọc Huyền 0.97s -18dB | Dệt một tấm lụa.
-99/184 Ngọc Huyền 0.96s -18dB | Nấu một nồi canh.
-100/184 Ngọc Huyền 1.19s -19dB | Cái bát của em thế nào?
-101/184 Ngọc Huyền 0.67s -19dB | Hơi méo.
-102/184 Ngọc Huyền 0.64s -19dB | Rất to.
-103/184 Ngọc Huyền 0.60s -18dB | Bị vỡ.
-104/184 Ngọc Huyền 1.84s -18dB | Vì sao nghề của làng còn đến ngày nay?
-105/184 Ngọc Huyền 1.68s -18dB | Vì người lớn dạy lại cho con cháu.
-106/184 Ngọc Huyền 0.91s -18dB | Vì có máy bay.
-107/184 Ngọc Huyền 1.06s -18dB | Vì không ai làm nữa.
-108/184 Ngọc Huyền 1.33s -18dB | Nón lá làm ở làng nào?
-109/184 Ngọc Huyền 1.83s -18dB | Sau chuyến đi, em hiểu điều gì?
-110/184 Ngọc Huyền 1.74s -18dB | Làm ra một cái bát đẹp không dễ.
-111/184 Ngọc Huyền 1.09s -19dB | Nặn bát rất chán.
-112/184 Ngọc Huyền 1.15s -18dB | Bát mọc ở trên cây.
-113/184 Ngọc Huyền 1.23s -18dB | Cô thợ dạy em nặn bát.
-114/184 Ngọc Huyền 1.28s -18dB | Em nặn một cái bát nhỏ.
-115/184 Ngọc Huyền 0.91s -18dB | Cô thợ dệt lụa.
-116/184 Ngọc Huyền 0.89s -18dB | Em nặn cái bát.
-117/184 Ngọc Huyền 1.00s -18dB | Bà làm nón lá.
-118/184 Ngọc Huyền 1.22s -18dB | Cha mẹ dạy con cháu.
-119/184 Hải Đăng 2.86s -21dB | Chào các bạn! Hôm nay mình đọc bài “Làng nghề Việt Nam” nhé!
-120/184 Ngọc Huyền 0.63s -19dB | đốt tre
-121/184 Ngọc Huyền 0.54s -19dB | bóng mát
-122/184 Ngọc Huyền 0.64s -19dB | thân tre
-123/184 Ngọc Huyền 0.61s -19dB | đan rổ
-124/184 Ngọc Huyền 0.64s -19dB | măng non
-125/184 Ngọc Huyền 0.57s -20dB | cả làng
-126/184 Ngọc Huyền 1.43s -18dB | hàng tre mọc dày quanh làng
-127/184 Ngọc Huyền 1.41s -18dB | từng khúc ngắn trên thân tre
-128/184 Ngọc Huyền 1.11s -18dB | tiếng lá cọ vào nhau
-129/184 Ngọc Huyền 1.11s -18dB | cây tre non mới mọc
-130/184 Ngọc Huyền 1.61s -18dB | dùng dao làm cho nhẵn và nhỏ
-131/184 Ngọc Huyền 1.63s -18dB | luồn các nan qua lại với nhau
-132/184 Ngọc Huyền 1.24s -18dB | chỗ có cây che nắng
-133/184 Ngọc Huyền 1.42s -18dB | rất mát, rất dễ chịu
-134/184 Ngọc Huyền 1.86s -18dB | Đầu làng em có một lũy tre xanh.
-135/184 Ngọc Huyền 1.90s -18dB | Thân tre cao và thẳng, có nhiều đốt.
-136/184 Ngọc Huyền 2.03s -18dB | Khi gió thổi, lá tre kêu xào xạc.
-137/184 Ngọc Huyền 1.36s -18dB | Ông em vót tre làm đũa.
-138/184 Ngọc Huyền 2.14s -18dB | Ông còn đan rổ và làm khung diều cho em.
-139/184 Ngọc Huyền 2.44s -18dB | Em dán giấy lên khung rồi thả diều trên đê.
-140/184 Ngọc Huyền 1.67s -18dB | Bà em hái măng non về nấu canh.
-141/184 Ngọc Huyền 2.34s -18dB | Trưa hè, chúng em ngồi dưới bóng tre mát rượi.
-142/184 Ngọc Huyền 1.59s -18dB | Bà kể chuyện Cây tre trăm đốt.
-143/184 Ngọc Huyền 2.17s -18dB | Mùa xuân đến, cả làng lại trồng thêm tre.
-144/184 Ngọc Huyền 0.92s -18dB | Lũy tre ở đâu?
-145/184 Ngọc Huyền 0.76s -19dB | Ở đầu làng.
-146/184 Ngọc Huyền 0.91s -18dB | Ở trong lớp học.
-147/184 Ngọc Huyền 0.71s -18dB | Ở ngoài biển.
-148/184 Ngọc Huyền 1.97s -18dB | Khi gió thổi, lá tre thế nào?
-149/184 Ngọc Huyền 0.81s -18dB | Kêu xào xạc.
-150/184 Ngọc Huyền 0.84s -18dB | Kêu leng keng.
-151/184 Ngọc Huyền 1.08s -18dB | Ông làm gì cho em?
-152/184 Ngọc Huyền 0.63s -19dB | Khung diều.
-153/184 Ngọc Huyền 0.83s -19dB | Cái cặp da.
-154/184 Ngọc Huyền 0.64s -19dB | Đôi dép.
-155/184 Ngọc Huyền 1.27s -18dB | Bà hái gì về nấu canh?
-156/184 Ngọc Huyền 0.64s -19dB | Măng non.
-157/184 Ngọc Huyền 0.84s -19dB | Lá tre khô.
-158/184 Ngọc Huyền 1.71s -18dB | Trưa hè, chúng em ngồi ở đâu?
-159/184 Ngọc Huyền 0.90s -18dB | Dưới bóng tre.
-160/184 Ngọc Huyền 0.78s -18dB | Trong xe buýt.
-161/184 Ngọc Huyền 1.63s -18dB | Mùa xuân, cả làng làm gì?
-162/184 Ngọc Huyền 0.89s -19dB | Trồng thêm tre.
-163/184 Ngọc Huyền 0.82s -19dB | Chặt hết tre.
-164/184 Ngọc Huyền 1.77s -18dB | Cây tre giúp người làm ra những gì?
-165/184 Ngọc Huyền 1.42s -18dB | Đũa, rổ và khung diều.
-166/184 Ngọc Huyền 0.97s -19dB | Áo len và mũ.
-167/184 Ngọc Huyền 0.96s -18dB | Bút chì và vở.
-168/184 Ngọc Huyền 0.95s -18dB | Bà kể chuyện gì?
-169/184 Ngọc Huyền 0.88s -18dB | Cây tre trăm đốt.
-170/184 Ngọc Huyền 0.81s -18dB | Rùa và thỏ.
-171/184 Ngọc Huyền 1.12s -18dB | Con cáo và chùm nho.
-172/184 Ngọc Huyền 1.15s -19dB | Vì sao làng luôn xanh?
-173/184 Ngọc Huyền 1.40s -18dB | Vì cả làng trồng thêm tre.
-174/184 Ngọc Huyền 1.13s -18dB | Vì làng ở gần chợ.
-175/184 Ngọc Huyền 1.34s -18dB | Vì ông sơn nhà màu xanh.
-176/184 Ngọc Huyền 1.24s -18dB | Ông vót tre thật nhẵn.
-177/184 Ngọc Huyền 0.98s -18dB | Ông làm khung diều.
-178/184 Ngọc Huyền 1.19s -18dB | Em dán giấy lên khung.
-179/184 Ngọc Huyền 0.77s -19dB | Ông đan rổ.
-180/184 Ngọc Huyền 0.96s -19dB | Bà hái măng non.
-181/184 Ngọc Huyền 0.78s -18dB | Em thả diều.
-182/184 Ngọc Huyền 0.97s -18dB | Cả làng trồng tre.
-183/184 Hải Đăng 2.72s -20dB | Chào các bạn! Hôm nay mình đọc bài “Cây tre làng em” nhé!
-184/184 Ngọc Huyền 1.22s -22dB ⚠ thanh chưa chắc – cần người nghe (lần 2) | an
-Lần này: Hải Đăng 2, Ngọc Huyền 182.
+1/118 Ngọc Huyền 19.05s -18dB | Chữ quốc ngữ là chữ viết mà người Việt dùng hằng ngày, nhà thơ gọi đó là chữ của nước ta. 
+2/118 Ngọc Huyền 16.49s -18dB | Khổ thơ chỉ cho chúng mình cách học: miệng đọc to, rõ ràng, tai lắng nghe thầy cô và các b
+3/118 Ngọc Huyền 15.86s -18dB | Lên sáu là tuổi bắt đầu đi học, người xưa gọi là học vỡ lòng, nghĩa là những bước đầu tiên
+4/118 Ngọc Huyền 17.80s -18dB | Trong trời đất có bầu trời, mặt đất, cây cỏ và muông thú, nhưng nhà thơ nói con người là q
+5/118 Ngọc Huyền 11.07s -18dB | Lúc mới lớn, ai cũng chưa biết gì, giống như một tờ giấy trắng. Vì thế chúng mình cần cha 
+6/118 Ngọc Huyền 17.35s -18dB | Đạo ở đây là đạo làm người: hiếu thảo với cha mẹ, kính trọng thầy cô, lễ phép với người lớ
+7/118 Ngọc Huyền 14.96s -18dB | Nhà thơ hỏi ai đã sinh ra chúng mình, và câu trả lời là cha và mẹ. Bồng bế là ẵm em bé trê
+8/118 Ngọc Huyền 15.21s -18dB | Ngẫm là dừng lại suy nghĩ thật kỹ bằng cả trí óc lẫn trái tim. Công ơn cha mẹ hiện ra tron
+9/118 Ngọc Huyền 14.19s -18dB | Hai thân là cách người Việt từ xưa gọi cha và mẹ. Chữ thân nghĩa là thân thiết nhất, ruột 
+10/118 Ngọc Huyền 16.25s -18dB | Khổ thơ nhắc lại rằng cha mẹ là hai người thân nhất. Lớn lên chúng mình sẽ gặp nhiều người
+11/118 Ngọc Huyền 15.99s -19dB | Từ lòng biết ơn, chúng mình phải sống hiếu thảo, và nhà thơ giải thích hiếu chính là đạo l
+12/118 Ngọc Huyền 16.15s -18dB | Còn non là còn nhỏ, chưa biết nhiều, nên chữ hiếu là bài học nên học trước tiên. Đi một bư
+13/118 Ngọc Huyền 15.83s -18dB | Lúc vào ra nghĩa là lúc ở nhà, lúc ăn cơm, lúc vui chơi hay đi học. Nhờ có cha mẹ chăm lo,
+14/118 Ngọc Huyền 15.92s -18dB | Vì chúng mình còn bé nên mẹ hay chiều, muốn dành điều tốt nhất cho mình. Làm nũng là mè nh
+15/118 Ngọc Huyền 17.37s -18dB | Đã đi học là đã thành học trò, nên phải ngoan: nghe lời thầy cô, trật tự nghe giảng, hoà t
+16/118 Ngọc Huyền 15.51s -18dB | Mẹ luôn muốn chúng mình được ăn ngon, nhưng lại sợ độc, tức là sợ đồ ăn không sạch làm mìn
+17/118 Ngọc Huyền 14.65s -18dB | Ốm nhọc là lúc bị ốm, mệt mỏi. Khi ấy mẹ lo thương nhất: đi tìm thuốc thang cho mình uống,
+18/118 Ngọc Huyền 14.99s -18dB | Nghĩ đến tình thương của mẹ, chúng mình phải sống sao cho ngoan. Ăn càn là ăn uống bừa bãi
+19/118 Ngọc Huyền 15.12s -18dB | Anh em ruột là những người cùng một cha một mẹ sinh ra. Người ra đời trước làm anh, làm ch
+20/118 Ngọc Huyền 14.97s -18dB | Anh em cùng máu mủ, gắn bó như tay với chân trên một cơ thể. Tay đau thì chân đi tìm thuốc
+21/118 Ngọc Huyền 15.77s -18dB | Em đối với chị cũng kính trọng như với anh. Trước là tình nghĩa là yêu thương thật lòng, b
+22/118 Ngọc Huyền 16.65s -18dB | Ngoài cha mẹ và anh chị em, chúng mình còn có bác, chú, cô, dì. Dù không sống chung một nh
+23/118 Ngọc Huyền 16.75s -18dB | Người bề trên là những người lớn tuổi hơn mình, như các bác, các chú, ông bà, nên phải kín
+24/118 Ngọc Huyền 13.30s -18dB | Học chữ phải đi đôi với học lễ. Gặp người lớn thì khoanh tay, cúi đầu chào hỏi rõ ràng, kh
+25/118 Ngọc Huyền 16.89s -18dB | Mọi người trong họ đều từ tổ tiên mà ra, nối tiếp từ ông, đến cha, rồi bác và chú. Những n
+26/118 Ngọc Huyền 14.70s -18dB | Bên cạnh họ nội, chúng mình còn có họ ngoại, tức là họ bên mẹ. Anh trai hoặc em trai của m
+27/118 Ngọc Huyền 14.63s -18dB | Dạy qua là dạy những điều cơ bản, gần gũi trước. Vì chúng mình còn bé nên chỉ cần nhớ ông 
+28/118 Ngọc Huyền 12.47s -18dB | Trong họ có nhiều người lớn tuổi hơn mình, gọi là bề trên. Có người gặp hằng ngày nên quen
+29/118 Ngọc Huyền 14.80s -18dB | Nhà có khách thì không chạy nhảy, la hét hay cắt ngang lời người lớn, đó là phép lịch sự. 
+30/118 Ngọc Huyền 15.52s -18dB | Khi ông bà hay cha mẹ gọi, chúng mình đáp ngay bằng tiếng dạ thật rõ ràng, không im lặng h
+31/118 Ngọc Huyền 15.44s -18dB | Bé dại thì hay mải chơi, thích chạy nhảy, thích đồ chơi, điều đó rất tự nhiên. Nhưng muốn 
+32/118 Ngọc Huyền 14.48s -18dB | Trông ngang là liếc ngang liếc dọc, chú ý vào việc khác khi đang đọc bài. Nhà thơ dặn hãy 
+33/118 Ngọc Huyền 16.02s -18dB | Học có bạn thì dễ thấy cái hay của bạn để học theo, gặp bài khó thì cùng nhau bàn bạc. Mến
+34/118 Ngọc Huyền 15.52s -18dB | Phép vệ sinh là cách giữ cơ thể sạch sẽ, khoẻ mạnh. Quả xanh là quả chưa chín, ăn vào khó 
+35/118 Ngọc Huyền 14.48s -18dB | Áo mặc lâu không thay sẽ bám mồ hôi, bụi bẩn, sinh ngứa ngáy và ghẻ lở ngoài da. U mê là c
+36/118 Ngọc Huyền 13.69s -19dB | Mùa hè trời nóng, cơ thể ra nhiều mồ hôi, đồ ăn dễ ôi thiu, ruồi muỗi và vi khuẩn sinh sôi
+37/118 Ngọc Huyền 13.01s -18dB | Thế giới loài vật thật là nhiều và phong phú. Con hươu là loài vật hoang dã, hiền lành, số
+38/118 Ngọc Huyền 16.97s -18dB | Con ba ba là loài sống dưới nước, thuộc loài máu lạnh, nghĩa là thân nhiệt thay đổi theo n
+39/118 Ngọc Huyền 14.29s -18dB | Ngoài thú lớn, còn có loài sâu nhỏ thuộc nhóm côn trùng. Bọ róm, còn gọi là sâu róm, thườn
+40/118 Ngọc Huyền 14.36s -18dB | Cây và cỏ có rất nhiều loài khác nhau. Chỉ cần nhìn kỹ bề ngoài như thân, cành, lá là đã n
+41/118 Ngọc Huyền 16.52s -18dB | Câu thơ lấy hai ví dụ quen thuộc để phân biệt cây và cỏ. Cây mít là cây thân gỗ to, mọc ra
+42/118 Ngọc Huyền 17.15s -18dB | Không chỉ bề ngoài, bên trong thân cây cũng khác nhau: có cây ruột đặc, có cây ruột rỗng, 
+43/118 Ngọc Huyền 15.56s -18dB | Hòn đá bên bờ sông là vật vô tri, không sinh ra, lớn lên rồi mất đi như người và con vật. 
+44/118 Ngọc Huyền 18.13s -18dB | Nhà thơ kể thêm những vật giống hòn đá, cũng không có sự sống. Đá cuội tròn nhẵn vì bị nướ
+45/118 Ngọc Huyền 17.91s -18dB | Người xưa gom đá cuội, đá xanh, đất thó và những vật như thế vào một nhóm gọi là loài kim.
+46/118 Ngọc Huyền 16.81s -18dB | Kim loại được tìm thấy trong lòng đất, người ta phải đào mỏ mới lấy được. Quan trọng nhất 
+47/118 Ngọc Huyền 18.22s -18dB | Vàng và bạc hiếm, lấp lánh nên càng quý hơn sắt và đồng. Ngày xưa người ta đúc vàng bạc th
+48/118 Ngọc Huyền 16.90s -18dB | Vạn nghĩa là một số rất lớn, như vạn đồng tiền hay rất nhiều thóc gạo, của cải. Người có n
+49/118 Ngọc Huyền 16.58s -18dB | Hồng Lạc chỉ dòng dõi Lạc Long Quân và Âu Cơ, tổ tiên của người Việt theo truyền thuyết. C
+50/118 Ngọc Huyền 17.36s -18dB | Đất nước Việt Nam có lịch sử khoảng bốn nghìn năm; qua nhiều thế hệ ông cha dựng xây và gi
+51/118 Ngọc Huyền 19.25s -18dB | Miên là tên gọi ngày xưa của nước Campuchia. Lào, Campuchia và Việt Nam nằm cạnh nhau trên
+52/118 Ngọc Huyền 17.51s -18dB | Chữ nước ta là chữ tiếng Việt. Học chữ giúp trí óc ngày càng mở mang, hiểu biết nhiều hơn 
+53/118 Ngọc Huyền 17.85s -18dB | Lêu lổng là lười biếng, bỏ học đi chơi, không chịu nghe lời cha mẹ; sống như vậy dễ thành 
+54/118 Ngọc Huyền 16.94s -18dB | Nhà thơ khuyên mọi người cố gắng học hỏi để tiến bộ nhanh. Học giỏi vừa có ích cho bản thâ
+55/118 Ngọc Huyền 17.16s -18dB | Trong mọi loài trên trời đất, nhà thơ cho rằng con người là hơn cả. Mặt địa cầu nghĩa là b
+56/118 Ngọc Huyền 15.56s -18dB | Chúng mình được sinh ra làm người, có bố mẹ sinh ra và nuôi nấng. Mắc áo ấm nghĩa là được 
+57/118 Ngọc Huyền 15.97s -18dB | Bạn nhỏ lên tám ngồi nghĩ mãi mà chưa hiểu: mình còn bé dại, chưa làm được việc gì lớn, sa
+58/118 Ngọc Huyền 16.51s -18dB | Nghĩ mãi không ra, bạn nhỏ về hỏi cha mẹ, rồi đến trường hỏi thầy, và hôm qua thầy đã giản
+59/118 Ngọc Huyền 16.41s -18dB | Thầy giảng rằng ngày xưa con người sống hoang sơ giữa thiên nhiên, cũng như chim muông, câ
+60/118 Ngọc Huyền 17.58s -18dB | Con người khôn dần nhờ tự học qua cuộc sống, nhưng mạnh nhất là nhờ công học, tức là chăm 
+61/118 Ngọc Huyền 18.00s -18dB | Sự học đủ mọi đường nghĩa là học nhiều điều: học chữ, học toán, học vẽ, học cách cư xử lễ 
+62/118 Ngọc Huyền 17.60s -18dB | Nhờ sự học ông cha gây dựng từ nghìn vạn năm trước, cuộc sống con người ngày nay đã khác h
+63/118 Ngọc Huyền 16.24s -18dB | Chúng mình được sung sướng là nhờ ông cha. Nhà thơ ví ông cha như người đào giếng sâu có m
+64/118 Ngọc Huyền 18.96s -18dB | Nước giếng cho ta uống đỡ khát, bóng cây cho ta ngồi mát; đó là những điều tốt đẹp ông cha
+65/118 Ngọc Huyền 16.17s -18dB | Nhà thơ ví sự học như giếng nước, như cây cao mà ông cha để lại cho con cháu. Nhận được mó
+66/118 Ngọc Huyền 17.46s -18dB | Nhiều người trong nước rất muốn học giỏi, muốn tiến bộ nhưng vì hoàn cảnh khó khăn nên chư
+67/118 Ngọc Huyền 17.35s -18dB | Hai thân là cách gọi tôn kính, cổ xưa để chỉ cha và mẹ. Cha mẹ sinh ra chúng mình; thân th
+68/118 Ngọc Huyền 17.66s -18dB | Khổ thơ kể lại lúc em bé cất tiếng khóc chào đời, có tai có mắt, thành một con người. Kinh
+69/118 Ngọc Huyền 16.81s -18dB | Lẫy là lúc em bé biết lật người từ nằm ngửa sang nằm sấp. Ba tháng em bé biết lẫy, ba tuổi
+70/118 Ngọc Huyền 15.48s -18dB | Mẹ lo cho con mà quên lo cho chính mình. Trời rét, mẹ nhường áo ấm cho con và chịu lạnh; n
+71/118 Ngọc Huyền 17.04s -18dB | Dù đứa con đã được ấm no, lòng mẹ vẫn chưa hết lo: lo con ra đường, lo con ở trường, lo ch
