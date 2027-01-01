@@ -4028,7 +4028,6 @@ chung/audio/tu-thowm.mp3
 chung/audio/tu-kim.mp3
 chung/audio/tu-bay.mp3
 bai-32/audio/tu-guwij.mp3
-bai-33/audio/tu-saoj.mp3
 bai-33/audio/tu-caor.mp3
 bai-34/audio/tu-leeuj.mp3
 chung/audio/tu-lacj.mp3

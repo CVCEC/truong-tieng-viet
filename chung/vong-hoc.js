@@ -100,8 +100,8 @@ const VongHoc = (() => {
             if (m === l.dung) {
               xong = true; if (!sai) dungNgay++; b.classList.add('right');
               phanHoi.className = 'vh-phan-hoi dung'; uiText(phanHoi, 'Đúng rồi!', 'Correct!');
-              UI.ok(b, ['s:ok1', cfg.ngheMuc(m)]);
-              later(() => { if (my !== Runner.seq) return; i++; if (i < L.length) show(); else ketThuc(); }, 1700);
+              // Chỉ khen "Đúng rồi!", không đọc lại chữ vừa chọn; đọc xong mới sang lượt sau (tránh nghe như đề có hai âm)
+              sauKhiNoi(UI.ok(b, ['s:ok1']), () => { if (my !== Runner.seq) return; i++; if (i < L.length) show(); else ketThuc(); }, 1600);
             } else {
               sai++;
               const loi = cfg.loi ? cfg.loi(m, l.dung) : null;

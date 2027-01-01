@@ -18,6 +18,12 @@ function h(tag, props, ...kids) {
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const later = (fn, ms) => { const t = setTimeout(fn, ms); Runner.timers.push(t); return t; };
+// Sang lượt sau chỉ khi lời khen/đáp án đã đọc xong, nghỉ thêm một chút (ít nhất toiThieu ms kể từ lúc bấm), để tiếng cũ
+// không dính vào đề mới (rà soát 01-01-2027: "nghe như đọc hai âm một lúc").
+const sauKhiNoi = (p, fn, toiThieu = 1200) => {
+  const seq = Runner.seq, t0 = Date.now();
+  Promise.resolve(p).catch(() => {}).then(() => { if (seq !== Runner.seq) return; later(fn, Math.max(650, toiThieu - (Date.now() - t0))); });
+};
 const wait = ms => new Promise(r => later(r, ms));
 function bounce(el, cls, ms = 1100) { if (!el) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); setTimeout(() => el.classList.remove(cls), ms); }
 const dotsRow = (n, i) => h('div', { class: 'dots', 'aria-hidden': 'true' }, Array.from({ length: n }, (_, k) => h('span', { class: 'dot' + (k < i ? ' done' : k === i ? ' cur' : '') })));
@@ -404,7 +410,7 @@ const UI = {
   },
   progress(t) { $('#gProg').textContent = t; $('#gProg').hidden = !t; },
   mascot(cls) { const s = $('#guideTrau .trau'); if (!s) return; s.classList.remove('nod', 'tilt'); void s.getBoundingClientRect(); s.classList.add(cls); setTimeout(() => s.classList.remove(cls), 1000); },
-  ok(els, sayIds) { Sfx.ok(); [].concat(els || []).forEach(e => bounce(e, 'pop-ok')); this.mascot('nod'); if (sayIds !== null) Speech.say(sayIds || [pick(PRAISE)]); },
+  ok(els, sayIds) { Sfx.ok(); [].concat(els || []).forEach(e => bounce(e, 'pop-ok')); this.mascot('nod'); return sayIds !== null ? Speech.say(sayIds || [pick(PRAISE)]) : Promise.resolve(); },
   no(els, sayIds) { this.mistakes++; Sfx.no(); [].concat(els || []).forEach(e => bounce(e, 'shake')); this.mascot('tilt'); Speech.say(sayIds || [pick(RETRY)]); },
   hint(el) { bounce(el, 'hint-pulse', 3100); },
   // Chữ của màn hoàn thành (vẽ lại được khi đổi ngôn ngữ); text là chuỗi hoặc [vi, en]

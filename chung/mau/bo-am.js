@@ -140,8 +140,7 @@ function amPicChoice({ items, cls, clipOf, guideId, doneText, nOpts = 3 }) {
     const btns = opts.map((p, n) => h('button', { class: 'choice', type: 'button', 'aria-label': tt('Tranh ', 'Picture ') + (n + 1), html: AmLib.pic(p), onclick: e => {
       if (locked) return; const el = e.currentTarget;
       if (p === it) {
-        locked = true; el.classList.add('right'); UI.ok(el, yay(clipOf(it)));
-        later(() => { i++; if (i < items.length) show(); else UI.finish(items.length, doneText(items.length)); }, 2300);
+        locked = true; el.classList.add('right'); sauKhiNoi(UI.ok(el, yay(clipOf(it))), () => { i++; if (i < items.length) show(); else UI.finish(items.length, doneText(items.length)); }, 2300);
       } else {
         wrong++; UI.no(el, wrong >= 2 ? [clipOf(it)] : []);
         if (wrong >= 2) UI.hint(btns[opts.indexOf(it)]);
@@ -221,8 +220,7 @@ GAMES.g2 = {
         return h('button', { class: 'lbtn', type: 'button', 'aria-label': tt('Chữ ', 'Letter ') + l, onclick: e => {
           if (locked) return; const el = e.currentTarget;
           if (l === a) {
-            locked = true; el.classList.add('right'); UI.ok(el, yay(AmLib.nameOf(a)));
-            later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã nhận ra đúng ' + Q.length + ' chữ của bài trước.', 'You recognised ' + Q.length + ' letters from the last lesson.']); }, 1600);
+            locked = true; el.classList.add('right'); sauKhiNoi(UI.ok(el, yay(AmLib.nameOf(a))), () => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã nhận ra đúng ' + Q.length + ' chữ của bài trước.', 'You recognised ' + Q.length + ' letters from the last lesson.']); }, 1600);
           } else { wrong++; UI.no(el, [AmLib.nameOf(a)]); if (wrong >= 2) UI.hint(btns[opts.indexOf(a)]); }
         } }, shown);
       });
@@ -242,8 +240,7 @@ GAMES.g2 = {
       const btns = opts.map(x => h('button', { class: 'lbtn', type: 'button', onclick: e => {
         if (locked) return; const el = e.currentTarget;
         if (x === w) {
-          locked = true; el.classList.add('right'); UI.ok(el, yay('w:' + w));
-          later(() => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã đọc đúng ' + Q.length + ' từ của bài trước.', 'You read ' + Q.length + ' words from the last lesson correctly.']); }, 1700);
+          locked = true; el.classList.add('right'); sauKhiNoi(UI.ok(el, yay('w:' + w)), () => { i++; if (i < Q.length) show(); else UI.finish(Q.length, ['Các bạn đã đọc đúng ' + Q.length + ' từ của bài trước.', 'You read ' + Q.length + ' words from the last lesson correctly.']); }, 1700);
         } else { wrong++; UI.no(el, ['w:' + w]); if (wrong >= 2) UI.hint(btns[opts.indexOf(w)]); }
       } }, x));
       UI.stage.replaceChildren(
@@ -275,8 +272,9 @@ GAMES.g3 = {
       const tones = h('div', { class: 'tones', hidden: true });
       const finish = () => {
         res.textContent = k.tieng; res.classList.remove('wait'); word.classList.remove('wait');
-        UI.ok([res, word], ['w:' + k.tieng, 'w:' + k.tu]); total++;
-        later(() => { i++; if (i < items.length) show(); else UI.finish(items.length * 2, ['Các bạn đã ghép đúng các tiếng có ' + AmLib.loai + ' ' + a + '.', 'You built all the syllables with the ' + loaiEn() + ' ' + a + '.']); }, 3600);
+        total++;
+        // tiếng khoá trùng từ khoá (lá, lọ, na…): chỉ đọc một lần
+        sauKhiNoi(UI.ok([res, word], k.tieng === k.tu ? ['w:' + k.tu] : ['w:' + k.tieng, 'w:' + k.tu]), () => { i++; if (i < items.length) show(); else UI.finish(items.length * 2, ['Các bạn đã ghép đúng các tiếng có ' + AmLib.loai + ' ' + a + '.', 'You built all the syllables with the ' + loaiEn() + ' ' + a + '.']); }, 3600);
       };
       const askTone = () => {
         res.textContent = plain; res.classList.remove('wait');
@@ -302,7 +300,7 @@ GAMES.g3 = {
         const at = slots.find(s => !s._done);
         if (tile._ch === slot._ch && slot === at) {
           slot._done = true; slot.textContent = tile._ch; slot.classList.add('filled'); tile.remove(); picker.clear(); filled++;
-          Sfx.ok(); bounce(slot, 'pop-ok'); Speech.say([AmLib.nameOf(tile._ch)]);
+          Sfx.ok(); bounce(slot, 'pop-ok'); if (!tile._vuaDoc) Speech.say([AmLib.nameOf(tile._ch)]);
           if (filled === need.length) { [...tray.children].forEach(t => t.remove()); if (tone === 'ngang') finish(); else later(askTone, 900); }
           return true;
         }
@@ -318,7 +316,7 @@ GAMES.g3 = {
       if (letters.slice(0, need.length).join('') === need.join('')) letters = letters.reverse();
       letters.forEach(ch => {
         const t = h('button', { class: 'tile' + (Array.from(ch).length > 1 && !DIGRAPHS.includes(ch) ? ' wide' : ''), type: 'button', 'aria-label': (AmLib.VAN && ch === k.am ? tt('Vần ', 'Rhyme ') : tt('Chữ ', 'Letter ')) + ch }, ch); t._ch = ch;
-        draggable(t, { zones: () => slots.filter(s => !s._done), onPick: () => Speech.say([AmLib.nameOf(ch)]), onTap: el => picker.toggle(el), onDrop: place });
+        draggable(t, { zones: () => slots.filter(s => !s._done), onPick: () => { t._vuaDoc = true; Speech.say([AmLib.nameOf(ch)]); }, onTap: el => picker.toggle(el), onDrop: place });
         tray.append(t);
       });
       slots.forEach(s => asZone(s, picker, place));
@@ -355,8 +353,7 @@ GAMES.g4 = {
     cells.forEach(c => c.addEventListener('click', () => {
       if (locked) return;
       if (c._w === Q[i]) {
-        locked = true; c.classList.add('right'); UI.ok(c, yay('w:' + c._w));
-        later(() => { i++; if (i < Q.length) ask(false); else UI.finish(Q.length, [(TT.length === 6 ? 'Các bạn đã đọc đúng 6 thanh với ' : 'Các bạn đã đọc đúng ' + Q.length + ' tiếng có ') + AmLib.loai + ' ' + a + '.', (TT.length === 6 ? 'You read all 6 tones with the ' : 'You read ' + Q.length + ' syllables with the ') + loaiEn() + ' ' + a + ' correctly.']); }, 1700);
+        locked = true; c.classList.add('right'); sauKhiNoi(UI.ok(c, yay('w:' + c._w)), () => { i++; if (i < Q.length) ask(false); else UI.finish(Q.length, [(TT.length === 6 ? 'Các bạn đã đọc đúng 6 thanh với ' : 'Các bạn đã đọc đúng ' + Q.length + ' tiếng có ') + AmLib.loai + ' ' + a + '.', (TT.length === 6 ? 'You read all 6 tones with the ' : 'You read ' + Q.length + ' syllables with the ') + loaiEn() + ' ' + a + ' correctly.']); }, 1700);
       } else { wrong++; UI.no(c, ['w:' + c._w]); if (wrong >= 2) UI.hint(cells.get(Q[i])); }
     }));
     UI.stage.replaceChildren(h('button', { class: 'ear-btn', type: 'button', html: SPEAKER, onclick: () => Speech.say(['w:' + Q[i]]) }, ui('Nghe lại', 'Listen again')),
@@ -580,8 +577,7 @@ GAMES.g9 = {
       const btns = opts.map(x => h('button', { class: 'lbtn', type: 'button', onclick: e => {
         if (locked) return; const el = e.currentTarget;
         if (x === w) {
-          locked = true; el.classList.add('right'); covers.forEach(c => c.classList.add('gone')); UI.ok(el, yay('w:' + w));
-          later(() => { i++; if (i < items.length) show(); else UI.finish(items.length, ['Các bạn đã đoán đúng ' + items.length + ' tranh.', 'You guessed ' + items.length + ' pictures correctly.']); }, 2000);
+          locked = true; el.classList.add('right'); covers.forEach(c => c.classList.add('gone')); sauKhiNoi(UI.ok(el, yay('w:' + w)), () => { i++; if (i < items.length) show(); else UI.finish(items.length, ['Các bạn đã đoán đúng ' + items.length + ' tranh.', 'You guessed ' + items.length + ' pictures correctly.']); }, 2000);
         } else { wrong++; UI.no(el, []); openOne(); openOne(); if (wrong >= 2) UI.hint(btns[opts.indexOf(w)]); }
       } }, x));
       UI.stage.replaceChildren(
